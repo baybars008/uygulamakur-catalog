@@ -49,8 +49,6 @@ const nuvexCount = demos.filter((d) => d.type === 'nuvex').length;
             screenshot={demo.screenshot}
             detailHref={`${prefix}/demos/${demo.slug}`}
             typeLabel={demo.type === 'kit' ? t.tag_kit : t.tag_sector}
-            launchUrl={demo.link}
-            launchLabel={t.detail_cta}
           />
         ))}
       </div>

@@ -7,12 +7,9 @@ interface Props {
   screenshot: string;
   detailHref: string;
   typeLabel: string;
-  launchUrl?: string;
-  launchLabel: string;
 }
 
-const { name, type, category, description, screenshot, detailHref, typeLabel, launchUrl, launchLabel } =
-  Astro.props;
+const { name, type, category, description, screenshot, detailHref, typeLabel } = Astro.props;
 ---
 
 <div
@@ -32,9 +29,4 @@ const { name, type, category, description, screenshot, detailHref, typeLabel, la
       <p class="cat">{category}</p>
     </div>
   </a>
-  {launchUrl && (
-    <a class="launch-btn" href={launchUrl} target="_blank" rel="noopener noreferrer">
-      {launchLabel} &rarr;
-    </a>
-  )}
 </div>

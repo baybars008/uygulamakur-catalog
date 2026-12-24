@@ -171,13 +171,6 @@ section{padding:64px 0;position:relative;z-index:1}
 .card p{color:var(--chrome);font-size:.95rem}
 .card .cat{color:var(--chrome);font-size:.8rem;margin-top:14px;opacity:.75}
 .card .card-link{display:flex;flex-direction:column;text-decoration:none;color:inherit;flex:1}
-.card .launch-btn{
-  display:block;text-align:center;margin:0 20px 20px;padding:10px 16px;border-radius:8px;
-  background:var(--gold);color:var(--night);font-weight:700;text-decoration:none;font-size:.85rem;
-  transition:filter .18s ease,transform .18s ease;
-}
-.card .launch-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
-.card.type-nuvex .launch-btn{background:var(--teal);color:var(--night)}
 .empty{text-align:center;color:var(--chrome);padding:60px 0;display:none}
 
 /* Homepage path split — "click for kits" / "click for sector demos" */

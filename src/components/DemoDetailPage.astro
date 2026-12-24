@@ -72,7 +72,7 @@ const localizedDescription =
 
         {entry.data.link ? (
           <div class="cta" style="justify-content:flex-start">
-            <a class="btn" href={entry.data.link} target="_blank" rel="noopener noreferrer">
+            <a class="btn" href={`${entry.data.link}?lang=${lang}`} target="_blank" rel="noopener noreferrer">
               {t.detail_cta}
             </a>
           </div>
