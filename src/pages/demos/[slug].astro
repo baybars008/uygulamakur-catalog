@@ -1,0 +1,13 @@
+---
+import { getCollection } from 'astro:content';
+import DemoDetailPage from '../../components/DemoDetailPage.astro';
+
+export async function getStaticPaths() {
+  const demos = await getCollection('demos');
+  return demos.map((demo) => ({ params: { slug: demo.id } }));
+}
+
+const { slug } = Astro.params;
+---
+
+<DemoDetailPage lang="en" slug={slug as string} />

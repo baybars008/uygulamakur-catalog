@@ -1,0 +1,125 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+import { ui, type Lang } from '../i18n/ui';
+import { KIT_NAMES, WEB_DEMO_NAMES } from '../data/catalog-names';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+const prefix = lang === 'tr' ? '/tr' : '';
+
+const allDemos = await getCollection('demos');
+const demos = allDemos.map((d) => ({ slug: d.id, ...d.data }));
+const kitCount = demos.filter((d) => d.type === 'kit').length;
+const nuvexCount = demos.filter((d) => d.type === 'nuvex').length;
+const totalCount = kitCount + nuvexCount;
+
+// Stack for the floating hero visual — up to 3 screenshots, most recent/featured first
+const stack = [...demos].sort((a, b) => Number(b.featured) - Number(a.featured)).slice(0, 3);
+
+// Real catalog names (180 kits + 39 sector demos), pulled from the monorepo's
+// Kit-Demos/Web-Demos trees — see src/data/catalog-names.ts for provenance.
+// Marquee needs enough repeats that no viewport width ever runs out of content
+// mid-loop (otherwise the strip visibly "runs dry" right before it wraps).
+const marqueeNames = [...KIT_NAMES, ...WEB_DEMO_NAMES];
+const MARQUEE_REPEATS = 2;
+---
+
+<Layout lang={lang}>
+  <div class="wrap hero-grid">
+    <div class="hero-copy" data-reveal>
+      <p class="eyebrow">{t.hero_eyebrow}</p>
+      <h1>
+        {lang === 'tr' ? (
+          <>
+            <em>180+ SaaS kiti</em> ve <span>sektörel demolar</span>, canlı.
+          </>
+        ) : (
+          <>
+            Explore <em>180+ SaaS kits</em> and <span>sector demos</span>, live.
+          </>
+        )}
+      </h1>
+      <p class="lead">{t.hero_lead}</p>
+      <div class="cta">
+        <a class="btn btn-shine" href={`${prefix}/demos`}>{t.hero_cta_browse}</a>
+        <a class="btn alt" href="https://revoria-limited.com" target="_blank" rel="noopener noreferrer">{t.hero_cta_about}</a>
+      </div>
+      <p class="trust-label">{t.trust_label}</p>
+    </div>
+
+    <div class="hero-visual" data-reveal data-reveal-delay="1">
+      {stack[0] && (
+        <div class="float-card fc-1">
+          <img src={stack[0].screenshot} alt={`${stack[0].name} preview`} width="420" height="260" loading="eager" />
+        </div>
+      )}
+      {stack[1] && (
+        <div class="float-card fc-2">
+          <img src={stack[1].screenshot} alt={`${stack[1].name} preview`} width="360" height="225" loading="lazy" />
+        </div>
+      )}
+      {stack[2] && (
+        <div class="float-card fc-3">
+          <img src={stack[2].screenshot} alt={`${stack[2].name} preview`} width="320" height="200" loading="lazy" />
+        </div>
+      )}
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" style={`--marquee-repeats:${MARQUEE_REPEATS}`}>
+      {Array.from({ length: MARQUEE_REPEATS }).map(() => marqueeNames.map((n) => <span>{n}</span>))}
+    </div>
+  </div>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="facts">
+        <div data-reveal><strong data-count="180" data-suffix="">0</strong><span>{t.fact_kits}</span></div>
+        <div data-reveal data-reveal-delay="1"><strong data-count="39" data-suffix="">0</strong><span>{t.fact_sector}</span></div>
+        <div data-reveal data-reveal-delay="2"><strong>{t.fact_live}</strong><span>{t.fact_live_desc}</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="s-title" data-reveal>{t.catalog_title}</h2>
+      <p class="s-lead" data-reveal>{t.catalog_lead}</p>
+
+      <div class="path-grid">
+        <a class="path-card" href={`${prefix}/demos?type=kit`} data-reveal>
+          <span class="path-count">{kitCount}</span>
+          <h3>{t.browse_kits_title}</h3>
+          <p>{t.browse_kits_desc}</p>
+          <span class="path-cta">{t.browse_kits_cta} &rarr;</span>
+        </a>
+        <a class="path-card path-card-sector" href={`${prefix}/demos?type=nuvex`} data-reveal data-reveal-delay="1">
+          <span class="path-count">{nuvexCount}</span>
+          <h3>{t.browse_sector_title}</h3>
+          <p>{t.browse_sector_desc}</p>
+          <span class="path-cta">{t.browse_sector_cta} &rarr;</span>
+        </a>
+      </div>
+
+      <div class="cta" style="margin-top:36px">
+        <a class="btn" href={`${prefix}/demos`}>
+          {t.hero_cta_browse} ({totalCount})
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap contact" data-reveal>
+      <h2 class="s-title">{t.cta2_title}</h2>
+      <p class="s-lead" style="margin:0 auto 24px">{t.cta2_lead}</p>
+      <a class="btn btn-shine" href="mailto:info@revoria-limited.com?subject=Demo%20inquiry">info@revoria-limited.com</a>
+    </div>
+  </section>
+</Layout>

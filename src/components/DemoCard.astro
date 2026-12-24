@@ -1,0 +1,40 @@
+---
+interface Props {
+  name: string;
+  type: 'kit' | 'nuvex';
+  category: string;
+  description: string;
+  screenshot: string;
+  detailHref: string;
+  typeLabel: string;
+  launchUrl?: string;
+  launchLabel: string;
+}
+
+const { name, type, category, description, screenshot, detailHref, typeLabel, launchUrl, launchLabel } =
+  Astro.props;
+---
+
+<div
+  class={`card type-${type}`}
+  data-name={name.toLowerCase()}
+  data-category={category.toLowerCase()}
+  data-type={type}
+>
+  <a href={detailHref} class="card-link">
+    <div class="shot">
+      <img src={screenshot} alt={`${name} demo preview`} loading="lazy" width="640" height="400" />
+    </div>
+    <div class="body">
+      <span class="tag">{typeLabel}</span>
+      <h3>{name}</h3>
+      <p>{description}</p>
+      <p class="cat">{category}</p>
+    </div>
+  </a>
+  {launchUrl && (
+    <a class="launch-btn" href={launchUrl} target="_blank" rel="noopener noreferrer">
+      {launchLabel} &rarr;
+    </a>
+  )}
+</div>
