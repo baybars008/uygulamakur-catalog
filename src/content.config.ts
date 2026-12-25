@@ -7,6 +7,7 @@ const demos = defineCollection({
     name: z.string(),
     type: z.enum(['kit', 'nuvex']),
     category: z.string(),
+    categoryTr: z.string().optional(),
     description: z.string(),
     descriptionTr: z.string().optional(),
     screenshot: z.string(),

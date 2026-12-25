@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { getEntry } from 'astro:content';
-import { ui, type Lang } from '../i18n/ui';
+import { categoryName, ui, type Lang } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
@@ -17,6 +17,12 @@ const entry = await getEntry('demos', slug);
 if (!entry) {
   Astro.response.status = 404;
 }
+
+// Where to write to after trying the demo: WhatsApp once ui.ts has a number, e-mail until then.
+const message = t.after_message.replace('{name}', entry?.data.name ?? '');
+const contactHref = t.whatsapp_number
+  ? `https://wa.me/${t.whatsapp_number}?text=${encodeURIComponent(message)}`
+  : `mailto:info@revoria-limited.com?subject=${encodeURIComponent(message)}`;
 
 const localizedDescription =
   entry && lang === 'tr' && entry.data.descriptionTr ? entry.data.descriptionTr : entry?.data.description;
@@ -56,14 +62,14 @@ const localizedDescription =
           />
         </div>
 
-        <div class="filters" style="justify-content:flex-start;gap:28px;margin-bottom:24px">
+        <div class="filters" style="align-items:flex-start;gap:28px;margin-bottom:24px">
           <div>
             <p class="cat" style="margin:0">{t.detail_type_label}</p>
             <span class="tag">{entry.data.type === 'kit' ? t.tag_kit : t.tag_sector}</span>
           </div>
           <div>
             <p class="cat" style="margin:0">{t.detail_category_label}</p>
-            <p style="margin:4px 0 0;color:var(--ice)">{entry.data.category}</p>
+            <p style="margin:4px 0 0;color:var(--ice)">{categoryName(lang, entry.data)}</p>
           </div>
         </div>
 
@@ -72,9 +78,19 @@ const localizedDescription =
 
         {entry.data.link ? (
           <div class="cta" style="justify-content:flex-start">
-            <a class="btn" href={`${entry.data.link}?lang=${lang}`} target="_blank" rel="noopener noreferrer">
+            {/* A tab opened with "noopener" may not close itself when the review time is over. */}
+            <a class="btn" id="open-demo" href={`${entry.data.link}?lang=${lang}`} target="_blank" rel="opener">
               {t.detail_cta}
             </a>
+          </div>
+          <div role="status">
+            <div class="after-demo" id="after-demo" hidden>
+              <h2>{t.after_title.replace('{name}', entry.data.name)}</h2>
+              <p>{t.after_lead}</p>
+              <a class="btn" href={contactHref} target={t.whatsapp_number ? '_blank' : undefined} rel="noopener">
+                {t.whatsapp_number ? t.after_whatsapp : t.after_email}
+              </a>
+            </div>
           </div>
         ) : (
           <p class="cat" style="margin:0">
@@ -93,3 +109,13 @@ const localizedDescription =
     </section>
   </Layout>
 )}
+
+<script>
+  // Whoever opened the demo and comes back to this tab gets to read how to buy it.
+  const note = document.getElementById('after-demo');
+  document.getElementById('open-demo')?.addEventListener('click', () => {
+    document.addEventListener('visibilitychange', () => {
+      if (note && !document.hidden) note.hidden = false;
+    });
+  });
+</script>

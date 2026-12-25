@@ -2,7 +2,9 @@
 name: "Atelier"
 type: "nuvex"
 category: "Advertising Agency"
-description: "Advertising Agency business website demo built on the Nuvex engine."
-descriptionTr: "Reklam Ajansı işletmeleri için Nuvex motoruyla hazırlanmış, hizmet sayfaları, iletişim formu ve referans bölümü içeren profesyonel kurumsal web sitesi demosu."
+categoryTr: "Reklam Ajansı"
+description: "Ready-made website for advertising agencies: service pages, blog, photo and video galleries, contact form and an admin panel. Five languages: Turkish, English, German, Russian and Arabic."
+descriptionTr: "Reklam ajansları için hazır web sitesi: hizmet sayfaları, blog, foto ve video galerisi, iletişim formu ve yönetim paneli. Beş dil: Türkçe, İngilizce, Almanca, Rusça ve Arapça."
 screenshot: "/screenshots/web-atelier.jpg"
+link: "https://launch-demos.revoria-limited.com/web-atelier"
 ---

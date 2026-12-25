@@ -2,7 +2,9 @@
 name: "Aura"
 type: "nuvex"
 category: "Beauty & Wellness"
-description: "Beauty & Wellness business website demo built on the Nuvex engine."
-descriptionTr: "Güzellik ve Bakım işletmeleri için Nuvex motoruyla hazırlanmış, hizmet sayfaları, iletişim formu ve referans bölümü içeren profesyonel kurumsal web sitesi demosu."
-screenshot: "/screenshots/web-aura.png"
+categoryTr: "Güzellik ve Bakım"
+description: "Ready-made website for beauty and wellness centres: service pages, blog, photo and video galleries, contact form and an admin panel. Five languages: Turkish, English, German, Russian and Arabic."
+descriptionTr: "Güzellik ve bakım merkezleri için hazır web sitesi: hizmet sayfaları, blog, foto ve video galerisi, iletişim formu ve yönetim paneli. Beş dil: Türkçe, İngilizce, Almanca, Rusça ve Arapça."
+screenshot: "/screenshots/web-aura.jpg"
+link: "https://launch-demos.revoria-limited.com/web-aura"
 ---

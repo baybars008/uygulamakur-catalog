@@ -2,7 +2,9 @@
 name: "Salus"
 type: "nuvex"
 category: "Healthcare"
-description: "Healthcare business website demo built on the Nuvex engine."
-descriptionTr: "Sağlık işletmeleri için Nuvex motoruyla hazırlanmış, hizmet sayfaları, iletişim formu ve referans bölümü içeren profesyonel kurumsal web sitesi demosu."
+categoryTr: "Sağlık"
+description: "Ready-made website for clinics and health centres: service pages, blog, photo and video galleries, appointment form and an admin panel. In Turkish and English."
+descriptionTr: "Klinikler ve sağlık merkezleri için hazır web sitesi: hizmet sayfaları, blog, foto ve video galerisi, randevu formu ve yönetim paneli. Türkçe ve İngilizce."
 screenshot: "/screenshots/web-salus.jpg"
+link: "https://launch-demos.revoria-limited.com/web-salus"
 ---

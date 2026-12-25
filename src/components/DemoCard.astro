@@ -14,8 +14,7 @@ const { name, type, category, description, screenshot, detailHref, typeLabel } =
 
 <div
   class={`card type-${type}`}
-  data-name={name.toLowerCase()}
-  data-category={category.toLowerCase()}
+  data-search={`${name} ${category} ${description}`}
   data-type={type}
 >
   <a href={detailHref} class="card-link">

@@ -8,13 +8,9 @@ interface Props {
   description?: string;
 }
 
-const {
-  lang,
-  title = 'Demos | Revoria Limited',
-  description = "Browse live, interactive demos of Revoria Limited's ready-made SaaS kits and sector website templates.",
-} = Astro.props;
-
+const { lang } = Astro.props;
 const t = ui[lang];
+const { title = t.site_title, description = t.site_description } = Astro.props;
 const prefix = lang === 'tr' ? '/tr' : '';
 const otherLang: Lang = lang === 'tr' ? 'en' : 'tr';
 const otherPrefix = otherLang === 'tr' ? '/tr' : '';
@@ -69,8 +65,7 @@ const switchHref = `${otherPrefix}${currentPath}`.replace(/\/{2,}/g, '/');
       <div class="wrap foot">
         <span>© <span id="y">2026</span> {t.footer_rights}</span>
         <span
-          ><a href="https://revoria-limited.com/privacy" target="_blank" rel="noopener noreferrer">{t.footer_privacy}</a> &middot;
-          <a href="https://revoria-limited.com/terms" target="_blank" rel="noopener noreferrer">{t.footer_terms}</a></span
+          ><a href="https://revoria-limited.com/privacy" target="_blank" rel="noopener noreferrer">{t.footer_privacy}</a>{' · '}<a href="https://revoria-limited.com/terms" target="_blank" rel="noopener noreferrer">{t.footer_terms}</a></span
         >
       </div>
     </footer>

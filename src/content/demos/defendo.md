@@ -2,7 +2,9 @@
 name: "Defendo"
 type: "nuvex"
 category: "Law Office"
-description: "Law Office business website demo built on the Nuvex engine."
-descriptionTr: "Hukuk Bürosu işletmeleri için Nuvex motoruyla hazırlanmış, hizmet sayfaları, iletişim formu ve referans bölümü içeren profesyonel kurumsal web sitesi demosu."
-screenshot: "/placeholders/web-defendo.svg"
+categoryTr: "Hukuk Bürosu"
+description: "Ready-made website for law offices: service pages, blog, gallery, contact form and an admin panel. The demo content is in Turkish."
+descriptionTr: "Hukuk büroları için hazır web sitesi: hizmet sayfaları, blog, galeri, iletişim formu ve yönetim paneli."
+screenshot: "/screenshots/web-defendo.jpg"
+link: "https://launch-demos.revoria-limited.com/web-defendo"
 ---

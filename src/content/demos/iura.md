@@ -2,7 +2,9 @@
 name: "Iura"
 type: "nuvex"
 category: "Law Firm"
-description: "Law Firm business website demo built on the Nuvex engine."
-descriptionTr: "Avukatlık Bürosu işletmeleri için Nuvex motoruyla hazırlanmış, hizmet sayfaları, iletişim formu ve referans bölümü içeren profesyonel kurumsal web sitesi demosu."
+categoryTr: "Avukatlık"
+description: "Ready-made website for lawyers and law firms: service pages, blog, photo and video galleries, appointment form and an admin panel. In Turkish and English."
+descriptionTr: "Avukatlar ve hukuk büroları için hazır web sitesi: hizmet sayfaları, blog, foto ve video galerisi, randevu formu ve yönetim paneli. Türkçe ve İngilizce."
 screenshot: "/screenshots/web-iura.jpg"
+link: "https://launch-demos.revoria-limited.com/web-iura"
 ---

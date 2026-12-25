@@ -26,8 +26,8 @@ img{max-width:100%;display:block}
 
 /* Ambient background glow — soft brand-colored light, not a flat solid fill */
 .glow{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none;z-index:-1;opacity:.5}
-.glow-gold{top:-120px;right:-80px;width:460px;height:460px;background:radial-gradient(circle,var(--gold),transparent 70%)}
-.glow-teal{bottom:-160px;left:-140px;width:520px;height:520px;background:radial-gradient(circle,var(--teal),transparent 70%)}
+.glow-gold{top:-120px;right:0;width:460px;height:460px;background:radial-gradient(circle,var(--gold),transparent 70%)}
+.glow-teal{bottom:0;left:-140px;width:520px;height:520px;background:radial-gradient(circle,var(--teal),transparent 70%)}
 .glow-violet{top:30%;right:10%;width:360px;height:360px;background:radial-gradient(circle,var(--violet),transparent 70%);opacity:.35}
 
 header{position:sticky;top:0;z-index:5;background:rgba(10,26,49,.88);backdrop-filter:blur(8px);border-bottom:1px solid rgba(185,195,204,.12)}
@@ -138,6 +138,7 @@ section{padding:64px 0;position:relative;z-index:1}
   color:var(--ice);padding:11px 14px;border-radius:6px;font-size:.95rem;font-family:inherit;
 }
 .filters input[type=search]::placeholder{color:var(--chrome)}
+@media(max-width:640px){.filters input[type=search]{flex-basis:100%}}
 .chip{
   background:rgba(185,195,204,.05);border:1px solid rgba(185,195,204,.3);color:var(--chrome);
   padding:9px 16px;border-radius:999px;font-size:.85rem;cursor:pointer;font-family:inherit;
@@ -172,6 +173,11 @@ section{padding:64px 0;position:relative;z-index:1}
 .card .cat{color:var(--chrome);font-size:.8rem;margin-top:14px;opacity:.75}
 .card .card-link{display:flex;flex-direction:column;text-decoration:none;color:inherit;flex:1}
 .empty{text-align:center;color:var(--chrome);padding:60px 0;display:none}
+
+/* Shown on a demo's page to visitors who come back from the demo */
+.after-demo{margin-top:24px;padding:24px 26px;background:var(--card);border-left:4px solid var(--gold);border-radius:8px}
+.after-demo h2{font-size:1.3rem;margin-bottom:8px}
+.after-demo p{color:var(--chrome);margin-bottom:18px}
 
 /* Homepage path split — "click for kits" / "click for sector demos" */
 .path-grid{display:grid;grid-template-columns:1fr;gap:22px}

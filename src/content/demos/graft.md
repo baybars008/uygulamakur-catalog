@@ -2,7 +2,9 @@
 name: "Graft"
 type: "nuvex"
 category: "Hair Transplant Clinic"
-description: "Hair Transplant Clinic business website demo built on the Nuvex engine."
-descriptionTr: "Saç Ekimi Merkezi işletmeleri için Nuvex motoruyla hazırlanmış, hizmet sayfaları, iletişim formu ve referans bölümü içeren profesyonel kurumsal web sitesi demosu."
+categoryTr: "Saç Ekimi"
+description: "Ready-made website for hair transplant clinics: service pages, blog, photo and video galleries, appointment form and an admin panel. In Turkish and English."
+descriptionTr: "Saç ekimi merkezleri için hazır web sitesi: hizmet sayfaları, blog, foto ve video galerisi, randevu formu ve yönetim paneli. Türkçe ve İngilizce."
 screenshot: "/screenshots/web-graft.jpg"
+link: "https://launch-demos.revoria-limited.com/web-graft"
 ---

@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import DemoCard from './DemoCard.astro';
 import { getCollection } from 'astro:content';
-import { ui, type Lang } from '../i18n/ui';
+import { categoryName, ui, type Lang } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
@@ -44,7 +44,7 @@ const nuvexCount = demos.filter((d) => d.type === 'nuvex').length;
           <DemoCard
             name={demo.name}
             type={demo.type}
-            category={demo.category}
+            category={categoryName(lang, demo)}
             description={lang === 'tr' && demo.descriptionTr ? demo.descriptionTr : demo.description}
             screenshot={demo.screenshot}
             detailHref={`${prefix}/demos/${demo.slug}`}
@@ -66,6 +66,11 @@ const nuvexCount = demos.filter((d) => d.type === 'nuvex').length;
     const emptyEl = document.getElementById('empty');
     const gridEl = document.getElementById('grid');
 
+    // "İnşaat", "inşaat" and "insaat" must all find the same cards.
+    const fold = (text) =>
+      text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i');
+    const searchText = new Map([...cards].map((card) => [card, fold(card.dataset.search)]));
+
     const presetType = new URLSearchParams(window.location.search).get('type');
     let activeType = presetType === 'kit' || presetType === 'nuvex' ? presetType : 'all';
     if (activeType !== 'all') {
@@ -73,16 +78,14 @@ const nuvexCount = demos.filter((d) => d.type === 'nuvex').length;
     }
 
     function applyFilters() {
-      const query = (searchInput?.value || '').trim().toLowerCase();
+      const query = fold(searchInput?.value || '').trim();
       let visible = 0;
 
       cards.forEach((card) => {
-        const name = card.getAttribute('data-name') || '';
-        const category = card.getAttribute('data-category') || '';
         const type = card.getAttribute('data-type') || '';
 
         const matchesType = activeType === 'all' || type === activeType;
-        const matchesQuery = !query || name.includes(query) || category.includes(query);
+        const matchesQuery = searchText.get(card).includes(query);
         const show = matchesType && matchesQuery;
 
         card.style.display = show ? '' : 'none';

@@ -2,7 +2,9 @@
 name: "Tavola"
 type: "nuvex"
 category: "Restaurant"
-description: "Restaurant business website demo built on the Nuvex engine."
-descriptionTr: "Restoran işletmeleri için Nuvex motoruyla hazırlanmış, hizmet sayfaları, iletişim formu ve referans bölümü içeren profesyonel kurumsal web sitesi demosu."
+categoryTr: "Restoran"
+description: "Ready-made website for restaurants: food menus, blog, photo and video galleries, reservation form and an admin panel. In Turkish and English."
+descriptionTr: "Restoranlar için hazır web sitesi: yemek menüleri, blog, foto ve video galerisi, rezervasyon formu ve yönetim paneli. Türkçe ve İngilizce."
 screenshot: "/screenshots/web-tavola.jpg"
+link: "https://launch-demos.revoria-limited.com/web-tavola"
 ---

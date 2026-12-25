@@ -2,7 +2,9 @@
 name: "Apex"
 type: "nuvex"
 category: "Dental Clinic"
-description: "Dental Clinic business website demo built on the Nuvex engine."
-descriptionTr: "Diş Hekimliği Kliniği işletmeleri için Nuvex motoruyla hazırlanmış, hizmet sayfaları, iletişim formu ve referans bölümü içeren profesyonel kurumsal web sitesi demosu."
-screenshot: "/screenshots/web-apex.png"
+categoryTr: "Diş Kliniği"
+description: "Ready-made website for dental clinics: service pages, blog, photo and video galleries, contact form and an admin panel. Five languages: Turkish, English, German, Russian and Arabic."
+descriptionTr: "Diş klinikleri için hazır web sitesi: hizmet sayfaları, blog, foto ve video galerisi, iletişim formu ve yönetim paneli. Beş dil: Türkçe, İngilizce, Almanca, Rusça ve Arapça."
+screenshot: "/screenshots/web-apex.jpg"
+link: "https://launch-demos.revoria-limited.com/web-apex"
 ---

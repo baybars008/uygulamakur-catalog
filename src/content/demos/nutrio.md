@@ -2,7 +2,9 @@
 name: "Nutrio"
 type: "nuvex"
 category: "Dietitian"
-description: "Dietitian business website demo built on the Nuvex engine."
-descriptionTr: "Diyetisyen işletmeleri için Nuvex motoruyla hazırlanmış, hizmet sayfaları, iletişim formu ve referans bölümü içeren profesyonel kurumsal web sitesi demosu."
+categoryTr: "Diyetisyen"
+description: "Ready-made website for dietitians: service pages, blog, photo and video galleries, appointment form and an admin panel. In Turkish and English."
+descriptionTr: "Diyetisyenler için hazır web sitesi: hizmet sayfaları, blog, foto ve video galerisi, randevu formu ve yönetim paneli. Türkçe ve İngilizce."
 screenshot: "/screenshots/web-nutrio.jpg"
+link: "https://launch-demos.revoria-limited.com/web-nutrio"
 ---
