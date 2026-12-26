@@ -178,6 +178,8 @@ section{padding:64px 0;position:relative;z-index:1}
 
 /* The demo and WhatsApp, side by side */
 .demo-cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.after-demo{max-width:640px;margin-bottom:22px;padding:16px 20px;background:var(--card);border-left:4px solid var(--gold);border-radius:8px;color:var(--chrome)}
+.after-demo strong{color:var(--ice)}
 
 /* A demo's own page */
 .demo-head{padding:48px 16px 40px}

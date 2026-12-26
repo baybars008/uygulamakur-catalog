@@ -53,13 +53,20 @@ const demo = { name, address: `https://demos.revoria-limited.com${prefix}/demos/
       <p class="demo-lead">{lead}</p>
 
       {entry.data.link ? (
-        <div class="demo-cta-row">
-          {/* A tab opened with "noopener" may not close itself when the review time is over. */}
-          <a class="btn" id="open-demo" href={`${entry.data.link}?lang=${lang}`} target="_blank" rel="opener">
-            {t.detail_cta}
-          </a>
-          <WhatsApp lang={lang} demo={demo} look="btn alt" />
-        </div>
+        <>
+          <div role="status">
+            <p class="after-demo" id="after-demo" hidden>
+              <strong>{t.after_title.replace('{name}', name)}</strong> {t.after_lead}
+            </p>
+          </div>
+          <div class="demo-cta-row" id="demo-buttons">
+            {/* A tab opened with "noopener" may not close itself when the review time is over. */}
+            <a class="btn" id="open-demo" href={`${entry.data.link}?lang=${lang}`} target="_blank" rel="opener">
+              {t.detail_cta}
+            </a>
+            <WhatsApp lang={lang} demo={demo} look="btn alt" />
+          </div>
+        </>
       ) : (
         <p class="demo-note">{entry.data.type === 'kit' ? t.detail_kit_note : t.detail_demo_note}</p>
       )}
@@ -146,3 +153,16 @@ const demo = { name, address: `https://demos.revoria-limited.com${prefix}/demos/
     {mainPicture && <PictureViewer lang={lang} />}
   </Layout>
 )}
+
+<script>
+  // Whoever comes back from the demo reads how to buy it, and the WhatsApp button takes the lead.
+  const note = document.getElementById('after-demo');
+  const buttons = document.getElementById('demo-buttons');
+  document.getElementById('open-demo')?.addEventListener('click', () => {
+    document.addEventListener('visibilitychange', () => {
+      if (!note?.hidden || document.hidden) return;
+      note.hidden = false;
+      for (const button of buttons?.children ?? []) button.classList.toggle('alt');
+    });
+  });
+</script>
