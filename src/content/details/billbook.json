@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Invoicing with automatic VAT math and one-click e-Invoice and e-Archive sending, built for Turkey's tax rules.",
+    "about": [
+      "Small businesses and freelancers in Turkey need invoices that handle VAT (KDV) correctly and, past a certain size, go out as e-Fatura or e-Archive through the national tax authority rather than a plain PDF. Getting that pipeline right usually means stitching together a spreadsheet, a PDF template and a separate e-invoice portal.",
+      "Billbook keeps it in one cockpit: issue an invoice with each line's VAT rate applied automatically, send it as e-Fatura or e-Archive depending on the payer, track whether it's been paid, and keep a VAT report ready for the return. A recurring-invoice option and an expense list round out the everyday bookkeeping."
+    ],
+    "features": [
+      {
+        "title": "e-Fatura and e-Archive sending",
+        "text": "Looks up whether the payer is e-Fatura registered, picks the right document type, and sends it with an ETTN assigned."
+      },
+      {
+        "title": "Automatic VAT math",
+        "text": "Each line carries its own VAT rate (20% / 10% / 1% / 0%); the subtotal, VAT and grand total recompute as you edit."
+      },
+      {
+        "title": "Invoicing dashboard",
+        "text": "A stat row, a filterable invoice list and a detail panel bring open balances, overdue invoices and recent activity into one view."
+      },
+      {
+        "title": "Recurring invoices panel",
+        "text": "The dashboard lists your recurring invoices with their cadence (monthly/quarterly) and next issue date, so you can see what's coming without digging."
+      },
+      {
+        "title": "VAT summary panel",
+        "text": "A revenue chart and a VAT breakdown by rate, with computed, deductible and payable VAT, sit on the same dashboard."
+      },
+      {
+        "title": "Bilingual by default",
+        "text": "Every screen has a live Turkish/English toggle, useful for a business that invoices both local and foreign clients."
+      }
+    ],
+    "audience": [
+      "Small and medium businesses in Turkey",
+      "Freelancers who need e-Fatura/e-Archive invoicing"
+    ],
+    "plans": "Starter: free · Business: 499 TL/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Her satırın KDV'sini otomatik hesaplayan, tek tıkla e-Fatura/e-Arşiv gönderen Türkiye'ye özel fatura uygulaması.",
+    "about": [
+      "Türkiye'deki KOBİ ve freelancer'ların KDV'yi doğru hesaplayan ve belirli bir büyüklükten sonra düz PDF yerine GİB üzerinden e-Fatura ya da e-Arşiv olarak giden faturaya ihtiyacı var. Bu akışı doğru kurmak genelde bir Excel tablosunu, bir PDF şablonunu ve ayrı bir e-fatura portalını birbirine eklemek demek.",
+      "Billbook hepsini tek panelde toplar: her satırın KDV oranı otomatik uygulanan bir fatura kesin, alıcıya göre e-Fatura ya da e-Arşiv olarak gönderin, ödendi mi takip edin, beyanname için hazır bir KDV raporu tutun. Tekrarlanan fatura seçeneği ve gider listesi günlük muhasebeyi tamamlar."
+    ],
+    "features": [
+      {
+        "title": "e-Fatura ve e-Arşiv gönderimi",
+        "text": "Alıcının e-Fatura mükellefi olup olmadığına bakar, doğru belge türünü seçer, ETTN atayarak gönderir."
+      },
+      {
+        "title": "Otomatik KDV hesabı",
+        "text": "Her satır kendi KDV oranını taşır (%20 / %10 / %1 / %0); ara toplam, KDV ve genel toplam düzenlerken anında yeniden hesaplanır."
+      },
+      {
+        "title": "Fatura paneli",
+        "text": "Özet şeridi, süzülebilir fatura listesi ve ayrıntı paneli açık bakiyeleri, vadesi geçenleri ve son hareketleri tek ekranda toplar."
+      },
+      {
+        "title": "Tekrarlayan fatura paneli",
+        "text": "Panelde tekrarlayan faturalarınız periyoduyla (aylık/üç aylık) ve bir sonraki kesim tarihiyle listelenir, her şeyi tek bakışta görürsünüz."
+      },
+      {
+        "title": "KDV özeti paneli",
+        "text": "Gelir grafiği ile orana göre hesaplanan, indirilecek ve ödenecek KDV özeti aynı panelde yer alır."
+      },
+      {
+        "title": "Varsayılan olarak iki dilli",
+        "text": "Her ekranda canlı Türkçe/İngilizce geçişi vardır; hem yerli hem yabancı müşteriye fatura kesen işletme için kullanışlıdır."
+      }
+    ],
+    "audience": [
+      "Türkiye'deki KOBİ'ler",
+      "e-Fatura/e-Arşiv kesmesi gereken freelancer'lar"
+    ],
+    "plans": "Başlangıç: ücretsiz · İşletme: 499 TL/ay · Kurumsal: teklif alınır"
+  }
+}

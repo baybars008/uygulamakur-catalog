@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Pull spend, ROAS and conversions from every ad channel into one live report instead of a weekly spreadsheet.",
+    "about": [
+      "Agencies running campaigns across several platforms usually spend hours each week copying numbers into a spreadsheet for each client. Panora pulls spend, conversions, ROAS and CPA from Google, Meta and TikTok ads plus GA4 into one place, broken out by channel and by client.",
+      "The overview blends ROAS and spend across every connected channel with a funnel and top-campaign view, while per-channel cards and a sortable campaign table let you drill into any one platform. Scheduled reports go out automatically once connected."
+    ],
+    "features": [
+      {
+        "title": "Blended multi-channel overview",
+        "text": "Spend flow, blended ROAS and channel split for all clients in one view."
+      },
+      {
+        "title": "Per-channel cards",
+        "text": "Google, Meta, TikTok and GA4 broken out individually so you can compare them side by side."
+      },
+      {
+        "title": "Sortable campaign table",
+        "text": "Every campaign across every channel, filterable and sortable by spend, ROAS or conversions."
+      },
+      {
+        "title": "Funnel and top-campaign view",
+        "text": "See where spend turns into conversions and which campaigns are actually performing."
+      },
+      {
+        "title": "Scheduled reports",
+        "text": "Set reports to generate on a schedule with a live preview, instead of building a deck by hand each week."
+      },
+      {
+        "title": "Client workspaces",
+        "text": "Keep each client's data and saved views separate once connected to your own accounts."
+      }
+    ],
+    "audience": [
+      "Marketing agencies managing several ad accounts",
+      "Agencies reporting across Meta, Google and TikTok for multiple clients"
+    ],
+    "plans": "Solo: free · Agency: $79/month · Scale: $249/month"
+  },
+  "tr": {
+    "lead": "Her reklam kanalındaki harcama, ROAS ve dönüşümü haftalık Excel yerine tek canlı rapora toplayın.",
+    "about": [
+      "Birden çok platformda reklam yöneten ajanslar genelde her müşteri için haftada saatlerce rakamları Excel'e taşır. Panora, Google, Meta ve TikTok reklamlarıyla GA4'ten harcama, dönüşüm, ROAS ve CPA'yı kanal ve müşteri bazında tek yere toplar.",
+      "Genel bakış, bağlı her kanaldaki harcama ve ROAS'ı huni ve en iyi kampanya görünümüyle birleştirir; kanal kartları ve sıralanabilir kampanya tablosu tek bir platforma da inmenizi sağlar. Bağlandıktan sonra zamanlanmış raporlar otomatik gönderilir."
+    ],
+    "features": [
+      {
+        "title": "Birleşik çok-kanal genel bakış",
+        "text": "Tüm müşteriler için harcama akışı, birleşik ROAS ve kanal dağılımı tek ekranda."
+      },
+      {
+        "title": "Kanal bazlı kartlar",
+        "text": "Google, Meta, TikTok ve GA4 ayrı ayrı gösterilir; yan yana karşılaştırırsınız."
+      },
+      {
+        "title": "Sıralanabilir kampanya tablosu",
+        "text": "Her kanaldaki her kampanya; harcama, ROAS ya da dönüşüme göre filtrelenir ve sıralanır."
+      },
+      {
+        "title": "Huni ve en iyi kampanya görünümü",
+        "text": "Harcamanın nerede dönüşüme döndüğünü ve hangi kampanyaların gerçekten iş yaptığını gösterir."
+      },
+      {
+        "title": "Zamanlanmış raporlar",
+        "text": "Raporları canlı önizlemeyle bir takvime bağlayın; haftada elle sunum hazırlamak yerine."
+      },
+      {
+        "title": "Müşteri çalışma alanları",
+        "text": "Kendi hesaplarınızı bağladıktan sonra her müşterinin verisi ve kayıtlı görünümü ayrı tutulur."
+      }
+    ],
+    "audience": [
+      "Birden çok reklam hesabı yöneten ajanslar",
+      "Meta, Google ve TikTok'u birden çok müşteri için raporlayan ajanslar"
+    ],
+    "plans": "Solo: ücretsiz · Agency: 79 $/ay · Scale: 249 $/ay"
+  }
+}

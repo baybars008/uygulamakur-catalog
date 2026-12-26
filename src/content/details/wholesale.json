@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A B2B ordering portal where wholesale buyers log in, see their own pricing and MOQ, and reorder in seconds.",
+    "about": [
+      "Wholesale ordering usually happens over email threads and spreadsheets, where each buyer's negotiated price and minimum order quantity live in someone's memory instead of the system. Wholesale gives each buyer their own login, where they see exactly their tiered pricing and MOQ and can repeat a past order without re-negotiating anything.",
+      "On your side, one panel covers orders with a detail drawer, a catalog with tiered pricing, buyer management and invoices. It ships with realistic demo buyers, orders and tiered pricing, so the whole flow, from a buyer's reorder to your order list, is visible before any real catalog or buyer data goes in."
+    ],
+    "features": [
+      {
+        "title": "Buyer-specific pricing and MOQ",
+        "text": "Each logged-in buyer sees their own negotiated tiered pricing and minimum order quantity, not a generic price list."
+      },
+      {
+        "title": "One-click reordering",
+        "text": "Buyers repeat a past order instead of re-typing a purchase order from scratch."
+      },
+      {
+        "title": "Orders cockpit with detail drawer",
+        "text": "See every order with a full detail view, status filter included."
+      },
+      {
+        "title": "Tiered pricing catalog",
+        "text": "Products carry tiered pricing and MOQ directly in the catalog buyers browse."
+      },
+      {
+        "title": "Bilingual TR/EN interface",
+        "text": "A live language toggle switches the whole interface between Turkish and English."
+      },
+      {
+        "title": "Buyer accounts on the dashboard",
+        "text": "A buyers table on the main dashboard shows each account's price tier, payment terms, credit limit and current balance."
+      }
+    ],
+    "audience": [
+      "Brands selling wholesale to retail buyers",
+      "Distributors managing repeat B2B orders",
+      "Manufacturers moving buyers off email and spreadsheets"
+    ],
+    "plans": "$99–499/ay"
+  },
+  "tr": {
+    "lead": "Toptan alıcının giriş yapıp kendi fiyatını ve asgari sipariş miktarını gördüğü, saniyeler içinde tekrar sipariş verdiği B2B portal.",
+    "about": [
+      "Toptan sipariş genelde e-posta yazışmaları ve Excel tablolarıyla yürür; her alıcının pazarlıkla belirlenmiş fiyatı ve asgari sipariş miktarı sistemde değil birinin aklında durur. Wholesale her alıcıya kendi girişini verir; alıcı tam olarak kendi kademeli fiyatını ve asgari miktarını görür, geçmiş siparişini yeniden pazarlık etmeden tekrarlar.",
+      "Sizin tarafınızda ise siparişler için detay paneli, kademeli fiyatlı katalog, alıcı yönetimi ve faturaları tek panelde toplanır. Kurgusal örnek alıcı, sipariş ve kademeli fiyatla gelir; gerçek katalog ya da alıcı verisi girmeden önce alıcının tekrar siparişinden sizin sipariş listenize kadar tüm akış görünür."
+    ],
+    "features": [
+      {
+        "title": "Alıcıya özel fiyat ve asgari miktar",
+        "text": "Giriş yapan her alıcı genel bir fiyat listesi değil, kendi pazarlıkla belirlenmiş kademeli fiyatını ve asgari sipariş miktarını görür."
+      },
+      {
+        "title": "Tek tıkla tekrar sipariş",
+        "text": "Alıcı sipariş formunu sıfırdan doldurmak yerine geçmiş siparişini tekrarlar."
+      },
+      {
+        "title": "Detay panelli sipariş merkezi",
+        "text": "Her siparişi durum filtresiyle birlikte tam detay görünümünde görün."
+      },
+      {
+        "title": "Kademeli fiyatlı katalog",
+        "text": "Ürünler alıcının göz attığı katalogda doğrudan kademeli fiyat ve asgari miktarla gelir."
+      },
+      {
+        "title": "TR/EN iki dilli arayüz",
+        "text": "Canlı dil anahtarıyla tüm arayüz Türkçe ve İngilizce arasında geçiş yapar."
+      },
+      {
+        "title": "Panelde alıcı hesapları",
+        "text": "Ana panodaki alıcı tablosu her hesabın fiyat kademesini, ödeme vadesini, kredi limitini ve güncel bakiyesini gösterir."
+      }
+    ],
+    "audience": [
+      "Perakende alıcıya toptan satan markalar",
+      "Tekrarlayan B2B siparişi yöneten distribütörler",
+      "Alıcılarını e-posta ve Excel'den kurtaran üreticiler"
+    ],
+    "plans": "$99–499/ay"
+  }
+}

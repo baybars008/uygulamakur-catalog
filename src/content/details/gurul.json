@@ -1,0 +1,81 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "A digestion diary that logs meals, Bristol stool type and symptoms, and turns a month of entries into a doctor-ready report.",
+    "about": [
+      "People with IBS, reflux or food intolerances log meals, stool type on the Bristol scale, symptoms, medication, water, sleep and stress with one tap. Gurul gives each day a color, flags possible links between tagged foods and symptoms, and never calls a weak pattern a confirmed trigger: with too little data it simply says so.",
+      "A 30-day report, ready to print or save as PDF, summarizes stool distribution, symptom severity, likely trigger foods with the method behind them, medications and any elimination trial in progress, built to hand straight to a doctor. It's a progressive web app: it installs to your home screen and works offline, with all data kept on the device."
+    ],
+    "features": [
+      {
+        "title": "One-tap daily logging",
+        "text": "Log meals, Bristol stool type, symptoms, medication, water, sleep and stress with one tap each."
+      },
+      {
+        "title": "Day-color overview",
+        "text": "Each day gets a color at a glance, with the reason behind it shown."
+      },
+      {
+        "title": "Possible-link detection",
+        "text": "Flags likely connections between tagged foods and symptoms, and says it's too early to tell when there isn't enough data yet."
+      },
+      {
+        "title": "Elimination trial tracking",
+        "text": "Run a structured elimination, reintroduction and observation cycle for a food group, with before/after severity."
+      },
+      {
+        "title": "Doctor-ready report",
+        "text": "A printable 30-day report summarizing symptoms, patterns, medication and any alarm flags."
+      },
+      {
+        "title": "Offline PWA, data stays on device",
+        "text": "Installs to your home screen, works offline, and keeps all health data on your device, not a server."
+      }
+    ],
+    "audience": [
+      "People with IBS, reflux or food intolerances",
+      "Dietitians running elimination diets",
+      "Gastroenterology clinics"
+    ],
+    "plans": "99 TL/month or 699 TL/year · white-label licensing for clinics and dietitians"
+  },
+  "tr": {
+    "lead": "Yemek, Bristol dışkı tipi ve semptomları kaydeden, bir ayı doktora götürülecek rapora dönüştüren sindirim günlüğü.",
+    "about": [
+      "IBS, reflü ya da gıda intoleransı yaşayan kişi; yemeği, dışkı tipini (Bristol skalası), semptomu, ilacı, suyu, uykuyu ve stresi tek dokunuşla kaydeder. Gurul her güne bir renk verir, etiketli yemeklerle semptomlar arasındaki olası ilişkileri işaretler ve zayıf bir ilişkiyi asla kesin tetikleyici diye sunmaz: veri azsa açıkça 'henüz erken' der.",
+      "Yazdırmaya ya da PDF olarak kaydetmeye hazır 30 günlük rapor; dışkı dağılımını, semptom şiddetini, yöntemiyle birlikte olası tetikleyici yemekleri, ilaçları ve sürmekte olan eleme denemesini özetler, doğrudan doktora götürülecek şekilde hazırlanmıştır. Bir PWA'dır: ana ekrana eklenir, internetsiz çalışır, tüm veri cihazda kalır."
+    ],
+    "features": [
+      {
+        "title": "Tek dokunuş günlük kayıt",
+        "text": "Yemek, Bristol dışkı tipi, semptom, ilaç, su, uyku ve stresi tek dokunuşla kaydedin."
+      },
+      {
+        "title": "Gün renkli genel bakış",
+        "text": "Her gün bir bakışta renk alır, rengin nedeni de birlikte gösterilir."
+      },
+      {
+        "title": "Olası ilişki tespiti",
+        "text": "Etiketli yemeklerle semptomlar arasındaki olası ilişkileri işaretler, veri azsa 'henüz erken' der."
+      },
+      {
+        "title": "Eleme denemesi takibi",
+        "text": "Bir yemek grubu için çıkarma, yeniden tanıtma ve gözlem döngüsünü öncesi-sonrası şiddetle takip edin."
+      },
+      {
+        "title": "Doktora hazır rapor",
+        "text": "Semptomları, desenleri, ilaçları ve alarm işaretlerini özetleyen yazdırılabilir 30 günlük rapor."
+      },
+      {
+        "title": "İnternetsiz PWA, veri cihazda",
+        "text": "Ana ekrana eklenir, internetsiz çalışır, tüm sağlık verisi sunucuya değil cihaza kaydedilir."
+      }
+    ],
+    "audience": [
+      "IBS, reflü ya da gıda intoleransı yaşayan bireyler",
+      "Eleme diyeti uygulayan diyetisyenler",
+      "Gastroenteroloji klinikleri"
+    ],
+    "plans": "99 TL/ay ya da 699 TL/yıl; klinik/diyetisyen için beyaz etiket lisans"
+  }
+}

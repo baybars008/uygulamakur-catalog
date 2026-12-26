@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A support inbox that merges WhatsApp, Instagram and web chat into one stream and drafts a knowledge-grounded reply for every message.",
+    "about": [
+      "Support messages scatter across apps: WhatsApp, Instagram DMs, a web widget, each with its own unread badge and the same five questions repeating all day. Replio pulls every channel into one inbox, and for each incoming message it drafts a reply pulled only from the FAQs, shipping and refund policies you add, citing the exact article it came from.",
+      "Your team edits or approves the draft in one tap, and automation rules can auto-close the routine, repetitive asks entirely, so only the cases that truly need a person reach your team. When confidence is low, the draft hands off to a human instead of guessing. A reporting view tracks first-response time, resolution rate and how much volume closes itself, and replies come out in whatever language the customer wrote in."
+    ],
+    "features": [
+      {
+        "title": "One unified inbox",
+        "text": "WhatsApp, Instagram DMs and web chat flow into a single stream, so no one juggles separate apps or tabs."
+      },
+      {
+        "title": "Knowledge-grounded drafts",
+        "text": "Every incoming message gets a reply drafted from your own FAQs and policies, with the source article cited."
+      },
+      {
+        "title": "Automation rules",
+        "text": "Repetitive asks like order status or opening hours can be auto-closed by rule, leaving only real cases for your team."
+      },
+      {
+        "title": "SLA & response tracking",
+        "text": "First-response time, queue depth and resolution rate are tracked live, with a warning before a chat breaches SLA."
+      },
+      {
+        "title": "Multilingual replies",
+        "text": "Whatever language a customer writes in, the reply comes back in that language without extra staff."
+      },
+      {
+        "title": "One-tap approval",
+        "text": "Every draft can be edited or approved before it sends, until a flow is trusted enough to run on its own."
+      }
+    ],
+    "audience": [
+      "E-commerce stores fielding shipping and return questions",
+      "Restaurants and clinics handling booking and hours questions",
+      "Agencies running separate inboxes and knowledge bases per client",
+      "Any support team drowning in repeat questions across channels"
+    ],
+    "plans": "Starter: free · Team: $59/month · Business: $199/month"
+  },
+  "tr": {
+    "lead": "WhatsApp, Instagram ve web sohbetini tek akışta birleştiren, her mesaj için bilgi tabanına dayalı bir yanıt taslağı hazırlayan bir destek kutusu.",
+    "about": [
+      "Destek mesajları uygulamalara dağılır: WhatsApp, Instagram DM, bir web widget'ı, her birinin kendi okunmamış rozeti ve gün boyu tekrarlanan aynı beş soru. Replio her kanalı tek bir gelen kutusunda toplar ve gelen her mesaj için yalnızca eklediğiniz SSS, kargo ve iade politikalarından çekilmiş, geldiği makaleyi gösteren bir yanıt taslağı hazırlar.",
+      "Ekibiniz taslağı tek dokunuşla düzenler ya da onaylar; otomasyon kuralları rutin, tekrarlayan soruları tamamen kendiliğinden kapatabilir, böylece ekibinize yalnızca gerçekten insan gerektiren durumlar ulaşır. Güven düşük olduğunda taslak tahmin etmek yerine bir insana devredilir. Bir raporlama görünümü ilk yanıt süresini, çözüm oranını ve hacmin ne kadarının kendiliğinden kapandığını izler; yanıtlar müşterinin yazdığı hangi dilse o dilde döner."
+    ],
+    "features": [
+      {
+        "title": "Tek birleşik gelen kutusu",
+        "text": "WhatsApp, Instagram DM ve web sohbeti tek bir akışa dökülür, kimse ayrı uygulama ya da sekmeyle uğraşmaz."
+      },
+      {
+        "title": "Bilgi tabanına dayalı taslaklar",
+        "text": "Gelen her mesaj için kendi SSS ve politikalarınızdan hazırlanmış, kaynak makalesi gösterilen bir yanıt taslağı çıkar."
+      },
+      {
+        "title": "Otomasyon kuralları",
+        "text": "Sipariş durumu ya da çalışma saatleri gibi tekrarlayan sorular kuralla kendiliğinden kapatılabilir, ekibinize yalnızca gerçek vakalar kalır."
+      },
+      {
+        "title": "SLA ve yanıt takibi",
+        "text": "İlk yanıt süresi, kuyruk derinliği ve çözüm oranı canlı izlenir, bir konuşma SLA'yı aşmadan önce uyarı verilir."
+      },
+      {
+        "title": "Çok dilli yanıtlar",
+        "text": "Müşteri hangi dilde yazarsa yanıt da ek personel gerekmeden o dilde döner."
+      },
+      {
+        "title": "Tek dokunuşla onay",
+        "text": "Her taslak gönderilmeden önce düzenlenebilir ya da onaylanabilir, bir akış tamamen güvenilir bulununcaya kadar."
+      }
+    ],
+    "audience": [
+      "Kargo ve iade sorularıyla boğuşan e-ticaret mağazaları",
+      "Rezervasyon ve çalışma saati sorularını yöneten restoran ve klinikler",
+      "Müşteri başına ayrı gelen kutusu ve bilgi tabanı yürüten ajanslar",
+      "Kanallar arası tekrarlayan sorularda boğulan her destek ekibi"
+    ],
+    "plans": "Başlangıç: ücretsiz · Ekip: 59 $/ay · İşletme: 199 $/ay"
+  }
+}

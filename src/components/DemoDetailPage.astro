@@ -1,5 +1,9 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Picture from './Picture.astro';
+import PictureViewer from './PictureViewer.astro';
+import Contact from './Contact.astro';
+import WhatsApp from './WhatsApp.astro';
 import { getEntry } from 'astro:content';
 import { categoryName, ui, type Lang } from '../i18n/ui';
 
@@ -13,19 +17,23 @@ const t = ui[lang];
 const prefix = lang === 'tr' ? '/tr' : '';
 
 const entry = await getEntry('demos', slug);
+const details = (await getEntry('details', slug))?.data;
+const text = details?.[lang];
+const pictures = (await getEntry('galleries', slug))?.data[lang] ?? [];
 
 if (!entry) {
   Astro.response.status = 404;
 }
 
-// Where to write to after trying the demo: WhatsApp once ui.ts has a number, e-mail until then.
-const message = t.after_message.replace('{name}', entry?.data.name ?? '');
-const contactHref = t.whatsapp_number
-  ? `https://wa.me/${t.whatsapp_number}?text=${encodeURIComponent(message)}`
-  : `mailto:info@revoria-limited.com?subject=${encodeURIComponent(message)}`;
+const name = entry?.data.name ?? '';
+const lead =
+  text?.lead ?? (lang === 'tr' && entry?.data.descriptionTr ? entry.data.descriptionTr : entry?.data.description);
 
-const localizedDescription =
-  entry && lang === 'tr' && entry.data.descriptionTr ? entry.data.descriptionTr : entry?.data.description;
+// The gallery starts with the picture for the top of the page. Phone pictures stand beside it.
+const [mainPicture, ...screens] = pictures.filter((picture) => picture.kind === 'desktop');
+const phones = pictures.filter((picture) => picture.kind === 'phone');
+
+const demo = { name, address: `https://demos.revoria-limited.com${prefix}/demos/${slug}/` };
 ---
 
 {!entry ? (
@@ -38,84 +46,103 @@ const localizedDescription =
     </div>
   </Layout>
 ) : (
-  <Layout
-    lang={lang}
-    title={`${entry.data.name} | Revoria Limited Demos`}
-    description={localizedDescription}
-  >
-    <div class="wrap hero" style="padding-bottom:12px">
-      <p class="eyebrow">
-        <a href={`${prefix}/demos`} style="color:inherit;text-decoration:none">&larr; {t.detail_back}</a>
-      </p>
-      <h1 style="font-size:clamp(1.8rem,4vw,2.6rem)">{entry.data.name}</h1>
+  <Layout lang={lang} title={`${name} | Revoria Limited Demos`} description={lead}>
+    <div class="wrap demo-head">
+      <a class="demo-back" href={`${prefix}/demos`}>&larr; {t.detail_back}</a>
+      <h1>{name}</h1>
+      <p class="demo-lead">{lead}</p>
+
+      {entry.data.link ? (
+        <div class="demo-cta-row">
+          {/* A tab opened with "noopener" may not close itself when the review time is over. */}
+          <a class="btn" id="open-demo" href={`${entry.data.link}?lang=${lang}`} target="_blank" rel="opener">
+            {t.detail_cta}
+          </a>
+          <WhatsApp lang={lang} demo={demo} look="btn alt" />
+        </div>
+      ) : (
+        <p class="demo-note">{entry.data.type === 'kit' ? t.detail_kit_note : t.detail_demo_note}</p>
+      )}
     </div>
 
-    <section>
-      <div class="wrap" style="max-width:880px">
-        <div class="shot" style="border-radius:12px;overflow:hidden;margin-bottom:28px">
-          <img
-            src={entry.data.screenshot}
-            alt={`${entry.data.name} demo preview`}
-            width="880"
-            height="550"
-            style="width:100%;height:auto;display:block"
-          />
-        </div>
+    {mainPicture ? (
+      <div class="wrap demo-stage">
+        <Picture
+          slug={slug} picture={mainPicture} name={name} enlarge={t.picture_enlarge} eager
+          sizes="(min-width: 1180px) 877px, (min-width: 760px) 76vw, 100vw"
+        />
+        {phones.map((picture) => (
+          <Picture slug={slug} picture={picture} name={name} enlarge={t.picture_enlarge} sizes="50vw" />
+        ))}
+      </div>
+    ) : (
+      <div class="wrap">
+        <img class="demo-single" src={entry.data.screenshot} alt={name} width="1100" height="688" />
+      </div>
+    )}
 
-        <div class="filters" style="align-items:flex-start;gap:28px;margin-bottom:24px">
-          <div>
-            <p class="cat" style="margin:0">{t.detail_type_label}</p>
-            <span class="tag">{entry.data.type === 'kit' ? t.tag_kit : t.tag_sector}</span>
-          </div>
-          <div>
-            <p class="cat" style="margin:0">{t.detail_category_label}</p>
-            <p style="margin:4px 0 0;color:var(--ice)">{categoryName(lang, entry.data)}</p>
-          </div>
-        </div>
+    <div class="wrap demo-body">
+      <div class="demo-text">
+        <h2>{t.detail_overview}</h2>
+        {(text?.about ?? [lead]).map((paragraph) => <p>{paragraph}</p>)}
 
-        <h2 class="s-title" style="text-align:left;font-size:1.4rem">{t.detail_overview}</h2>
-        <p class="s-lead" style="margin:0 0 32px;text-align:left">{localizedDescription}</p>
-
-        {entry.data.link ? (
-          <div class="cta" style="justify-content:flex-start">
-            {/* A tab opened with "noopener" may not close itself when the review time is over. */}
-            <a class="btn" id="open-demo" href={`${entry.data.link}?lang=${lang}`} target="_blank" rel="opener">
-              {t.detail_cta}
-            </a>
-          </div>
-          <div role="status">
-            <div class="after-demo" id="after-demo" hidden>
-              <h2>{t.after_title.replace('{name}', entry.data.name)}</h2>
-              <p>{t.after_lead}</p>
-              <a class="btn" href={contactHref} target={t.whatsapp_number ? '_blank' : undefined} rel="noopener">
-                {t.whatsapp_number ? t.after_whatsapp : t.after_email}
-              </a>
-            </div>
-          </div>
-        ) : (
-          <p class="cat" style="margin:0">
-            {entry.data.type === 'kit' ? t.detail_kit_note : t.detail_demo_note}
-          </p>
+        {text && (
+          <>
+            <h2>{t.detail_features}</h2>
+            <dl class="demo-features">
+              {text.features.map((feature) => (
+                <div>
+                  <dt>{feature.title}</dt>
+                  <dd>{feature.text}</dd>
+                </div>
+              ))}
+            </dl>
+          </>
         )}
       </div>
-    </section>
 
-    <section class="band" style="margin-top:48px">
-      <div class="wrap contact">
-        <h2 class="s-title">{t.cta2_title}</h2>
-        <p class="s-lead" style="margin:0 auto 24px">{t.cta2_lead}</p>
-        <a class="btn" href="mailto:info@revoria-limited.com?subject=Demo%20inquiry">info@revoria-limited.com</a>
+      <aside class="demo-aside">
+        {text && (
+          <>
+            <h2>{t.detail_audience}</h2>
+            <ul>{text.audience.map((group) => <li>{group}</li>)}</ul>
+          </>
+        )}
+        {text?.plans && (
+          <>
+            <h2>{t.detail_plans}</h2>
+            <ul>{text.plans.split(' · ').map((plan) => <li>{plan}</li>)}</ul>
+            <p class="demo-small">{t.detail_plans_note}</p>
+          </>
+        )}
+        {details && (
+          <>
+            <h2>{t.detail_setup}</h2>
+            <p>{t[`setup_${details.setup}`]}</p>
+          </>
+        )}
+        <h2>{t.detail_category_label}</h2>
+        <p>{categoryName(lang, entry.data)}, {entry.data.type === 'kit' ? t.tag_kit : t.tag_sector}</p>
+      </aside>
+    </div>
+
+    {screens.length > 0 && (
+      <div class="wrap demo-screens">
+        <h2>{t.detail_screens}</h2>
+        <p class="demo-small">{t.detail_screens_note}</p>
+        <div class="demo-screens-grid">
+          {screens.map((picture) => (
+            <Picture
+              slug={slug} picture={picture} name={name} enlarge={t.picture_enlarge} showCaption
+              sizes="(min-width: 760px) 50vw, 100vw"
+            />
+          ))}
+        </div>
       </div>
-    </section>
+    )}
+
+    <Contact lang={lang} demo={demo} />
+
+    {mainPicture && <PictureViewer lang={lang} />}
   </Layout>
 )}
-
-<script>
-  // Whoever opened the demo and comes back to this tab gets to read how to buy it.
-  const note = document.getElementById('after-demo');
-  document.getElementById('open-demo')?.addEventListener('click', () => {
-    document.addEventListener('visibilitychange', () => {
-      if (note && !document.hidden) note.hidden = false;
-    });
-  });
-</script>

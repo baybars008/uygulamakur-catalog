@@ -1,0 +1,81 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "A shared memory page for couples with a live together-counter, a timeline, and 8 shareable 'Our Year' story cards.",
+    "about": [
+      "Enter both names, the day you met, special dates, memories, favorites and a letter, and get a private page with a second-by-second together-counter, a memory timeline and the letter, all behind one shareable link. A second output, 'Our Year', turns the same data into 8 vertical story cards you can post straight to Instagram.",
+      "Everything runs in the browser: there's no server or database, and the shared link carries the compressed data itself rather than pointing to one. Photos are resized locally and never leave the device that uploaded them; anyone opening the shared link sees abstract placeholders instead."
+    ],
+    "features": [
+      {
+        "title": "Live together-counter",
+        "text": "A second-by-second counter showing how long you've been together."
+      },
+      {
+        "title": "Memory timeline",
+        "text": "A timeline of the moments and dates you add."
+      },
+      {
+        "title": "Our Year story cards",
+        "text": "8 vertical cards, calculated from your own data, ready to post as Instagram stories."
+      },
+      {
+        "title": "One shareable link, no server",
+        "text": "The whole page is carried in the link itself; nothing is stored on a server."
+      },
+      {
+        "title": "Photos stay on your device",
+        "text": "Photos are resized locally and never uploaded; shared links show placeholders instead."
+      },
+      {
+        "title": "Five visual themes",
+        "text": "Choose from five distinct fonts and color themes for the page."
+      }
+    ],
+    "audience": [
+      "Couples preparing an anniversary gift",
+      "People proposing or planning Valentine's Day (Feb 14)",
+      "Florists and gift shops (white-label)"
+    ],
+    "plans": "Free to create · one-time 149 TL to send"
+  },
+  "tr": {
+    "lead": "Çiftler için canlı sayaçlı, zaman çizelgeli bir anı sayfası ve paylaşılabilir 8 kartlık 'Bizim Yılımız' hikayesi.",
+    "about": [
+      "İki ismi, tanışma tarihini, özel günleri, anıları, en sevdiklerinizi ve bir mektubu girin; saniye saniye akan bir sayaç, anı zaman çizelgesi ve mektubun olduğu, tek bağlantıyla paylaşılan özel bir sayfa alın. 'Bizim Yılımız' aynı veriden hesaplanan 8 dikey hikaye kartı üretir, doğrudan Instagram'a atılmaya hazır.",
+      "Her şey tarayıcıda çalışır: sunucu ya da veritabanı yoktur, paylaşım bağlantısı bir yere işaret etmek yerine sıkıştırılmış verinin kendisini taşır. Fotoğraflar cihazda küçültülür ve hiçbir yere yüklenmez; bağlantıyı açan kişi fotoğraf yerine soyut yer tutucular görür."
+    ],
+    "features": [
+      {
+        "title": "Canlı birlikte sayacı",
+        "text": "Ne kadar süredir birlikte olduğunuzu saniye saniye gösteren sayaç."
+      },
+      {
+        "title": "Anı zaman çizelgesi",
+        "text": "Eklediğiniz anların ve tarihlerin zaman çizelgesi."
+      },
+      {
+        "title": "Bizim Yılımız hikaye kartları",
+        "text": "Kendi verinizden hesaplanan, Instagram hikayesi olarak paylaşılmaya hazır 8 dikey kart."
+      },
+      {
+        "title": "Sunucusuz, tek bağlantı",
+        "text": "Tüm sayfa bağlantının kendisinde taşınır; hiçbir şey sunucuda saklanmaz."
+      },
+      {
+        "title": "Fotoğraflar cihazda kalır",
+        "text": "Fotoğraflar cihazda küçültülür ve hiçbir yere yüklenmez; paylaşılan bağlantıda yerine yer tutucu görünür."
+      },
+      {
+        "title": "Beş görsel tema",
+        "text": "Sayfa için beş farklı font ve renk temasından seçin."
+      }
+    ],
+    "audience": [
+      "Yıldönümü hediyesi hazırlayan çiftler",
+      "Evlilik teklifi ya da 14 Şubat planlayanlar",
+      "Çiçekçi ve hediyelik eşya dükkanları (beyaz etiket)"
+    ],
+    "plans": "Hazırlamak ücretsiz, göndermek tek seferlik 149 TL"
+  }
+}

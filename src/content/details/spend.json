@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Submit, approve and track company expenses, issue virtual cards and watch budgets in real time from one cockpit.",
+    "about": [
+      "Chasing receipts and approving expenses over email doesn't scale past a few employees. Spend puts submission, approval and budget tracking in one place, so finance teams can see where money is going without waiting on a spreadsheet to be updated.",
+      "Beyond expense reports, Spend can issue virtual cards for one-off or recurring spend and automate the reimbursement step, so the whole cycle from submitting a receipt to closing the books moves faster."
+    ],
+    "features": [
+      {
+        "title": "Expense submission",
+        "text": "Submit an expense with amount, category and receipt, then track its status through to approval."
+      },
+      {
+        "title": "Approval workflow",
+        "text": "Review and approve or reject submitted expenses from a single list with a detail drawer."
+      },
+      {
+        "title": "Virtual cards",
+        "text": "Issue virtual cards for employees or specific purchases, with spend limits per card."
+      },
+      {
+        "title": "Real-time budgets",
+        "text": "Track spend against budgets by category or team as expenses come in, not at month-end."
+      },
+      {
+        "title": "Expense dashboard",
+        "text": "See totals, trends and recent expenses across the company in one cockpit view with charts."
+      },
+      {
+        "title": "Accounting sync (optional)",
+        "text": "Connect QuickBooks or Xero to push approved expenses straight into your books."
+      }
+    ],
+    "audience": [
+      "Companies managing employee expense reports",
+      "Finance teams closing the books monthly",
+      "Startups issuing cards for team spend",
+      "Agencies tracking client-billable expenses"
+    ],
+    "plans": "Starter: free · Growth: $12/user/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Şirket masraflarını gönderin, onaylayın, sanal kart çıkarın ve bütçeleri gerçek zamanlı tek panelden izleyin.",
+    "about": [
+      "Birkaç çalışanı geçince fiş kovalamak ve masrafları email üzerinden onaylamak sürdürülebilir olmaktan çıkar. Spend; gönderim, onay ve bütçe takibini tek yerde toplar, finans ekibi bir tablonun güncellenmesini beklemeden paranın nereye gittiğini görür.",
+      "Masraf raporlarının ötesinde Spend, tek seferlik veya düzenli harcamalar için sanal kart çıkarabilir ve geri ödeme adımını otomatikleştirebilir; fiş gönderiminden defter kapanışına kadar tüm döngü hızlanır."
+    ],
+    "features": [
+      {
+        "title": "Masraf gönderimi",
+        "text": "Tutar, kategori ve fişle birlikte bir masraf gönderin, onay sürecini takip edin."
+      },
+      {
+        "title": "Onay akışı",
+        "text": "Gönderilen masrafları tek bir listeden, detay panelinden inceleyip onaylayın veya reddedin."
+      },
+      {
+        "title": "Sanal kartlar",
+        "text": "Çalışanlar veya belirli harcamalar için, kart başına harcama limitiyle sanal kart çıkarın."
+      },
+      {
+        "title": "Gerçek zamanlı bütçe",
+        "text": "Ay sonunu beklemeden, masraflar geldikçe kategori veya ekip bazında bütçeye karşı harcamayı izleyin."
+      },
+      {
+        "title": "Masraf paneli",
+        "text": "Şirket genelindeki toplamları, eğilimleri ve son masrafları grafiklerle tek bakışta görün."
+      },
+      {
+        "title": "Muhasebe senkronizasyonu (isteğe bağlı)",
+        "text": "QuickBooks veya Xero bağlayarak onaylanan masrafları doğrudan defterlerinize aktarın."
+      }
+    ],
+    "audience": [
+      "Çalışan masraf raporlarını yöneten şirketler",
+      "Her ay defter kapatan finans ekipleri",
+      "Ekip harcamaları için kart çıkaran girişimler",
+      "Müşteriye yansıtılacak masrafları takip eden ajanslar"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 12 $/kullanıcı/ay · Enterprise: teklif alınır"
+  }
+}

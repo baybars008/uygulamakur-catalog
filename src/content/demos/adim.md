@@ -1,5 +1,5 @@
 ---
-name: "Adim"
+name: "Adım"
 type: "kit"
 category: "Productivity SaaS"
 description: "Step-by-step guide and help center builder that turns screenshots into clear onboarding walkthroughs."

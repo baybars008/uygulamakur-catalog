@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Pick your dog's problem and get a 7-day, five-minutes-a-day positive-reinforcement training plan.",
+    "about": [
+      "Most dog training advice online is generic, and a real trainer session costs real money. Uslu asks what the dog is actually struggling with, whether it is pulling on the leash, barking at the door or not coming when called, and builds a short plan around that specific problem instead of a one-size-fits-all guide.",
+      "The plan runs for seven days, five minutes a day, with a difficulty rating and a tip for each day, all built on positive reinforcement rather than punishment. It works without any API key in demo mode; add your own Anthropic key to generate a real plan for your dog's actual problem."
+    ],
+    "features": [
+      {
+        "title": "Problem picker",
+        "text": "Choose the specific issue, like pulling on the leash or barking, instead of a generic training course."
+      },
+      {
+        "title": "7-day plan",
+        "text": "Each plan is scoped to a week, with one short exercise per day."
+      },
+      {
+        "title": "Five minutes a day",
+        "text": "Every daily step is designed to fit into five minutes, so it is realistic to actually do."
+      },
+      {
+        "title": "Difficulty rating",
+        "text": "See how hard a plan is rated before starting, so expectations match the dog's current behavior."
+      },
+      {
+        "title": "Positive-reinforcement only",
+        "text": "Every plan is built around rewards and consistency, never punishment-based methods."
+      },
+      {
+        "title": "Daily tips",
+        "text": "Each day comes with a short tip alongside the exercise, not just an instruction to repeat."
+      }
+    ],
+    "audience": [
+      "Dog owners dealing with a specific behavior problem",
+      "New puppy owners",
+      "People who want an alternative to expensive one-off trainer sessions"
+    ],
+    "plans": "Free trial (1 plan) · Patili 79 TL/month"
+  },
+  "tr": {
+    "lead": "Köpeğinizin sorununu seçin, 7 günlük, günde beş dakikalık cezasız bir eğitim planı alın.",
+    "about": [
+      "İnternetteki köpek eğitim tavsiyeleri genelde herkese aynı şeyi söyler, gerçek bir eğitmen seansı ise ciddi para tutar. Uslu köpeğin tam olarak neyle zorlandığını sorar; tasmayı çekmek, kapıya havlamak ya da çağrıya gelmemek gibi, ve genel bir kılavuz yerine o soruna özel kısa bir plan çıkarır.",
+      "Plan yedi gün sürer, günde beş dakika, her gün için bir zorluk derecesi ve bir ipucu içerir; hepsi cezaya değil pozitif pekiştirmeye dayanır. Anahtarsız demo modda çalışır; köpeğinizin gerçek sorununa göre plan üretmek için kendi Anthropic anahtarınızı eklemeniz yeterli."
+    ],
+    "features": [
+      {
+        "title": "Sorun seçici",
+        "text": "Genel bir eğitim kursu yerine tasmayı çekmek ya da havlamak gibi tam sorunu seçin."
+      },
+      {
+        "title": "7 günlük plan",
+        "text": "Her plan bir haftaya sığdırılır, her gün için tek ve kısa bir alıştırma vardır."
+      },
+      {
+        "title": "Günde beş dakika",
+        "text": "Her günlük adım beş dakikaya sığacak şekilde tasarlanır; gerçekten uygulanabilir olur."
+      },
+      {
+        "title": "Zorluk derecesi",
+        "text": "Başlamadan önce planın ne kadar zor olduğunu görün; beklenti köpeğin bugünkü davranışına uysun."
+      },
+      {
+        "title": "Yalnızca pozitif pekiştirme",
+        "text": "Her plan ödül ve tutarlılık üzerine kuruludur, ceza temelli yöntem içermez."
+      },
+      {
+        "title": "Günlük ipuçları",
+        "text": "Her gün alıştırmayla birlikte kısa bir ipucu gelir, sadece tekrar talimatı değil."
+      }
+    ],
+    "audience": [
+      "Belirli bir davranış sorunuyla uğraşan köpek sahipleri",
+      "Yeni yavru köpek sahipleri",
+      "Pahalı tek seferlik eğitmen seansına alternatif arayanlar"
+    ],
+    "plans": "Deneme ücretsiz (1 plan) · Patili 79 TL/ay"
+  }
+}

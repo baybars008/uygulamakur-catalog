@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Pick a ready-made Turkish contract template, fill in the blanks and download a properly formatted PDF in minutes.",
+    "about": [
+      "Freelancers, shop owners and small businesses need standard contracts all the time, service agreements, freelance deals, rental and privacy agreements, but writing one from scratch in Word, or copying one off the internet, is slow and risky. Sözleşme picks a template, walks you through the fields and gives you a finished PDF without per-document fees.",
+      "Everything runs in the browser: choose a template, see the contract build up live as you fill in the fields, and print it to PDF when it's ready. An optional AI assist can suggest an extra clause for a contract, but the templates themselves are a starting point, not legal advice."
+    ],
+    "features": [
+      {
+        "title": "Template picker",
+        "text": "Choose from ready Turkish templates: service, freelance, rental, privacy and sales agreements."
+      },
+      {
+        "title": "Fill-in-the-blanks form",
+        "text": "Enter names, dates and terms through a simple form instead of editing a document by hand."
+      },
+      {
+        "title": "Live contract preview",
+        "text": "Watch the contract text update as you fill in each field, so you see the final document before you export it."
+      },
+      {
+        "title": "PDF export",
+        "text": "Print the finished contract to PDF directly from the browser, formatted and ready to sign."
+      },
+      {
+        "title": "Optional AI clause suggestion",
+        "text": "Ask for an extra clause suggestion; with your own Anthropic API key it's generated for real, otherwise a sample clause is shown."
+      },
+      {
+        "title": "No per-document fees",
+        "text": "Everything runs client-side in the browser, so filling out as many contracts as you need costs nothing extra."
+      }
+    ],
+    "audience": [
+      "Freelancers and consultants",
+      "Shop owners and small businesses",
+      "Real estate agents drafting rental agreements",
+      "Agencies that need quick service contracts"
+    ],
+    "plans": "Free trial · Pro 179 TL/month"
+  },
+  "tr": {
+    "lead": "Hazır bir Türkçe sözleşme şablonu seçin, boşlukları doldurun, dakikalar içinde düzgün formatlı PDF'inizi alın.",
+    "about": [
+      "Freelancer'lar, esnaflar ve küçük işletmelerin sürekli standart sözleşmeye ihtiyacı olur: hizmet sözleşmesi, serbest çalışma anlaşması, kira ve gizlilik sözleşmesi; ama Word'de sıfırdan yazmak ya da internetten kopyalamak hem yavaş hem riskli. Sözleşme, bir şablon seçtirir, alanları doldurtur ve işlem başına ücret almadan hazır bir PDF verir.",
+      "Her şey tarayıcıda çalışır: şablonu seçin, alanları doldururken sözleşme metninin canlı oluştuğunu görün, hazır olunca PDF olarak yazdırın. İsterseniz yapay zekâ bir ek madde önerebilir; kendi Anthropic API anahtarınızı eklerseniz gerçek bir madde üretilir, eklemezseniz örnek bir madde gösterilir. Şablonlar başlangıç noktasıdır, hukuki tavsiye değildir."
+    ],
+    "features": [
+      {
+        "title": "Şablon seçimi",
+        "text": "Hizmet, serbest çalışma, kira, gizlilik ve satış sözleşmesi gibi hazır Türkçe şablonlardan seçin."
+      },
+      {
+        "title": "Boşlukları doldurma formu",
+        "text": "Belgeyi elle düzenlemek yerine isim, tarih ve şartları basit bir formdan girin."
+      },
+      {
+        "title": "Canlı sözleşme önizlemesi",
+        "text": "Her alanı doldurdukça sözleşme metninin güncellendiğini görün, dışa aktarmadan önce son hali inceleyin."
+      },
+      {
+        "title": "PDF olarak indirme",
+        "text": "Hazır sözleşmeyi tarayıcıdan doğrudan PDF'e yazdırın, imzaya hazır ve düzgün formatlı."
+      },
+      {
+        "title": "İsteğe bağlı AI madde önerisi",
+        "text": "Ek madde önerisi isteyin; kendi Anthropic API anahtarınızla gerçek madde üretilir, yoksa örnek bir madde eklenir."
+      },
+      {
+        "title": "İşlem başına ücret yok",
+        "text": "Her şey tarayıcıda, client tarafında çalışır; istediğiniz kadar sözleşme doldurmak ekstra maliyet getirmez."
+      }
+    ],
+    "audience": [
+      "Freelancer'lar ve danışmanlar",
+      "Esnaf ve küçük işletmeler",
+      "Kira sözleşmesi hazırlayan emlakçılar",
+      "Hızlı hizmet sözleşmesine ihtiyaç duyan ajanslar"
+    ],
+    "plans": "Deneme ücretsiz · Pro 179 TL/ay"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Photograph a room, pick a style, and see the same layout redrawn in that new look.",
+    "about": [
+      "Oda takes a photo of a real room and a chosen style, then generates a redrawn version of that same room, keeping the layout, so you can picture a repaint or new furniture before buying anything.",
+      "Without an image-generation API key it runs in demo mode with a ready before-and-after example; connect your own key and it generates a real transformation from your own photo and chosen style."
+    ],
+    "features": [
+      {
+        "title": "Photo-to-redesign",
+        "text": "Upload a room photo and pick a style; the layout stays the same while the look changes."
+      },
+      {
+        "title": "Style picker",
+        "text": "Choose from a set of interior styles to see how the same room looks redrawn in each."
+      },
+      {
+        "title": "Demo mode without a key",
+        "text": "Works out of the box with a ready before/after example when no image-generation key is connected."
+      },
+      {
+        "title": "Real transformation with your own key",
+        "text": "Connect your own image-generation API key to generate a redesign from your own photos; demo results shown without a key are illustrative, not from your photo."
+      },
+      {
+        "title": "Before/after comparison",
+        "text": "The original photo and the generated redesign sit side by side."
+      },
+      {
+        "title": "Simple, focused flow",
+        "text": "No extra steps beyond photo, style, and result, aimed at a quick decision before a purchase."
+      }
+    ],
+    "audience": [
+      "Homeowners planning a repaint or furniture change",
+      "Real estate agents showing a room's potential",
+      "Interior designers presenting style options"
+    ],
+    "plans": "Free trial (3 renders per month) · Decorator plan 129 TL/month"
+  },
+  "tr": {
+    "lead": "Odanın fotoğrafını çekin, bir stil seçin; aynı yerleşim o stilde yeniden çizilsin.",
+    "about": [
+      "Oda, gerçek bir odanın fotoğrafını ve seçilen stili alıp aynı odayı yerleşimi koruyarak yeniden çizer; böylece boya ya da mobilya almadan önce sonucu görürsünüz.",
+      "Görsel üretim API anahtarı yokken hazır bir önce/sonra örneğiyle demo modda çalışır; kendi anahtarınızı bağladığınızda kendi fotoğrafınızdan ve seçtiğiniz stilden gerçek bir dönüşüm üretir."
+    ],
+    "features": [
+      {
+        "title": "Fotoğraftan yeniden tasarım",
+        "text": "Oda fotoğrafını yükleyin, bir stil seçin; yerleşim aynı kalırken görünüm değişir."
+      },
+      {
+        "title": "Stil seçici",
+        "text": "Birden çok iç mekan stili arasından seçip aynı odanın her stildeki halini görün."
+      },
+      {
+        "title": "Anahtarsız demo mod",
+        "text": "Görsel üretim anahtarı bağlı değilken hazır bir önce/sonra örneğiyle kutudan çıktığı gibi çalışır."
+      },
+      {
+        "title": "Kendi anahtarınızla gerçek dönüşüm",
+        "text": "Kendi görsel üretim API anahtarınızı bağlayıp kendi fotoğraflarınızdan dönüşüm üretin; anahtarsız gösterilen demo sonuçlar örnek niteliğindedir, sizin fotoğrafınızdan değildir."
+      },
+      {
+        "title": "Önce/sonra karşılaştırması",
+        "text": "Orijinal fotoğraf ve üretilen yeni tasarım yan yana gösterilir."
+      },
+      {
+        "title": "Sade ve odaklı akış",
+        "text": "Fotoğraf, stil ve sonuç dışında ekstra adım yok; satın almadan önce hızlı karar vermeyi hedefler."
+      }
+    ],
+    "audience": [
+      "Boya ya da mobilya değişikliği planlayan ev sahipleri",
+      "Odanın potansiyelini gösteren emlakçılar",
+      "Stil seçenekleri sunan iç mimarlar"
+    ],
+    "plans": "Deneme ücretsiz (ayda 3 çizim) · Dekoratör 129 TL/ay"
+  }
+}

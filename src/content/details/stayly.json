@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Sync availability across booking channels and take commission-free direct bookings from one calendar.",
+    "about": [
+      "Hotels, B&Bs and villas that list on multiple OTAs end up juggling separate calendars and risking double bookings. Stayly keeps one calendar for every channel, Booking.com, Airbnb and others, so availability and rates stay in sync without switching between dashboards.",
+      "Beyond channel sync, Stayly runs a direct-booking engine: guests can book straight from your own site without paying OTA commission, and reservations, rates and guest messaging all live in the same panel."
+    ],
+    "features": [
+      {
+        "title": "Booking calendar",
+        "text": "See availability and reservations for every room across all channels on a single calendar."
+      },
+      {
+        "title": "Reservation management",
+        "text": "Browse reservations with filters and open a detail drawer for guest info, dates and status."
+      },
+      {
+        "title": "Per-room rate management",
+        "text": "Set and adjust rates per room type without going into each OTA extranet separately."
+      },
+      {
+        "title": "Direct booking engine",
+        "text": "Take commission-free bookings straight from your own site instead of only through OTAs."
+      },
+      {
+        "title": "Channel sync status",
+        "text": "See each connected channel's last sync time and commission rate right on the dashboard, with a one-click resync."
+      },
+      {
+        "title": "Guest contact from reservations",
+        "text": "Open any reservation to see the guest's contact details and payment status, and message them from the same panel."
+      }
+    ],
+    "audience": [
+      "Independent hotels and B&Bs",
+      "Villa and short-term rental owners",
+      "Property managers running multiple listings",
+      "Small hospitality groups wanting fewer OTA fees"
+    ],
+    "plans": "Studio: $29/month · Boutique: $79/month · Group: on request"
+  },
+  "tr": {
+    "lead": "Rezervasyon kanallarındaki müsaitliği senkronize edin, komisyonsuz direkt rezervasyonları tek takvimden alın.",
+    "about": [
+      "Birden fazla OTA'da yer alan otel, pansiyon ve villalar farklı takvimler arasında koşmak ve çift rezervasyon riskiyle karşı karşıya kalır. Stayly, Booking.com, Airbnb ve diğer kanallar için tek bir takvim tutar; panelden panele geçmeden müsaitlik ve fiyatlar senkron kalır.",
+      "Kanal senkronizasyonunun ötesinde Stayly bir direkt rezervasyon motoru çalıştırır: misafirler OTA komisyonu ödemeden doğrudan sizin sitenizden rezervasyon yapabilir; rezervasyonlar, fiyatlar ve misafir mesajlaşması aynı panelde yaşar."
+    ],
+    "features": [
+      {
+        "title": "Rezervasyon takvimi",
+        "text": "Tüm kanallardaki her oda için müsaitlik ve rezervasyonları tek bir takvimde görün."
+      },
+      {
+        "title": "Rezervasyon yönetimi",
+        "text": "Rezervasyonları filtreleyerek gezin, misafir bilgisi, tarih ve durum için detay paneli açın."
+      },
+      {
+        "title": "Oda bazlı fiyat yönetimi",
+        "text": "Her OTA panelini ayrı ayrı açmadan oda tipine göre fiyat belirleyin ve güncelleyin."
+      },
+      {
+        "title": "Direkt rezervasyon motoru",
+        "text": "Sadece OTA'lar üzerinden değil, kendi sitenizden komisyonsuz rezervasyon alın."
+      },
+      {
+        "title": "Kanal senkron durumu",
+        "text": "Bağlı her kanalın son senkron zamanını ve komisyon oranını panelde görün, tek tıkla yeniden senkronlayın."
+      },
+      {
+        "title": "Rezervasyondan misafire ulaşım",
+        "text": "Herhangi bir rezervasyonu açarak misafirin iletişim bilgilerini ve ödeme durumunu görün, aynı panelden mesaj gönderin."
+      }
+    ],
+    "audience": [
+      "Bağımsız otel ve pansiyonlar",
+      "Villa ve kısa dönem kiralama sahipleri",
+      "Birden çok ilanı yöneten mülk yöneticileri",
+      "OTA komisyonunu azaltmak isteyen küçük konaklama grupları"
+    ],
+    "plans": "Studio: 29 $/ay · Boutique: 79 $/ay · Group: teklif alınır"
+  }
+}

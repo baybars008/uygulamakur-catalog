@@ -1,5 +1,5 @@
 ---
-name: "Vektorle"
+name: "Vektörle"
 type: "kit"
 category: "SaaS Kit"
 description: "Converts a PNG or JPG logo into SVG, PDF and DXF vectors in your browser."

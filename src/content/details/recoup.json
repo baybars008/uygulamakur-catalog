@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Track who owes you, send payment reminders on a set cadence, and watch your days-sales-outstanding come down.",
+    "about": [
+      "Recoup is an accounts-receivable cockpit: it tracks every open invoice, groups them into aging buckets, and sends payment reminders on a cadence you set, instead of someone chasing payments by hand. The dashboard opens in demo mode with sample invoices, customers, aging buckets and a reminder cadence already loaded.",
+      "A login and signup screen exist with a demo bypass so you can explore the full AR cockpit before connecting anything real. Wiring in Stripe, your accounting software and an email provider turns the demo invoices and reminders into real collections."
+    ],
+    "features": [
+      {
+        "title": "Aging buckets",
+        "text": "See every open invoice grouped by how overdue it is, from current to seriously late."
+      },
+      {
+        "title": "Automated reminder cadence",
+        "text": "Set a schedule of payment reminders so nobody has to chase a customer by hand."
+      },
+      {
+        "title": "Invoice detail drawer",
+        "text": "Open any invoice to see its full history, amount and customer in one panel."
+      },
+      {
+        "title": "Cash-collected history",
+        "text": "Track how much has actually been collected over time, not just invoiced."
+      },
+      {
+        "title": "Hosted payment link",
+        "text": "Every reminder can carry a payment link so the customer pays without a back-and-forth."
+      },
+      {
+        "title": "Accounting sync",
+        "text": "Connect your accounting software so invoices and payments stay in step automatically."
+      }
+    ],
+    "audience": [
+      "Small businesses chasing late payments",
+      "Freelancers and agencies invoicing clients",
+      "B2B sellers with recurring invoices",
+      "Accounting teams managing many customers"
+    ],
+    "plans": "Starter: free · Growth: $49/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Kimin size borçlu olduğunu izleyin, belirlediğiniz sıklıkta hatırlatma gönderin, tahsilat süresinin düşmesini görün.",
+    "about": [
+      "Recoup bir alacak takip kokpitidir: her açık faturayı izler, gecikme süresine göre gruplar ve birinin elle hatırlatma göndermesi yerine sizin belirlediğiniz sıklıkta ödeme hatırlatmaları gönderir. Panel örnek faturalar, müşteriler, gecikme grupları ve hatırlatma sıklığıyla demo modda açılır.",
+      "Giriş ve kayıt ekranları demo atlamasıyla gelir; gerçek bir şey bağlamadan önce tüm alacak kokpitini keşfedebilirsiniz. Stripe, muhasebe yazılımınız ve bir e-posta sağlayıcısını bağladığınızda örnek faturalar ve hatırlatmalar gerçek tahsilata döner."
+    ],
+    "features": [
+      {
+        "title": "Gecikme grupları",
+        "text": "Her açık faturayı ne kadar geciktiğine göre gruplanmış, güncelden ciddi gecikmeye görün."
+      },
+      {
+        "title": "Otomatik hatırlatma sıklığı",
+        "text": "Birinin elle hatırlatması yerine, belirlediğiniz sıklıkta ödeme hatırlatmaları gönderilsin."
+      },
+      {
+        "title": "Fatura detay paneli",
+        "text": "Herhangi bir faturayı açın, geçmişini, tutarını ve müşterisini tek panelde görün."
+      },
+      {
+        "title": "Tahsilat geçmişi",
+        "text": "Sadece faturalanan değil, gerçekten tahsil edilen tutarın zaman içindeki seyrini izleyin."
+      },
+      {
+        "title": "Barındırılan ödeme bağlantısı",
+        "text": "Her hatırlatma bir ödeme bağlantısı taşıyabilir, müşteri yazışmadan öder."
+      },
+      {
+        "title": "Muhasebe senkronu",
+        "text": "Muhasebe yazılımınızı bağlayın, faturalar ve ödemeler otomatik olarak güncel kalsın."
+      }
+    ],
+    "audience": [
+      "Geciken ödemeleri takip eden küçük işletmeler",
+      "Müşterisine fatura kesen serbest çalışan ve ajanslar",
+      "Düzenli fatura kesen B2B satıcılar",
+      "Çok sayıda müşteri yöneten muhasebe ekipleri"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 49 $/ay · Scale: teklif alınır"
+  }
+}

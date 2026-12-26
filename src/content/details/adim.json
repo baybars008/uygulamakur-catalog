@@ -1,0 +1,85 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Turn screenshots into step-by-step guides and a help center that your team and customers can follow.",
+    "about": [
+      "Every company answers the same questions again and again: where do I approve a return, how do I print the shipping label, who signs off the invoice? With Adım you do the job once, drop in the screenshots, mark where to click and share the link.",
+      "Each screenshot becomes a numbered step. Readers scroll through the guide as a document or walk through it one step at a time, and all published guides come together in a searchable help center in your own colors."
+    ],
+    "features": [
+      {
+        "title": "Drag-and-drop editor",
+        "text": "Drop, paste or pick screenshots and each one becomes a step. Reorder steps by dragging, and add sections, tips and warnings in between."
+      },
+      {
+        "title": "Marks on the picture",
+        "text": "Point to the right button with rings, boxes and arrows, crop the picture and blur private details."
+      },
+      {
+        "title": "Two ways to read",
+        "text": "The same guide opens as a document or as a tour that shows one step at a time."
+      },
+      {
+        "title": "Branded help center",
+        "text": "Published guides are grouped by folder and come with search, your logo and your color."
+      },
+      {
+        "title": "Share, embed, print",
+        "text": "Copy the link, place the guide on your own site or save it as a PDF."
+      },
+      {
+        "title": "Reading figures",
+        "text": "See how often the guides were read in the last 14 days and which ones are read the most."
+      }
+    ],
+    "audience": [
+      "HR and onboarding teams",
+      "Customer support teams",
+      "Online stores and software companies that need a panel guide",
+      "Accounting and ERP consultants",
+      "Agencies"
+    ],
+    "plans": "Free (3 guides) · Pro 299 TL/month · Team 899 TL/month"
+  },
+  "tr": {
+    "lead": "Ekran görüntülerinden adım adım rehberler ve ekibinizin de müşterinizin de takip edebileceği bir yardım merkezi hazırlayın.",
+    "about": [
+      "Her şirkette aynı sorular tekrar tekrar sorulur: İade nereden onaylanıyor, kargo etiketi nasıl basılıyor, fatura kimin onayına gidiyor? Adım ile işi bir kez yapar, ekran görüntülerini bırakır, tıklanacak yeri işaretler ve bağlantıyı paylaşırsınız.",
+      "Her ekran görüntüsü numaralı bir adıma dönüşür. Okuyan kişi rehberi belge gibi baştan sona inceler ya da adım adım ilerler. Yayındaki bütün rehberler, sizin renklerinizi taşıyan ve içinde arama yapılabilen bir yardım merkezinde toplanır."
+    ],
+    "features": [
+      {
+        "title": "Sürükle bırak düzenleyici",
+        "text": "Ekran görüntülerini bırakın, yapıştırın ya da seçin, her biri bir adım olsun. Adımların sırasını sürükleyerek değiştirin, araya bölüm, ipucu ve uyarı ekleyin."
+      },
+      {
+        "title": "Görsel üstünde işaretler",
+        "text": "Doğru düğmeyi halka, kutu ve okla gösterin, görseli kırpın, gizli kalması gereken yerleri bulanıklaştırın."
+      },
+      {
+        "title": "İki okuma biçimi",
+        "text": "Aynı rehber belge olarak ya da ekranda tek adım gösteren bir tur olarak açılır."
+      },
+      {
+        "title": "Markanıza ait yardım merkezi",
+        "text": "Yayındaki rehberler klasörlere göre gruplanır, arama kutusu, logonuz ve renginizle birlikte gelir."
+      },
+      {
+        "title": "Paylaşma, gömme, yazdırma",
+        "text": "Bağlantıyı kopyalayın, rehberi kendi sitenize yerleştirin ya da PDF olarak kaydedin."
+      },
+      {
+        "title": "Okunma sayıları",
+        "text": "Rehberlerin son 14 günde kaç kez okunduğunu ve en çok hangilerinin okunduğunu görün."
+      }
+    ],
+    "audience": [
+      "İK ve işe alıştırma ekipleri",
+      "Müşteri destek ekipleri",
+      "Panel kılavuzuna ihtiyaç duyan e-ticaret ve yazılım firmaları",
+      "Muhasebe ve ERP danışmanları",
+      "Ajanslar"
+    ],
+    "plans": "Ücretsiz (3 rehber) · Pro 299 TL/ay · Ekip 899 TL/ay"
+  }
+}

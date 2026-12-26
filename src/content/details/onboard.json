@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Build product tours, checklists and in-app tooltips without code, then watch activation improve.",
+    "about": [
+      "Onboard gives product teams a no-code way to build the guides new users actually follow: step-by-step tours, onboarding checklists and contextual tooltips, instead of a static welcome email users skip.",
+      "The dashboard tracks the flows you've built against activation funnels and user segments, with A/B testing to see which version of a flow gets more users to their first real action in the product."
+    ],
+    "features": [
+      {
+        "title": "No-code flow builder",
+        "text": "Build product tours and tooltip sequences with a builder preview, no engineering ticket needed."
+      },
+      {
+        "title": "Onboarding checklists",
+        "text": "A checklist widget users see in-app, editable with a live preview of exactly what they'll see."
+      },
+      {
+        "title": "Activation funnels",
+        "text": "Track where users drop off between signup and their first real action in the product."
+      },
+      {
+        "title": "User segments",
+        "text": "Target flows to specific segments instead of showing every tour to every user."
+      },
+      {
+        "title": "A/B testing on flows",
+        "text": "Run two versions of a flow against each other and compare which drives more activation."
+      },
+      {
+        "title": "In-app widget preview",
+        "text": "See the checklist or tooltip exactly as a user would, before publishing it."
+      }
+    ],
+    "audience": [
+      "SaaS product teams",
+      "Growth and onboarding specialists"
+    ],
+    "plans": "Starter: free · Growth: $249/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Kod yazmadan ürün turu, kontrol listesi ve içi-uygulama ipucu kurun, sonra aktivasyonun arttığını görün.",
+    "about": [
+      "Onboard, ürün ekiplerine yeni kullanıcıların gerçekten takip ettiği rehberleri kodsuz kurma imkânı verir: adım adım tur, onboarding kontrol listesi ve bağlama uygun ipuçları; kullanıcının atladığı statik hoş geldin e-postası yerine.",
+      "Panel kurduğunuz akışları aktivasyon hunisine ve kullanıcı segmentlerine göre izler; A/B testiyle bir akışın hangi varyantının kullanıcıyı üründeki ilk gerçek eyleme daha çok ulaştırdığını görürsünüz."
+    ],
+    "features": [
+      {
+        "title": "Kodsuz akış oluşturucu",
+        "text": "Ürün turlarını ve ipucu sıralarını canlı önizlemeli bir oluşturucuyla kurun, mühendislik gerekmez."
+      },
+      {
+        "title": "Onboarding kontrol listesi",
+        "text": "Kullanıcının uygulama içinde gördüğü kontrol listesi widget'ı, tam görüneceği gibi önizlenir."
+      },
+      {
+        "title": "Aktivasyon hunisi",
+        "text": "Kullanıcıların kayıttan üründeki ilk gerçek eyleme kadar nerede koptuğunu izler."
+      },
+      {
+        "title": "Kullanıcı segmentleri",
+        "text": "Akışları her kullanıcıya değil, belirli segmentlere hedefler."
+      },
+      {
+        "title": "Akışlarda A/B testi",
+        "text": "Bir akışın iki varyantını karşılaştırıp hangisinin aktivasyonu daha çok artırdığını görün."
+      },
+      {
+        "title": "Uygulama içi widget önizlemesi",
+        "text": "Kontrol listesini ya da ipucunu yayınlamadan önce kullanıcının göreceği gibi görün."
+      }
+    ],
+    "audience": [
+      "SaaS ürün ekipleri",
+      "Büyüme ve onboarding uzmanları"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 249 $/ay · Scale: teklif alınır"
+  }
+}

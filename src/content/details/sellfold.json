@@ -1,0 +1,85 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Turn an ebook, template, preset or course into a store page that takes card payment and delivers the file automatically, day or night.",
+    "about": [
+      "Sellfold gives creators a product page for ebooks, templates, presets and courses, with card checkout and automatic delivery in one panel. The demo opens straight into a live dashboard with real-looking products, sales and customers already loaded, so you can see how it works before connecting anything.",
+      "Once a buyer pays, Sellfold packages the file into a secure link, sends a branded delivery email, logs the customer and updates revenue, all on its own. The dashboard also tracks products, orders, customers and payouts, so you always know what sold and who bought it."
+    ],
+    "features": [
+      {
+        "title": "Product pages",
+        "text": "Every product gets a cover, description, price and preview that goes live in seconds and reads well on any screen."
+      },
+      {
+        "title": "Instant delivery",
+        "text": "The file or link reaches the buyer's inbox the moment payment clears, even while you are away from your screen."
+      },
+      {
+        "title": "Card checkout",
+        "text": "Buyers pay by card through a secure checkout, as a one-time purchase or a subscription, with no commission in the way."
+      },
+      {
+        "title": "Email fulfilment",
+        "text": "A branded delivery email goes out automatically with the download link, a coupon and a thank-you note."
+      },
+      {
+        "title": "Customer ledger",
+        "text": "One exportable list shows who bought what, how often they came back and how much they spent in total."
+      },
+      {
+        "title": "Coupons & bundles",
+        "text": "Create discount codes, bundle products together and set launch pricing to steer your own sales."
+      }
+    ],
+    "audience": [
+      "Course, ebook and template creators",
+      "Designers selling Notion, Figma or Canva kits",
+      "Photographers selling presets and LUT packs",
+      "Musicians selling samples and beat packs",
+      "Educators running paid communities"
+    ],
+    "plans": "Starter free (3 products) · Creator 349 TL/month · Studio 899 TL/month"
+  },
+  "tr": {
+    "lead": "Bir e-kitabı, şablonu, preseti ya da kursu; kart ödemesi alan ve dosyayı otomatik teslim eden bir dükkân sayfasına dönüştürün.",
+    "about": [
+      "Sellfold, yaratıcılara e-kitap, şablon, preset ve kurs için tek panelde kart ödemesi ve otomatik teslimat sunan bir ürün sayfası verir. Demo, gerçekçi ürünler, satışlar ve müşterilerle dolu canlı bir panelle açılır; böylece hiçbir şey bağlamadan nasıl çalıştığını görürsünüz.",
+      "Bir alıcı ödeme yaptığı anda Sellfold dosyayı güvenli bir linke paketler, markalı bir teslimat e-postası gönderir, müşteriyi deftere yazar ve geliri günceller; bunların hepsini kendi kendine yapar. Panel ayrıca ürünleri, siparişleri, müşterileri ve ödemeleri takip eder, böylece ne satıldığını ve kimin aldığını her zaman bilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Ürün sayfaları",
+        "text": "Her ürün saniyeler içinde yayına giren, her ekranda düzgün görünen bir kapak, açıklama, fiyat ve önizlemeyle gelir."
+      },
+      {
+        "title": "Anında teslimat",
+        "text": "Ödeme onaylandığı anda dosya ya da link alıcının gelen kutusuna düşer, siz ekranın başında olmasanız bile."
+      },
+      {
+        "title": "Kart ile ödeme",
+        "text": "Alıcılar güvenli bir ödeme ekranından kartla öder, tek seferlik ya da abonelik olarak; araya giren bir komisyon olmaz."
+      },
+      {
+        "title": "E-posta teslimi",
+        "text": "Markalı bir teslimat e-postası otomatik olarak gider; indirme linki, kupon ve teşekkür notu içinde yer alır."
+      },
+      {
+        "title": "Müşteri defteri",
+        "text": "Kimin ne aldığını, kaç kez geri döndüğünü ve toplamda ne kadar harcadığını tek dışa aktarılabilir listede görürsünüz."
+      },
+      {
+        "title": "Kupon & paket",
+        "text": "İndirim kodu oluşturabilir, ürünleri paketleyebilir ve lansman fiyatı koyarak satışı kendiniz yönlendirebilirsiniz."
+      }
+    ],
+    "audience": [
+      "Kurs, e-kitap ve şablon üreten yaratıcılar",
+      "Notion, Figma ya da Canva kiti satan tasarımcılar",
+      "Preset ve LUT paketi satan fotoğrafçılar",
+      "Sample ve beat paketi satan müzisyenler",
+      "Ücretli topluluk yürüten eğitmenler"
+    ],
+    "plans": "Başlangıç ücretsiz (3 ürün) · Üretici 349 TL/ay · Stüdyo 899 TL/ay"
+  }
+}

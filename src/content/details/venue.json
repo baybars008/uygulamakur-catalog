@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Event venue booking software that turns every inquiry into a signed contract, a deposit and a day-of run-sheet.",
+    "about": [
+      "Venue brings every step of booking a space together: inquiries from your website or listing sites land in one inbox, turn into a branded proposal, and lock onto a color-coded calendar the moment a deposit is paid through Stripe.",
+      "Once a date is confirmed, Venue builds an hour-by-hour run-sheet (BEO) with menus, vendor notes and guest counts, so your kitchen and service team work from one page on event day, while packages and catering price themselves per guest."
+    ],
+    "features": [
+      {
+        "title": "Inquiry inbox to booking",
+        "text": "Inquiries from web forms and listing sites land in one inbox, then become a branded proposal and a confirmed booking in a single click."
+      },
+      {
+        "title": "Color-coded booking calendar",
+        "text": "Every room and event appears on one calendar, color-coded by space, so conflicts, holds and occupancy are visible at a glance."
+      },
+      {
+        "title": "Deposits through Stripe",
+        "text": "Collect deposits and schedule balance payments through Stripe, with every payment tied directly to its booking and contract."
+      },
+      {
+        "title": "Hour-by-hour run-sheets",
+        "text": "Build a run-sheet (BEO) with timed entries, menus, guest counts and vendor notes, then export it as a PDF for kitchen and service teams."
+      },
+      {
+        "title": "Per-guest packages and catering",
+        "text": "Price a proposal in one selection with per-guest packages, add-ons and menu options, from plated dinners to cocktail receptions."
+      },
+      {
+        "title": "E-signed contracts",
+        "text": "Send branded proposals with e-signed contracts attached, so a booking is confirmed and locked on the calendar the moment it's signed."
+      }
+    ],
+    "audience": [
+      "Wedding venues",
+      "Restaurants with private dining rooms",
+      "Event and conference spaces",
+      "Hotels and ballrooms managing multiple spaces"
+    ],
+    "plans": "Solo: free · Pro: $89/month · Group: on request"
+  },
+  "tr": {
+    "lead": "Her talebi imzalı sözleşmeye, depozitoya ve gün akış planına dönüştüren etkinlik mekânı rezervasyon yazılımı.",
+    "about": [
+      "Venue, bir mekânı rezerve etmenin her adımını tek yerde toplar: web sitenizden veya ilan sitelerinden gelen talepler tek gelen kutusuna düşer, markalı bir teklife dönüşür ve Stripe üzerinden depozito ödendiği anda renk kodlu takvime kilitlenir.",
+      "Tarih onaylandığında Venue, menü, tedarikçi notları ve misafir sayılarıyla saat saat bir akış planı (BEO) oluşturur; böylece mutfağınız ve servis ekibiniz etkinlik günü tek bir belgeden çalışır, paketler ve catering de kişi başı otomatik fiyatlanır."
+    ],
+    "features": [
+      {
+        "title": "Talep kutusundan rezervasyona",
+        "text": "Web formlarından ve ilan sitelerinden gelen talepler tek gelen kutusuna düşer, tek tıkla markalı bir teklife ve onaylı rezervasyona dönüşür."
+      },
+      {
+        "title": "Renk kodlu rezervasyon takvimi",
+        "text": "Her oda ve etkinlik, mekâna göre renk kodlanmış tek takvimde görünür; çakışmalar, tutmalar ve doluluk bir bakışta anlaşılır."
+      },
+      {
+        "title": "Stripe ile depozito tahsilatı",
+        "text": "Depozitoları Stripe üzerinden tahsil edin, bakiye ödemelerini planlayın; her ödeme doğrudan ilgili rezervasyona ve sözleşmeye bağlanır."
+      },
+      {
+        "title": "Saat saat akış planları",
+        "text": "Zamanlanmış akış planı maddeleri, menüler, misafir sayıları ve tedarikçi notlarıyla bir akış planı (BEO) oluşturun, ardından mutfak ve servis ekibi için PDF olarak dışa aktarın."
+      },
+      {
+        "title": "Kişi başı paket ve catering",
+        "text": "Kişi başı paketler, eklentiler ve menü seçenekleriyle bir teklifi tek seçimde fiyatlandırın; tabldot yemeklerden kokteyl resepsiyonlarına kadar."
+      },
+      {
+        "title": "E-imzalı sözleşmeler",
+        "text": "Markalı teklifleri e-imzalı sözleşmelerle birlikte gönderin; sözleşme imzalanır imzalanmaz rezervasyon takvimde kesinleşip kilitlenir."
+      }
+    ],
+    "audience": [
+      "Düğün mekânları",
+      "Özel yemek odası olan restoranlar",
+      "Etkinlik ve konferans alanları",
+      "Birden çok mekânı yöneten oteller ve balo salonları"
+    ],
+    "plans": "Solo: ücretsiz · Pro: 89 $/ay · Group: teklif alınır"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Type a product and watch Adspark draw dozens of scroll-stopping ad creatives and scored copy for Meta and Google.",
+    "about": [
+      "Most ads die in the feed because nobody designed them to stop a thumb. Adspark takes a product name and offer and generates a batch of ad creatives in square, story and landscape formats, each with a bold headline, a color block and a product focal point, built to work across Feed, Reels, Stories and Google.",
+      "Alongside the visuals, Adspark writes headline and CTA variants from eight angles (urgency, social proof, curiosity, FOMO and more), each with a predicted click-through score. A built-in A/B test pits two creatives against each other over simulated impressions and declares a winner, so you scale the one that actually converts instead of guessing."
+    ],
+    "features": [
+      {
+        "title": "Product-to-creative generation",
+        "text": "Enter a product and offer once; Adspark produces a batch of ad designs with headline, color block and product focal point ready to publish."
+      },
+      {
+        "title": "Every ad format at once",
+        "text": "Square (1:1), story (9:16) and landscape (1.91:1) versions are generated together, so each creative is ready for feed, stories and banner placements without resizing."
+      },
+      {
+        "title": "Scored copy angles",
+        "text": "Eight copy angles like urgency, social proof and curiosity come with a predicted CTR score, so you pick the strongest line instead of guessing."
+      },
+      {
+        "title": "Built-in A/B testing",
+        "text": "Put two creatives head to head over simulated impressions, see the CTR lift, and the winner is marked automatically."
+      },
+      {
+        "title": "Brand kit lock",
+        "text": "Lock your color palette, font and logo once so every generated creative stays recognizable and consistent across every platform."
+      },
+      {
+        "title": "Campaign and performance dashboard",
+        "text": "Track CTR, spend, conversions and ROAS per campaign and per creative, with angle performance broken down by copy style."
+      }
+    ],
+    "audience": [
+      "E-commerce brands launching seasonal sales",
+      "Ad agencies managing creatives for multiple clients",
+      "Performance marketers running A/B tests on ad copy",
+      "Solo founders with no designer or ad budget"
+    ],
+    "plans": "Starter: free · Growth: $39/month · Agency: $129/month"
+  },
+  "tr": {
+    "lead": "Ürün adını yazın, Adspark Meta ve Google için onlarca dikkat çekici reklam görseli ve skorlanmış metin çizsin.",
+    "about": [
+      "Çoğu reklam akışta kaybolur çünkü kimse parmağı durduracak şekilde tasarlamamıştır. Adspark bir ürün adı ve teklif alır, kare, story ve yatay formatlarda onlarca reklam görseli üretir; her biri cesur başlık, renk bloğu ve ürün odağıyla Feed, Reels, Stories ve Google'da kullanılmaya hazırdır.",
+      "Görsellerin yanında Adspark sekiz farklı açıdan (aciliyet, sosyal kanıt, merak, FOMO ve daha fazlası) başlık ve CTA varyantları yazar, her birine tahmini bir tıklanma skoru verir. Yerleşik A/B test aracı iki kreatifi simüle edilmiş gösterimler üzerinden kapıştırır ve kazananı belirler; böylece tahmin etmek yerine gerçekten dönüştüren kreatife bütçe ayırırsınız."
+    ],
+    "features": [
+      {
+        "title": "Üründen kreatife üretim",
+        "text": "Ürün adını ve teklifi bir kez girin; Adspark yayına hazır başlık, renk bloğu ve ürün odaklı bir reklam seti üretsin."
+      },
+      {
+        "title": "Tüm formatlar tek seferde",
+        "text": "Kare (1:1), story (9:16) ve yatay (1.91:1) versiyonlar birlikte üretilir; her kreatif yeniden boyutlandırmadan feed, story ve banner yerleşimine hazırdır."
+      },
+      {
+        "title": "Skorlanmış metin açıları",
+        "text": "Aciliyet, sosyal kanıt ve merak gibi sekiz metin açısı tahmini CTR puanıyla gelir; tahmin etmek yerine en güçlü cümleyi seçersiniz."
+      },
+      {
+        "title": "Yerleşik A/B test",
+        "text": "İki kreatifi simüle edilmiş gösterimler üzerinden karşılaştırın, CTR farkını görün; kazanan otomatik olarak işaretlenir."
+      },
+      {
+        "title": "Marka kiti kilidi",
+        "text": "Renk paletini, yazı tipini ve logoyu bir kez kilitleyin; üretilen her kreatif platformlar arasında tutarlı ve tanınır kalsın."
+      },
+      {
+        "title": "Kampanya ve performans paneli",
+        "text": "Kampanya ve kreatif bazında CTR, harcama, dönüşüm ve ROAS'ı izleyin; metin açısı performansını ayrı ayrı görün."
+      }
+    ],
+    "audience": [
+      "Sezon indirimi çıkaran e-ticaret markaları",
+      "Birden çok müşteri için kreatif yöneten reklam ajansları",
+      "Reklam metinlerini A/B test eden performans pazarlamacıları",
+      "Tasarımcısı ve reklam bütçesi olmayan solo kurucular"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 39 $/ay · Agency: 129 $/ay"
+  }
+}

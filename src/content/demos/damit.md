@@ -1,5 +1,5 @@
 ---
-name: "Damit"
+name: "Damıt"
 type: "kit"
 category: "SaaS Kit"
 description: "Turns a conversation into a LinkedIn post in your own voice."

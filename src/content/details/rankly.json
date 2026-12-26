@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Track your Google rankings daily, watch competitor visibility, and surface the technical issues dragging your site down.",
+    "about": [
+      "Rankly is an SEO cockpit: it tracks a list of keywords' Google positions day by day, shows how visible tracked competitors are for the same terms, and runs a site audit that flags technical issues by severity. The dashboard opens in demo mode with a full set of sample keywords, a site audit and competitor panels already loaded.",
+      "Connecting your own rank-tracking and search-console keys turns the demo keyword table into your real positions, and a crawler key turns the sample audit into a scan of your own site. Every string in the app is bilingual, with a live TR/EN toggle in the navbar."
+    ],
+    "features": [
+      {
+        "title": "Daily rank tracking",
+        "text": "Track a list of keywords' Google positions day by day and see the trend per keyword."
+      },
+      {
+        "title": "Competitor visibility",
+        "text": "See how visible tracked competitors are for the same keywords you're chasing."
+      },
+      {
+        "title": "Site audit by severity",
+        "text": "Run a technical audit of your site and see every issue sorted by how much it matters."
+      },
+      {
+        "title": "Keyword research",
+        "text": "Search and filter keywords to find new ones worth tracking."
+      },
+      {
+        "title": "Rank-change view",
+        "text": "See which keywords moved up or down and by how much, at a glance."
+      },
+      {
+        "title": "Search Console and crawler sync",
+        "text": "Connect Google Search Console and a crawler so tracked data replaces the sample keywords and audit."
+      }
+    ],
+    "audience": [
+      "In-house marketers tracking SEO performance",
+      "SEO agencies running several client sites",
+      "Content teams prioritizing technical fixes",
+      "Site owners watching competitor visibility"
+    ],
+    "plans": "Starter: free · Pro: $39/month · Agency: $129/month"
+  },
+  "tr": {
+    "lead": "Google sıralamanızı her gün izleyin, rakiplerin görünürlüğünü takip edin, sitenizi geriye çeken teknik sorunları ortaya çıkarın.",
+    "about": [
+      "Rankly bir SEO kokpitidir: belirlediğiniz anahtar kelimelerin Google'daki konumunu gün gün izler, aynı kelimelerde takip ettiğiniz rakiplerin ne kadar görünür olduğunu gösterir ve teknik sorunları önem sırasına göre işaretleyen bir site denetimi çalıştırır. Panel örnek anahtar kelimeler, site denetimi ve rakip panelleriyle demo modda açılır.",
+      "Kendi sıralama takip ve Search Console anahtarlarınızı bağladığınızda örnek anahtar kelime tablosu gerçek konumlarınıza döner, bir crawler anahtarı bağladığınızda örnek denetim kendi sitenizin taramasına döner. Uygulamadaki her metin iki dillidir, navbar'da canlı TR/EN geçişi bulunur."
+    ],
+    "features": [
+      {
+        "title": "Günlük sıralama takibi",
+        "text": "Belirlediğiniz anahtar kelimelerin Google konumunu gün gün izleyin, her kelimenin trendini görün."
+      },
+      {
+        "title": "Rakip görünürlüğü",
+        "text": "Peşinde olduğunuz aynı kelimelerde takip ettiğiniz rakiplerin ne kadar görünür olduğunu görün."
+      },
+      {
+        "title": "Önem sırasına göre site denetimi",
+        "text": "Sitenizin teknik denetimini çalıştırın, her sorunu ne kadar önemli olduğuna göre sıralı görün."
+      },
+      {
+        "title": "Anahtar kelime araştırması",
+        "text": "Takip etmeye değer yeni anahtar kelimeler bulmak için arayın ve filtreleyin."
+      },
+      {
+        "title": "Sıralama değişikliği görünümü",
+        "text": "Hangi anahtar kelimenin ne kadar yukarı ya da aşağı gittiğini tek bakışta görün."
+      },
+      {
+        "title": "Search Console ve crawler senkronu",
+        "text": "Google Search Console ve bir crawler bağlayın; takip edilen veri örnek anahtar kelime ve denetimin yerini alsın."
+      }
+    ],
+    "audience": [
+      "SEO performansını izleyen şirket içi pazarlamacılar",
+      "Birden çok müşteri sitesi yöneten SEO ajansları",
+      "Teknik düzeltmeleri önceliklendiren içerik ekipleri",
+      "Rakip görünürlüğünü izleyen site sahipleri"
+    ],
+    "plans": "Starter: ücretsiz · Pro: 39 $/ay · Agency: 129 $/ay"
+  }
+}

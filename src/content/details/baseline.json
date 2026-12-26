@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Connect Stripe and watch MRR, churn and customer lifetime value turn into clear charts instead of spreadsheets.",
+    "about": [
+      "Every subscription business asks the same questions each month: how is MRR moving, how much slips away through failed payments, and who is about to cancel. Baseline reads your Stripe data through a single read-only key and normalizes every active subscription into monthly recurring revenue and annual run rate, independent of each customer's billing cycle, so you stop rebuilding the same spreadsheet by hand.",
+      "A waterfall view breaks the month down into new business, expansion, reactivation, contraction and churn in dollars, while a cohort retention table shows what share of each signup month is still paying six months later. Dunning retries failed cards automatically and splits the loss into voluntary and involuntary churn, so you know how much of it is actually recoverable."
+    ],
+    "features": [
+      {
+        "title": "MRR and ARR normalization",
+        "text": "Every active subscription is normalized to a monthly figure regardless of billing cycle, so MRR and ARR update automatically as plans change."
+      },
+      {
+        "title": "MRR movement waterfall",
+        "text": "See exactly how this month's revenue moved: new business, expansion, reactivation, contraction and churn, each broken down in dollars."
+      },
+      {
+        "title": "Cohort retention heatmap",
+        "text": "Track what percentage of customers from each signup month are still paying one, three or six months later, color-coded from weak to strong retention."
+      },
+      {
+        "title": "Churn recovery (dunning)",
+        "text": "Failed payments are retried automatically and churn is split into voluntary cancellations and recoverable involuntary card failures."
+      },
+      {
+        "title": "12-month forecasting",
+        "text": "Project where MRR will land a year from now based on your current growth and churn trends."
+      },
+      {
+        "title": "Segmentation and Slack reports",
+        "text": "Filter every metric by plan, country or signup month, and send a daily MRR, new-business and churn summary straight to Slack."
+      }
+    ],
+    "audience": [
+      "Founders and operators running a subscription business",
+      "Finance and RevOps teams tracking MRR and churn",
+      "Customer success teams focused on reducing churn",
+      "Agencies that report Stripe metrics to clients"
+    ],
+    "plans": "Launch: free · Growth: $49/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Stripe'ı bağlayın; MRR'ınızı, churn'ünüzü ve müşteri yaşam boyu değerinizi tablo yerine net grafiklerde görün.",
+    "about": [
+      "Her abonelik işi her ay aynı soruları sorar: MRR nasıl gidiyor, başarısız ödemelerle ne kadar gelir kaybediliyor, hangi müşteriler ayrılmak üzere? Baseline, yalnızca okuma yetkisi olan tek bir anahtarla Stripe verinizi okur ve her aktif aboneliği, fatura döngüsünden bağımsız olarak aylık tekrarlayan gelire (MRR) ve yıllık gelire (ARR) çevirir; böylece aynı tabloyu elle yeniden kurmak zorunda kalmazsınız.",
+      "Şelale görünümü ayı yeni iş, genişleme, yeniden aktifleşme, daralma ve churn olarak dolar bazında parçalara ayırırken, cohort tutunma tablosu her kayıt ayından gelen müşterilerin altı ay sonra hâlâ kaçının ödeme yaptığını gösterir. Kayıp kurtarma, çekilemeyen kartları otomatik olarak yeniden dener ve kaybı gönüllü iptal ile kurtarılabilir istemsiz churn olarak ikiye ayırır."
+    ],
+    "features": [
+      {
+        "title": "MRR ve ARR normalizasyonu",
+        "text": "Her aktif abonelik fatura döngüsünden bağımsız olarak aylık bir rakama normalize edilir; plan değiştikçe MRR ve ARR otomatik güncellenir."
+      },
+      {
+        "title": "MRR hareketi şelalesi",
+        "text": "Bu ay gelirin nereden nereye hareket ettiğini görün: yeni iş, genişleme, yeniden aktifleşme, daralma ve churn, her biri dolar bazında ayrı ayrı."
+      },
+      {
+        "title": "Cohort tutunma ısı haritası",
+        "text": "Her kayıt ayından gelen müşterilerin bir, üç ya da altı ay sonra hâlâ kaçının ödeme yaptığını, zayıftan güçlüye renklendirilmiş biçimde izleyin."
+      },
+      {
+        "title": "Kayıp kurtarma",
+        "text": "Başarısız ödemeler otomatik olarak yeniden denenir; churn gönüllü iptaller ile kurtarılabilir istemsiz kart hataları olarak ayrılır."
+      },
+      {
+        "title": "12 aylık tahminleme",
+        "text": "Mevcut büyüme ve churn eğiliminize göre MRR'ınızın bir yıl sonra nerede olacağını tahmin edin."
+      },
+      {
+        "title": "Segmentasyon ve Slack raporları",
+        "text": "Her metriği plana, ülkeye ya da kayıt ayına göre filtreleyin; günlük MRR, yeni iş ve churn özetini doğrudan Slack'e gönderin."
+      }
+    ],
+    "audience": [
+      "Abonelik işi yürüten kurucular ve operasyon ekipleri",
+      "MRR ve churn'ü izleyen finans ve RevOps ekipleri",
+      "Churn'ü azaltmaya odaklanan müşteri başarı ekipleri",
+      "Müşterilerine Stripe metriklerini raporlayan ajanslar"
+    ],
+    "plans": "Launch: ücretsiz · Growth: 49 $/ay · Scale: teklif alınır"
+  }
+}

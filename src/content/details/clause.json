@@ -1,0 +1,85 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Upload a contract and get every risky clause flagged with a suggested redline, checked against your own playbook.",
+    "about": [
+      "A contract review usually means a lawyer reading dozens of pages line by line, catching risk from memory and experience. Clause reads the whole agreement first, compares every clause to standard language and to the preferred and fallback positions you define in a playbook, then flags the ones that deviate with a plain-language reason and a risk level.",
+      "For each flagged clause it drafts a suggested redline you can accept, edit or reject, and the contract gets an overall 0 to 100 risk score built from the weight of each flag. The final call always stays with a qualified lawyer; Clause's job is to make the first pass fast and consistent so the review desk starts from a marked-up draft instead of a blank read-through."
+    ],
+    "features": [
+      {
+        "title": "Clause-by-clause review",
+        "text": "Reads the full agreement, compares each clause to standard language, and surfaces the ones that need attention."
+      },
+      {
+        "title": "Suggested redlines",
+        "text": "Drafts replacement language for every risky clause that you can accept, edit or reject before it goes back to the counterparty."
+      },
+      {
+        "title": "Playbook checks",
+        "text": "Define your preferred and fallback position for a topic once; every incoming contract is audited against the same rules automatically."
+      },
+      {
+        "title": "Explainable risk scoring",
+        "text": "Each contract gets a low, medium or high risk level and a 0 to 100 score, with the reasoning behind every point shown."
+      },
+      {
+        "title": "Clause library panel",
+        "text": "The dashboard and playbook both show standard vs. risky language side by side for each topic, so the whole team negotiates from the same wording."
+      },
+      {
+        "title": "Word export",
+        "text": "Upload a PDF or DOCX and write accepted redlines back out as tracked changes, ready for the counterparty."
+      }
+    ],
+    "audience": [
+      "In-house legal teams reviewing vendor contracts",
+      "Law firms handling first-pass contract markup",
+      "Contracts leads who maintain a negotiation playbook",
+      "Legal ops teams tracking turnaround time",
+      "Procurement teams reviewing MSAs and NDAs"
+    ],
+    "plans": "Solo: free · Team: $49/seat/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Bir sözleşme yükleyin, her riskli maddeyi şirketinizin kural setine göre denetlenmiş bir redline öneriyle birlikte görün.",
+    "about": [
+      "Sözleşme incelemesi genelde bir avukatın onlarca sayfayı satır satır okuyup riski hafızasından ve deneyiminden yakalamasıdır. Clause önce sözleşmenin tamamını okur, her maddeyi standart dille ve şirketinizin kural setinde tanımlı tercih edilen ile geri çekilebilir pozisyonlarla kıyaslar, ardından sapan maddeleri sade bir gerekçe ve risk seviyesiyle işaretler.",
+      "İşaretlenen her madde için kabul edebileceğiniz, düzenleyebileceğiniz ya da reddedebileceğiniz bir redline taslağı önerir; sözleşme de her işaretin ağırlığından oluşan 0 ile 100 arası bir risk skoru alır. Nihai karar her zaman nitelikli bir avukatta kalır; Clause'un işi ilk incelemeyi hızlı ve tutarlı hale getirip inceleme masasının boş bir okumayla değil işaretlenmiş bir taslakla başlamasını sağlamaktır."
+    ],
+    "features": [
+      {
+        "title": "Madde madde inceleme",
+        "text": "Sözleşmenin tamamını okur, her maddeyi standart dille kıyaslar ve dikkat isteyenleri öne çıkarır."
+      },
+      {
+        "title": "Önerilen redline",
+        "text": "Her riskli madde için karşı tarafa gitmeden önce kabul edebileceğiniz, düzenleyebileceğiniz ya da reddedebileceğiniz bir karşı-metin taslağı hazırlar."
+      },
+      {
+        "title": "Kural seti denetimi",
+        "text": "Bir konu için tercih ettiğiniz ve geri çekilebilir pozisyonu bir kez tanımlayın; gelen her sözleşme aynı kurallara göre otomatik denetlenir."
+      },
+      {
+        "title": "Açıklanabilir risk skoru",
+        "text": "Her sözleşme düşük, orta ya da yüksek bir risk seviyesi ve 0 ile 100 arası bir skor alır; her puanın arkasındaki gerekçe gösterilir."
+      },
+      {
+        "title": "Madde kütüphanesi paneli",
+        "text": "Panel ve oyun kitabı sayfası, her konu için standart ve riskli dili yan yana gösterir; tüm ekip aynı kelimelerle pazarlık eder."
+      },
+      {
+        "title": "Word'e dışa aktarım",
+        "text": "PDF ya da DOCX yükleyin, kabul ettiğiniz redline'ları izlenen değişiklik olarak geri yazıp karşı tarafa gönderin."
+      }
+    ],
+    "audience": [
+      "Tedarikçi sözleşmelerini inceleyen şirket içi hukuk ekipleri",
+      "İlk inceleme işaretlemesini yapan hukuk büroları",
+      "Pazarlık kural seti tutan sözleşme sorumluları",
+      "Geri dönüş süresini takip eden hukuk operasyon ekipleri",
+      "MSA ve NDA inceleyen satın alma ekipleri"
+    ],
+    "plans": "Solo: ücretsiz · Team: 49 $/koltuk/ay · Enterprise: teklif alınır"
+  }
+}

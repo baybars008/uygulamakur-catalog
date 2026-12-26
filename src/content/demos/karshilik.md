@@ -1,5 +1,5 @@
 ---
-name: "Karsilik"
+name: "Karşılık"
 type: "kit"
 category: "Business SaaS"
 description: "AI assistant for replying to Google reviews."

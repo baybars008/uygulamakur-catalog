@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Collect text and video testimonials, then embed them as a wall of love anywhere on your site.",
+    "about": [
+      "Social proof is scattered across screenshots, old emails and a folder of video clips nobody organizes, and pasting a quote onto a landing page by hand gets old fast. Vouch gives you a request form to send to customers, a dashboard to collect what comes back, and widgets to embed the results.",
+      "Collected testimonials land in a Wall of Love you curate from the dashboard, and from there you grab an embeddable wall, carousel or single-quote widget with a ready snippet. The whole flow, from the collection form to the embed, runs on realistic demo data first so you can see exactly what customers and site visitors will see."
+    ],
+    "features": [
+      {
+        "title": "Collection forms",
+        "text": "Send customers a request-form link to submit a written or video testimonial."
+      },
+      {
+        "title": "Wall of Love dashboard",
+        "text": "Curate collected testimonials into a Wall of Love from one cockpit."
+      },
+      {
+        "title": "Embeddable widgets",
+        "text": "Choose a wall, carousel or single-testimonial widget and copy a ready embed snippet."
+      },
+      {
+        "title": "Video testimonial support",
+        "text": "Collects video, not just text, for testimonials that carry more weight than a quote."
+      },
+      {
+        "title": "Editorial, no-photo design",
+        "text": "A light, serif-accented design with gradient initials instead of stock photos for avatars."
+      },
+      {
+        "title": "Demo data from the start",
+        "text": "Dashboard and widgets show realistic sample testimonials before you collect a single real one."
+      }
+    ],
+    "audience": [
+      "SaaS companies collecting customer proof",
+      "E-commerce stores showcasing reviews",
+      "Online course creators building credibility"
+    ],
+    "plans": "Free · Starter: $29/month · Scale: $79/month"
+  },
+  "tr": {
+    "lead": "Yazılı ve video referans toplayın, sitenizin istediğiniz yerine bir beğeni duvarı olarak gömün.",
+    "about": [
+      "Sosyal kanıt ekran görüntülerine, eski e-postalara ve kimsenin düzenlemediği bir video klasörüne dağılır; bir alıntıyı landing sayfasına elle yapıştırmak da çabuk yorar. Vouch size müşteriye gönderilecek bir talep formu, gelenleri toplayacak bir panel ve sonucu gömmek için widget'lar verir.",
+      "Toplanan referanslar panelden düzenlediğiniz bir beğeni duvarında toplanır, oradan gömülebilir bir duvar, kaydırmalı liste ya da tekil alıntı widget'ı alıp hazır kodu kopyalarsınız. Toplama formundan gömmeye kadar tüm akış önce kurgusal örnek veriyle gelir; müşterinin ve site ziyaretçisinin tam olarak ne göreceğini baştan görürsünüz."
+    ],
+    "features": [
+      {
+        "title": "Toplama formları",
+        "text": "Müşteriye yazılı ya da video referans bırakabileceği bir talep formu bağlantısı gönderin."
+      },
+      {
+        "title": "Beğeni duvarı paneli",
+        "text": "Toplanan referansları tek panelden düzenleyip bir beğeni duvarında toplayın."
+      },
+      {
+        "title": "Gömülebilir widget'lar",
+        "text": "Duvar, kaydırmalı liste ya da tekil referans widget'ı seçin, hazır gömme kodunu kopyalayın."
+      },
+      {
+        "title": "Video referans desteği",
+        "text": "Yalnızca yazı değil video da toplar; video referans bir alıntıdan daha ağır basar."
+      },
+      {
+        "title": "Editoryal, fotoğrafsız tasarım",
+        "text": "Stok fotoğraf yerine gradyan baş harfli avatarlarla açık, serif vurgulu bir tasarım."
+      },
+      {
+        "title": "Baştan demo veri",
+        "text": "Panel ve widget'lar tek bir gerçek referans toplamadan önce gerçekçi örnek referanslarla gelir."
+      }
+    ],
+    "audience": [
+      "Müşteri kanıtı toplayan SaaS firmaları",
+      "Yorumlarını öne çıkaran e-ticaret siteleri",
+      "Güven inşa eden online kurs üreticileri"
+    ],
+    "plans": "Free · Starter: 29 $/ay · Scale: 79 $/ay"
+  }
+}

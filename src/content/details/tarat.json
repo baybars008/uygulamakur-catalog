@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Turn a photo of a receipt into a clean expense row, ready for Excel at month end.",
+    "about": [
+      "Shopkeepers and freelancers end up with a drawer full of paper receipts and no time to type them into a spreadsheet. Tarat skips the typing: snap a photo of the receipt, and the amount, VAT, date, vendor and category are pulled out automatically and added to a running table.",
+      "The table stays editable, so a misread field is a quick fix, not a redo. At month end the whole ledger exports to Excel or CSV as a single file for the accountant, instead of a pile of photos in a chat thread."
+    ],
+    "features": [
+      {
+        "title": "Automatic receipt reading",
+        "text": "A photo of a receipt or invoice is read for amount, VAT, date, vendor and category without manual typing."
+      },
+      {
+        "title": "Editable expense table",
+        "text": "Every scanned entry lands in a table you can correct, re-categorize or delete before it goes anywhere."
+      },
+      {
+        "title": "One-file export",
+        "text": "Excel or CSV export bundles the month's expenses into a single file for the accountant."
+      },
+      {
+        "title": "Audience-aware categories",
+        "text": "Category lists can be tuned to the trade using the app: tradesperson, driver or freelancer."
+      },
+      {
+        "title": "Works without an API key",
+        "text": "No key is set, the app still returns a demo scan so you can try the flow end to end."
+      },
+      {
+        "title": "Low-cost real reading",
+        "text": "With your own Anthropic key the scan runs on a lightweight vision model, costing a fraction of a lira per receipt."
+      }
+    ],
+    "audience": [
+      "Shopkeepers and tradespeople (plumbers, drivers, repairmen)",
+      "Freelancers who file their own expenses",
+      "Bookkeepers and accountants managing several clients"
+    ],
+    "plans": "Free trial (10 receipts) · Shopkeeper 149 TL/month"
+  },
+  "tr": {
+    "lead": "Fiş fotoğrafını çekin, Excel'e hazır masraf satırına dönüşsün.",
+    "about": [
+      "Esnafın ve serbest çalışanın elinde fiş yığını birikir ama onları tek tek tabloya işleyecek zaman yoktur. Tarat yazmayı ortadan kaldırır: fişin fotoğrafını çekersiniz, tutar, KDV, tarih, satıcı ve kategori otomatik çıkar ve açık bir tabloya eklenir.",
+      "Tablo düzenlenebilir kalır, yanlış okunan bir alan baştan çekim gerektirmez, düzeltilir geçer. Ay sonunda bütün defter Excel ya da CSV olarak tek dosya halinde iner, muhasebeciye WhatsApp'ta fotoğraf yığını yerine tek dosya gider."
+    ],
+    "features": [
+      {
+        "title": "Otomatik fiş okuma",
+        "text": "Fiş ya da fatura fotoğrafından tutar, KDV, tarih, satıcı ve kategori elle yazmadan çıkarılır."
+      },
+      {
+        "title": "Düzenlenebilir masraf tablosu",
+        "text": "Her taranan kayıt bir tabloya düşer, göndermeden önce düzeltebilir, kategorisini değiştirebilir ya da silebilirsiniz."
+      },
+      {
+        "title": "Tek dosyada dışa aktarım",
+        "text": "Excel ya da CSV ile ayın bütün masrafları muhasebeciye giden tek bir dosyada toplanır."
+      },
+      {
+        "title": "Kitleye göre kategori listesi",
+        "text": "Kategori listesi uygulama üzerinden esnaf, şoför ya da serbest çalışana göre ayarlanabilir."
+      },
+      {
+        "title": "Anahtarsız da çalışır",
+        "text": "API anahtarı girilmeden de uygulama örnek bir kayıt döndürür, akışı baştan sona denersiniz."
+      },
+      {
+        "title": "Düşük maliyetli gerçek okuma",
+        "text": "Kendi Anthropic anahtarınızla hafif bir görsel model çalışır, fiş başına maliyet kuruşlar seviyesindedir."
+      }
+    ],
+    "audience": [
+      "Esnaf ve ustalar (tesisatçı, şoför, tamirci)",
+      "Kendi masrafını takip eden serbest çalışanlar",
+      "Birden çok müşterisi olan muhasebeciler"
+    ],
+    "plans": "Deneme ücretsiz (10 fiş) · Esnaf 149 TL/ay"
+  }
+}

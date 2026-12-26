@@ -1,0 +1,85 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "See your real Google Maps rank block by block on a geo-grid heatmap, not just one average number.",
+    "about": [
+      "A single \"check my Google Maps rank\" search shows one number from one point in the city, and that number can be very different a few streets away. Gridrank scans a keyword across a grid of points spread over the city and colors each point from green to red by rank, so you see exactly which blocks you are winning and which ones you are losing.",
+      "Pick a keyword and the grid recolors with the rank at every point: green cells sit in the top 3, red cells trail behind. Alongside the map you get the average rank and the share of points where the business reaches the top 3, so a scan becomes a clear before-and-after instead of a single guess."
+    ],
+    "features": [
+      {
+        "title": "Geo-grid heatmap",
+        "text": "A city-wide grid of points is scanned for one keyword and colored from green to red by rank, showing exactly where you win and where you lose."
+      },
+      {
+        "title": "Keyword-based scanning",
+        "text": "Switch between tracked keywords and watch the same grid recolor with the rank for each search term."
+      },
+      {
+        "title": "Average rank and top-3 share",
+        "text": "Each scan rolls up into an average rank and the percentage of grid points where the business lands in the top 3."
+      },
+      {
+        "title": "Point-by-point detail",
+        "text": "Every grid cell shows the exact rank from that street, so a single bad pocket of the city doesn't hide behind a good citywide average."
+      },
+      {
+        "title": "Competitor visibility",
+        "text": "The same scan surfaces where a competing business is outranking yours on specific blocks, not just overall."
+      },
+      {
+        "title": "Repeatable scans",
+        "text": "Re-run the same grid and keyword later to compare rank changes over time at the same points."
+      }
+    ],
+    "audience": [
+      "Local businesses with a physical location (cafes, clinics, shops)",
+      "SEO and local-marketing agencies",
+      "Multi-branch brands tracking rank per location",
+      "Consultants managing Google Business Profiles",
+      "Franchise owners comparing branch visibility"
+    ],
+    "plans": "Solo: free · Pro: $49/month · Agency: on request"
+  },
+  "tr": {
+    "lead": "Google Haritalar sıranızı tek bir ortalama sayı değil, sokak sokak renklenen bir ısı haritasında görün.",
+    "about": [
+      "\"Google Haritalar sıram kaç\" diye tek bir arama yaptığınızda şehrin tek bir noktasından gelen bir sayı görürsünüz, birkaç sokak ötede bu sayı tamamen değişebilir. Gridrank bir anahtar kelimeyi şehre yayılmış bir ızgaradaki her noktadan tarar ve her noktayı sıraya göre yeşilden kırmızıya boyar; hangi mahallede kazandığınızı, hangisinde kaybettiğinizi tam olarak görürsünüz.",
+      "Bir anahtar kelime seçersiniz, ızgara her noktadaki sırayla yeniden renklenir: yeşil hücreler ilk 3'te, kırmızı hücreler geride kalır. Haritanın yanında ortalama sıra ve noktaların yüzde kaçının ilk 3'e girdiği de gösterilir; böylece tek bir tarama tahminden çıkıp net bir öncesi-sonrasına dönüşür."
+    ],
+    "features": [
+      {
+        "title": "Coğrafi ısı haritası",
+        "text": "Şehre yayılmış bir ızgaradaki her nokta tek bir anahtar kelime için taranır ve sıraya göre yeşilden kırmızıya boyanır; kazandığınız ve kaybettiğiniz yerler net görülür."
+      },
+      {
+        "title": "Anahtar kelime bazlı tarama",
+        "text": "Takip ettiğiniz anahtar kelimeler arasında geçiş yapın, aynı ızgara her arama terimi için yeniden renklensin."
+      },
+      {
+        "title": "Ortalama sıra ve ilk-3 oranı",
+        "text": "Her tarama; ortalama sıra ve ızgara noktalarının yüzde kaçının ilk 3'e girdiği olarak özetlenir."
+      },
+      {
+        "title": "Nokta bazlı detay",
+        "text": "Her ızgara hücresi o sokaktaki tam sırayı gösterir; şehir genelindeki iyi bir ortalama tek bir kötü bölgeyi gizlemez."
+      },
+      {
+        "title": "Rakip görünürlüğü",
+        "text": "Aynı tarama, bir rakip işletmenin belirli mahallelerde sizi geride bıraktığı yerleri de gösterir, yalnızca genel sırayı değil."
+      },
+      {
+        "title": "Tekrar taranabilir ızgara",
+        "text": "Aynı ızgarayı ve anahtar kelimeyi daha sonra tekrar tarayıp aynı noktalardaki sıra değişimini karşılaştırın."
+      }
+    ],
+    "audience": [
+      "Fiziksel adresi olan yerel işletmeler (kafe, klinik, mağaza)",
+      "SEO ve yerel pazarlama ajansları",
+      "Şube bazlı sıra takip eden çoklu şube markaları",
+      "Google İşletme Profili yöneten danışmanlar",
+      "Şubelerini karşılaştıran franchise sahipleri"
+    ],
+    "plans": "Solo: ücretsiz · Pro: 49 $/ay · Agency: teklif alınır"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Turn an audience into paying members with gated content, tiers and a member directory in one clean panel.",
+    "about": [
+      "Memberly gives a creator or community the pieces a paid membership needs: subscription tiers with their own perks and gated content, a recurring billing setup and a directory of who's actually a member.",
+      "The dashboard shows the whole membership at a glance, from member count and recurring revenue to churn and growth trends, while a dedicated directory lets you search members and open a detail view for any one of them."
+    ],
+    "features": [
+      {
+        "title": "Membership tiers",
+        "text": "Define tiers with their own price, perks and which content each one unlocks."
+      },
+      {
+        "title": "Gated content",
+        "text": "Mark content as tier-locked so only paying members at the right level can open it."
+      },
+      {
+        "title": "Recurring subscriptions",
+        "text": "Members are billed on a recurring basis once your payment provider is connected."
+      },
+      {
+        "title": "Member directory",
+        "text": "A searchable list of members with a detail view for each one's tier and history."
+      },
+      {
+        "title": "Membership dashboard",
+        "text": "Member count, recurring revenue, churn and member growth shown together on one cockpit."
+      },
+      {
+        "title": "Member engagement timeline",
+        "text": "Open any member's profile to see their subscription history, content access by tier and recent activity, next to LTV and engagement over the last 12 months."
+      }
+    ],
+    "audience": [
+      "Creators building a paid community",
+      "Online communities moving off ad-hoc payment collection"
+    ],
+    "plans": "Starter: free · Creator: $39/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Kilitli içerik, üyelik seviyeleri ve üye dizini ile takipçilerinizi tek panelden ödeme yapan üyelere çevirin.",
+    "about": [
+      "Memberly, paralı bir topluluk kurmak isteyen bir creator'a ya da topluluğa gereken parçaları verir: kendi ayrıcalıkları ve kilitli içeriği olan üyelik seviyeleri, tekrarlayan ödeme düzeni ve gerçekten üye olanların listesi.",
+      "Panel üyelik sayısını, tekrarlayan geliri, kayıp oranını ve büyüme eğilimlerini tek bakışta gösterir; ayrı bir dizinden üyeleri arayıp herhangi birinin ayrıntısını açabilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Üyelik seviyeleri",
+        "text": "Her seviyenin kendi fiyatını, ayrıcalıklarını ve açtığı içeriği tanımlarsınız."
+      },
+      {
+        "title": "Kilitli içerik",
+        "text": "İçeriği seviyeye kilitleyin; yalnızca doğru seviyedeki ödeyen üyeler açabilsin."
+      },
+      {
+        "title": "Tekrarlayan abonelik",
+        "text": "Ödeme sağlayıcınız bağlandığında üyeler düzenli aralıklarla faturalandırılır."
+      },
+      {
+        "title": "Üye dizini",
+        "text": "Aranabilir üye listesi; her üyenin seviyesi ve geçmişi ayrıntı görünümünde."
+      },
+      {
+        "title": "Üyelik paneli",
+        "text": "Üye sayısı, tekrarlayan gelir, kayıp oranı ve üye büyümesi tek ekranda birlikte."
+      },
+      {
+        "title": "Üye etkileşim geçmişi",
+        "text": "Herhangi bir üyenin profilini açıp abonelik geçmişini, seviyeye göre içerik erişimini ve son etkinliklerini görün; LTV ve son 12 aylık etkileşimle birlikte."
+      }
+    ],
+    "audience": [
+      "Paralı topluluk kuran creator'lar",
+      "Ödeme toplamayı dağınık yollardan panele taşıyan topluluklar"
+    ],
+    "plans": "Starter: ücretsiz · Creator: 39 $/ay · Scale: teklif alınır"
+  }
+}

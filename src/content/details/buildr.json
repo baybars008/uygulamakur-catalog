@@ -1,0 +1,85 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Run every construction job from one panel: estimate, schedule, site tracking and progress billing together.",
+    "about": [
+      "Construction teams juggle the same pieces in different places: a line-item estimate in a spreadsheet, the schedule on a whiteboard, subcontractor contracts in email, and progress payments calculated by hand. Buildr puts all of it in one build cockpit, with budgeted vs actual showing live on every line so an overrun turns red before it grows.",
+      "When a phase finishes on site, the percent complete, the billable amount and the retainage update together. A milestone's progress is recorded once and the schedule of values, the invoice draft and the budget report all move with it, instead of being retyped into three different files."
+    ],
+    "features": [
+      {
+        "title": "Phase scheduling",
+        "text": "The schedule page lays out every project's phases on one timeline, so a slipping date is visible before it becomes a delay."
+      },
+      {
+        "title": "Project overview cards",
+        "text": "The projects page lists every active build with its progress percentage, budget vs. actual spend and subcontractor count."
+      },
+      {
+        "title": "Budget vs actual",
+        "text": "The dashboard shows budgeted vs. actually spent amounts side by side, with a per-project budget breakdown by cost code."
+      },
+      {
+        "title": "Subcontractor status list",
+        "text": "Each project's crews are listed with their trade and status (scheduled, active, done), alongside open tasks."
+      },
+      {
+        "title": "Progress billing panel",
+        "text": "Each project's detail view shows percent complete per milestone, the billed amount, retainage withheld, and a draft-invoice action."
+      },
+      {
+        "title": "Daily activity feed",
+        "text": "A log on the dashboard records what happened on each site each day: inspections, deliveries, RFIs and change orders."
+      }
+    ],
+    "audience": [
+      "General contractors running multiple jobs",
+      "Cost managers tracking budget vs actual",
+      "Project managers who draft progress invoices",
+      "Site leads filing daily logs",
+      "Construction firms replacing spreadsheets and messaging apps"
+    ],
+    "plans": "Solo: free · Crew: $59/month · Firm: on request"
+  },
+  "tr": {
+    "lead": "Keşiften hakedişe, her inşaatı tek panelden; program, bütçe ve saha takibi bir arada.",
+    "about": [
+      "İnşaat ekipleri aynı işi farklı yerlerde yürütür: kalemli keşif bir tabloda, program bir pano üzerinde, taşeron sözleşmeleri e-postada, hakediş hesapları elle. Buildr bunların tamamını tek bir şantiye paneline taşır; bütçe ve gerçek harcama her kalemde canlı görünür, böylece bir aşım büyümeden kırmızıya döner.",
+      "Sahada bir faz tamamlandığında tamamlanma yüzdesi, faturalanabilir tutar ve teminat birlikte güncellenir. Bir kilometre taşının ilerlemesi bir kez kaydedilir; hakediş kalemleri, fatura taslağı ve bütçe raporu aynı veriyle hareket eder, üç ayrı dosyaya yeniden yazılmaz."
+    ],
+    "features": [
+      {
+        "title": "Faz programı",
+        "text": "Program sayfası tüm projelerin fazlarını tek zaman çizelgesinde gösterir; bir gecikme büyümeden görünür."
+      },
+      {
+        "title": "Proje kartları",
+        "text": "Projeler sayfası her aktif inşaatı ilerleme yüzdesi, bütçe/gerçekleşen harcama ve taşeron sayısıyla listeler."
+      },
+      {
+        "title": "Bütçe karşılaştırması",
+        "text": "Panel bütçelenen ve gerçekte harcanan tutarı yan yana gösterir; her proje detayında kalem bazlı bütçe dağılımı da yer alır."
+      },
+      {
+        "title": "Taşeron durum listesi",
+        "text": "Her projenin ekipleri branşı ve durumuyla (planlandı, çalışıyor, bitti) açık görevleriyle birlikte listelenir."
+      },
+      {
+        "title": "Hakediş paneli",
+        "text": "Proje detayında her kilometre taşının tamamlanma yüzdesi, faturalanan tutar, düşülen teminat ve hakediş hazırlama eylemi gösterilir."
+      },
+      {
+        "title": "Günlük hareket akışı",
+        "text": "Panelde her sahada o gün olanlar kayıt altındadır: denetimler, teslimatlar, RFI'lar ve değişiklik talepleri."
+      }
+    ],
+    "audience": [
+      "Birden çok proje yürüten yükleniciler",
+      "Bütçe ve gerçek harcamayı takip eden maliyet yöneticileri",
+      "Hakediş hazırlayan proje yöneticileri",
+      "Günlük kayıt tutan şantiye şefleri",
+      "Tablo ve mesajlaşma uygulamalarını bırakan inşaat firmaları"
+    ],
+    "plans": "Solo: ücretsiz · Crew: 59 $/ay · Firm: teklif alınır"
+  }
+}

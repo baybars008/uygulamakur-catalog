@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Snap a photo of your plant and get its species, a health check and a Turkish care plan.",
+    "about": [
+      "A plant owner usually notices yellowing leaves or a wilting stem long after the cause set in, and generic care advice online rarely matches the actual species. Yaprak takes a photo, identifies the plant, checks for visible problems, and writes back a care plan in Turkish.",
+      "The result comes back as species, health status, the specific issue if any, and a list of care steps. It works in demo mode without any key, showing sample diagnoses; add your own Anthropic key to run real photo identification."
+    ],
+    "features": [
+      {
+        "title": "Photo-based identification",
+        "text": "Take or upload a photo and get the plant's species identified by vision AI."
+      },
+      {
+        "title": "Health check from the photo",
+        "text": "The same photo is checked for visible signs of a problem, not just species."
+      },
+      {
+        "title": "Specific issue diagnosis",
+        "text": "When something looks wrong, the diagnosis names the actual issue instead of generic advice."
+      },
+      {
+        "title": "Turkish care plan",
+        "text": "Care steps come back written in Turkish, not translated from a generic English plant database."
+      },
+      {
+        "title": "Works without a key",
+        "text": "Demo mode shows sample diagnoses so you can see the output format before adding a real key."
+      },
+      {
+        "title": "Structured output",
+        "text": "Every diagnosis returns the same structured fields, species, health, issue and care steps, ready to display consistently."
+      }
+    ],
+    "audience": [
+      "Houseplant owners",
+      "Hobby gardeners",
+      "Anyone unsure why their plant looks unwell"
+    ],
+    "plans": "Free trial (5 diagnoses/month, 3 plants) · Gardener 79 TL/month"
+  },
+  "tr": {
+    "lead": "Bitkinizin fotoğrafını çekin; türünü öğrenin, sağlık durumunu kontrol edin, Türkçe bakım planı alın.",
+    "about": [
+      "Bitki sahibi genelde yapraklardaki sararmayı ya da gövdedeki solmayı sebep çoktan oluştuktan sonra fark eder, internetteki genel bakım tavsiyeleri de gerçek türe nadiren tam uyar. Yaprak bir fotoğraf alır, bitkiyi tanır, görünür sorunları kontrol eder, Türkçe bir bakım planı yazar.",
+      "Sonuç tür, sağlık durumu, varsa sorun ve bakım adımları listesi olarak döner. Anahtarsız demo modda örnek tanılar gösterir; gerçek fotoğraf tanıması için kendi Anthropic anahtarınızı eklemeniz yeterli."
+    ],
+    "features": [
+      {
+        "title": "Fotoğraftan tanıma",
+        "text": "Fotoğraf çekin ya da yükleyin, görsel yapay zeka bitkinin türünü tanısın."
+      },
+      {
+        "title": "Fotoğraftan sağlık kontrolü",
+        "text": "Aynı fotoğraf sadece tür için değil, görünür sorun belirtileri için de kontrol edilir."
+      },
+      {
+        "title": "Belirli sorun teşhisi",
+        "text": "Bir şey ters görünüyorsa teşhis genel bir tavsiye yerine gerçek sorunu adlandırır."
+      },
+      {
+        "title": "Türkçe bakım planı",
+        "text": "Bakım adımları genel İngilizce bir veritabanından çevrilmez, doğrudan Türkçe yazılır."
+      },
+      {
+        "title": "Anahtarsız çalışır",
+        "text": "Demo mod örnek tanılar gösterir; gerçek anahtar eklemeden önce çıktı biçimini görürsünüz."
+      },
+      {
+        "title": "Yapılandırılmış çıktı",
+        "text": "Her teşhis aynı alanlarla döner: bitki, sağlık, sorun ve bakım adımları; tutarlı şekilde gösterilmeye hazır."
+      }
+    ],
+    "audience": [
+      "Ev bitkisi sahipleri",
+      "Hobi bahçıvanları",
+      "Bitkisinin neden kötü göründüğünden emin olmayan herkes"
+    ],
+    "plans": "Deneme ücretsiz (ayda 5 tanı, 3 bitki) · Bahçıvan 79 TL/ay"
+  }
+}

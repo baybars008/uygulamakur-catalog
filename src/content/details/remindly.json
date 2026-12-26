@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "An appointment reminder tool that texts, emails and calls clients before each booking, and lets them confirm with a single reply.",
+    "about": [
+      "A missed appointment is an empty chair that someone has to notice and fill by hand. Remindly connects to Google, Outlook or iCal, pulls every new appointment in automatically, and sends SMS, email or an automated voice call ahead of each one on whatever schedule is set, from a week out down to an hour before.",
+      "Clients reply 'C' to confirm or 'R' to request a reschedule, and the reply is parsed automatically and written back to the calendar without anyone touching a phone. Branded templates with merge fields keep every message on-brand, and a reporting panel shows confirm rate, delivery rate and exactly how much the no-show rate dropped compared to before reminders were turned on."
+    ],
+    "features": [
+      {
+        "title": "SMS, email & voice",
+        "text": "A single appointment can be reminded across multiple channels, so the client is reached wherever they actually look."
+      },
+      {
+        "title": "Two-way confirmation",
+        "text": "A 'C' reply confirms and an 'R' reply flags a reschedule; replies are parsed automatically and the calendar updates itself."
+      },
+      {
+        "title": "Calendar sync",
+        "text": "Google, Outlook and iCal connect in one click, and new appointments flow in automatically with no manual entry."
+      },
+      {
+        "title": "Custom reminder timing",
+        "text": "Reminders can be set at 7 days, 24 hours, 2 hours or 1 hour before, on whichever channel fits each step."
+      },
+      {
+        "title": "Branded templates",
+        "text": "Personalized templates with client, service and time merge fields keep every reminder consistent with the brand."
+      },
+      {
+        "title": "No-show reporting",
+        "text": "Confirm rate, delivery rate and the drop in no-shows are tracked in one panel, broken down by reminder."
+      }
+    ],
+    "audience": [
+      "Clinics and dental, optometry or physio practices",
+      "Salons, barbers and spas protecting a full booking calendar",
+      "Consultants, lawyers and coaches billing by the hour",
+      "Any appointment-based business losing revenue to no-shows"
+    ],
+    "plans": "Solo: free · Pro: $39/month · Clinic: on request"
+  },
+  "tr": {
+    "lead": "Her randevudan önce müşteriye SMS, e-posta ve sesli arama gönderen, tek bir yanıtla onay alınmasını sağlayan bir randevu hatırlatma aracı.",
+    "about": [
+      "Kaçırılan bir randevu, birinin fark edip elle doldurması gereken boş bir koltuktur. Remindly Google, Outlook ya da iCal'e bağlanır, her yeni randevuyu otomatik olarak içeri çeker ve her birinden önce, bir hafta öncesinden bir saat öncesine kadar istenen zamanlamayla SMS, e-posta ya da otomatik sesli arama gönderir.",
+      "Müşteriler onaylamak için 'C', yeniden planlama istemek için 'R' yazar; yanıt otomatik olarak işlenir ve kimse telefona dokunmadan takvime yazılır. Müşteri, hizmet ve saat değişkenli markalı şablonlar her mesajı markaya uygun tutar; bir raporlama paneli onay oranını, teslim oranını ve hatırlatmalar açılmadan önceki duruma göre gelmeme oranının ne kadar düştüğünü gösterir."
+    ],
+    "features": [
+      {
+        "title": "SMS, e-posta ve sesli",
+        "text": "Tek bir randevu için birden çok kanaldan hatırlatma gönderilebilir, müşteri gerçekten nereye bakıyorsa oradan ulaşılır."
+      },
+      {
+        "title": "İki yönlü onay",
+        "text": "'C' yanıtı onaylar, 'R' yanıtı yeniden planlama olarak işaretler; yanıtlar otomatik işlenir ve takvim kendini günceller."
+      },
+      {
+        "title": "Takvim senkronu",
+        "text": "Google, Outlook ve iCal tek tıkla bağlanır, yeni randevular manuel giriş gerekmeden otomatik içeri akar."
+      },
+      {
+        "title": "Özel hatırlatma zamanlaması",
+        "text": "Hatırlatmalar 7 gün, 24 saat, 2 saat ya da 1 saat önce, her adım için uygun kanaldan ayarlanabilir."
+      },
+      {
+        "title": "Markalı şablonlar",
+        "text": "Müşteri, hizmet ve saat değişkenli kişiselleştirilmiş şablonlar her hatırlatmayı markayla tutarlı tutar."
+      },
+      {
+        "title": "Gelmeme raporlaması",
+        "text": "Onay oranı, teslim oranı ve gelmeme düşüşü tek panelde, hatırlatma bazında izlenir."
+      }
+    ],
+    "audience": [
+      "Diş, göz ya da fizyoterapi gibi klinik ve muayenehaneler",
+      "Dolu bir takvimi korumak isteyen salon, berber ve spa işletmeleri",
+      "Saatlik çalışan danışman, avukat ve koçlar",
+      "Gelmeme yüzünden gelir kaybeden her randevulu işletme"
+    ],
+    "plans": "Solo: ücretsiz · Pro: 39 $/ay · Clinic: teklif alınır"
+  }
+}

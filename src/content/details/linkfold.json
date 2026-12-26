@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Build one page for every link you share, and see exactly which link your audience actually clicks.",
+    "about": [
+      "A creator juggling a shop, a newsletter, a YouTube channel, and a dozen social profiles ends up with one bio slot and too many places to send people. Linkfold gives you a single page listing every link, drop, and channel you want to share, with a theme you control instead of a generic template.",
+      "Every click is logged, broken down by which link was tapped and where the visitor came from, so you can see which destination is actually pulling traffic instead of guessing. Multiple link pages can be kept side by side, one per drop or campaign, each with its own click history."
+    ],
+    "features": [
+      {
+        "title": "One page, every link",
+        "text": "List every link, drop, and channel on a single page instead of forcing people to choose one bio slot."
+      },
+      {
+        "title": "Multiple pages per drop or campaign",
+        "text": "Keep separate link pages for different drops or campaigns, each with its own set of links and its own analytics."
+      },
+      {
+        "title": "Click analytics by link and source",
+        "text": "See which individual link gets clicked and where the traffic is coming from, broken down link by link."
+      },
+      {
+        "title": "Live theme editor",
+        "text": "Adjust the page's look directly in a live editor instead of picking from a fixed set of templates."
+      },
+      {
+        "title": "Per-link click tracking",
+        "text": "Every link on the page tracks its own click count, so underperforming links are easy to spot and replace."
+      },
+      {
+        "title": "Demo mode to try before you configure it",
+        "text": "The app runs with sample links and click data out of the box, so you can see the full flow before connecting your own database."
+      }
+    ],
+    "audience": [
+      "Influencers and content creators",
+      "Small brands managing one link for multiple channels"
+    ],
+    "plans": "Free · Pro: $9/month · Brand: $29/month"
+  },
+  "tr": {
+    "lead": "Paylaştığınız her bağlantı için tek bir sayfa kurun, kitlenizin gerçekte hangi bağlantıya tıkladığını görün.",
+    "about": [
+      "Bir mağazası, bülteni, YouTube kanalı ve bir sürü sosyal medya profili olan içerik üreticisi, tek bir bio alanına çok fazla yönlendirme sığdırmaya çalışır. Linkfold, paylaşmak istediğiniz her bağlantıyı, dropu ve kanalı tek bir sayfada listeler; genel bir şablon yerine sizin kontrol ettiğiniz bir temayla.",
+      "Her tıklama kaydedilir; hangi bağlantının tıklandığı ve ziyaretçinin nereden geldiği ayrı ayrı görünür, böylece tahmin etmek yerine hangi bağlantının gerçekten trafik çektiğini görürsünüz. Her drop ya da kampanya için ayrı bağlantı sayfaları yan yana tutulabilir, her birinin kendi tıklama geçmişiyle."
+    ],
+    "features": [
+      {
+        "title": "Tek sayfa, her bağlantı",
+        "text": "Paylaşmak istediğiniz her bağlantıyı, dropu ve kanalı tek bir sayfada listeleyin; tek bir bio alanına sıkışmayın."
+      },
+      {
+        "title": "Drop ya da kampanya başına ayrı sayfa",
+        "text": "Farklı droplar ya da kampanyalar için ayrı bağlantı sayfaları tutun; her biri kendi bağlantı listesi ve analitiğiyle."
+      },
+      {
+        "title": "Bağlantı ve kaynak bazlı tıklama analitiği",
+        "text": "Hangi bağlantının tıklandığını ve trafiğin nereden geldiğini, bağlantı bağlantı ayrıştırılmış olarak görün."
+      },
+      {
+        "title": "Canlı tema düzenleyici",
+        "text": "Sayfanın görünümünü sabit bir şablondan seçmek yerine canlı bir düzenleyicide doğrudan ayarlayın."
+      },
+      {
+        "title": "Bağlantı başına tıklama takibi",
+        "text": "Sayfadaki her bağlantı kendi tıklama sayısını tutar; zayıf performans gösteren bağlantıları kolayca fark edip değiştirirsiniz."
+      },
+      {
+        "title": "Kurulum öncesi deneyebileceğiniz demo mod",
+        "text": "Uygulama örnek bağlantı ve tıklama verisiyle kurulumsuz çalışır; kendi veritabanınızı bağlamadan önce tüm akışı görebilirsiniz."
+      }
+    ],
+    "audience": [
+      "Influencer ve içerik üreticileri",
+      "Birden çok kanalı tek bağlantıda toplayan küçük markalar"
+    ],
+    "plans": "Free · Pro: 9 $/ay · Brand: 29 $/ay"
+  }
+}

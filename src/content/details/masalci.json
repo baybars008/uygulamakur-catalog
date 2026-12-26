@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "A bedtime story with your child's own name in it, read aloud or printed as a little book.",
+    "about": [
+      "You tell Masalcı your child's name, age, interests, favorite toy and the names of siblings or friends, plus any topic to handle gently. It writes tonight's story around a lesson like sharing, starting daycare or a new sibling, in a length and choice-driven style you pick.",
+      "The story reads as large illustrated pages or is read aloud by the browser; a sleep mode dims the screen, slows the narration and ends with a breathing exercise. A story your child loves can be printed as a small A5 book."
+    ],
+    "features": [
+      {
+        "title": "Personalized by name",
+        "text": "Your child's name, age, favorite toy and the people close to them appear naturally throughout the story."
+      },
+      {
+        "title": "Choice-driven plots",
+        "text": "Up to two decision points per story, with every branch landing on the same happy bedtime scene."
+      },
+      {
+        "title": "Read-aloud and sleep mode",
+        "text": "Built-in narration with word highlighting, a dimming screen and a closing breathing exercise."
+      },
+      {
+        "title": "A library of settings and lessons",
+        "text": "Space, forest, sea, castle, farm, city, soccer field and dinosaur valley, each paired with lessons like courage or starting school."
+      },
+      {
+        "title": "Content safety filter",
+        "text": "A banned-word check and sensitive-topic screening run on every story; if something fails, a safe pre-written story is used instead."
+      },
+      {
+        "title": "Printable book",
+        "text": "A liked story becomes an A5 PDF with a cover and back cover, ready to print at home or at a print shop."
+      }
+    ],
+    "audience": [
+      "Parents of children aged 3 to 10",
+      "Daycares and kindergartens for nap-time stories",
+      "Children's bookshops and toy stores offering a personalized gift"
+    ],
+    "plans": "Family 99 TL/month or 699 TL/year · classroom license for daycares 1.250 TL/month"
+  },
+  "tr": {
+    "lead": "Çocuğunuzun adıyla yazılan, sesli okunan ya da küçük bir kitap olarak basılan uyku masalı.",
+    "about": [
+      "Çocuğunuzun adını, yaşını, ilgi alanlarını, sevdiği oyuncağı, kardeş ya da arkadaş adlarını ve hassas olduğu konuları Masalcı'ya anlatırsınız. O akşamın masalını paylaşmak, kreşe başlamak ya da yeni kardeş gibi bir ders etrafında, seçtiğiniz uzunluk ve seçimli/düz tarzda yazar.",
+      "Masal büyük illüstrasyonlu sayfalarla okunur ya da tarayıcı sesli okur; uyku modunda ekran kararır, okuma yavaşlar ve sonda nefes egzersizi gelir. Beğenilen masal küçük bir A5 kitap olarak bastırılabilir."
+    ],
+    "features": [
+      {
+        "title": "Çocuğun adıyla kişiselleştirme",
+        "text": "Çocuğunuzun adı, yaşı, sevdiği oyuncak ve yakınındaki isimler masal boyunca doğal şekilde geçer."
+      },
+      {
+        "title": "Seçimli masal akışı",
+        "text": "Masal başına en fazla iki karar noktası; hangi dal seçilirse seçilsin aynı mutlu uyku sahnesinde birleşir."
+      },
+      {
+        "title": "Sesli okuma ve uyku modu",
+        "text": "Kelime vurgulu sesli okuma, kararan ekran ve kapanışta nefes egzersizi."
+      },
+      {
+        "title": "Ortam ve ders kütüphanesi",
+        "text": "Uzay, orman, deniz, kale, çiftlik, şehir, futbol sahası ve dinozor vadisi; her biri cesaret ya da kreşe başlama gibi derslerle eşleşir."
+      },
+      {
+        "title": "Çocuk içerik güvenliği",
+        "text": "Her masalda yasaklı kelime ve hassas konu denetimi çalışır; bir sorun olursa güvenli, hazır bir masal kullanılır."
+      },
+      {
+        "title": "Basılabilir kitap",
+        "text": "Beğenilen masal kapak ve arka kapaklı bir A5 PDF olur; evde ya da matbaada basılır."
+      }
+    ],
+    "audience": [
+      "3-10 yaş çocuğu olan ebeveynler",
+      "Öğle uykusu masalı için kreş ve anaokulları",
+      "Kişiye özel hediye sunan çocuk kitapçıları ve oyuncakçılar"
+    ],
+    "plans": "Aile 99 TL/ay ya da 699 TL/yıl · kreş sınıf lisansı 1.250 TL/ay"
+  }
+}

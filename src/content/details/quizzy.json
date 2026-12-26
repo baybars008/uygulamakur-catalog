@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Build interactive quizzes that score results and turn curious visitors into leads.",
+    "about": [
+      "Quizzy lets a marketer build a quiz, assessment or funnel without touching code: design the questions, decide how each answer is scored, and recommend an outcome at the end. The quiz can also sit on a landing page where a visitor tries a mini-quiz before signing up for anything.",
+      "Every completed quiz, its scoring and the resulting lead land in the dashboard automatically. The app opens in demo mode with sample quizzes, responses and leads already loaded, so the full flow is visible immediately, and a connection to your CRM or email list is added once you wire the keys in."
+    ],
+    "features": [
+      {
+        "title": "No-code quiz builder",
+        "text": "Design questions, answer options and scoring logic without writing a line of code."
+      },
+      {
+        "title": "Outcome recommendations",
+        "text": "Score a visitor's answers and recommend the result, product or plan that fits them."
+      },
+      {
+        "title": "Interactive landing demo",
+        "text": "Visitors can try a mini-quiz right on the landing page before they decide to sign up."
+      },
+      {
+        "title": "Response tracking",
+        "text": "Every completed quiz and its answers are recorded, so you can see how people actually respond."
+      },
+      {
+        "title": "Lead capture",
+        "text": "A completed quiz can turn into a lead automatically, with its score and recommended outcome attached."
+      },
+      {
+        "title": "CRM and email sync",
+        "text": "Connect a CRM or email list so new leads land where your sales and marketing team already works."
+      }
+    ],
+    "audience": [
+      "Marketers running lead-gen campaigns",
+      "Creators building an interactive funnel",
+      "Course and coaching businesses qualifying leads",
+      "Agencies building quizzes for clients"
+    ],
+    "plans": "Free · Pro: $39/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Ziyaretçiyi eğlendirirken puanlayan etkileşimli quizler kurun, onları lead'e çevirin.",
+    "about": [
+      "Quizzy bir pazarlamacının kod yazmadan quiz, değerlendirme ya da lead-gen hunisi kurmasını sağlar: soruları tasarlayın, her cevabın nasıl puanlanacağına karar verin, sonunda bir sonuç önerin. Quiz, ziyaretçinin herhangi bir şeye kaydolmadan önce deneyebileceği bir mini-quiz olarak landing sayfasında da yer alabilir.",
+      "Tamamlanan her quiz, puanlaması ve ortaya çıkan lead otomatik olarak panele düşer. Uygulama örnek quizler, cevaplar ve lead'lerle demo modda açılır; bütün akışı hemen görebilirsiniz, CRM ya da e-posta listenize bağlantı, anahtarları eklediğinizde kurulur."
+    ],
+    "features": [
+      {
+        "title": "Kodsuz quiz oluşturucu",
+        "text": "Soruları, cevap seçeneklerini ve puanlama mantığını tek satır kod yazmadan tasarlayın."
+      },
+      {
+        "title": "Sonuç önerisi",
+        "text": "Ziyaretçinin cevaplarını puanlayın, ona uygun sonucu, ürünü ya da planı önerin."
+      },
+      {
+        "title": "Landing'de etkileşimli deneme",
+        "text": "Ziyaretçi herhangi bir şeye kaydolmadan önce landing sayfasındaki mini-quizi deneyebilir."
+      },
+      {
+        "title": "Cevap takibi",
+        "text": "Tamamlanan her quiz ve cevapları kaydedilir; insanların gerçekte nasıl cevap verdiğini görürsünüz."
+      },
+      {
+        "title": "Lead toplama",
+        "text": "Tamamlanan bir quiz, puanı ve önerilen sonucuyla birlikte otomatik olarak bir lead'e dönüşür."
+      },
+      {
+        "title": "CRM ve e-posta senkronu",
+        "text": "CRM ya da e-posta listenizi bağlayın; yeni lead'ler zaten kullandığınız satış ve pazarlama aracına düşsün."
+      }
+    ],
+    "audience": [
+      "Lead-gen kampanyası yürüten pazarlamacılar",
+      "Etkileşimli huni kuran içerik üreticileri",
+      "Lead kalifiye eden kurs ve koçluk işletmeleri",
+      "Müşterileri için quiz kuran ajanslar"
+    ],
+    "plans": "Free · Pro: 39 $/ay · Scale: teklif alınır"
+  }
+}

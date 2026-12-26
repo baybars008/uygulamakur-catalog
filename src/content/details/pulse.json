@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "See ready-made satisfaction numbers on a simple report screen, and manage your settings from the same place.",
+    "about": [
+      "Pulse does not include survey-building or response-collection tools. It is a simple tool that shows a sample customer feedback report on one screen: a score, a response count and a response rate, alongside a weekly trend chart.",
+      "The same report screen shows the sample positive/neutral/negative split and how the score differs across customer segments, both as percentages. The settings page lets you change the interface language and your account details."
+    ],
+    "features": [
+      {
+        "title": "Summary numbers in one place",
+        "text": "The report screen shows a handful of summary tiles at a glance: your score, the total response count and the response rate."
+      },
+      {
+        "title": "A simple trend chart",
+        "text": "The report includes a basic line chart showing how the score has moved over the past several weeks."
+      },
+      {
+        "title": "Positive, neutral, negative split",
+        "text": "The report shows what share of the sample comments were tagged positive, neutral or negative, as simple percentages."
+      },
+      {
+        "title": "Score by segment",
+        "text": "The same report screen breaks the score down by a few customer segments, such as plan tier, side by side."
+      },
+      {
+        "title": "Language and account settings",
+        "text": "The settings page lets you switch the interface between Turkish and English and update your account details."
+      },
+      {
+        "title": "A small, honest tool",
+        "text": "Pulse is a report screen plus a settings page, nothing more. There is no survey builder and no way to collect real responses."
+      }
+    ],
+    "audience": [
+      "Teams who want to see what a simple feedback report looks like",
+      "People previewing the report-plus-settings layout before deciding on a full tool",
+      "Anyone who wants a quick, keyless demo of a report screen",
+      "Teams comparing report layouts for their own feedback dashboard"
+    ],
+    "plans": "Free · Growth: $89/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Basit bir rapor ekranında önceden hazırlanmış memnuniyet rakamlarını görün, ayarlarınızı da aynı yerden yönetin.",
+    "about": [
+      "Pulse'ta anket oluşturma ya da yanıt toplama araçları yoktur. Örnek bir müşteri geri bildirim raporunu tek ekranda gösteren sade bir araçtır: bir puan, toplam yanıt sayısı ve yanıt oranı, haftalık bir değişim grafiğiyle birlikte görülür.",
+      "Aynı rapor ekranı, örnek yorumların olumlu/nötr/olumsuz dağılımını ve puanın farklı müşteri segmentlerine göre nasıl değiştiğini de yüzde olarak gösterir. Ayarlar sayfasından arayüz dilini ve hesap bilgilerinizi değiştirebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Tek yerde özet rakamlar",
+        "text": "Rapor ekranı birkaç özet kartı tek bakışta gösterir: puanınız, toplam yanıt sayısı ve yanıt oranı."
+      },
+      {
+        "title": "Basit bir değişim grafiği",
+        "text": "Rapor, puanın son birkaç haftadır nasıl değiştiğini gösteren sade bir çizgi grafik içerir."
+      },
+      {
+        "title": "Olumlu, nötr, olumsuz dağılımı",
+        "text": "Rapor, örnek yorumların ne kadarının olumlu, nötr ya da olumsuz işaretlendiğini basit yüzdelerle gösterir."
+      },
+      {
+        "title": "Segmente göre puan",
+        "text": "Aynı rapor ekranı, puanı plan gibi birkaç müşteri segmentine göre yan yana kırar."
+      },
+      {
+        "title": "Dil ve hesap ayarları",
+        "text": "Ayarlar sayfasından arayüz dilini Türkçe ve İngilizce arasında değiştirebilir, hesap bilgilerinizi güncelleyebilirsiniz."
+      },
+      {
+        "title": "Küçük ve dürüst bir araç",
+        "text": "Pulse yalnızca bir rapor ekranı ve bir ayarlar sayfasıdır. Anket oluşturma ya da gerçek yanıt toplama imkanı yoktur."
+      }
+    ],
+    "audience": [
+      "Basit bir geri bildirim raporunun nasıl göründüğünü görmek isteyen ekipler",
+      "Tam bir araca karar vermeden önce rapor+ayarlar düzenini önizleyenler",
+      "Anahtarsız hızlı bir rapor ekranı demosu isteyen herkes",
+      "Kendi geri bildirim panoları için rapor düzenini karşılaştıran ekipler"
+    ],
+    "plans": "Free · Growth: 89 $/ay · Scale: teklif alınır"
+  }
+}

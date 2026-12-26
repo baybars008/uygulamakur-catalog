@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Device intake, quote approval, stock and warranty tracking, all in one record per repair.",
+    "about": [
+      "A repair shop today writes the intake on a notepad, the customer calls to ask if it's ready, and at pickup there's a dispute over a scratch nobody wrote down. Tamirhane puts the whole life of a device, from drop-off to pickup, into one record.",
+      "At intake, existing damage is marked on a device diagram and the customer signs on screen; a QR receipt and a thermal label print out. The quote goes out on WhatsApp and the customer approves it from their own link, parts get deducted from stock automatically, and a warranty slip is issued at pickup."
+    ],
+    "features": [
+      {
+        "title": "Device intake with damage diagram",
+        "text": "Mark existing scratches, cracks or dents on a front/back diagram and capture the customer's signature on screen."
+      },
+      {
+        "title": "WhatsApp quote approval",
+        "text": "Send the itemized quote on WhatsApp; the customer approves or rejects it from their own status link."
+      },
+      {
+        "title": "Parts stock tracking",
+        "text": "Parts added to a job are deducted from stock automatically; if stock runs short the job waits as 'parts pending'."
+      },
+      {
+        "title": "Customer status page",
+        "text": "Customers look up their device status, timeline and quote with the job number and the last 4 digits of their phone, no app needed."
+      },
+      {
+        "title": "Warranty tracking",
+        "text": "Warranty starts at pickup and can later be looked up by job number, phone or device serial/IMEI."
+      },
+      {
+        "title": "Printable receipt, label and warranty slip",
+        "text": "A5 intake receipt, 58x40mm thermal label and A5 warranty slip, ready to print from the job."
+      }
+    ],
+    "audience": [
+      "Phone and computer repair shops",
+      "Watchmakers",
+      "Shoe and bag repair shops",
+      "Small appliance and bicycle repair shops"
+    ],
+    "plans": "Single shop 399 TL/month · Multi-branch 799 TL/month"
+  },
+  "tr": {
+    "lead": "Cihaz kabul, teklif onayı, stok ve garanti takibi; her tamir için tek bir kayıt.",
+    "about": [
+      "Bugün bir tamir dükkanında kabul kareli deftere yazılır, müşteri 'hazır mı?' diye arar, teslimde de kimsenin yazmadığı bir çizik yüzünden tartışma çıkar. Tamirhane cihazın bırakıldığı andan teslim edildiği ana kadar her şeyi tek bir kayıtta toplar.",
+      "Kabulde mevcut hasar cihaz şemasına işaretlenir, müşteri ekrana imza atar; QR'lı fiş ve termal etiket çıkar. Teklif WhatsApp'tan gider, müşteri kendi bağlantısından onaylar, parça işe eklenince stoktan otomatik düşer, teslimde garanti fişi verilir."
+    ],
+    "features": [
+      {
+        "title": "Hasar şemalı cihaz kabulü",
+        "text": "Mevcut çizik, kırık ya da ezikleri ön/arka şemaya işaretleyin, müşteri imzasını ekrana alın."
+      },
+      {
+        "title": "WhatsApp'tan teklif onayı",
+        "text": "Kalemli teklifi WhatsApp'tan gönderin; müşteri kendi durum bağlantısından onaylasın ya da reddetsin."
+      },
+      {
+        "title": "Parça stok takibi",
+        "text": "İşe eklenen parça stoktan otomatik düşer; stok yetmezse iş 'parça bekleniyor' durumunda bekler."
+      },
+      {
+        "title": "Müşteri durum sayfası",
+        "text": "Müşteri iş numarası ve telefonun son 4 hanesiyle cihazının durumunu, zaman çizelgesini ve teklifi uygulama indirmeden görür."
+      },
+      {
+        "title": "Garanti takibi",
+        "text": "Garanti teslim gününden başlar, sonradan iş no, telefon ya da seri/IMEI ile sorgulanabilir."
+      },
+      {
+        "title": "Yazdırılabilir fiş, etiket ve garanti belgesi",
+        "text": "A5 kabul fişi, 58x40 mm termal etiket ve A5 garanti fişi, iş kartından tek tıkla yazdırılır."
+      }
+    ],
+    "audience": [
+      "Telefon ve bilgisayar tamircileri",
+      "Saatçiler",
+      "Kunduracı ve çantacılar",
+      "Küçük ev aleti ve bisiklet tamircileri"
+    ],
+    "plans": "Tek dükkan 399 TL/ay · Çok şube 799 TL/ay"
+  }
+}

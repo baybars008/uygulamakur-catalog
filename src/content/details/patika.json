@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Schedule your dog walkers, track the walk with a route, and send the owner a photo report over WhatsApp the moment it's done.",
+    "about": [
+      "Pet sitting and dog walking businesses usually run on a notebook, a WhatsApp group between sitters, a separate chat with every single owner, and a tally for how many walks are left on a package. Patika puts the customer, the pet and the weekly schedule in one calendar with a lane per sitter.",
+      "From their phone, a sitter taps start, the walk gets traced using the phone's location, and tapping finish sends the owner a report with photos and notes over WhatsApp. Package visits are deducted automatically, and every charge and payment lands in a running account per customer."
+    ],
+    "features": [
+      {
+        "title": "Sitter-lane weekly calendar",
+        "text": "A week view with a lane per sitter, recurring appointments, and a warning on double-booking."
+      },
+      {
+        "title": "Phone-based walk tracking",
+        "text": "A sitter's phone screen shows today's jobs in order, with start/finish buttons and a route traced from device location, no app install needed."
+      },
+      {
+        "title": "Photo visit reports over WhatsApp",
+        "text": "Each finished visit produces a report with photos, notes and bathroom/food/water checkmarks, sent as a ready WhatsApp message."
+      },
+      {
+        "title": "Package tracking",
+        "text": "A sold package of visits counts down automatically as walks happen, and a new package reattaches to any pending unpaid visit."
+      },
+      {
+        "title": "Boarding occupancy calendar",
+        "text": "A room-by-night grid for pet boarding stays, alongside check-in and check-out."
+      },
+      {
+        "title": "Running account and printable statement",
+        "text": "Every charge and payment accumulates per customer, with a printable monthly statement."
+      }
+    ],
+    "audience": [
+      "Dog walkers",
+      "In-home pet sitters",
+      "Pet hotels and boarding facilities",
+      "Dog trainers running their own business"
+    ],
+    "plans": "349 TL/month solo · 799 TL/month team (up to 5 sitters)"
+  },
+  "tr": {
+    "lead": "Bakıcılarınızı planlayın, yürüyüşü rotayla takip edin, bitince sahibine WhatsApp'tan fotoğraflı rapor gönderin.",
+    "about": [
+      "Pet bakım ve köpek gezdirme işletmeleri genelde bir ajanda, bakıcılar arası bir WhatsApp grubu, her sahiple ayrı yazışma ve pakette kalan hak için bir sayım listesiyle yürür. Patika müşteriyi, hayvanı ve haftalık programı bakıcı şeritli tek takvimde toplar.",
+      "Bakıcı telefonundan Başladım der, yürüyüş telefonun konumuyla çizilir; Bitirdim dediğinde sahibine fotoğraflı ve notlu bir rapor WhatsApp'tan gider. Paket hakkı kendiliğinden düşer, her borç ve ödeme müşteri bazında cari hesapta toplanır."
+    ],
+    "features": [
+      {
+        "title": "Bakıcı şeritli haftalık takvim",
+        "text": "Her bakıcı için ayrı şerit, tekrarlayan randevu ve çakışma uyarısı olan haftalık görünüm."
+      },
+      {
+        "title": "Telefondan yürüyüş takibi",
+        "text": "Bakıcının telefon ekranında günün işleri sırayla durur; Başladım/Bitirdim tuşları ve cihaz konumuyla çizilen rota, uygulama kurmadan çalışır."
+      },
+      {
+        "title": "WhatsApp'tan fotoğraflı rapor",
+        "text": "Biten her ziyaret fotoğraf, not ve tuvalet/mama/su işaretleriyle hazır bir WhatsApp mesajı üretir."
+      },
+      {
+        "title": "Paket takibi",
+        "text": "Satılan paket hakları yürüyüş oldukça kendiliğinden düşer, yeni paket satılınca bekleyen ödenmemiş ziyaretlere bağlanır."
+      },
+      {
+        "title": "Pansiyon doluluk takvimi",
+        "text": "Konaklama için oda x gece ızgarası, giriş ve çıkış kaydıyla birlikte."
+      },
+      {
+        "title": "Cari hesap ve yazdırılabilir ekstre",
+        "text": "Her borç ve ödeme müşteri bazında birikir, yazdırılabilir aylık ekstre olarak çıkar."
+      }
+    ],
+    "audience": [
+      "Köpek gezdiriciler",
+      "Evde bakım yapan pet bakıcıları",
+      "Pet otel ve pansiyonlar",
+      "Kendi işini yürüten köpek eğitmenleri"
+    ],
+    "plans": "349 TL/ay tek kişi · 799 TL/ay ekip (5 bakıcıya kadar)"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Online appointment booking for salons, barbers, spas, trainers and clinics, with a shareable booking page and calendar.",
+    "about": [
+      "Service businesses that run on appointments, hair salons, spas, personal trainers, small clinics, usually take bookings over the phone or through a messaging app, which means missed calls, double bookings and no record of who's coming in until someone checks a notebook.",
+      "Booky gives each business a shareable booking page where a client picks a service, a staff member and a time slot, while the owner works from a day schedule and a full staff-by-time calendar. Deposit payments and reminders are supported when connected, and everything else runs on realistic demo data out of the box."
+    ],
+    "features": [
+      {
+        "title": "Shareable booking page",
+        "text": "Clients book a service, pick their preferred staff member and choose an open time slot from a link the business shares."
+      },
+      {
+        "title": "Day schedule and staff calendar",
+        "text": "A dashboard view of today's appointments plus a full calendar showing every staff member's schedule side by side."
+      },
+      {
+        "title": "Client list with history",
+        "text": "A client card shows past visits and details, so staff aren't starting from scratch with a returning customer."
+      },
+      {
+        "title": "Deposits and no-show fees",
+        "text": "When a payment provider is connected, the booking page can collect a deposit or charge a no-show fee automatically."
+      },
+      {
+        "title": "Calendar sync and SMS reminders",
+        "text": "Optional two-way calendar sync and SMS reminders cut down on missed appointments when those integrations are connected."
+      },
+      {
+        "title": "Bilingual by default",
+        "text": "The booking page and dashboard both support a live Turkish/English toggle."
+      }
+    ],
+    "audience": [
+      "Hair salons and barbershops",
+      "Spas",
+      "Personal trainers",
+      "Small clinics and practices"
+    ],
+    "plans": "Solo: free · Team: $29/month · Studio: $79/month"
+  },
+  "tr": {
+    "lead": "Kuaför, berber, spa, antrenör ve küçük kliniklere paylaşılabilir randevu sayfası ve takvim.",
+    "about": [
+      "Randevuyla çalışan hizmet işletmeleri, kuaförler, spalar, kişisel antrenörler, küçük klinikler, genelde randevuyu telefonla ya da mesajlaşma uygulamasıyla alır; bu da kaçan aramalar, çift randevu ve kim geliyor bilgisinin deftere bakmadan görülememesi demektir.",
+      "Booky her işletmeye paylaşılabilir bir randevu sayfası verir: müşteri hizmeti, tercih ettiği personeli ve boş saati seçer. İşletme sahibi günlük ajandadan ve personel bazında tam takvimden çalışır. Bir ödeme sağlayıcısı bağlandığında kapora ve hatırlatma da desteklenir, geri kalan her şey kutudan çıkar çıkmaz gerçekçi demo veriyle çalışır."
+    ],
+    "features": [
+      {
+        "title": "Paylaşılabilir randevu sayfası",
+        "text": "Müşteri işletmenin paylaştığı bağlantıdan hizmeti, tercih ettiği personeli ve boş saati seçerek randevu alır."
+      },
+      {
+        "title": "Günlük ajanda ve personel takvimi",
+        "text": "Bugünün randevularını gösteren bir pano ve tüm personelin programını yan yana gösteren tam bir takvim."
+      },
+      {
+        "title": "Geçmişli müşteri kartı",
+        "text": "Müşteri kartı önceki ziyaretleri ve bilgileri gösterir, personel geri gelen müşteride sıfırdan başlamaz."
+      },
+      {
+        "title": "Kapora ve gelmeme ücreti",
+        "text": "Bir ödeme sağlayıcısı bağlandığında randevu sayfası otomatik kapora ya da gelmeme ücreti alabilir."
+      },
+      {
+        "title": "Takvim senkronu ve SMS hatırlatma",
+        "text": "Bu entegrasyonlar bağlandığında isteğe bağlı iki yönlü takvim senkronu ve SMS hatırlatma kaçan randevuyu azaltır."
+      },
+      {
+        "title": "Varsayılan olarak iki dilli",
+        "text": "Hem randevu sayfası hem panel canlı Türkçe/İngilizce geçişini destekler."
+      }
+    ],
+    "audience": [
+      "Kuaförler ve berberler",
+      "Spalar",
+      "Kişisel antrenörler",
+      "Küçük klinikler"
+    ],
+    "plans": "Solo: ücretsiz · Team: 29 $/ay · Studio: 79 $/ay"
+  }
+}

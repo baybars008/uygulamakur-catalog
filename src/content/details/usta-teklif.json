@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "On-site surveys, automatic measurements, a price library and a quote the customer approves from their own phone.",
+    "about": [
+      "A renovation tradesperson, painter, electrician, plumber, tiler or parquet layer, usually surveys a job, scribbles measurements on paper, and works out the quantities and price at home with a calculator. Usta Teklif measures rooms on the phone during the survey itself, so wall, floor and ceiling quantities come out automatically, with door and window cutouts already subtracted.",
+      "Line items come from a price library or from a free-text description like \"full bathroom renovation, 6 square meters\", and the quote goes out over WhatsApp. The customer opens the link, picks options, types their name and approves, and the tradesperson tracks job status, payments collected and monthly revenue in one panel. This is explicitly not an invoice or a contract; the app says so on the document itself."
+    ],
+    "features": [
+      {
+        "title": "On-site room measurement",
+        "text": "Measure a room on the phone during the survey and get net wall, floor, ceiling and skirting quantities automatically, with door and window cutouts subtracted."
+      },
+      {
+        "title": "Price library with 49 sample items",
+        "text": "Pick line items from a library covering 10 trades, each with unit, material, labor and waste allowance built in."
+      },
+      {
+        "title": "Quote from free text",
+        "text": "Type something like \"bathroom renovation, 6 square meters\" and get a matching set of line items with quantities; works with or without an API key."
+      },
+      {
+        "title": "Customer approval page",
+        "text": "A public link where the customer checks options, types their name and approves or rejects, with the office seeing it open in real time."
+      },
+      {
+        "title": "Material shopping list",
+        "text": "A generated list of how many boxes, buckets or bags of material are needed, waste included, ready to send to the supplier."
+      },
+      {
+        "title": "Job and payment tracking",
+        "text": "See job status, win rate, outstanding payments and monthly revenue for every quote in one panel."
+      }
+    ],
+    "audience": [
+      "Renovation tradespeople (painters, electricians, plumbers, tilers)",
+      "Parquet and flooring installers",
+      "Small contractors and construction crews",
+      "Interior design offices handling renovation quotes"
+    ],
+    "plans": "Ücretsiz (ayda 3 teklif) · Usta 199 TL/ay · Ekip 449 TL/ay"
+  },
+  "tr": {
+    "lead": "Sahada otomatik metraj, fiyat kütüphanesi ve müşterinin kendi telefonundan onayladığı bir teklif.",
+    "about": [
+      "Tadilat ustası, boyacı, elektrikçi, tesisatçı, fayansçı ya da parkeci genelde keşfe gider, ölçüleri kağıda yazar, akşam evde hesap makinesiyle miktar ve fiyat çıkarır. Usta Teklif, keşif sırasında odayı telefonla ölçer; duvar, zemin ve tavan metrajı kapı-pencere düşümüyle birlikte kendiliğinden çıkar.",
+      "Kalemler fiyat kütüphanesinden seçilir ya da \"banyo komple yenileme 6 m²\" gibi serbest metinden gelir; teklif WhatsApp'tan gönderilir. Müşteri bağlantıyı açar, opsiyonları seçer, adını yazıp onaylar; usta iş durumunu, tahsilatı ve aylık ciroyu tek panelde izler. Bu bir fatura ya da sözleşme değildir, belgenin üzerinde bu not açıkça yazar."
+    ],
+    "features": [
+      {
+        "title": "Sahada oda ölçümü",
+        "text": "Keşif sırasında odayı telefonla ölçün; net duvar, zemin, tavan ve süpürgelik metrajı kapı-pencere düşümüyle kendiliğinden çıksın."
+      },
+      {
+        "title": "49 kalemlik fiyat kütüphanesi",
+        "text": "10 iş koluna yayılan kütüphaneden kalem seçin; her kalemde birim, malzeme, işçilik ve fire payı hazır gelir."
+      },
+      {
+        "title": "Serbest metinden teklif",
+        "text": "\"Banyo yenileme 6 metrekare\" gibi yazın, miktarlarıyla hazır kalem seti gelsin; anahtarla ya da anahtarsız çalışır."
+      },
+      {
+        "title": "Müşteri onay sayfası",
+        "text": "Müşterinin opsiyonları işaretleyip adını yazarak onayladığı ya da reddettiği herkese açık bir bağlantı; ofis açıldığı anda görür."
+      },
+      {
+        "title": "Malzeme listesi",
+        "text": "Fire dahil kaç kutu, kova ya da torba malzeme gerektiğini gösteren liste; malzemeciye doğrudan gönderilir."
+      },
+      {
+        "title": "İş ve tahsilat takibi",
+        "text": "Her teklif için iş durumunu, kazanma oranını, açık tahsilatı ve aylık ciroyu tek panelde görün."
+      }
+    ],
+    "audience": [
+      "Tadilat ustaları (boyacı, elektrikçi, tesisatçı, fayansçı)",
+      "Parke ve zemin ustaları",
+      "Küçük müteahhitler ve inşaat ekipleri",
+      "Tadilat teklifi hazırlayan iç mimarlık ofisleri"
+    ],
+    "plans": "Ücretsiz (ayda 3 teklif) · Usta 199 TL/ay · Ekip 449 TL/ay"
+  }
+}

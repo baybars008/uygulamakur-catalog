@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Run a paid job board for any niche, where employers submit and pay for listings and you approve each one before it goes live.",
+    "about": [
+      "Kadro lets anyone with an audience in a specific niche, a green-jobs newsletter, a city community, a professional association, turn that audience into a job board. An employer fills out a form, picks a listing package, pays, and gets a tracking code; you review every submission from a moderation panel before it appears publicly.",
+      "Job seekers search by category, city, work type, and salary, and apply directly through the employer's link or email. The board never collects applications itself, which keeps the privacy burden light, and every listing page carries structured JobPosting data for search engines."
+    ],
+    "features": [
+      {
+        "title": "Employer submission and payment flow",
+        "text": "Employers fill a form with live preview, choose single, featured, or a 5-pack listing, pay, and receive a tracking code to check status later."
+      },
+      {
+        "title": "Mandatory moderation queue",
+        "text": "No listing goes live without approval; you can approve, request a correction, or reject with a note, and discriminatory wording is flagged automatically."
+      },
+      {
+        "title": "Category, city, and salary filters",
+        "text": "Job seekers narrow results by category, work type, city, listing type, and minimum salary, with a toggle for listings that state a salary."
+      },
+      {
+        "title": "Revenue dashboard",
+        "text": "Monthly package breakdown, order list, payment status, and CSV export of listings, orders, and the newsletter list."
+      },
+      {
+        "title": "SEO-ready listing pages",
+        "text": "Listing, category, and company pages each carry their own title, description, and canonical URL, plus schema.org JobPosting markup."
+      },
+      {
+        "title": "Optional AI listing-text help",
+        "text": "An assistant can suggest clearer listing wording using your own Anthropic API key; without a key it falls back to a rule-based suggestion in demo mode."
+      }
+    ],
+    "audience": [
+      "Creators and newsletter owners with an audience in a niche",
+      "Community managers",
+      "Professional associations"
+    ],
+    "plans": "Single listing 990 TL · Featured listing 1.990 TL · 5-pack 3.990 TL (VAT included, 30-day listings)"
+  },
+  "tr": {
+    "lead": "Herhangi bir niş için ücretli iş ilanı panosu kurun; işveren ilan verip ödesin, siz yayına almadan önce onaylayın.",
+    "about": [
+      "Kadro, belirli bir niş üzerinde kitlesi olan herkesin (yeşil işler bülteni, şehir topluluğu, meslek derneği) bu kitleyi bir iş panosuna çevirmesini sağlar. İşveren formu doldurur, ilan paketini seçer, öder ve bir takip kodu alır; siz her gönderimi moderasyon panelinden yayına almadan önce incelersiniz.",
+      "İş arayan kategoriye, şehre, çalışma şekline ve maaşa göre arar, başvuruyu doğrudan işverenin bağlantısı ya da e-postası üzerinden yapar. Pano hiçbir başvuru verisi tutmaz; bu da gizlilik yükünü hafifletir. Her ilan sayfası arama motorları için yapılandırılmış JobPosting verisi taşır."
+    ],
+    "features": [
+      {
+        "title": "İşveren gönderim ve ödeme akışı",
+        "text": "İşveren canlı önizlemeli formu doldurur, tekli, öne çıkan ya da 5'li paket seçer, öder ve durumu sonradan sorgulayacağı bir takip kodu alır."
+      },
+      {
+        "title": "Zorunlu moderasyon kuyruğu",
+        "text": "Hiçbir ilan onaysız yayınlanmaz; onaylayabilir, düzeltme isteyebilir ya da notla reddedebilirsiniz; ayrımcı ifadeler otomatik işaretlenir."
+      },
+      {
+        "title": "Kategori, şehir ve maaş süzgeci",
+        "text": "İş arayan kategori, çalışma şekli, şehir, ilan türü ve en az maaşa göre süzer; maaş yazan ilanlar ayrıca işaretlenebilir."
+      },
+      {
+        "title": "Gelir paneli",
+        "text": "Aylık paket kırılımı, sipariş listesi, ödeme durumu; ilanlar, siparişler ve bülten listesi CSV olarak indirilir."
+      },
+      {
+        "title": "SEO'ya hazır ilan sayfaları",
+        "text": "İlan, kategori ve şirket sayfalarının her birinin kendi başlığı, açıklaması, canonical adresi ve schema.org JobPosting verisi vardır."
+      },
+      {
+        "title": "İsteğe bağlı yapay zeka ilan metni önerisi",
+        "text": "Kendi Anthropic API anahtarınızla metin önerisi alınabilir; anahtar yoksa kural tabanlı bir öneri demo modda gösterilir."
+      }
+    ],
+    "audience": [
+      "Bir nişte kitlesi olan içerik üreticileri ve bülten sahipleri",
+      "Topluluk yöneticileri",
+      "Meslek dernekleri"
+    ],
+    "plans": "Tek ilan 990 TL · Öne çıkan ilan 1.990 TL · 5'li paket 3.990 TL (KDV dahil, 30 gün yayın)"
+  }
+}

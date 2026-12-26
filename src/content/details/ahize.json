@@ -1,0 +1,85 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "A single calling screen for B2B sales reps: load your list, call with one tap, log the result and never lose a callback.",
+    "about": [
+      "Someone doing 30 to 60 cold calls a day usually juggles three places at once: the list in a spreadsheet, the number dialed by hand, and notes scattered across a paper pad or WhatsApp. A business that asked to be called back tomorrow at 10 gets forgotten, and one that said 'don't call me again' ends up on the list a second time, costing both time and goodwill.",
+      "Ahize puts the whole call in one screen: the next business on a big card, a tap-to-call button, your script and objection cards beside it, and seven outcome codes you tap once to log the result. Callbacks return to the top of the queue exactly when they're due, and a do-not-call list filters itself out of every later import."
+    ],
+    "features": [
+      {
+        "title": "One tap, one card",
+        "text": "The next business appears on a large card with its number, attempt count and past notes; call with a single tap and log the outcome before moving to the next."
+      },
+      {
+        "title": "Callbacks that come back",
+        "text": "Set a callback for a date or time and it returns to the top of the queue exactly when it's due, so 'call me tomorrow at 10' is never missed."
+      },
+      {
+        "title": "Turkish-aware CSV import",
+        "text": "Paste or upload a spreadsheet; Turkish column headers and older Windows-1254 encoded files are recognized automatically, and duplicate numbers get merged."
+      },
+      {
+        "title": "Scripts and objection cards",
+        "text": "A sectioned call script and objection responses sit next to the calling card, and an optional AI assist can draft an industry-specific first version in demo mode."
+      },
+      {
+        "title": "Team split and stats",
+        "text": "Divide a list evenly, by city or by sector among your reps, then track reach rate, appointment rate and the best hour to call from one dashboard."
+      },
+      {
+        "title": "Automatic do-not-call list",
+        "text": "Anyone who asks not to be called again is filtered out of every future import, so the same number never gets dialed twice."
+      }
+    ],
+    "audience": [
+      "B2B sales reps doing cold calls",
+      "Software and POS resellers",
+      "Ad and digital agencies",
+      "Insurance and loan agents selling to businesses",
+      "Logistics and courier sales teams"
+    ],
+    "plans": "Free (100 records) · Rep 299 TL/month · Team 899 TL/month (5 reps)"
+  },
+  "tr": {
+    "lead": "B2B telefon satışı yapan satışçılar için tek ekran: listenizi yükleyin, tek dokunuşla arayın, sonucu işaretleyin, geri aramayı kaçırmayın.",
+    "about": [
+      "Günde 30-60 arama yapan bir satışçı işini üç ayrı yerde yürütür: liste Excel'de, numara telefonda elle tuşlanır, notlar ayrı bir deftere ya da WhatsApp'a yazılır. 'Yarın 10'da arayın' diyen işletme unutulur, 'beni bir daha aramayın' diyen başka bir listede tekrar aranır; hem vakit hem itibar kaybedilir.",
+      "Ahize aramayı tek ekrana indirir: sıradaki işletme büyük kartta, tek dokunuşla arama, yanında script ve itiraz kartları, sonucu işaretlemek için yedi kod. Geri aramalar vadesi geldiğinde sıranın başına döner, 'bir daha arama' listesi sonraki her içe aktarmada kendiliğinden süzülür."
+    ],
+    "features": [
+      {
+        "title": "Tek dokunuş, tek kart",
+        "text": "Sıradaki işletme numarası, deneme sayısı ve geçmiş notlarıyla büyük bir kartta görünür; tek dokunuşla ara, sonucu tek tıkla işaretleyip sıradakine geç."
+      },
+      {
+        "title": "Geri arama kendi vaktinde döner",
+        "text": "Bir tarih ya da saat için geri arama koyarsınız, vadesi geldiğinde sıranın başına geri döner; 'yarın 10'da arayın' hiç kaçmaz."
+      },
+      {
+        "title": "Türkçe'yi tanıyan CSV içe aktarma",
+        "text": "Tabloyu yapıştırın ya da yükleyin; Türkçe başlıklar ve eski Windows-1254 kodlu Excel dosyaları otomatik tanınır, tekrar eden numaralar birleştirilir."
+      },
+      {
+        "title": "Script ve itiraz kartları",
+        "text": "Bölümlü arama metni ve itiraz cevapları arama kartının yanında durur; isteğe bağlı yapay zekâ demo modda sektöre göre ilk taslağı yazabilir."
+      },
+      {
+        "title": "Ekip bölme ve istatistik",
+        "text": "Listeyi satışçılara eşit, şehre ya da sektöre göre bölün; ulaşma oranı, randevu oranı ve en iyi arama saatini tek panoda görün."
+      },
+      {
+        "title": "Otomatik 'bir daha arama' listesi",
+        "text": "Bir daha aranmak istemeyen numara her sonraki içe aktarmadan kendiliğinden çıkarılır, aynı numara iki kez aranmaz."
+      }
+    ],
+    "audience": [
+      "B2B telefonla satış yapan satışçılar ve küçük ekipler",
+      "Yazılım ve POS bayileri",
+      "Reklam ve dijital ajanslar",
+      "İşletmelere sigorta ve kredi satan acenteler",
+      "Lojistik ve kargo satışçıları"
+    ],
+    "plans": "Ücretsiz (100 kayıt) · Satışçı 299 TL/ay · Ekip 899 TL/ay (5 satışçı)"
+  }
+}

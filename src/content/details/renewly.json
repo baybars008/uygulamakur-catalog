@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Track every tool your company pays for, never miss a renewal, and see where you're wasting spend.",
+    "about": [
+      "Renewly is a subscription tracker, not a billing engine: it lists every SaaS tool a company pays for, flags upcoming renewals before they catch anyone off guard, and breaks spend down by category so wasted or duplicate tools stand out. The dashboard opens with a sample portfolio of subscriptions, upcoming renewals and spend-by-category already loaded.",
+      "Opening a subscription from the list shows its detail in a drawer, and the landing page has an interactive remind-me / cancel demo you can try before signing up. Connecting email parsing or a card feed turns the sample portfolio into your company's actual subscriptions."
+    ],
+    "features": [
+      {
+        "title": "Renewal timeline",
+        "text": "See every upcoming renewal grouped by urgency, so nothing gets missed."
+      },
+      {
+        "title": "Spend by category",
+        "text": "Break subscription spend down by category to see where the budget actually goes."
+      },
+      {
+        "title": "Unused-tool detection",
+        "text": "Surface tools nobody seems to be using, with a savings estimate attached."
+      },
+      {
+        "title": "Subscription detail drawer",
+        "text": "Open any subscription to see its cost, owner and renewal date in one place."
+      },
+      {
+        "title": "Auto-discovery from email",
+        "text": "Connect email parsing so new subscriptions get added from invoice and receipt emails instead of by hand."
+      },
+      {
+        "title": "Slack alerts",
+        "text": "Send renewal reminders and waste alerts to a Slack channel your finance or ops team already watches."
+      }
+    ],
+    "audience": [
+      "Finance and ops teams managing SaaS spend",
+      "Startups with a growing tool stack",
+      "IT teams tracking license renewals",
+      "Agencies managing subscriptions across clients"
+    ],
+    "plans": "Free · Team: $49/month · Business: on request"
+  },
+  "tr": {
+    "lead": "Şirketinizin ödediği her aboneliği izleyin, hiçbir yenilemeyi kaçırmayın, boşa giden harcamayı görün.",
+    "about": [
+      "Renewly bir ödeme altyapısı değil, abonelik takip aracıdır: şirketin ödediği her SaaS aracını listeler, kimse fark etmeden önce yaklaşan yenilemeleri işaretler, harcamayı kategoriye göre böler ki boşa giden ya da tekrar eden araçlar göze çarpsın. Panel örnek bir abonelik portföyü, yaklaşan yenilemeler ve kategoriye göre harcamayla hazır gelir.",
+      "Listeden bir aboneliği açtığınızda detayı bir panelde görürsünüz, landing sayfasında da denemeden önce \"hatırlat / iptal et\" etkileşimli bir demo bulunur. E-posta ayrıştırma ya da kart akışı bağladığınızda örnek portföy şirketinizin gerçek aboneliklerine döner."
+    ],
+    "features": [
+      {
+        "title": "Yenileme zaman çizelgesi",
+        "text": "Yaklaşan her yenilemeyi aciliyetine göre gruplanmış görün, hiçbiri kaçmasın."
+      },
+      {
+        "title": "Kategoriye göre harcama",
+        "text": "Abonelik harcamasını kategoriye göre bölerek bütçenin nereye gittiğini görün."
+      },
+      {
+        "title": "Kullanılmayan araç tespiti",
+        "text": "Kimsenin kullanmadığı araçları, tahmini tasarruf miktarıyla birlikte ortaya çıkarın."
+      },
+      {
+        "title": "Abonelik detay paneli",
+        "text": "Herhangi bir aboneliği açın, maliyetini, sahibini ve yenileme tarihini tek yerde görün."
+      },
+      {
+        "title": "E-postadan otomatik keşif",
+        "text": "E-posta ayrıştırmayı bağlayın; yeni abonelikler elle değil fatura/makbuz e-postalarından eklensin."
+      },
+      {
+        "title": "Slack uyarıları",
+        "text": "Yenileme hatırlatmalarını ve boşa giden harcama uyarılarını finans ya da ops ekibinin izlediği bir Slack kanalına gönderin."
+      }
+    ],
+    "audience": [
+      "SaaS harcamasını yöneten finans ve ops ekipleri",
+      "Araç yığını büyüyen girişimler",
+      "Lisans yenilemesini takip eden BT ekipleri",
+      "Müşteri aboneliklerini yöneten ajanslar"
+    ],
+    "plans": "Free · Team: 49 $/ay · Business: teklif alınır"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Score every resume against the role automatically, then drag candidates through one pipeline from applied to hired.",
+    "about": [
+      "Hatch reads every resume against the open role and gives it a match score, so you don't start from an unsorted pile of applications. The scoring runs on your own API key and the demo shows example, illustrative scores; once wired to your key it works against your real candidate pool.",
+      "From there every candidate sits in one kanban pipeline: applied, screening, interview, offer, hired. You drag a card forward, see the AI score breakdown behind that ranking, and add notes directly on the candidate's profile as the context builds up, instead of trading spreadsheets."
+    ],
+    "features": [
+      {
+        "title": "Automatic resume scoring",
+        "text": "Every resume is read against the role and scored with a skill breakdown. Runs on your own API key; the demo shows example scores."
+      },
+      {
+        "title": "Drag-and-drop pipeline",
+        "text": "Move candidates across Applied, Screening, Interview, Offer and Hired columns; every stage is visible at a glance."
+      },
+      {
+        "title": "Explainable AI score breakdown",
+        "text": "Every candidate score comes with a skill-by-skill breakdown and the reasoning behind it, so you see exactly why someone ranks where they do before moving them forward."
+      },
+      {
+        "title": "Job pipeline overview",
+        "text": "Every open role shows its applicant count, status and top-scoring candidates at a glance, so you always know which pipelines need attention without opening each one."
+      },
+      {
+        "title": "Candidate notes",
+        "text": "Add notes directly on a candidate's profile as they move through the pipeline, so the context behind every decision stays attached to the candidate instead of a separate thread."
+      },
+      {
+        "title": "Hiring funnel overview",
+        "text": "Your dashboard tracks funnel conversion from applied to hired, average time-to-hire, and how many candidates each source brings in, so you can see where your pipeline needs help."
+      }
+    ],
+    "audience": [
+      "HR and recruiting teams",
+      "Startup founders hiring their first employees",
+      "Recruitment agencies running multiple roles at once",
+      "Hiring managers tired of resume spreadsheets"
+    ],
+    "plans": "Starter: free · Growth: $79/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Her özgeçmişi ilana göre otomatik puanlayın, sonra adayları başvurudan işe alıma tek pipeline'da sürükleyin.",
+    "about": [
+      "Hatch her özgeçmişi açık pozisyona göre okur ve bir uyum skoru verir; böylece sıralanmamış bir başvuru yığınıyla değil, öne çıkmış adaylarla başlarsınız. Puanlama kendi API anahtarınızla çalışır; demoda örnek, kurgusal skorlar gösterilir. Kendi anahtarınızı bağladığınızda gerçek aday havuzunuzda çalışır.",
+      "Buradan sonra her aday tek bir kanban pipeline'ında durur: başvuru, eleme, mülakat, teklif, işe alım. Bir kartı sürükleyerek ilerletir, o sıralamanın arkasındaki AI skor kırılımını görür ve bağlam oluştukça notları doğrudan aday profiline eklersiniz; Excel paylaşmanıza gerek kalmaz."
+    ],
+    "features": [
+      {
+        "title": "Otomatik özgeçmiş puanlama",
+        "text": "Her özgeçmiş ilana göre okunur ve beceri kırılımıyla puanlanır. Kendi API anahtarınızla çalışır; demoda örnek skorlar gösterilir."
+      },
+      {
+        "title": "Sürükle bırak pipeline",
+        "text": "Adayları Başvuru, Eleme, Mülakat, Teklif ve İşe Alım sütunları arasında taşıyın; her aşama tek bakışta görünür."
+      },
+      {
+        "title": "Açıklanabilir AI skor kırılımı",
+        "text": "Her aday skoru, beceri bazında bir kırılım ve o puanın nedenleriyle birlikte gelir; bir adayı ilerletmeden önce neden o sırada olduğunu tam olarak görürsünüz."
+      },
+      {
+        "title": "İlan bazında pipeline görünümü",
+        "text": "Her açık ilan; başvuru sayısını, durumunu ve en yüksek skorlu adaylarını tek bakışta gösterir; hangi pipeline'ın ilgi beklediğini her ilanı tek tek açmadan görürsünüz."
+      },
+      {
+        "title": "Aday notları",
+        "text": "Bir aday pipeline boyunca ilerlerken notları doğrudan aday profiline ekleyin; her kararın arkasındaki bağlam ayrı bir yazışmada değil, adayın kendisinde kalsın."
+      },
+      {
+        "title": "İşe alım hunisi görünümü",
+        "text": "Panelin; başvurudan işe alıma dönüşüm oranını, ortalama işe alım süresini ve her kaynağın getirdiği aday sayısını izler; pipeline'ınızın nerede desteğe ihtiyacı olduğunu gösterir."
+      }
+    ],
+    "audience": [
+      "İK ve işe alım ekipleri",
+      "İlk çalışanlarını işe alan startup kurucuları",
+      "Aynı anda birden çok pozisyon yürüten işe alım ajansları",
+      "Özgeçmiş tablolarından yorulmuş işe alım yöneticileri"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 79 $/ay · Enterprise: teklif alınır"
+  }
+}

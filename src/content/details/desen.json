@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Let customers design and price their own print job online, so the quote reaches your workshop already filled in.",
+    "about": [
+      "A print or textile workshop's day usually starts with 'how much for 50 t-shirts?' on WhatsApp, followed by days of back-and-forth about model, colors, technique and sizes, plus a logo file that turns out to be too low-resolution right before printing. Desen moves that conversation onto a link you share with customers.",
+      "The customer picks a product, uploads a logo, drags and resizes it on a real print-area mock-up, and sees the price update instantly as technique and quantity change. The request lands in your workshop panel with a price breakdown, a WhatsApp message ready to send, and a production calendar to track it."
+    ],
+    "features": [
+      {
+        "title": "Customer design screen",
+        "text": "Customers pick a product and color, upload a logo or pick a shape, add text, and drag, scale or rotate it on the mock-up."
+      },
+      {
+        "title": "Instant priced quote",
+        "text": "Price recalculates live from technique, print area, color count and quantity tier as the design changes."
+      },
+      {
+        "title": "Print-area and DPI checks",
+        "text": "Warns about low-resolution logos, oversized print areas and technique rules before the order is placed."
+      },
+      {
+        "title": "Workshop request panel",
+        "text": "Every request arrives with a preview, price breakdown and a ready WhatsApp message to send back."
+      },
+      {
+        "title": "Production calendar",
+        "text": "A two-week calendar with daily capacity bars flags overdue and undated jobs."
+      },
+      {
+        "title": "Product, color and price catalog",
+        "text": "Manage your products, colors, technique rules and quantity-based pricing from one settings area."
+      }
+    ],
+    "audience": [
+      "Textile print workshops",
+      "Print shops and small printers",
+      "Promotional product companies",
+      "Custom gift and souvenir shops"
+    ],
+    "plans": "Free (20 requests/month) · Workshop 449 TL/month · Multi-branch 999 TL/month"
+  },
+  "tr": {
+    "lead": "Müşteri ürününü kendi ekranında tasarlasın, teklif atölyenize fiyatıyla birlikte düşsün.",
+    "about": [
+      "Bir baskı ya da tekstil atölyesinin günü genelde WhatsApp'ta \"50 tişört kaç para?\" mesajıyla başlar, model, renk, teknik ve beden için günlerce süren yazışma gelir, ardından baskıdan hemen önce logo dosyasının çok düşük çözünürlüklü olduğu fark edilir. Desen bu görüşmeyi müşteriyle paylaştığınız bir bağlantıya taşır.",
+      "Müşteri ürünü ve rengi seçer, logosunu yükler, gerçek baskı alanı maketinde sürükler, ölçekler, döndürür; teknik ve adet değiştikçe fiyat anında güncellenir. Talep, fiyat dökümü ve gönderilmeye hazır WhatsApp metniyle birlikte atölye panelinize düşer, üretim takviminden izlenir."
+    ],
+    "features": [
+      {
+        "title": "Müşteri tasarım ekranı",
+        "text": "Müşteri ürün ve renk seçer, logo yükler ya da hazır şekil kullanır, yazı ekler; maket üzerinde sürükler, ölçekler, döndürür."
+      },
+      {
+        "title": "Anlık fiyatlı teklif",
+        "text": "Teknik, baskı alanı, renk sayısı ve adet kademesi değiştikçe fiyat canlı olarak yeniden hesaplanır."
+      },
+      {
+        "title": "Baskı alanı ve DPI kontrolü",
+        "text": "Düşük çözünürlüklü logo, baskı alanını aşan tasarım ve teknik kuralı ihlalleri sipariş verilmeden önce uyarılır."
+      },
+      {
+        "title": "Atölye talep paneli",
+        "text": "Her talep önizleme, fiyat dökümü ve gönderilmeye hazır bir WhatsApp metniyle birlikte gelir."
+      },
+      {
+        "title": "Üretim takvimi",
+        "text": "İki haftalık takvim günlük kapasite çubuklarıyla geciken ve tarihsiz işleri gösterir."
+      },
+      {
+        "title": "Ürün, renk ve fiyat kataloğu",
+        "text": "Ürünlerinizi, renklerinizi, teknik kurallarınızı ve adet bazlı fiyatlarınızı tek ayarlar ekranından yönetin."
+      }
+    ],
+    "audience": [
+      "Tekstil baskı atölyeleri",
+      "Matbaalar ve küçük baskı dükkânları",
+      "Promosyon ürünü firmaları",
+      "Kişiye özel hediyelik ve souvenir dükkânları"
+    ],
+    "plans": "Ücretsiz (ayda 20 talep) · Atölye 449 TL/ay · Çok şube 999 TL/ay"
+  }
+}

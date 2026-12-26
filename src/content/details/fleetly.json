@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Tracks every vehicle's mileage, service schedule, work orders and inspections in one operations panel.",
+    "about": [
+      "Fleetly gives fleet and logistics teams a single place to see every vehicle's status: mileage, upcoming service, open work orders and fuel use. The demo ships with a realistic sample fleet of eight vehicles (vans, pickups, a reefer truck, an EV and a sedan), so you can click around before connecting anything.",
+      "Each vehicle has its own record with full history, and the maintenance view groups upcoming service, work orders and inspections so nothing slips through. It's built to connect to a telematics provider for live odometer readings and to an SMS/email service for reminders, both optional."
+    ],
+    "features": [
+      {
+        "title": "Vehicle records",
+        "text": "A full record per vehicle: mileage, status, service history and documents."
+      },
+      {
+        "title": "Maintenance scheduling",
+        "text": "See upcoming service dates for every vehicle in one view."
+      },
+      {
+        "title": "Work orders widget",
+        "text": "The dashboard lists open repair jobs per vehicle with their cost and status (in progress, awaiting parts, open)."
+      },
+      {
+        "title": "Inspections widget",
+        "text": "The dashboard summarizes pass, advisory and fail counts across the fleet, and each vehicle's detail view shows its inspection score and defects."
+      },
+      {
+        "title": "Fleet dashboard",
+        "text": "A cockpit view of your whole fleet's status at a glance."
+      },
+      {
+        "title": "Optional live telematics",
+        "text": "Connect a telematics provider for live odometer and GPS data; without one, mileage is tracked manually."
+      }
+    ],
+    "audience": [
+      "Logistics companies",
+      "Field-service fleets",
+      "Delivery and courier operators",
+      "Companies managing company vehicles"
+    ],
+    "plans": "Solo: free · Fleet: $4/vehicle/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Her aracın kilometresini, bakım takvimini, iş emirlerini ve muayenelerini tek bir operasyon panelinde takip edin.",
+    "about": [
+      "Fleetly, lojistik ve filo ekiplerine her aracın durumunu tek bir yerden görme imkânı verir: kilometre, yaklaşan bakım, açık iş emirleri ve yakıt kullanımı. Demo, sekiz araçlık gerçekçi bir örnek filoyla gelir (panelvan, pickup, bir frigorifik kamyon, bir elektrikli araç ve bir sedan); herhangi bir şey bağlamadan önce gezinebilirsiniz.",
+      "Her aracın kendi tam geçmişiyle bir kaydı vardır; bakım ekranı yaklaşan servisleri, iş emirlerini ve muayeneleri gruplar, hiçbir şey gözden kaçmaz. Canlı kilometre için bir telematik sağlayıcıya, hatırlatmalar için SMS/e-posta servisine bağlanabilecek şekilde kurulmuştur; ikisi de isteğe bağlıdır."
+    ],
+    "features": [
+      {
+        "title": "Araç kayıtları",
+        "text": "Her araç için kilometre, durum, bakım geçmişi ve belgeleri içeren tam bir kayıt."
+      },
+      {
+        "title": "Bakım takvimi",
+        "text": "Tüm araçların yaklaşan servis tarihlerini tek ekranda görün."
+      },
+      {
+        "title": "İş emirleri widget'ı",
+        "text": "Panel, her araç için açık onarım işlerini maliyeti ve durumuyla (işlemde, parça bekliyor, açık) listeler."
+      },
+      {
+        "title": "Muayene widget'ı",
+        "text": "Panel, filo genelinde geçti/uyarı/kaldı sayılarını özetler; her aracın detayında muayene puanı ve kusurlar görünür."
+      },
+      {
+        "title": "Filo kontrol paneli",
+        "text": "Tüm filonuzun durumunu tek bakışta gören bir kokpit."
+      },
+      {
+        "title": "İsteğe bağlı canlı telematik",
+        "text": "Canlı kilometre ve GPS verisi için bir telematik sağlayıcı bağlayın; bağlamazsanız kilometre elle takip edilir."
+      }
+    ],
+    "audience": [
+      "Lojistik şirketleri",
+      "Saha hizmeti veren filolar",
+      "Kurye ve teslimat operatörleri",
+      "Şirket araçlarını yöneten işletmeler"
+    ],
+    "plans": "Solo: ücretsiz · Fleet: 4 $/araç/ay · Enterprise: teklif alınır"
+  }
+}

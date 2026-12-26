@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Turn a photo of class notes into an exam-format practice test in seconds, then see your net score.",
+    "about": [
+      "Rereading a note feels like knowing it, but exams ask you to recall it, and the gap only shows up on test day. Testle closes that gap by turning the note itself, as a photo or pasted text, into a multiple-choice test with the question count, difficulty and exam format you choose.",
+      "Every question is tied to a sentence in the original note, so there is no made-up content to double-check. Results are scored with the real Turkish exam rules, wrong answers go into a dedicated retry round, and a teacher mode turns the same test into a printable exam paper with an answer key."
+    ],
+    "features": [
+      {
+        "title": "Note to test in seconds",
+        "text": "One or more photos of class notes, or pasted text, becomes a multiple-choice test right away."
+      },
+      {
+        "title": "Exam-format settings",
+        "text": "Question count, difficulty and exam type (LGS, YKS TYT/AYT, university midterm/final) set the test's rules automatically."
+      },
+      {
+        "title": "Source sentence per question",
+        "text": "Each question shows the exact sentence in the note it was built from, so it can be checked against the source."
+      },
+      {
+        "title": "Exam-rule scoring",
+        "text": "Results show a net score calculated with the real exam penalty rule, plus correct, wrong and blank counts."
+      },
+      {
+        "title": "Wrong-answer retry round",
+        "text": "A retry test is built only from missed and blank questions, with answer order shuffled."
+      },
+      {
+        "title": "Teacher mode",
+        "text": "The same test exports as a printable exam paper with a separate answer key, including A/B booklet variants."
+      }
+    ],
+    "audience": [
+      "LGS and YKS students",
+      "Parents tracking a student's practice",
+      "Tutoring centers and private tutors"
+    ],
+    "plans": "Student 149 TL/month · Institution 799 TL/month"
+  },
+  "tr": {
+    "lead": "Ders notunun fotoğrafı saniyeler içinde sınav kurallı bir teste dönüşsün, netinizi görün.",
+    "about": [
+      "Notu tekrar okumak biliyorum hissi verir ama sınav hatırlamayı ister, aradaki fark ancak sınav gününde ortaya çıkar. Testle bu farkı kapatır: notun kendisini, fotoğraf ya da yapıştırılmış metin olarak, seçtiğiniz soru sayısı, zorluk ve sınav formatında çoktan seçmeli bir teste dönüştürür.",
+      "Her soru nottaki bir cümleye bağlıdır, yani kontrol edilecek uydurma bilgi yoktur. Sonuçlar gerçek Türk sınav kurallarıyla hesaplanır, yanlışlar ayrı bir tekrar turuna düşer, öğretmen modu aynı testi cevap anahtarlı yazdırılabilir sınav kağıdına çevirir."
+    ],
+    "features": [
+      {
+        "title": "Nottan saniyeler içinde test",
+        "text": "Ders notunun bir ya da birden çok fotoğrafı ya da yapıştırılmış metin, hemen çoktan seçmeli bir teste dönüşür."
+      },
+      {
+        "title": "Sınav formatına göre ayar",
+        "text": "Soru sayısı, zorluk ve sınav türü (LGS, YKS TYT/AYT, üniversite vize-final) testin kuralını otomatik belirler."
+      },
+      {
+        "title": "Her soruda kaynak cümle",
+        "text": "Her soru, üretildiği nottaki cümleyle birlikte gösterilir, kaynakla karşılaştırılabilir."
+      },
+      {
+        "title": "Sınav kurallı sonuç",
+        "text": "Sonuç ekranı gerçek sınav ceza kuralıyla hesaplanan net, doğru, yanlış ve boş sayısını gösterir."
+      },
+      {
+        "title": "Yanlışları tekrar turu",
+        "text": "Yalnızca yanlış ve boş sorulardan, şıkları karışık yeni bir tekrar testi kurulur."
+      },
+      {
+        "title": "Öğretmen modu",
+        "text": "Aynı test, A/B kitapçık seçenekli, ayrı cevap anahtarlı yazdırılabilir sınav kağıdına dönüşür."
+      }
+    ],
+    "audience": [
+      "LGS ve YKS öğrencileri",
+      "Öğrencinin çalışmasını takip eden veliler",
+      "Dershane, etüt merkezi ve özel ders öğretmenleri"
+    ],
+    "plans": "Öğrenci 149 TL/ay · Kurum 799 TL/ay"
+  }
+}

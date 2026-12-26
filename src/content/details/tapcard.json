@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A tap- or QR-shareable digital business card that captures the other person's contact too.",
+    "about": [
+      "A paper card runs out and gets thrown away; Tapcard replaces it with a profile shared by tap or QR code. Whoever scans it sees your contact details and can leave theirs back, so the exchange works both ways.",
+      "Beyond the card itself, a team dashboard tracks how many times each card was tapped, lists the leads it captured, and manages everyone's cards from one place. It runs in demo mode out of the box, so you can see the full flow before connecting a database."
+    ],
+    "features": [
+      {
+        "title": "Tap- or QR-shareable card",
+        "text": "Share your contact profile by NFC tap or QR code; the other person opens it without installing anything."
+      },
+      {
+        "title": "Lead capture",
+        "text": "Whoever views your card can leave their own contact details back, turning each share into a two-way exchange."
+      },
+      {
+        "title": "Team dashboard",
+        "text": "Manage every team member's card, see captured leads and tap counts from a single cockpit view."
+      },
+      {
+        "title": "Tap analytics",
+        "text": "Charts show how many times each card was tapped or scanned over time."
+      },
+      {
+        "title": "Runs without a database",
+        "text": "The app works out of the box with realistic demo data; no database setup is required to try it."
+      },
+      {
+        "title": "Optional integrations",
+        "text": "A database and auth provider, CRM sync and QR/NFC encoding can be connected when you're ready to go live."
+      }
+    ],
+    "audience": [
+      "Sales teams",
+      "Professionals who network in person",
+      "Teams that want their leads captured automatically"
+    ],
+    "plans": "Free · Team: $6/user/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Dokunarak ya da QR ile paylaşılan dijital kartvizit; karşı tarafın iletişim bilgisini de yakalar.",
+    "about": [
+      "Kağıt kartvizit biter ve çöpe gider; Tapcard bunun yerine dokunarak ya da QR koduyla paylaşılan bir profil sunar. Kartı okutan kişi sizin iletişim bilgilerinizi görür, isterse kendi bilgisini de bırakabilir, böylece paylaşım iki yönlü çalışır.",
+      "Kartın kendisinin ötesinde bir ekip panosu, her kartın kaç kez okutulduğunu takip eder, yakalanan lead'leri listeler ve herkesin kartını tek yerden yönetir. Kutudan çıktığı gibi demo verisiyle çalışır, veritabanı bağlamadan önce akışın tamamını görürsünüz."
+    ],
+    "features": [
+      {
+        "title": "Dokunarak ya da QR ile paylaşım",
+        "text": "İletişim profilinizi NFC dokunuşuyla ya da QR koduyla paylaşın; karşı taraf bir şey kurmadan açar."
+      },
+      {
+        "title": "Lead yakalama",
+        "text": "Kartınızı görüntüleyen kişi kendi iletişim bilgisini bırakabilir; her paylaşım iki yönlü bir alışverişe döner."
+      },
+      {
+        "title": "Ekip panosu",
+        "text": "Her ekip üyesinin kartını, yakalanan lead'leri ve okutulma sayılarını tek ekrandan yönetin."
+      },
+      {
+        "title": "Okutulma analizi",
+        "text": "Her kartın zaman içinde kaç kez okutulduğunu ya da taranındığını grafiklerle gösterir."
+      },
+      {
+        "title": "Veritabanı olmadan çalışır",
+        "text": "Uygulama kutudan çıktığı gibi gerçekçi demo verisiyle çalışır; denemek için veritabanı kurulumu gerekmez."
+      },
+      {
+        "title": "İsteğe bağlı entegrasyonlar",
+        "text": "Canlıya geçmeye hazır olunca veritabanı ve giriş sağlayıcısı, CRM senkronu ve QR/NFC kodlama eklenebilir."
+      }
+    ],
+    "audience": [
+      "Satış ekipleri",
+      "Yüz yüze ağ kuran profesyoneller",
+      "Lead'lerinin otomatik yakalanmasını isteyen ekipler"
+    ],
+    "plans": "Free · Team: 6 $/kullanıcı/ay · Enterprise: teklif alınır"
+  }
+}

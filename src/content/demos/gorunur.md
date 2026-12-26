@@ -1,5 +1,5 @@
 ---
-name: "Gorunur"
+name: "Görünür"
 type: "kit"
 category: "Business SaaS"
 description: "Checks whether AI recommends your brand and fixes what is missing."

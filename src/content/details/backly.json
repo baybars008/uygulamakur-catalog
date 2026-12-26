@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Backly automatically backs up your WordPress, Shopify and databases off-site, and rolls any of them back in one click.",
+    "about": [
+      "A backup you've never restored is just a hope. Backly connects to your WordPress sites, Shopify stores, MySQL and Postgres databases and backs them up on a schedule, daily or hourly, storing only what changed so history can run back for weeks without eating storage. Everything lives off-site in your own S3 or Backblaze bucket, encrypted end to end, separate from the server that could go down with it.",
+      "When something breaks, a restore doesn't just overwrite the live site and hope for the best: Backly takes a pre-restore snapshot, writes the recovery to an isolated staging copy, verifies it, then swaps it in atomically with no downtime. You can roll back the whole site or pull back a single file, database table or row. If a scheduled backup fails or gets missed, you hear about it through a Slack or email alert instead of finding out the hard way."
+    ],
+    "features": [
+      {
+        "title": "Automatic scheduled backups",
+        "text": "WordPress, Shopify, MySQL and Postgres sites back themselves up daily or hourly with nothing left to remember."
+      },
+      {
+        "title": "One-click restore to any point",
+        "text": "Pick any backup point from the history and bring back the whole site, or just a single file or table, in seconds."
+      },
+      {
+        "title": "Safe, non-destructive restore pipeline",
+        "text": "A restore snapshots the current state first, writes to a staging copy, verifies it, then swaps in atomically so the live site is never overwritten blind."
+      },
+      {
+        "title": "Off-site, encrypted storage",
+        "text": "Backups live in your own S3 or Backblaze bucket, separate from your server and encrypted end to end, so a host outage can't take your backups down with it."
+      },
+      {
+        "title": "Nightly automated restore tests",
+        "text": "Every protected database gets a real restore test run automatically each night, so you know your backups actually work before you ever need one."
+      },
+      {
+        "title": "Failed and missed backup alerts",
+        "text": "If a backup fails or is skipped, an alert goes out over Slack or email right away instead of a dashboard quietly going stale."
+      }
+    ],
+    "audience": [
+      "Agencies managing backups for multiple client sites",
+      "Shopify and WooCommerce store owners",
+      "Freelance developers responsible for client hosting",
+      "Teams that need SOC 2-ready audit logs and SSO"
+    ],
+    "plans": "Solo: $9/month · Studio: $29/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Backly WordPress, Shopify ve veritabanlarınızı otomatik olarak sunucudan ayrı yedekler, tek tıkla geri yükler.",
+    "about": [
+      "Hiç geri yüklenmemiş bir yedek sadece bir umuttur. Backly; WordPress sitelerinize, Shopify mağazalarınıza, MySQL ve Postgres veritabanlarınıza bağlanır ve günlük ya da saatlik bir programa göre yedekler; yalnızca değişeni sakladığı için depolama şişmeden geçmiş haftalar geriye gidebilir. Her şey kendi S3 ya da Backblaze kovanınızda, uçtan uca şifreli ve çökebilecek sunucudan tamamen ayrı durur.",
+      "Bir şey bozulduğunda geri yükleme, canlı sitenin üzerine yazıp umut etmekle yetinmez: Backly önce geri-öncesi bir anlık görüntü alır, kurtarmayı izole bir hazırlık kopyasına yazar, doğrular, sonra kesinti olmadan atomik şekilde devreye alır. İster tüm siteyi geri alın, ister tek bir dosyayı, veritabanı tablosunu ya da satırı çekin. Programlı bir yedekleme başarısız olur ya da kaçarsa, bunu zor yoldan öğrenmek yerine Slack veya e-posta uyarısıyla duyarsınız."
+    ],
+    "features": [
+      {
+        "title": "Otomatik programlı yedekleme",
+        "text": "WordPress, Shopify, MySQL ve Postgres siteleri günlük ya da saatlik olarak kendiliğinden yedeklenir, hatırlamanız gereken bir şey kalmaz."
+      },
+      {
+        "title": "Herhangi bir noktaya tek tıkla geri yükleme",
+        "text": "Geçmişten istediğiniz bir yedekleme noktasını seçin, tüm siteyi ya da tek bir dosyayı veya tabloyu saniyeler içinde geri getirin."
+      },
+      {
+        "title": "Güvenli, yıkıcı olmayan geri yükleme akışı",
+        "text": "Geri yükleme önce mevcut durumun anlık görüntüsünü alır, bir hazırlık kopyasına yazar, doğrular, sonra atomik olarak devreye alır; canlı site asla körlemesine üzerine yazılmaz."
+      },
+      {
+        "title": "Sunucudan ayrı, şifreli depolama",
+        "text": "Yedekler kendi S3 ya da Backblaze kovanınızda, sunucunuzdan ayrı ve uçtan uca şifreli durur; bir sunucu arızası yedeklerinizi de beraberinde götürmez."
+      },
+      {
+        "title": "Her gece otomatik geri yükleme testi",
+        "text": "Korunan her veritabanı için her gece gerçek bir geri yükleme testi otomatik çalışır; ihtiyaç duymadan önce yedeklerinizin gerçekten çalıştığını bilirsiniz."
+      },
+      {
+        "title": "Başarısız ve kaçan yedek uyarıları",
+        "text": "Bir yedekleme başarısız olur ya da atlanırsa, panel sessizce eskimek yerine anında Slack veya e-posta uyarısı gönderilir."
+      }
+    ],
+    "audience": [
+      "Birden çok müşteri sitesinin yedeğini yöneten ajanslar",
+      "Shopify ve WooCommerce mağaza sahipleri",
+      "Müşteri hosting'inden sorumlu serbest geliştiriciler",
+      "SOC 2 hazır denetim kaydı ve SSO isteyen ekipler"
+    ],
+    "plans": "Solo: 9 $/ay · Studio: 29 $/ay · Scale: teklif alınır"
+  }
+}

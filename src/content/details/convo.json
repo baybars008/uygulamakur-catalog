@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Record sales calls, score reps and surface coaching moments and deal risk with your own transcription and AI keys.",
+    "about": [
+      "Sales managers rarely have time to listen back to every call, so coaching moments and warning signs in a deal get missed. Convo turns recorded calls into transcripts, then scores each rep and flags risk and coaching opportunities automatically.",
+      "Connect your own transcription and AI provider keys and the calls, scores and risk flags you see are generated from real conversations; without keys, the panel runs on sample calls and transcripts so you can see how the dashboard, call list and rep scorecards work."
+    ],
+    "features": [
+      {
+        "title": "Call transcription",
+        "text": "Calls are transcribed with a speech-to-text provider you connect with your own key."
+      },
+      {
+        "title": "Rep scoring",
+        "text": "Each call is scored against talk patterns, giving reps a scorecard over time."
+      },
+      {
+        "title": "Deal risk flags",
+        "text": "Calls are flagged when language in the conversation signals a deal at risk."
+      },
+      {
+        "title": "Coaching moments",
+        "text": "Specific moments in a call are surfaced for managers to review and coach on."
+      },
+      {
+        "title": "Rep leaderboard",
+        "text": "Compare reps side by side on their scorecards and call activity."
+      },
+      {
+        "title": "CRM sync",
+        "text": "Sync call outcomes with your CRM so deal records stay current."
+      }
+    ],
+    "audience": [
+      "Sales teams and sales managers",
+      "Revenue operations teams",
+      "Sales enablement and coaching leads"
+    ],
+    "plans": "Team: $32/seat/month · Growth: $58/seat/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Satış görüşmelerini kaydedin, temsilcileri puanlayın; kendi transkripsiyon ve yapay zeka anahtarlarınızla koçluk anlarını ve risk sinyallerini görün.",
+    "about": [
+      "Satış yöneticilerinin her görüşmeyi tekrar dinleyecek zamanı olmaz, bu yüzden bir anlaşmadaki koçluk fırsatları ve uyarı işaretleri gözden kaçar. Convo kaydedilen görüşmeleri metne döker, sonra her temsilciyi puanlar, riskli anları ve koçluk fırsatlarını otomatik işaretler.",
+      "Kendi transkripsiyon ve yapay zeka sağlayıcı anahtarlarınızı bağlarsanız gördüğünüz görüşme, puan ve risk verisi gerçek konuşmalardan üretilir; anahtar yoksa panel örnek görüşme ve transkriptlerle çalışır, böylece panoyu, görüşme listesini ve temsilci kartlarını nasıl çalıştığını görürsünüz."
+    ],
+    "features": [
+      {
+        "title": "Görüşme transkripsiyonu",
+        "text": "Görüşmeler, kendi anahtarınızla bağladığınız bir konuşma-metin sağlayıcısıyla metne dökülür."
+      },
+      {
+        "title": "Temsilci puanlama",
+        "text": "Her görüşme konuşma kalıplarına göre puanlanır, temsilciler zaman içinde bir karneye sahip olur."
+      },
+      {
+        "title": "Risk işaretleri",
+        "text": "Görüşmedeki ifadeler bir anlaşmanın riskli olduğuna işaret ettiğinde görüşme işaretlenir."
+      },
+      {
+        "title": "Koçluk anları",
+        "text": "Görüşme içindeki belirli anlar, yöneticinin inceleyip koçluk yapması için öne çıkarılır."
+      },
+      {
+        "title": "Temsilci lider tablosu",
+        "text": "Temsilcileri karneleri ve görüşme hacmine göre yan yana karşılaştırın."
+      },
+      {
+        "title": "CRM senkronizasyonu",
+        "text": "Görüşme sonuçlarını CRM'inizle senkronize edin, anlaşma kayıtları güncel kalsın."
+      }
+    ],
+    "audience": [
+      "Satış ekipleri ve satış yöneticileri",
+      "Gelir operasyonu ekipleri",
+      "Satış koçluğu ve yetkinlik ekipleri"
+    ],
+    "plans": "Team: 32 $/koltuk/ay · Growth: 58 $/koltuk/ay · Enterprise: teklif alınır"
+  }
+}

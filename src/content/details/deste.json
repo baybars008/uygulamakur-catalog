@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Turn a topic, notes or a document into a structured slide deck you can present or download as PPTX and PDF.",
+    "about": [
+      "A teacher preparing a weekly lesson, or a sales team building a sales deck before a meeting, usually ends up pasting text into generic foreign templates that don't handle Turkish characters well. Deste writes a structured deck from a topic, pasted notes or an uploaded file, with the right layout for each slide and speaker notes underneath.",
+      "You edit slides in place, pick from 10 themes, add your logo and brand color, then present full-screen with a synced speaker-notes window, or export to editable PPTX, PDF or PNG. Numbers the source doesn't actually contain are flagged rather than invented."
+    ],
+    "features": [
+      {
+        "title": "Build from topic, notes or file",
+        "text": "Start from a topic, pasted notes, or a TXT/DOCX/PDF file parsed right in the browser."
+      },
+      {
+        "title": "In-place slide editor",
+        "text": "Reorder, duplicate or delete slides, edit text directly, and switch layouts without losing content."
+      },
+      {
+        "title": "10 themes with your brand",
+        "text": "Each theme pairs its own fonts and colors; add your logo and accent color on top."
+      },
+      {
+        "title": "Editable PPTX export",
+        "text": "Exports real editable text boxes, native charts and speaker notes, not a locked-in format."
+      },
+      {
+        "title": "Presentation mode with speaker view",
+        "text": "Full-screen presenting with a synced second-screen notes window, timer and keyboard navigation."
+      },
+      {
+        "title": "No invented numbers",
+        "text": "Statistics not found in your source are marked for you to add rather than made up."
+      }
+    ],
+    "audience": [
+      "Students and teachers",
+      "SMBs and sales teams",
+      "Trainers and consultants",
+      "Agencies needing white-label decks"
+    ],
+    "plans": "Students/teachers 149 TL/month · Professional 349 TL/month · Agency/enterprise custom quote"
+  },
+  "tr": {
+    "lead": "Konuyu, notlarınızı ya da dosyanızı düzenli bir sunuma çevirin; sunun ya da PPTX ve PDF olarak indirin.",
+    "about": [
+      "Her hafta ders sunumu hazırlayan bir öğretmen ya da toplantı öncesi teklif destesi hazırlayan bir satış ekibi, genelde İngilizce şablonlara metin yapıştırmak zorunda kalır ve Türkçe karakterler bozuk çıkar. Deste; konu, yapıştırılan notlar ya da yüklenen dosyadan, her slayda uygun düzen ve altında konuşmacı notlarıyla düzenli bir deste çıkarır.",
+      "Slaytları yerinde düzenler, 10 temadan birini seçer, logo ve marka renginizi eklersiniz; tam ekran sunum sırasında senkron konuşmacı notu penceresi açılır ya da düzenlenebilir PPTX, PDF ya da PNG olarak indirirsiniz. Kaynakta olmayan rakamlar uydurulmaz, işaretlenir."
+    ],
+    "features": [
+      {
+        "title": "Konu, not ya da dosyadan oluşturun",
+        "text": "Konu yazarak, not yapıştırarak ya da tarayıcıda okunan bir TXT/DOCX/PDF dosyasından başlayın."
+      },
+      {
+        "title": "Yerinde slayt düzenleyici",
+        "text": "Slaytları sıralayın, çoğaltın, silin; metni doğrudan düzenleyin, içerik kaybetmeden düzen değiştirin."
+      },
+      {
+        "title": "Markanızla 10 tema",
+        "text": "Her temanın kendi font eşleşmesi ve rengi var; üstüne logonuzu ve aksan renginizi ekleyin."
+      },
+      {
+        "title": "Düzenlenebilir PPTX çıktısı",
+        "text": "Gerçek düzenlenebilir metin kutuları, PowerPoint'in kendi grafiği ve konuşmacı notlarıyla dışa aktarır."
+      },
+      {
+        "title": "Konuşmacı görünümlü sunum modu",
+        "text": "Tam ekran sunum, senkron ikinci ekran not penceresi, süre sayacı ve klavye kısayolları."
+      },
+      {
+        "title": "Uydurma rakam yok",
+        "text": "Kaynağınızda olmayan istatistikler uydurulmaz, sizin eklemeniz için işaretlenir."
+      }
+    ],
+    "audience": [
+      "Öğrenciler ve öğretmenler",
+      "KOBİ'ler ve satış ekipleri",
+      "Eğitmenler ve danışmanlar",
+      "Beyaz etiket deste isteyen ajanslar"
+    ],
+    "plans": "Öğrenci/öğretmen 149 TL/ay · Profesyonel 349 TL/ay · Ajans/kurum için teklif"
+  }
+}

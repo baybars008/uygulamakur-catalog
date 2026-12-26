@@ -1,0 +1,79 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Restore a faded or blurry old family photo with AI, compare before and after, and turn it into a short living moment.",
+    "about": [
+      "Old family photos tend to sit in a drawer or a phone's camera roll exactly as damaged as the day they were scanned: faded colors, scratches, blur. Fixing one properly usually means finding a photo editor or learning retouching software neither a grandparent nor their grandchild has time for.",
+      "Canlan takes one upload, runs it through an AI restoration model connected by your own API key, and shows a before-and-after comparison you can download in HD. From there you can optionally turn the restored photo into a short few-second moving clip. Without an API key the app runs in demo mode with a sample before-and-after pair so you can see the whole flow first."
+    ],
+    "features": [
+      {
+        "title": "One-tap AI restoration",
+        "text": "Upload a worn or blurry photo and an AI model connected with your own API key repairs scratches, fading and blur."
+      },
+      {
+        "title": "Before-and-after comparison",
+        "text": "A slider shows the original next to the restored version so the improvement is obvious before you download."
+      },
+      {
+        "title": "HD download",
+        "text": "The restored photo downloads at full resolution, ready to print or share."
+      },
+      {
+        "title": "Optional short moving clip",
+        "text": "Turn a restored photo into a brief, gentle moving clip, a shareable way to bring an old picture back to life."
+      },
+      {
+        "title": "Demo mode with no key needed",
+        "text": "Without an API key, a sample before-and-after pair lets you try the whole flow before connecting your own."
+      },
+      {
+        "title": "Simple, one-screen flow",
+        "text": "Upload, restore, compare and download all happen on a single consumer-facing screen, no editing skills required."
+      }
+    ],
+    "audience": [
+      "Anyone with a family photo archive",
+      "People looking to restore photos of relatives"
+    ],
+    "plans": "Free trial (3 photos) · Unlimited 249 TL/month"
+  },
+  "tr": {
+    "lead": "Yıpranmış ya da bulanık bir aile fotoğrafını yapay zekâyla onarın, önce-sonra karşılaştırın, kısa bir anı canlandırın.",
+    "about": [
+      "Eski aile fotoğrafları çoğunlukla bir çekmecede ya da telefonun galerisinde tarandığı günkü haliyle durur: solmuş renkler, çizikler, bulanıklık. Birini düzgünce onarmak genelde bir fotoğraf editörü bulmak ya da retuş programı öğrenmek demektir; ne büyükanne babanın ne de torununun buna vakti var.",
+      "Canlan tek bir yüklemeyi kendi API anahtarınızla bağlanan bir yapay zekâ onarım modelinden geçirir ve HD indirebileceğiniz bir önce-sonra karşılaştırması gösterir. İstersen onarılan fotoğrafı kısa, birkaç saniyelik hareketli bir ana dönüştürebilirsiniz. Anahtar yoksa uygulama demo modda örnek bir önce-sonra çiftiyle çalışır, akışın tamamını önce burada görürsünüz."
+    ],
+    "features": [
+      {
+        "title": "Tek dokunuşla yapay zekâ onarımı",
+        "text": "Yıpranmış ya da bulanık fotoğrafı yükleyin; kendi API anahtarınızla bağlanan bir model çizik, solma ve bulanıklığı onarır."
+      },
+      {
+        "title": "Önce-sonra karşılaştırma",
+        "text": "Bir kaydırıcı orijinali onarılmış sürümün yanında gösterir, indirmeden önce farkı net görürsünüz."
+      },
+      {
+        "title": "HD indirme",
+        "text": "Onarılan fotoğraf tam çözünürlükte indirilir, baskıya ya da paylaşıma hazır olur."
+      },
+      {
+        "title": "İsteğe bağlı kısa hareketli an",
+        "text": "Onarılan fotoğrafı kısa ve yumuşak hareketli bir ana dönüştürün, eski fotoğrafı paylaşılabilir biçimde canlandırın."
+      },
+      {
+        "title": "Anahtarsız demo mod",
+        "text": "API anahtarı yoksa örnek bir önce-sonra çifti akışın tamamını denemenize izin verir, kendi anahtarınızı bağlamadan önce."
+      },
+      {
+        "title": "Sade tek ekranlı akış",
+        "text": "Yükleme, onarım, karşılaştırma ve indirme tek bir tüketici ekranında olur, düzenleme becerisi gerekmez."
+      }
+    ],
+    "audience": [
+      "Aile fotoğrafı arşivi olan herkes",
+      "Akrabalarının fotoğraflarını onarmak isteyenler"
+    ],
+    "plans": "Deneme ücretsiz (3 fotoğraf) · Sınırsız 249 TL/ay"
+  }
+}

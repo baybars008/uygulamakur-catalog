@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A home base where your community talks, learns and meets: discussions, courses, events and a leaderboard in one place.",
+    "about": [
+      "Running a paid community usually means juggling a chat app for discussions, a separate course tool for lessons, and yet another calendar for events, none of them talking to each other. Cohort puts all three in one panel, so members get a single home instead of three logins.",
+      "Members post in topic-based spaces, work through courses lesson by lesson, join scheduled events, and climb a points-and-levels leaderboard that keeps engagement visible. The dashboard shows post activity and standout members at a glance."
+    ],
+    "features": [
+      {
+        "title": "Discussion spaces",
+        "text": "Members post and reply inside topic-based spaces, with a composer built for quick back-and-forth conversation."
+      },
+      {
+        "title": "Courses widget",
+        "text": "The dashboard tracks each course's lesson progress and enrollment count, so you see completion without leaving the main view."
+      },
+      {
+        "title": "Upcoming events widget",
+        "text": "The dashboard lists scheduled live calls and workshops with their RSVP counts, so you know what's coming and how full it is."
+      },
+      {
+        "title": "Leaderboard & points",
+        "text": "The dashboard shows a live leaderboard with each member's points, level and weekly point change."
+      },
+      {
+        "title": "Member directory",
+        "text": "Search and filter members, see who joined recently and who's most active."
+      },
+      {
+        "title": "Community dashboard",
+        "text": "One view of the feed, member activity and engagement trends so you know what's working."
+      }
+    ],
+    "audience": [
+      "Course creators building a paid community",
+      "Coaches and consultants",
+      "Niche interest and hobby communities",
+      "Membership-based education brands"
+    ],
+    "plans": "Starter: free · Pro: $89/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Topluluğunuzun konuştuğu, öğrendiği ve buluştuğu tek bir yer: tartışmalar, kurslar, etkinlikler ve bir lider tablosu bir arada.",
+    "about": [
+      "Ücretli bir topluluk yönetmek genelde üç ayrı aracı bir arada kullanmak demektir: tartışmalar için bir sohbet uygulaması, dersler için ayrı bir kurs aracı, etkinlikler için de ayrı bir takvim. Hiçbiri birbiriyle konuşmaz. Cohort üçünü tek panelde toplar, üyeleriniz üç ayrı girişe değil tek bir eve sahip olur.",
+      "Üyeler konu başlıklı alanlarda paylaşım yapar, dersleri sırayla takip eder, planlanan etkinliklere katılır ve puan-seviye sistemiyle işleyen bir lider tablosunda yükselir. Panelde paylaşım hareketliliğini ve öne çıkan üyeleri tek bakışta görürsünüz."
+    ],
+    "features": [
+      {
+        "title": "Tartışma alanları",
+        "text": "Üyeler konu başlıklı alanlarda paylaşım yapar, hızlı karşılıklı sohbete uygun bir yazma kutusuyla."
+      },
+      {
+        "title": "Kurs widget'ı",
+        "text": "Panel her kursun ders ilerlemesini ve kayıtlı üye sayısını izler; ana ekrandan ayrılmadan tamamlanmayı görürsünüz."
+      },
+      {
+        "title": "Yaklaşan etkinlikler widget'ı",
+        "text": "Panelde planlanan canlı çağrılar ve atölyeler RSVP sayılarıyla listelenir; ne geldiğini ve ne kadar dolu olduğunu görürsünüz."
+      },
+      {
+        "title": "Lider tablosu ve puanlar",
+        "text": "Panelde canlı bir lider tablosu, her üyenin puanını, seviyesini ve haftalık puan değişimini gösterir."
+      },
+      {
+        "title": "Üye dizini",
+        "text": "Üyeleri arayın, filtreleyin, yeni katılanları ve en aktif olanları görün."
+      },
+      {
+        "title": "Topluluk paneli",
+        "text": "Akışı, üye hareketliliğini ve katılım eğilimini tek ekranda görün, neyin işe yaradığını anlayın."
+      }
+    ],
+    "audience": [
+      "Ücretli topluluk kuran kurs üreticileri",
+      "Koçlar ve danışmanlar",
+      "Niş ilgi alanı ve hobi toplulukları",
+      "Üyelik tabanlı eğitim markaları"
+    ],
+    "plans": "Starter: ücretsiz · Pro: 89 $/ay · Scale: teklif alınır"
+  }
+}

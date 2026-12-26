@@ -1,0 +1,87 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Routes every incoming sales lead to the right rep by rule, so no request waits in a WhatsApp group.",
+    "about": [
+      "Leads from ads, web forms, WhatsApp and Instagram usually land in one shared group chat or a spreadsheet. While everyone waits to see who's handling it, the customer calls another office, or two reps call the same person twice.",
+      "Dagit assigns each lead by region, product, budget, language or source, in sequence or by weight, while respecting shift hours and leave. A lead that goes unanswered for 15 minutes moves to the next rep automatically, and every assignment carries a written reason."
+    ],
+    "features": [
+      {
+        "title": "Rule-based routing",
+        "text": "Assign leads by region, product, budget, language or source, either in sequence or weighted across the team."
+      },
+      {
+        "title": "Shift-aware distribution",
+        "text": "Respects working hours, leave days and daily request caps per rep before assigning a lead."
+      },
+      {
+        "title": "15-minute reassignment",
+        "text": "A lead with no response in 15 minutes automatically moves to the next available rep."
+      },
+      {
+        "title": "\"Why this person\" log",
+        "text": "Every assignment is written down with the reason it went to that rep, ending the \"who dropped this\" argument."
+      },
+      {
+        "title": "One-tap rep screen",
+        "text": "A mobile screen lets reps call or open WhatsApp with a ready message for their assigned lead, no app install."
+      },
+      {
+        "title": "Embeddable lead form",
+        "text": "A ready-made form with consent text can be embedded on any site and tags the lead's source automatically."
+      }
+    ],
+    "audience": [
+      "Real estate offices",
+      "Insurance agencies",
+      "Private schools and course centers",
+      "Car dealerships and galleries",
+      "Clinics and beauty centers",
+      "Any SMB collecting leads from ads"
+    ],
+    "plans": "Free (3 sales reps, 100 requests/month) · Team 499 TL/month · Enterprise: contact us"
+  },
+  "tr": {
+    "lead": "Gelen her satış talebini kurallarla doğru satışçıya dağıtır; talep WhatsApp grubunda beklemez.",
+    "about": [
+      "Reklamdan, web formundan, WhatsApp ve Instagram'dan gelen talepler genelde tek bir grup sohbetine ya da Excel'e düşer. Kim bakıyor diye beklenirken müşteri başka ofisi arar ya da aynı kişiyi iki satışçı peş peşe arar.",
+      "Dağıt, her talebi bölge, ürün, bütçe, dil ya da kaynağa göre sırayla ya da ağırlıklı olarak dağıtır; mesai saatini ve izni dikkate alır. 15 dakikada dönülmeyen talep otomatik olarak sıradaki satışçıya geçer, her atamanın yazılı bir \"neden bu kişiye\" açıklaması vardır."
+    ],
+    "features": [
+      {
+        "title": "Kurallarla dağıtım",
+        "text": "Talepleri bölge, ürün, bütçe, dil ya da kaynağa göre sırayla ya da ekip içinde ağırlıklı dağıtın."
+      },
+      {
+        "title": "Mesaiye duyarlı dağıtım",
+        "text": "Her satışçının mesai saatini, izin gününü ve günlük talep sınırını atama yapmadan önce dikkate alır."
+      },
+      {
+        "title": "15 dakikada aktarma",
+        "text": "15 dakikada dönülmeyen talep otomatik olarak sıradaki uygun satışçıya aktarılır."
+      },
+      {
+        "title": "\"Neden bu kişiye\" kaydı",
+        "text": "Her atama, hangi satışçıya neden düştüğü yazılı olarak kaydedilir; \"bu kimdeydi\" tartışması biter."
+      },
+      {
+        "title": "Tek dokunuşlu satışçı ekranı",
+        "text": "Satışçı uygulama kurmadan telefonundan arar ya da hazır metinli WhatsApp açar."
+      },
+      {
+        "title": "Gömülebilir talep formu",
+        "text": "Hazır bir form, KVKK onay metniyle birlikte herhangi bir siteye gömülür ve talebin kaynağını otomatik işaretler."
+      }
+    ],
+    "audience": [
+      "Emlak ofisleri",
+      "Sigorta acenteleri",
+      "Özel okul ve kurslar",
+      "Otomotiv galerileri",
+      "Klinik ve güzellik merkezleri",
+      "Reklamdan talep toplayan her KOBİ"
+    ],
+    "plans": "Ücretsiz (3 satışçı, ayda 100 talep) · Ekip 499 TL/ay · Kurumsal teklif"
+  }
+}

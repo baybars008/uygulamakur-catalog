@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Record the meeting, get a Turkish transcript, a summary and action items assigned to each person.",
+    "about": [
+      "Meeting notes usually fall to whoever remembers to take them, and a week later nobody is sure who was supposed to do what. Tutanak takes a recorded meeting, transcribes it in Turkish, and turns it into a summary with a decisions list and action items, each assigned to a named person.",
+      "You upload the audio, the transcript runs, and the AI writes the summary from it. It works without any keys in demo mode so you can see the output format first; add your own API keys to transcribe and summarize real recordings."
+    ],
+    "features": [
+      {
+        "title": "Audio upload",
+        "text": "Upload a meeting recording directly; no separate recording device or app needed."
+      },
+      {
+        "title": "Turkish transcription",
+        "text": "Speech-to-text runs on the fal.ai Wizper model, tuned for Turkish audio."
+      },
+      {
+        "title": "AI summary",
+        "text": "The AI reads the transcript and writes a short summary of what was discussed."
+      },
+      {
+        "title": "Decisions list",
+        "text": "Key decisions made in the meeting are pulled out as a separate list, not buried in the transcript."
+      },
+      {
+        "title": "Action items per person",
+        "text": "Each task is linked to the person responsible, so follow-up is a checklist, not a guess."
+      },
+      {
+        "title": "Works without keys first",
+        "text": "Demo mode shows the full output format before you connect your own fal.ai and Anthropic keys."
+      }
+    ],
+    "audience": [
+      "Managers running weekly meetings",
+      "Consultants documenting client calls",
+      "Lawyers who need a record of what was agreed",
+      "Small teams without a dedicated note-taker"
+    ],
+    "plans": "Free trial (3 meetings/month) · Team 199 TL/month"
+  },
+  "tr": {
+    "lead": "Toplantıyı kaydedin, Türkçe metne dökülsün, özeti ve kişilere atanmış aksiyonlarıyla çıksın.",
+    "about": [
+      "Toplantı notu genelde kimin aklına gelirse ona kalır, bir hafta sonra kimin ne yapacağı belirsizleşir. Tutanak, kaydedilen bir toplantıyı Türkçe metne döker; özet, kararlar listesi ve her biri bir kişiye atanmış aksiyon maddeleri çıkarır.",
+      "Ses dosyasını yüklersiniz, transkript çıkar, yapay zeka bu metinden özeti yazar. Anahtar girmeden demo modda çıktı biçimini görebilirsiniz; gerçek kayıtları işlemek için kendi API anahtarlarınızı eklemeniz yeterli."
+    ],
+    "features": [
+      {
+        "title": "Ses kaydı yükleme",
+        "text": "Toplantı kaydını doğrudan yükleyin; ayrı bir kayıt cihazına ya da uygulamaya gerek yok."
+      },
+      {
+        "title": "Türkçe transkript",
+        "text": "Konuşmadan metne çeviri fal.ai Wizper modeliyle, Türkçe ses için çalışır."
+      },
+      {
+        "title": "Yapay zeka özeti",
+        "text": "Yapay zeka transkripti okur, konuşulanların kısa bir özetini yazar."
+      },
+      {
+        "title": "Kararlar listesi",
+        "text": "Toplantıda alınan kararlar ayrı bir liste olarak çıkar, metnin içinde kaybolmaz."
+      },
+      {
+        "title": "Kişiye atanmış aksiyonlar",
+        "text": "Her görev sorumlu kişiyle eşleşir; takip tahmin değil, bir kontrol listesi olur."
+      },
+      {
+        "title": "Önce anahtarsız dene",
+        "text": "Demo mod çıktı biçimini gösterir; kendi fal.ai ve Anthropic anahtarlarınızı eklediğinizde gerçek kayıtlar işlenir."
+      }
+    ],
+    "audience": [
+      "Haftalık toplantı yöneten yöneticiler",
+      "Müşteri görüşmesini kayda geçiren danışmanlar",
+      "Mutabakat kaydı gereken avukatlar",
+      "Ayrı bir not tutan kişisi olmayan küçük ekipler"
+    ],
+    "plans": "Deneme ücretsiz (ayda 3 toplantı) · Ekip 199 TL/ay"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Create dynamic QR codes you can edit after printing, design them on-brand, and see who scanned, where and when.",
+    "about": [
+      "Scanly is built for menus, packaging, events and real estate signage: a QR code's destination can be changed after it's printed, so a reprint is never needed just to fix a link. Each code can be designed with your own colors, shape and logo, and every scan is logged with its location, device and time.",
+      "The dashboard opens with ten sample QR codes and a large set of tracked scans already loaded, so the codes table, detail drawer and analytics are all visible right away. The QR codes shown in the demo are rendered for visual preview only and are not meant to be scanned; a code you generate and publish for your own use does encode a real destination."
+    ],
+    "features": [
+      {
+        "title": "Editable destination",
+        "text": "Change where a QR code points after it's printed, without reprinting it."
+      },
+      {
+        "title": "On-brand design",
+        "text": "Set a QR code's color, shape and logo so it matches your packaging or menu."
+      },
+      {
+        "title": "Scan analytics",
+        "text": "See every scan broken down by location, device and time."
+      },
+      {
+        "title": "Codes table",
+        "text": "Manage every QR code in one list, filtered by type, with a detail drawer per code."
+      },
+      {
+        "title": "Scans-over-time chart",
+        "text": "Watch a code's scan volume change over time, instead of a single total."
+      },
+      {
+        "title": "Multiple code types",
+        "text": "Create link, vCard, Wi-Fi, menu, PDF and app codes from the same table, each filtered and managed the same way."
+      }
+    ],
+    "audience": [
+      "Restaurants printing menus and table tents",
+      "Event organizers with printed signage",
+      "Packaging teams linking products to content",
+      "Agencies managing QR campaigns for clients"
+    ],
+    "plans": "Free · Pro: $29/month · Business: on request"
+  },
+  "tr": {
+    "lead": "Basıldıktan sonra da hedefini değiştirebileceğiniz dinamik QR kodlar oluşturun, markanıza uygun tasarlayın, her taramayı yer ve cihazıyla görün.",
+    "about": [
+      "Scanly menü, paketleme, etkinlik ve emlak tabelası için kuruldu: bir QR kodun hedefi basıldıktan sonra değiştirilebilir, bir bağlantıyı düzeltmek için yeniden baskı gerekmez. Her kod kendi renginizle, şeklinizle ve logonuzla tasarlanabilir, her tarama konumu, cihazı ve saatiyle kaydedilir.",
+      "Panel on örnek QR kod ve geniş bir tarama kaydıyla hazır gelir; kodlar tablosu, detay paneli ve analitik hemen görünür. Demodaki QR kodlar yalnızca görsel önizleme için üretilmiştir ve taranmak üzere değildir; kendi kullanımınız için oluşturup yayınladığınız bir kod gerçek bir hedefi kodlar."
+    ],
+    "features": [
+      {
+        "title": "Değiştirilebilir hedef",
+        "text": "Bir QR kodun gittiği adresi, baskıdan sonra bile yeniden bastırmadan değiştirin."
+      },
+      {
+        "title": "Markanıza uygun tasarım",
+        "text": "QR kodun rengini, şeklini ve logosunu paketlemenize ya da menünüze uyacak şekilde ayarlayın."
+      },
+      {
+        "title": "Tarama analitiği",
+        "text": "Her taramayı konum, cihaz ve saate göre bölünmüş görün."
+      },
+      {
+        "title": "Kodlar tablosu",
+        "text": "Her QR kodu tek listede, türe göre filtrelenmiş yönetin; her kodun kendi detay paneli vardır."
+      },
+      {
+        "title": "Zaman içinde tarama grafiği",
+        "text": "Bir kodun tarama hacminin tek bir toplam yerine zaman içinde nasıl değiştiğini izleyin."
+      },
+      {
+        "title": "Çoklu kod türleri",
+        "text": "Bağlantı, kartvizit, Wi-Fi, menü, PDF ve uygulama kodlarını aynı tablodan oluşturun; hepsi aynı şekilde filtrelenir ve yönetilir."
+      }
+    ],
+    "audience": [
+      "Menü ve masa kartı basan restoranlar",
+      "Basılı tabelası olan etkinlik organizatörleri",
+      "Ürünü içeriğe bağlayan paketleme ekipleri",
+      "Müşterileri için QR kampanyası yöneten ajanslar"
+    ],
+    "plans": "Free · Pro: 29 $/ay · Business: teklif alınır"
+  }
+}

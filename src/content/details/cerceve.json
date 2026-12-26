@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Turn a plain screenshot into a polished, shareable image, with backgrounds, frames, markup and privacy blurring.",
+    "about": [
+      "An Instagram seller sharing an order confirmation, a SaaS founder posting a dashboard, an instructor walking through a screen, or an agency sending a client report all start from the same flat, slightly embarrassing screenshot, often with an IBAN, phone number or customer name sitting in plain view.",
+      "Çerçeve takes that screenshot and, entirely inside the browser, adds a background, a browser or phone frame, arrows and callouts, then blurs or pixelates anything sensitive with a single drag. The finished image exports at the right size for Instagram, a story, X, LinkedIn or a presentation, and the screenshot never leaves the device."
+    ],
+    "features": [
+      {
+        "title": "Markup tools",
+        "text": "Arrows, boxes, numbered steps, text labels and a highlighter sit alongside blur and pixelate tools for hiding sensitive details."
+      },
+      {
+        "title": "Backgrounds and frames",
+        "text": "Solid colors, textures, a blurred version of the screenshot itself, or a browser, Mac window or phone frame around the image."
+      },
+      {
+        "title": "Ready social and presentation sizes",
+        "text": "Instagram post, story, X/LinkedIn, presentation and square formats are one click away, with margin, corner and shadow controls."
+      },
+      {
+        "title": "Privacy blurring in one drag",
+        "text": "Drag over an IBAN, phone number or name and it blurs or pixelates permanently in the exported image, not just visually in the editor."
+      },
+      {
+        "title": "Saved templates",
+        "text": "Save a look (background, frame, margins, watermark) as a template and apply it to the next screenshot in one click."
+      },
+      {
+        "title": "Everything stays in the browser",
+        "text": "No screenshot is uploaded anywhere; the whole edit, render and export happens on the device."
+      }
+    ],
+    "audience": [
+      "Instagram and e-commerce sellers",
+      "SaaS and app founders",
+      "Instructors and course creators",
+      "Agencies sending client reports"
+    ],
+    "plans": "Free trial (watermarked) · Lifetime 399 TL · Agency 149 TL/month"
+  },
+  "tr": {
+    "lead": "Ekran görüntüsünü arka plan, çerçeve, işaretleme ve gizlilik bulanıklaştırmayla şık bir görsele çevirin.",
+    "about": [
+      "Instagram satıcısı sipariş ekranını, SaaS kurucusu panelini, eğitmen ekran anlatımını, ajans müşteri raporunu paylaşırken hepsi aynı düz, biraz utandırıcı ekran görüntüsünden başlar; çoğunda IBAN, telefon numarası ya da müşteri adı açıkça görünür.",
+      "Çerçeve bu ekran görüntüsünü tamamen tarayıcı içinde alır, arka plan, tarayıcı ya da telefon çerçevesi, ok ve açıklama ekler, sonra hassas bir alanı tek sürüklemeyle bulanıklaştırır ya da pikselleştirir. Bitmiş görsel Instagram, hikâye, X, LinkedIn ya da sunum için doğru boyutta indirilir; ekran görüntüsü hiçbir zaman cihazdan çıkmaz."
+    ],
+    "features": [
+      {
+        "title": "İşaretleme araçları",
+        "text": "Ok, kutu, numaralı adım, metin etiketi ve vurgulayıcının yanında hassas alanları gizlemek için bulanıklaştırma ve pikselleştirme."
+      },
+      {
+        "title": "Arka plan ve çerçeveler",
+        "text": "Düz renkler, dokular, ekranın kendisinden bulanık bir zemin ya da tarayıcı, Mac penceresi veya telefon çerçevesi."
+      },
+      {
+        "title": "Hazır sosyal ve sunum boyutları",
+        "text": "Instagram gönderisi, hikâye, X/LinkedIn, sunum ve kare format tek tıkla; kenar boşluğu, köşe ve gölge ayarıyla birlikte."
+      },
+      {
+        "title": "Tek sürüklemeyle gizlilik bulanıklaştırma",
+        "text": "IBAN, telefon numarası ya da ismin üzerine sürükleyin; indirilen görselde kalıcı olarak bulanıklaşır ya da pikselleşir."
+      },
+      {
+        "title": "Kaydedilen şablonlar",
+        "text": "Bir görünümü (arka plan, çerçeve, kenar boşluğu, filigran) şablon olarak kaydedin, sonraki ekran görüntüsüne tek tıkla uygulayın."
+      },
+      {
+        "title": "Her şey tarayıcıda kalır",
+        "text": "Ekran görüntüsü hiçbir yere yüklenmez; düzenleme, işleme ve dışa aktarma tamamen cihazda yapılır."
+      }
+    ],
+    "audience": [
+      "Instagram ve e-ticaret satıcıları",
+      "SaaS ve uygulama kurucuları",
+      "Eğitmenler ve içerik üreticileri",
+      "Müşteri raporu gönderen ajanslar"
+    ],
+    "plans": "Ücretsiz deneme (filigranlı) · Ömür boyu 399 TL · Ajans 149 TL/ay"
+  }
+}

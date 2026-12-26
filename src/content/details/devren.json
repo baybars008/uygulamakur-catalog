@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "A listings site for selling or leasing an existing business, with confidential details, a valuation tool and a broker panel.",
+    "about": [
+      "A shop owner selling their business doesn't want employees, customers or competitors finding out before it's final, but general classifieds publish the business name and address up front. Devren keeps the name and address hidden by default, shows figures under a clearly labeled 'seller's declaration', and only opens the confidential details once a buyer's request is approved.",
+      "Buyers search by sector, city and price, and get an estimated value range calculated from declared profit and a sector multiplier. Brokers manage every request from a pipeline panel: buyer matching, commission calculation and view statistics in one place instead of spreadsheets and WhatsApp."
+    ],
+    "features": [
+      {
+        "title": "Confidential-by-default listings",
+        "text": "Business name and address stay hidden until the broker approves the buyer's confidentiality commitment."
+      },
+      {
+        "title": "Labeled seller figures",
+        "text": "Profit, revenue and lease terms are shown as the seller's own declaration, not verified data, with a clear warning."
+      },
+      {
+        "title": "Valuation tool",
+        "text": "Estimates a value range from declared profit, a sector multiplier, remaining lease term, fixtures and stock."
+      },
+      {
+        "title": "Search and filters",
+        "text": "Search by sector, city, price range, minimum declared profit and remaining lease term."
+      },
+      {
+        "title": "Broker pipeline panel",
+        "text": "Tracks requests through a stage board with buyer matching, commission calculation and notes."
+      },
+      {
+        "title": "View statistics",
+        "text": "A dashboard shows 30-day views, open requests and the most-viewed listings."
+      }
+    ],
+    "audience": [
+      "Business transfer consultants and brokers",
+      "Owners looking to sell their business",
+      "Buyers searching for a business to take over",
+      "Accounting firms advising clients on a sale"
+    ],
+    "plans": "Buyers free · Seller listing 499 TL/60 days · Broker package 1,490 TL/month"
+  },
+  "tr": {
+    "lead": "Devren satılık ya da kiralık işletme ilanları için gizlilik, değerleme ve aracı paneli içeren bir platform.",
+    "about": [
+      "İşletmesini devretmek isteyen bir esnaf, bu işi kesinleşmeden çalışanının, müşterisinin ya da rakibinin duymasını istemez; oysa genel ilan siteleri işletmenin adını ve adresini en başta yayınlar. Devren işletme adını ve adresini varsayılan olarak gizli tutar, rakamları açıkça \"satıcı beyanı\" etiketiyle gösterir ve gizli bilgileri yalnızca alıcının talebi aracı tarafından onaylandığında açar.",
+      "Alıcı sektöre, şehre ve fiyata göre arar; beyan edilen kâr ve sektör çarpanından hesaplanan tahmini değer aralığını görür. Aracılar her talebi tek panelden yönetir: aşama panosu, alıcı eşleştirme, komisyon hesabı ve görüntülenme istatistikleri, Excel ve WhatsApp yerine."
+    ],
+    "features": [
+      {
+        "title": "Varsayılan gizli ilan",
+        "text": "İşletme adı ve adresi, alıcının gizlilik taahhüdü aracı tarafından onaylanana kadar gizli kalır."
+      },
+      {
+        "title": "Etiketli satıcı rakamları",
+        "text": "Kâr, ciro ve kira koşulları doğrulanmamış \"satıcı beyanı\" olarak, açık bir uyarıyla gösterilir."
+      },
+      {
+        "title": "Değerleme aracı",
+        "text": "Beyan edilen kâr, sektör çarpanı, kalan kira süresi, demirbaş ve stoktan tahmini değer aralığı hesaplar."
+      },
+      {
+        "title": "Arama ve filtreler",
+        "text": "Sektöre, şehre, fiyat aralığına, en az beyan edilen kâra ve kalan kira süresine göre arama yapılır."
+      },
+      {
+        "title": "Aracı aşama paneli",
+        "text": "Talepler aşama panosunda alıcı eşleştirme, komisyon hesabı ve notlarla takip edilir."
+      },
+      {
+        "title": "Görüntülenme istatistikleri",
+        "text": "Panoda 30 günlük görüntülenme, açık talepler ve en çok bakılan ilanlar gösterilir."
+      }
+    ],
+    "audience": [
+      "İşletme devri danışmanları ve aracılar",
+      "İşletmesini devretmek isteyen esnaf",
+      "İşletme devralmak isteyen alıcılar",
+      "Müşterilerine devir sürecinde danışmanlık yapan muhasebe büroları"
+    ],
+    "plans": "Alıcı ücretsiz · Satıcı ilanı 499 TL/60 gün · Aracı paketi 1.490 TL/ay"
+  }
+}

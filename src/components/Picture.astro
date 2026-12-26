@@ -1,0 +1,34 @@
+---
+import { pictureSources, type Picture } from '../pictures';
+
+interface Props {
+  slug: string;
+  picture: Picture;
+  name: string;
+  sizes: string;
+  enlarge: string;
+  eager?: boolean;
+  showCaption?: boolean;
+}
+
+const { slug, picture, name, sizes, enlarge, eager = false, showCaption = false } = Astro.props;
+const { src, small, srcset, width, height } = pictureSources(slug, picture);
+---
+
+<figure class={`picture is-${picture.kind}`}>
+  {/* Without JavaScript the link opens the picture itself; PictureViewer.astro turns it into a viewer. */}
+  <a href={src} target="_blank" rel="noopener" data-picture data-caption={picture.caption}>
+    <img
+      src={small}
+      srcset={srcset}
+      sizes={srcset && sizes}
+      width={width}
+      height={height}
+      alt={`${enlarge}: ${name}, ${picture.caption}`}
+      loading={eager ? 'eager' : 'lazy'}
+      fetchpriority={eager ? 'high' : undefined}
+      decoding="async"
+    />
+  </a>
+  {showCaption && <figcaption>{picture.caption}</figcaption>}
+</figure>

@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Manage every property listing once in a single dashboard, then push it out to the portals your agency actually uses.",
+    "about": [
+      "A real estate agency juggling several listing portals and social channels usually re-enters the same listing details everywhere, then checks each portal separately for new leads. Listful centralizes the listing itself, photos, price, status, and details, in one dashboard and tracks which portals each listing has been distributed to.",
+      "Leads coming back from every connected channel land in one unified inbox instead of scattered inboxes per portal, so nothing gets missed because it arrived somewhere nobody checks regularly."
+    ],
+    "features": [
+      {
+        "title": "Centralized listing dashboard",
+        "text": "Edit a listing's details, photos, and status once, in one place, instead of updating it separately on every channel."
+      },
+      {
+        "title": "Portal distribution tracking",
+        "text": "See which portals and channels each listing has been pushed to and its status on each one, from a single listing drawer."
+      },
+      {
+        "title": "Unified lead inbox",
+        "text": "Leads coming in from every connected channel are collected in one inbox, filterable by channel and status."
+      },
+      {
+        "title": "Grid and list views with filters",
+        "text": "Browse the full portfolio as a grid or list, filtered by status and property type."
+      },
+      {
+        "title": "Image storage wired for syndication",
+        "text": "Listing photos are stored and carried through consistently so the same images reach every portal a listing is pushed to."
+      },
+      {
+        "title": "Demo mode with realistic sample data",
+        "text": "The dashboard runs with sample listings, distribution states, and leads out of the box, so you can click through it before connecting real portals."
+      }
+    ],
+    "audience": [
+      "Real estate agencies managing multiple listing portals",
+      "Agents handling a growing portfolio across several channels"
+    ],
+    "plans": "Solo: free · Agency: 1,490 TL/month · Brokerage: on request"
+  },
+  "tr": {
+    "lead": "Her emlak ilanını tek panelden yönetin, ajansınızın kullandığı ilan portallarına oradan dağıtın.",
+    "about": [
+      "Birden çok ilan portalı ve sosyal medya kanalı kullanan bir emlak ofisi, genelde aynı ilan bilgisini her yere tekrar tekrar girer, sonra yeni talepleri her portalda ayrı ayrı kontrol eder. Listful ilanın kendisini, fotoğraf, fiyat, durum ve detaylarıyla, tek bir panelde merkezileştirir ve her ilanın hangi portallara dağıtıldığını takip eder.",
+      "Bağlı her kanaldan gelen talepler, portal başına dağınık gelen kutuları yerine tek bir ortak gelen kutusunda toplanır; böylece kimsenin düzenli bakmadığı bir yere düşen talep gözden kaçmaz."
+    ],
+    "features": [
+      {
+        "title": "Merkezi ilan paneli",
+        "text": "Bir ilanın bilgilerini, fotoğraflarını ve durumunu her kanalda ayrı ayrı değil, tek bir yerde bir kez düzenleyin."
+      },
+      {
+        "title": "Portal dağıtım takibi",
+        "text": "Her ilanın hangi portal ve kanallara dağıtıldığını, her birindeki durumunu tek bir ilan panelinden görün."
+      },
+      {
+        "title": "Ortak talep gelen kutusu",
+        "text": "Bağlı her kanaldan gelen talepler tek bir gelen kutusunda toplanır, kanal ve duruma göre süzülebilir."
+      },
+      {
+        "title": "Süzgeçli ızgara ve liste görünümü",
+        "text": "Tüm portföyü durum ve mülk türüne göre süzerek ızgara ya da liste halinde gezin."
+      },
+      {
+        "title": "Dağıtıma hazır görsel depolama",
+        "text": "İlan fotoğrafları tutarlı şekilde saklanır ve taşınır; böylece bir ilanın dağıtıldığı her portala aynı görseller ulaşır."
+      },
+      {
+        "title": "Gerçekçi örnek verili demo mod",
+        "text": "Panel kurulumsuz örnek ilan, dağıtım durumu ve taleplerle çalışır; gerçek portalları bağlamadan önce tıklayarak gezebilirsiniz."
+      }
+    ],
+    "audience": [
+      "Birden çok ilan portalını yöneten emlak ofisleri",
+      "Portföyü büyüyen ve birden çok kanal kullanan emlak danışmanları"
+    ],
+    "plans": "Solo: ücretsiz · Agency: 1.490 TL/ay · Brokerage: teklif alınır"
+  }
+}

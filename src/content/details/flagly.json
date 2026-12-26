@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Feature flags and A/B experiments with gradual rollouts, segment targeting and a kill switch, in one dark console.",
+    "about": [
+      "Flip a feature on for a percentage of users, target it to a specific segment, or shut it off instantly with a kill switch. Flagly's dashboard gives you a flags list with a detail drawer, a drag-to-adjust rollout slider, and an audit log of every change.",
+      "Run A/B experiments alongside your flags: set up variants, watch confidence build, and see which one wins. Demo mode ships with realistic flags, experiments, segments and environments already in place, so every toggle behaves even before anything is wired to a backend."
+    ],
+    "features": [
+      {
+        "title": "Feature flags with gradual rollout",
+        "text": "Flip a flag on for a percentage of users and drag the rollout slider to scale it up."
+      },
+      {
+        "title": "Segment targeting",
+        "text": "Target a flag to a specific user segment instead of everyone at once."
+      },
+      {
+        "title": "Kill switch",
+        "text": "Shut a flag off instantly across every environment."
+      },
+      {
+        "title": "A/B experiments",
+        "text": "Set up variants and track confidence as results come in to see which one wins."
+      },
+      {
+        "title": "Multiple environments",
+        "text": "Manage flags separately across your environments, such as staging and production."
+      },
+      {
+        "title": "Audit log",
+        "text": "See a history of every flag change, who made it and when."
+      }
+    ],
+    "audience": [
+      "Product engineering teams",
+      "DevOps teams managing staged rollouts",
+      "Growth teams running experiments"
+    ],
+    "plans": "Developer: free · Team: $79/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Kademeli yayılım, segment hedefleme ve acil kapatma düğmesiyle feature flag ve A/B deneyleri, tek koyu panelde.",
+    "about": [
+      "Bir özelliği kullanıcıların belirli bir yüzdesi için açın, belirli bir segmente hedefleyin ya da acil kapatma düğmesiyle anında kapatın. Flagly paneli size bayrak listesi, ayrıntı çekmecesi, sürükleyerek ayarlanan yayılım kaydırıcısı ve her değişikliğin denetim günlüğünü verir.",
+      "Bayraklarınızın yanında A/B deneyleri de yürütün: varyantları kurun, güven düzeyinin yükselmesini izleyin, hangisinin kazandığını görün. Demo mod gerçekçi bayraklar, deneyler, segmentler ve ortamlarla gelir; henüz hiçbir şey bir arka uca bağlı olmasa da her düğme gerçekten çalışır."
+    ],
+    "features": [
+      {
+        "title": "Kademeli yayılımlı feature flag",
+        "text": "Bir bayrağı kullanıcıların belirli yüzdesi için açın, kaydırıcıyı sürükleyerek yayılımı büyütün."
+      },
+      {
+        "title": "Segment hedefleme",
+        "text": "Bir bayrağı herkese değil, belirli bir kullanıcı segmentine hedefleyin."
+      },
+      {
+        "title": "Acil kapatma düğmesi",
+        "text": "Bir bayrağı tüm ortamlarda anında kapatın."
+      },
+      {
+        "title": "A/B deneyleri",
+        "text": "Varyantları kurun, sonuçlar geldikçe güven düzeyini izleyerek hangisinin kazandığını görün."
+      },
+      {
+        "title": "Çoklu ortam yönetimi",
+        "text": "Bayrakları ortamlarınıza göre, örneğin test ve canlı, ayrı yönetin."
+      },
+      {
+        "title": "Denetim günlüğü",
+        "text": "Her bayrak değişikliğinin kim tarafından ve ne zaman yapıldığını görün."
+      }
+    ],
+    "audience": [
+      "Ürün mühendisliği ekipleri",
+      "Kademeli yayılımı yöneten DevOps ekipleri",
+      "Deney yürüten büyüme ekipleri"
+    ],
+    "plans": "Developer: ücretsiz · Team: 79 $/ay · Enterprise: teklif alınır"
+  }
+}

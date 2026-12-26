@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Track policies, renewals, clients, commissions and claims for an insurance agency in one structured panel.",
+    "about": [
+      "Missing a renewal date costs an agency a client and the commission that came with them. Coverly keeps every policy, its renewal date and its client on one book, so nothing slips through a spreadsheet tab or a sticky note.",
+      "Policies are organized by line (auto, home, health, life and business), with renewals due flagged and a reminder action ready to send. Clients, commissions and open claims sit next to the policy book instead of in separate files."
+    ],
+    "features": [
+      {
+        "title": "Policy book",
+        "text": "Every policy organized by line, with client, carrier and renewal date in one table."
+      },
+      {
+        "title": "Renewal reminders",
+        "text": "Renewals due are flagged and a reminder can be sent straight from the list."
+      },
+      {
+        "title": "Client list widget",
+        "text": "The dashboard lists each client with their policy count and total premium, so you see the relationship at a glance."
+      },
+      {
+        "title": "Commission tracking",
+        "text": "The dashboard rolls up earned and pending commission by insurer, so you see what's owed and what's been paid."
+      },
+      {
+        "title": "Claims tracking",
+        "text": "Open claims are tracked on the dashboard and linked to the policy they belong to, not in a separate system."
+      },
+      {
+        "title": "Agency dashboard",
+        "text": "Policies, renewals due and open claims summarized on one cockpit."
+      }
+    ],
+    "audience": [
+      "Independent insurance agents",
+      "Multi-line insurance agencies",
+      "Brokers managing renewals across carriers"
+    ],
+    "plans": "Solo: free · Agency: $79/month · Brokerage: on request"
+  },
+  "tr": {
+    "lead": "Bir sigorta acentesinin poliçelerini, yenilemelerini, müşterilerini, komisyonlarını ve hasarlarını tek düzenli panelde takip edin.",
+    "about": [
+      "Bir yenileme tarihinin kaçırılması acenteye hem müşteriyi hem de o müşterinin getirdiği komisyonu kaybettirir. Coverly her poliçeyi, yenileme tarihini ve müşterisini tek deftere kaydeder; hiçbiri bir tablo satırında ya da yapışkan notta kaybolmaz.",
+      "Poliçeler branşa göre düzenlenir: oto, konut, sağlık, hayat ve işyeri. Yaklaşan yenilemeler işaretlenir ve gönderime hazır bir hatırlatma aksiyonu bulunur. Müşteriler, komisyonlar ve açık hasarlar ayrı dosyalarda değil poliçe defterinin yanında durur."
+    ],
+    "features": [
+      {
+        "title": "Poliçe defteri",
+        "text": "Her poliçe branşına göre düzenlenir; müşteri, sigorta şirketi ve yenileme tarihi tek tabloda."
+      },
+      {
+        "title": "Yenileme hatırlatmaları",
+        "text": "Yaklaşan yenilemeler işaretlenir, hatırlatma doğrudan listeden gönderilebilir."
+      },
+      {
+        "title": "Müşteri listesi paneli",
+        "text": "Panelde her müşteri, poliçe sayısı ve toplam primiyle listelenir; ilişkiyi tek bakışta görürsünüz."
+      },
+      {
+        "title": "Komisyon takibi",
+        "text": "Panel, sigortacıya göre kazanılan ve bekleyen komisyonu toplar; ne alacağınızı ve ne tahsil ettiğinizi görürsünüz."
+      },
+      {
+        "title": "Hasar takibi",
+        "text": "Açık hasarlar panelde izlenir ve ait olduğu poliçeye bağlanır, ayrı bir sistemde durmaz."
+      },
+      {
+        "title": "Acente paneli",
+        "text": "Poliçeler, yaklaşan yenilemeler ve açık hasarlar tek panoda özetlenir."
+      }
+    ],
+    "audience": [
+      "Bağımsız sigorta acenteleri",
+      "Çok branşlı sigorta acenteleri",
+      "Birden çok sigorta şirketiyle çalışan brokerlar"
+    ],
+    "plans": "Solo: ücretsiz · Agency: 79 $/ay · Brokerage: teklif alınır"
+  }
+}

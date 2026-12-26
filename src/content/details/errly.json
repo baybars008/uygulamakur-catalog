@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Error and exception monitoring that captures stack traces, groups issues and alerts your team before users notice.",
+    "about": [
+      "When something breaks in production, Errly collects the error with its full stack trace and code frames, the breadcrumbs that led up to it, and the release it shipped in. Similar errors are grouped into one issue instead of flooding your inbox one at a time.",
+      "The dashboard gives you an issues cockpit with charts, a detail drawer per issue, and a releases view that flags regressions. Demo mode ships with realistic errors so you can explore the whole flow with no SDK, DSN or database set up."
+    ],
+    "features": [
+      {
+        "title": "Stack traces with code frames",
+        "text": "See the exact line that failed, with the surrounding code shown inline."
+      },
+      {
+        "title": "Breadcrumbs",
+        "text": "Follow the trail of events that led to an error before it happened."
+      },
+      {
+        "title": "Issue grouping",
+        "text": "Similar errors are grouped into a single issue so your team isn't drowning in duplicates."
+      },
+      {
+        "title": "Releases and regressions",
+        "text": "Track which release introduced or fixed an error."
+      },
+      {
+        "title": "Alert rules",
+        "text": "Route new or spiking issues to Slack or PagerDuty."
+      },
+      {
+        "title": "Issues cockpit",
+        "text": "A dashboard with charts, filters and a detail drawer for every issue."
+      }
+    ],
+    "audience": [
+      "Engineering teams running production apps",
+      "DevOps / SRE teams",
+      "Startups replacing a manual error-log habit",
+      "Agencies maintaining client apps"
+    ],
+    "plans": "Developer: free · Team: $29/month · Business: $199/month"
+  },
+  "tr": {
+    "lead": "Yığın izlerini yakalayan, benzer hataları gruplayan ve ekibinizi kullanıcıdan önce uyaran hata izleme.",
+    "about": [
+      "Üründe bir şey bozulduğunda Errly hatayı tam yığın izi ve kod çerçeveleriyle, öncesindeki olay izi (breadcrumb) ve hangi sürümde çıktığıyla birlikte kaydeder. Benzer hatalar tek tek gelen kutunuzu doldurmak yerine tek bir kayıtta gruplanır.",
+      "Panel size grafikli bir hata kokpiti, her kayıt için ayrıntı çekmecesi ve gerileme (regresyon) gösteren bir sürüm ekranı sunar. Demo modda gerçekçi hatalar gelir; SDK, DSN ya da veritabanı kurmadan tüm akışı gezebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Kod çerçeveli yığın izi",
+        "text": "Hatanın tam hangi satırda oluştuğunu, çevresindeki kodla birlikte görün."
+      },
+      {
+        "title": "Olay izi (breadcrumb)",
+        "text": "Hatadan önce yaşanan olayların izini takip edin."
+      },
+      {
+        "title": "Kayıt gruplama",
+        "text": "Benzer hatalar tek bir kayıtta birleşir, ekibiniz tekrarlarda boğulmaz."
+      },
+      {
+        "title": "Sürüm ve gerileme takibi",
+        "text": "Bir hatanın hangi sürümde çıktığını ya da düzeldiğini görün."
+      },
+      {
+        "title": "Uyarı kuralları",
+        "text": "Yeni ya da aniden artan kayıtları Slack ya da PagerDuty'ye yönlendirin."
+      },
+      {
+        "title": "Kayıt kokpiti",
+        "text": "Grafikler, filtreler ve her kayıt için ayrıntı çekmecesi olan bir panel."
+      }
+    ],
+    "audience": [
+      "Üründe çalışan mühendislik ekipleri",
+      "DevOps / SRE ekipleri",
+      "Elle hata günlüğü alışkanlığını bırakan girişimler",
+      "Müşteri uygulamalarını yöneten ajanslar"
+    ],
+    "plans": "Developer: ücretsiz · Team: 29 $/ay · Business: 199 $/ay"
+  }
+}

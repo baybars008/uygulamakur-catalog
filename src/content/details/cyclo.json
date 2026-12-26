@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A dark, keyboard-fast issue tracker that gives your software team a board, cycles and a roadmap in one place.",
+    "about": [
+      "Most teams end up juggling a spreadsheet, a chat thread and a half-used tracker just to know what's being worked on this week. Cyclo puts issues, cycles and the roadmap on one fast board so a status update stops being a meeting.",
+      "Drag a card across the board to change its status, switch to a filterable list grouped by status, priority or assignee, or open a cycle to see its burndown and remaining scope. Every issue ID and chart updates instantly, no page reload."
+    ],
+    "features": [
+      {
+        "title": "Drag-and-drop board",
+        "text": "Move issues across status columns with a stat row on top showing how the board is trending."
+      },
+      {
+        "title": "Filterable list view",
+        "text": "Group every issue by status, priority or assignee and scan the whole backlog in one table."
+      },
+      {
+        "title": "Cycles with burndown",
+        "text": "Run sprints as cycles and watch burndown and remaining scope update as issues close."
+      },
+      {
+        "title": "Roadmap view",
+        "text": "Lay projects out on a timeline so the team can see what's shipping and when."
+      },
+      {
+        "title": "Velocity chart",
+        "text": "Track how many issues the team closes per cycle to spot a slowdown early."
+      },
+      {
+        "title": "Keyboard-fast, bilingual UI",
+        "text": "Create an issue with a single keystroke and switch the whole interface between Turkish and English live."
+      }
+    ],
+    "audience": [
+      "Software and product teams",
+      "Startups replacing a spreadsheet tracker",
+      "Agencies running sprints for clients",
+      "Teams that want a dark, fast board without heavy setup"
+    ],
+    "plans": "Free · Startup: $8/user/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Yazılım ekibinize tek ekranda pano, cycle/sprint ve yol haritası sunan koyu temalı, klavye hızlı bir issue tracker.",
+    "about": [
+      "Çoğu ekip bu hafta kimin ne üzerinde çalıştığını anlamak için bir tabloya, bir sohbet geçmişine ve yarım kalmış bir takip aracına birden bakmak zorunda kalır. Cyclo issue'ları, cycle'ları ve yol haritasını tek hızlı panoda toplar; durum güncellemesi toplantı olmaktan çıkar.",
+      "Kartı sürükleyip durumunu değiştirin, durum/öncelik/atanan kişiye göre filtrelenebilen liste görünümüne geçin ya da bir cycle'ı açıp burndown ve kalan kapsamı görün. Sayfa yenilemeden her issue numarası ve grafik anında güncellenir."
+    ],
+    "features": [
+      {
+        "title": "Sürükle bırak pano",
+        "text": "Issue'ları durum sütunları arasında taşıyın, üstteki istatistik şeridinden panonun gidişatını görün."
+      },
+      {
+        "title": "Filtrelenebilir liste",
+        "text": "Her issue'yu durum, öncelik ya da atanan kişiye göre gruplayıp tüm birikimi tek tabloda tarayın."
+      },
+      {
+        "title": "Burndown'lı cycle'lar",
+        "text": "Sprintleri cycle olarak yürütün, issue'lar kapandıkça burndown ve kalan kapsam güncellensin."
+      },
+      {
+        "title": "Yol haritası görünümü",
+        "text": "Projeleri zaman çizelgesine yerleştirin, ekip neyin ne zaman çıkacağını görsün."
+      },
+      {
+        "title": "Hız (velocity) grafiği",
+        "text": "Ekibin cycle başına kapattığı issue sayısını takip edin, yavaşlamayı erken fark edin."
+      },
+      {
+        "title": "Klavye hızlı, iki dilli arayüz",
+        "text": "Tek tuşla issue oluşturun, arayüzü canlı olarak Türkçe ve İngilizce arasında değiştirin."
+      }
+    ],
+    "audience": [
+      "Yazılım ve ürün ekipleri",
+      "Tablo takibinden kurtulmak isteyen startup'lar",
+      "Müşterileri için sprint yürüten ajanslar",
+      "Ağır kurulum istemeyen, hızlı ve koyu temalı pano arayan ekipler"
+    ],
+    "plans": "Free · Startup: 8 $/kullanıcı/ay · Enterprise: teklif alınır"
+  }
+}

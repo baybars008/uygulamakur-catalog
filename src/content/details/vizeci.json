@@ -1,0 +1,81 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "A document and application tracker for visa offices, built around country checklists instead of a WhatsApp folder.",
+    "about": [
+      "A visa consultancy office usually runs on WhatsApp photos of document lists, a paper calendar for appointments, and a folder for receipts, so a single missing document can waste a long-awaited appointment slot, and a file nobody is watching can quietly miss a deadline. Vizeci puts every application in one file: a document checklist that filters itself by country and visa type, an 8-stage process, and a calendar for appointments and passport handover.",
+      "Clients submit a pre-application through a public form, and the office turns it into a case with a checklist where each document is marked present, missing or problematic. The customer only ever sees a link listing their outstanding documents, never the office's internal notes. Visa decisions are made by the consulate; this tool tracks the paperwork, not the outcome."
+    ],
+    "features": [
+      {
+        "title": "Country-filtered document checklist",
+        "text": "The required document list filters itself by destination country, visa type and employment status, instead of a static one-size-fits-all list."
+      },
+      {
+        "title": "8-stage case tracking",
+        "text": "Every case moves through 8 stages from first meeting to passport handover, with each one logged."
+      },
+      {
+        "title": "Passport and deadline alerts",
+        "text": "Flags cases with less than the required passport validity, open documents close to an appointment, or results pending past 20 days."
+      },
+      {
+        "title": "Client pre-application form",
+        "text": "A public link where clients submit destination, visa type, travel date and household size before a file is even opened."
+      },
+      {
+        "title": "Customer document-status link",
+        "text": "Clients get a link showing only their outstanding documents, nothing internal about fees or notes."
+      },
+      {
+        "title": "Fee and consultancy tracking separated",
+        "text": "Consultancy fees are tracked separately from consulate fees and third-party charges, with outstanding balance per client."
+      }
+    ],
+    "audience": [
+      "Visa consultancy offices",
+      "Travel agencies with a dedicated visa desk",
+      "Student consultancy offices handling visa paperwork"
+    ],
+    "plans": "Ücretsiz (ayda 10 dosya) · Ofis 449 TL/ay · Acente 999 TL/ay"
+  },
+  "tr": {
+    "lead": "WhatsApp klasörü yerine ülkeye göre süzülen evrak listesiyle çalışan bir vize başvuru takip paneli.",
+    "about": [
+      "Vize danışmanlık ofisinin işi genelde WhatsApp'tan gönderilen evrak listesi fotoğrafları, kağıt bir randevu takvimi ve dekontların durduğu bir klasörle yürür; tek bir eksik evrak uzun beklenen bir randevuyu boşa çıkarabilir, kimsenin izlemediği bir dosya sessizce süresini kaçırabilir. Vizeci her başvuruyu tek dosyada toplar: ülke ve vize türüne göre kendiliğinden süzülen evrak listesi, 8 aşamalı süreç, randevu ve pasaport teslim takvimi.",
+      "Müşteri herkese açık bir formdan ön başvurusunu bırakır, ofis bunu bir dosyaya çevirir; her evrak geldi, eksik ya da sorunlu diye işaretlenir. Müşteriye yalnızca açık evraklarını gösteren bir bağlantı gider, ofisin iç notları hiç görünmez. Vize kararını konsolosluk verir; bu araç sonucu değil evrak sürecini takip eder."
+    ],
+    "features": [
+      {
+        "title": "Ülkeye göre süzülen evrak listesi",
+        "text": "Gereken evrak listesi tek bir sabit liste yerine hedef ülke, vize türü ve meslek durumuna göre kendiliğinden süzülür."
+      },
+      {
+        "title": "8 aşamalı dosya takibi",
+        "text": "Her dosya ilk görüşmeden pasaport teslimine kadar 8 aşamadan geçer, her biri kayda geçer."
+      },
+      {
+        "title": "Pasaport ve süre uyarıları",
+        "text": "Gereken pasaport geçerliliğinin altındaki dosyaları, randevuya yakın açık evrakları ve 20 günü aşan sonuç beklemelerini işaretler."
+      },
+      {
+        "title": "Müşteri ön başvuru formu",
+        "text": "Dosya henüz açılmadan önce müşterinin ülke, vize türü, seyahat tarihi ve kişi sayısını bıraktığı herkese açık bir form."
+      },
+      {
+        "title": "Müşteriye özel evrak bağlantısı",
+        "text": "Müşteri yalnız kendi eksik evraklarını gösteren bir bağlantı alır; ücret ya da not gibi iç bilgiler hiç görünmez."
+      },
+      {
+        "title": "Ayrı ücret ve danışmanlık takibi",
+        "text": "Danışmanlık ücreti konsolosluk harcından ve aracı kurum bedelinden ayrı izlenir, her müşterinin açık bakiyesi görünür."
+      }
+    ],
+    "audience": [
+      "Vize danışmanlık ofisleri",
+      "Vize masası olan seyahat acenteleri",
+      "Vize evrakını takip eden öğrenci danışmanlık ofisleri"
+    ],
+    "plans": "Ücretsiz (ayda 10 dosya) · Ofis 449 TL/ay · Acente 999 TL/ay"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Team recognition, weekly wins and an HR visibility report, so no one's work goes unnoticed.",
+    "about": [
+      "A thank-you said in the hallway or in a chat group disappears by the next day. Takdir turns it into a record: someone sends a colleague recognition tied to a company value, everyone sees it in a feed, and reactions happen right there.",
+      "On top of the feed, a Friday three-line wins form, team goals with check-ins, a monthly points budget that funds a company reward catalog, and an HR report that flags the people who haven't been recognized in the last 30 days."
+    ],
+    "features": [
+      {
+        "title": "Recognition feed",
+        "text": "Send a colleague a short note tied to a company value, with an optional point amount; everyone can see and react to it."
+      },
+      {
+        "title": "Weekly wins form",
+        "text": "A three-line Friday form for what got done, plus a team summary by week and department."
+      },
+      {
+        "title": "Team goals and check-ins",
+        "text": "Goal cards with progress, a trend chart and a check-in history that managers can create and teams can update."
+      },
+      {
+        "title": "Points budget and reward catalog",
+        "text": "A monthly points budget funds a company-defined reward catalog; employees redeem points and HR approves the request."
+      },
+      {
+        "title": "HR visibility report",
+        "text": "Monthly summary, department density table, an 8-week heatmap and a list of employees who haven't been recognized recently."
+      },
+      {
+        "title": "Automatic badges",
+        "text": "Six built-in badge rules award recognition automatically based on activity in the feed."
+      }
+    ],
+    "audience": [
+      "HR teams and founders at 20-300 person companies",
+      "Software agencies and SMBs",
+      "Companies with warehouse or field operations teams",
+      "Call centers and retail chains"
+    ],
+    "plans": "Free up to 10 people · Team plan 49 TL/person/month · Enterprise: custom quote"
+  },
+  "tr": {
+    "lead": "Ekip içi takdir, haftalık kazanım ve İK için görünürlük raporu; kimse gözden kaçmasın.",
+    "about": [
+      "Koridorda ya da bir sohbet grubunda söylenen teşekkür ertesi gün unutulur. Takdir bunu kayda çevirir: biri bir çalışma arkadaşına şirket değerine bağlı bir takdir gönderir, herkes bunu akışta görür ve orada tepki verir.",
+      "Akışın üstüne Cuma günü üç maddelik kazanım formu, check-in'li ekip hedefleri, şirketin kendi ödül kataloğunu besleyen aylık puan bütçesi ve son 30 günde takdir almayan kişileri işaretleyen bir İK raporu eklenir."
+    ],
+    "features": [
+      {
+        "title": "Takdir akışı",
+        "text": "Bir çalışma arkadaşına şirket değerine bağlı kısa bir not ve isteğe bağlı puanla takdir gönderin; herkes görür ve tepki verir."
+      },
+      {
+        "title": "Haftalık kazanım formu",
+        "text": "Cuma günü üç maddelik 'bu hafta ne başardın' formu, hafta ve departmana göre ekip özeti."
+      },
+      {
+        "title": "Ekip hedefleri ve check-in",
+        "text": "İlerleme yüzdesi, grafik ve check-in geçmişi olan hedef kartları; yönetici oluşturur, ekip günceller."
+      },
+      {
+        "title": "Puan bütçesi ve ödül kataloğu",
+        "text": "Aylık puan bütçesi şirketin kendi ödül kataloğunu besler; çalışan puanla talep eder, İK onaylar."
+      },
+      {
+        "title": "İK görünürlük raporu",
+        "text": "Aylık özet, departman yoğunluğu tablosu, 8 haftalık ısı haritası ve yakın zamanda takdir almayan çalışanların listesi."
+      },
+      {
+        "title": "Kendiliğinden kazanılan rozetler",
+        "text": "Akıştaki etkinliğe göre altı yerleşik kural otomatik rozet verir."
+      }
+    ],
+    "audience": [
+      "20-300 kişilik şirketlerin İK ekipleri ve kurucuları",
+      "Yazılım ajansları ve KOBİ'ler",
+      "Operasyon/depo ekibi olan şirketler",
+      "Çağrı merkezleri ve mağaza zincirleri"
+    ],
+    "plans": "10 kişiye kadar ücretsiz · Ekip kişi başı 49 TL/ay · Kurumsal teklif"
+  }
+}

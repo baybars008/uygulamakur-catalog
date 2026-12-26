@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Assign drivers, track deliveries live on a map, and capture proof of delivery from one control tower.",
+    "about": [
+      "Routed is a dispatch control tower for last-mile delivery: assign a driver to a delivery, see the fleet's live load, and track every delivery's status from pickup to drop-off. It opens with a realistic set of demo deliveries, drivers, routes and delivery zones already loaded, so the whole control tower is visible before connecting anything.",
+      "Delivery proof such as a photo or signature is captured as part of the same flow and attached to the delivery record. Connecting a mapping provider turns the demo map and routes into real ones, and SMS alerts can keep a customer updated on their delivery's ETA."
+    ],
+    "features": [
+      {
+        "title": "Driver assignment",
+        "text": "Assign a driver to a delivery and see the whole fleet's live load at once."
+      },
+      {
+        "title": "Live delivery map",
+        "text": "Track every delivery's location and status on a map, from pickup to drop-off."
+      },
+      {
+        "title": "Delivery zones",
+        "text": "Group deliveries by zone to see where today's load is concentrated."
+      },
+      {
+        "title": "Proof of delivery",
+        "text": "Capture a photo or signature at drop-off and attach it to the delivery record."
+      },
+      {
+        "title": "Deliveries table",
+        "text": "Search, filter and sort every delivery, past and current, in one table."
+      },
+      {
+        "title": "Customer ETA alerts",
+        "text": "Send a text to the customer with their delivery's estimated arrival, once connected."
+      }
+    ],
+    "audience": [
+      "Courier and delivery companies",
+      "E-commerce brands running their own delivery fleet",
+      "Restaurants managing their own dispatch",
+      "Logistics teams coordinating several drivers"
+    ],
+    "plans": "Starter: free · Fleet: $149/month · Operations: $499/month"
+  },
+  "tr": {
+    "lead": "Sürücü atayın, teslimatları haritada canlı izleyin, teslimat kanıtını tek kontrol kulesinden toplayın.",
+    "about": [
+      "Routed, son-km teslimat için bir dispatch kontrol kulesidir: bir teslimata sürücü atayın, filonun canlı yükünü görün, her teslimatın durumunu alımdan teslime kadar izleyin. Panel örnek teslimatlar, sürücüler, rotalar ve bölgelerle hazır gelir; herhangi bir şey bağlamadan önce tüm kontrol kulesini görebilirsiniz.",
+      "Fotoğraf ya da imza gibi teslimat kanıtı aynı akışın parçası olarak alınır ve teslimat kaydına eklenir. Bir harita sağlayıcısı bağladığınızda örnek harita ve rotalar gerçeğe döner, SMS uyarıları müşteriyi teslimatın tahmini varış süresi hakkında bilgilendirebilir."
+    ],
+    "features": [
+      {
+        "title": "Sürücü ataması",
+        "text": "Bir teslimata sürücü atayın, tüm filonun canlı yükünü tek bakışta görün."
+      },
+      {
+        "title": "Canlı teslimat haritası",
+        "text": "Her teslimatın konumunu ve durumunu, alımdan teslime kadar haritada izleyin."
+      },
+      {
+        "title": "Teslimat bölgeleri",
+        "text": "Teslimatları bölgeye göre gruplayın, günün yükünün nerede yoğunlaştığını görün."
+      },
+      {
+        "title": "Teslimat kanıtı",
+        "text": "Teslim anında fotoğraf ya da imza alın, teslimat kaydına ekleyin."
+      },
+      {
+        "title": "Teslimat tablosu",
+        "text": "Geçmiş ve güncel her teslimatı tek tabloda arayın, filtreleyin, sıralayın."
+      },
+      {
+        "title": "Müşteriye varış uyarısı",
+        "text": "Bağlandığında müşteriye teslimatın tahmini varış süresini metin mesajıyla gönderin."
+      }
+    ],
+    "audience": [
+      "Kurye ve teslimat şirketleri",
+      "Kendi teslimat filosunu yöneten e-ticaret markaları",
+      "Kendi dispatch'ini yöneten restoranlar",
+      "Birden çok sürücüyü koordine eden lojistik ekipleri"
+    ],
+    "plans": "Starter: ücretsiz · Fleet: 149 $/ay · Operations: 499 $/ay"
+  }
+}

@@ -1,5 +1,5 @@
 ---
-name: "Dagit"
+name: "Dağıt"
 type: "kit"
 category: "Business SaaS"
 description: "Routes incoming leads to the right sales rep by rule."

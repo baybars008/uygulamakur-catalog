@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A real-estate visual studio that enhances phone photos, stages empty rooms and renders a drone-style tour video for any listing.",
+    "about": [
+      "Vista takes the photos an agent shot on their phone and quietly turns them into a listing-ready set: light, perspective and color get corrected, empty rooms are furnished with virtual staging in any style, and a scored drone-style tour video is rendered automatically.",
+      "A walkable, room-by-room virtual tour link is generated alongside the video, every image and video carries the agency's own logo and contact watermark, and the whole portfolio, from raw upload to published listing, is tracked in one panel. Vista works with your own API key for live generation; the demo shows example results with sample listings."
+    ],
+    "features": [
+      {
+        "title": "Automatic photo enhancement",
+        "text": "Dim, crooked or cluttered phone photos are corrected into balanced, straight, professional listing shots in one tap."
+      },
+      {
+        "title": "Virtual staging for empty rooms",
+        "text": "Furnish an empty room in seconds in any style, Scandinavian to industrial, with an automatic 'virtually staged' label on every staged image."
+      },
+      {
+        "title": "Drone-style tour video",
+        "text": "A smooth, scored tour video is rendered from the uploaded photos in vertical or landscape format, ready for Reels or a portal listing."
+      },
+      {
+        "title": "Walkable virtual tour",
+        "text": "Generate a room-by-room virtual tour link that buyers can explore on their own, without leaving home."
+      },
+      {
+        "title": "Portfolio tracking panel",
+        "text": "See every listing in one panel: which stage it's at, how many rooms are staged, and which portals it's live on."
+      },
+      {
+        "title": "Automatic brand watermark",
+        "text": "Your agency logo and contact details are applied to every generated image and video automatically, keeping every listing on-brand."
+      }
+    ],
+    "audience": [
+      "Real-estate agents and agencies",
+      "Architects and interior designers",
+      "Airbnb and short-term rental hosts",
+      "Portfolio managers running many listings at once"
+    ],
+    "plans": "Solo (free, 3 listings/month) · Office 899 TL/month · Agency 2,490 TL/month"
+  },
+  "tr": {
+    "lead": "Telefon fotoğraflarını iyileştiren, boş odaları döşeyen ve her ilan için drone-tarzı bir tanıtım videosu render eden emlak görsel stüdyosu.",
+    "about": [
+      "Vista, bir danışmanın telefonuyla çektiği fotoğrafları alır ve sessizce ilana hazır bir sete dönüştürür: ışık, perspektif ve renk düzeltilir, boş odalar istenen stilde sanal mobilyayla döşenir, fotoğraflardan müzikli bir drone-tarzı tanıtım videosu otomatik olarak render edilir.",
+      "Videonun yanında oda oda gezilebilen bir sanal tur linki üretilir, her görsel ve videoya ofisin kendi logosu ve iletişim bilgisi filigran olarak işlenir, ham yüklemeden yayındaki ilana kadar tüm portföy tek panelden takip edilir. Vista, canlı üretim için kendi API anahtarınızla çalışır; demo örnek ilanlarla örnek sonuçlar gösterir."
+    ],
+    "features": [
+      {
+        "title": "Otomatik foto iyileştirme",
+        "text": "Loş, eğri ya da dağınık telefon fotoğrafları tek dokunuşla dengeli, düz çizgili, profesyonel ilan görsellerine dönüştürülür."
+      },
+      {
+        "title": "Boş odalar için sanal staging",
+        "text": "Boş bir odayı saniyeler içinde istediğiniz stilde döşeyin, İskandinav'dan endüstriyele; her döşenen görsele otomatik 'sanal olarak döşenmiştir' etiketi eklenir."
+      },
+      {
+        "title": "Drone-tarzı tanıtım videosu",
+        "text": "Yüklenen fotoğraflardan dikey ya da yatay formatta akıcı, müzikli bir tanıtım videosu render edilir; Reels veya portal ilanına hazır çıkar."
+      },
+      {
+        "title": "Gezilebilir sanal tur",
+        "text": "Alıcıların evden çıkmadan kendi başlarına gezebileceği, oda oda gezilebilen bir sanal tur linki oluşturun."
+      },
+      {
+        "title": "Portföy takip paneli",
+        "text": "Tüm ilanlarınızı tek panelde görün: hangi aşamada, kaç oda döşenmiş, hangi portallarda yayında."
+      },
+      {
+        "title": "Otomatik marka filigranı",
+        "text": "Ofisinizin logosu ve iletişim bilgileri her üretilen görsele ve videoya otomatik olarak işlenir, her ilan markanıza sadık kalır."
+      }
+    ],
+    "audience": [
+      "Emlak danışmanları ve acenteler",
+      "Mimarlar ve iç mimarlar",
+      "Airbnb ve kısa dönem kiralama ev sahipleri",
+      "Aynı anda çok sayıda ilanı yöneten portföy yöneticileri"
+    ],
+    "plans": "Solo (ücretsiz, ayda 3 ilan) · Ofis 899 TL/ay · Acente 2.490 TL/ay"
+  }
+}

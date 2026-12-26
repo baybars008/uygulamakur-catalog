@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Turn a photo or a few specs into SEO-ready product titles and descriptions for your store.",
+    "about": [
+      "Sellers on Shopify, Trendyol and Ikas rewrite the same product copy over and over, trying to guess which words buyers actually search for. Describely turns a photo or a short spec sheet into a title and description built for search, in Turkish and English, so you stop starting from a blank box.",
+      "You paste specs or drop a photo into the Generator, and the catalog table tracks each product's status and SEO score. A keyword panel shows what shoppers are searching for, and before/after views let you compare your old copy with the new one before publishing."
+    ],
+    "features": [
+      {
+        "title": "Spec-to-copy generator",
+        "text": "Paste a few product specs or a photo and get an SEO title and description back, ready to edit."
+      },
+      {
+        "title": "Catalog with SEO score",
+        "text": "Every imported product shows a status and score so you know which listings still need work."
+      },
+      {
+        "title": "Keyword suggestions",
+        "text": "See searched terms related to your products to steer titles and descriptions toward real demand."
+      },
+      {
+        "title": "Before/after comparison",
+        "text": "Compare your current copy against the generated version before you decide to publish it."
+      },
+      {
+        "title": "Shopify import and sync",
+        "text": "Pull your product catalog in and push the generated copy straight back to your store."
+      },
+      {
+        "title": "Turkish and English output",
+        "text": "Generate listing copy in both languages from the same specs, useful for cross-border sellers."
+      }
+    ],
+    "audience": [
+      "Shopify store owners",
+      "Trendyol and Ikas sellers",
+      "E-commerce agencies managing multiple catalogs",
+      "Dropshippers listing many SKUs"
+    ],
+    "plans": "Counter: free · Store: 499 TL/month · Agency: 1.490 TL/month"
+  },
+  "tr": {
+    "lead": "Bir fotoğraf ya da birkaç ürün özelliğinden SEO uyumlu başlık ve açıklama çıkarın.",
+    "about": [
+      "Shopify, Trendyol ve Ikas satıcıları aynı ürün metnini defalarca yeniden yazar, alıcının hangi kelimeyle arama yaptığını tahmin etmeye çalışır. Describely bir fotoğraftan ya da kısa bir özellik listesinden, Türkçe ve İngilizce, aramaya uygun başlık ve açıklama çıkarır; böylece boş kutudan başlamazsınız.",
+      "Üretici ekranına özellikleri yapıştırır ya da fotoğraf bırakırsınız; katalog tablosu her ürünün durumunu ve SEO puanını gösterir. Anahtar kelime paneli alıcıların ne aradığını gösterir, önce/sonra karşılaştırması ise yayınlamadan önce eski metninizle yeni metni yan yana görmenizi sağlar."
+    ],
+    "features": [
+      {
+        "title": "Özellikten metne üretici",
+        "text": "Birkaç ürün özelliği ya da bir fotoğraf yapıştırın, düzenlemeye hazır SEO başlığı ve açıklaması çıksın."
+      },
+      {
+        "title": "SEO puanlı katalog",
+        "text": "İçeri aktarılan her ürün durum ve puanla gösterilir; hangi ilanın hâlâ iş istediğini görürsünüz."
+      },
+      {
+        "title": "Anahtar kelime önerileri",
+        "text": "Ürünlerinizle ilgili aranan terimleri görün, başlık ve açıklamayı gerçek talebe göre yazın."
+      },
+      {
+        "title": "Önce/sonra karşılaştırma",
+        "text": "Yayınlamadan önce mevcut metninizi üretilen sürümle yan yana karşılaştırın."
+      },
+      {
+        "title": "Shopify içe aktarma ve senkron",
+        "text": "Ürün kataloğunuzu içeri alın, üretilen metni doğrudan mağazanıza geri gönderin."
+      },
+      {
+        "title": "Türkçe ve İngilizce çıktı",
+        "text": "Aynı özelliklerden hem Türkçe hem İngilizce ilan metni üretin, sınır ötesi satış için kullanışlı."
+      }
+    ],
+    "audience": [
+      "Shopify mağaza sahipleri",
+      "Trendyol ve Ikas satıcıları",
+      "Birden çok kataloğu yöneten e-ticaret ajansları",
+      "Çok sayıda ürünü listeleyen dropshipping satıcıları"
+    ],
+    "plans": "Tezgah: ücretsiz · Mağaza: 499 TL/ay · Ajans: 1.490 TL/ay"
+  }
+}

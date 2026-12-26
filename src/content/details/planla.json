@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Plan every social post on one calendar, preview it per platform, and let AI draft the caption and hashtags.",
+    "about": [
+      "Small businesses and creators post on Instagram, X, Facebook and LinkedIn but rarely plan ahead, so content gets scattered and inconsistent. Planla puts every post on one calendar: write it, preview how it looks per platform, and schedule it for a future date.",
+      "An \"AI suggest\" button can draft a caption and hashtags for a post. Without an API key it hands back a ready sample draft; with your own Anthropic key connected it writes a real suggestion. Planla plans and drafts content, it does not auto-publish: a scheduled post is copied and shared manually, or through a publishing integration you add."
+    ],
+    "features": [
+      {
+        "title": "Weekly content calendar",
+        "text": "See every planned post for the week at a glance, across Instagram, X, Facebook and LinkedIn."
+      },
+      {
+        "title": "Composer with live preview",
+        "text": "Write a post and watch it render the way it will actually look on the platform you picked."
+      },
+      {
+        "title": "AI caption and hashtags",
+        "text": "Get a draft caption and hashtag set for your post; connect your own key for real suggestions, or use the ready sample text."
+      },
+      {
+        "title": "Schedule ahead",
+        "text": "Put a post on a future date so the week's content is decided before it starts."
+      },
+      {
+        "title": "Add more platforms",
+        "text": "The platform list lives in a single file, so a new channel can be added without reworking the calendar."
+      },
+      {
+        "title": "No per-post cost",
+        "text": "The calendar, composer and preview all run in your browser, so planning itself never adds a usage fee."
+      }
+    ],
+    "audience": [
+      "Small business owners and creators",
+      "Social media managers",
+      "Agencies running several brand accounts",
+      "E-commerce sellers posting regularly"
+    ],
+    "plans": "Free trial · Pro 149 TL/month · Agency 449 TL/month"
+  },
+  "tr": {
+    "lead": "Sosyal medya gönderilerinizi tek takvimde planlayın, platforma göre önizleyin, yapay zekadan başlık ve hashtag önerisi alın.",
+    "about": [
+      "Küçük işletmeler ve içerik üreticileri Instagram, X, Facebook ve LinkedIn'de paylaşım yapıyor ama çoğu zaman önceden planlamıyor; içerik dağınık ve düzensiz kalıyor. Planla her gönderiyi tek bir takvimde toplar: yazın, platforma göre nasıl göründüğünü önizleyin, ileri bir tarihe koyun.",
+      "\"AI öner\" düğmesi gönderiniz için başlık ve hashtag taslağı çıkarır. Anahtar bağlı değilse hazır örnek bir metin verir; kendi Anthropic anahtarınızı eklediğinizde gerçek bir öneri yazar. Planla planlama ve hazır metin sağlar, otomatik yayınlamaz: planlanan gönderi kopyalanıp elle paylaşılır ya da eklediğiniz bir yayın entegrasyonuyla gönderilir."
+    ],
+    "features": [
+      {
+        "title": "Haftalık içerik takvimi",
+        "text": "Instagram, X, Facebook ve LinkedIn'deki tüm planlanmış gönderileri haftalık olarak tek bakışta görün."
+      },
+      {
+        "title": "Canlı önizlemeli yazım ekranı",
+        "text": "Gönderiyi yazın, seçtiğiniz platformda gerçekte nasıl görüneceğini anında izleyin."
+      },
+      {
+        "title": "AI başlık ve hashtag",
+        "text": "Gönderiniz için başlık ve hashtag taslağı alın; gerçek öneri için kendi anahtarınızı bağlayın, yoksa hazır örnek metni kullanın."
+      },
+      {
+        "title": "İleri tarihe planlama",
+        "text": "Bir gönderiyi gelecek bir tarihe koyun, haftanın içeriği başlamadan karara bağlansın."
+      },
+      {
+        "title": "Yeni platform ekleme",
+        "text": "Platform listesi tek bir dosyada tutulur, takvimi yeniden kurmadan yeni bir kanal eklenebilir."
+      },
+      {
+        "title": "İşlem başına ücret yok",
+        "text": "Takvim, yazım ekranı ve önizleme tarayıcınızda çalışır; planlamanın kendisi ek bir kullanım ücreti getirmez."
+      }
+    ],
+    "audience": [
+      "Küçük işletme sahipleri ve içerik üreticileri",
+      "Sosyal medya yöneticileri",
+      "Birden çok marka hesabı yöneten ajanslar",
+      "Düzenli paylaşım yapan e-ticaret satıcıları"
+    ],
+    "plans": "Deneme ücretsiz · Pro 149 TL/ay · Ajans 449 TL/ay"
+  }
+}

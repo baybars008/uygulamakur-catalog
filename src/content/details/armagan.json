@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "A gift registry and contribution pool for weddings, engagements, trousseaus and baby showers, shared by link or QR code.",
+    "about": [
+      "At a wedding or baby shower, the same pot set shows up three times because no one knows who already bought what. Trousseau shopping gets tracked in a notebook or a scrolling WhatsApp thread, and asking guests to chip in for a honeymoon fund usually means sharing a bank account number, which feels awkward for the guest and leaves the couple with no record of who gave what.",
+      "Armağan lets a couple or parent-to-be build a list of products, experiences and contribution pools, then share it by link or a QR code printed on the invitation. A guest opens it without signing up, reserves an item so it locks for everyone else, or contributes a fixed or custom amount to a pool. The list owner sees who gave what and sends a thank-you over WhatsApp with one tap."
+    ],
+    "features": [
+      {
+        "title": "Products, experiences and pools together",
+        "text": "One list can mix physical gifts, experience vouchers and contribution pools such as a honeymoon fund or a down-payment pool."
+      },
+      {
+        "title": "No duplicate gifts",
+        "text": "Once a guest reserves an item it locks for everyone else, and multi-quantity items show exactly how many are left."
+      },
+      {
+        "title": "Guest page with no sign-up",
+        "text": "Guests open the list from a link or QR code, reserve an item or send an amount, and leave a short note, all without creating an account."
+      },
+      {
+        "title": "Thank-you tracking",
+        "text": "The owner's panel shows who gave what, who still needs a thank-you, and opens a pre-filled WhatsApp message with one tap."
+      },
+      {
+        "title": "Occasion templates and cover themes",
+        "text": "Starter checklists for trousseau, baby and new-home lists plus seven cover themes, each with its own font pairing."
+      },
+      {
+        "title": "Shareable link, QR and printable cards",
+        "text": "Copy the list link, show a QR code, or print a card pack that fits in the same envelope as the invitation."
+      }
+    ],
+    "audience": [
+      "Couples planning a wedding or engagement",
+      "Parents-to-be",
+      "Wedding planners and organizers",
+      "Trousseau, homeware and appliance stores"
+    ],
+    "plans": "299 TL per list, or free for the couple with a small service fee on guest contributions"
+  },
+  "tr": {
+    "lead": "Düğün, nişan, çeyiz ve baby shower için hediye listesi ve katkı havuzu; bağlantı ya da QR ile paylaşılır.",
+    "about": [
+      "Düğünde ya da baby shower'da aynı tencere seti üç kez geliyor çünkü kimse kimin ne aldığını bilmiyor. Çeyiz takibi defterde ya da uzayıp giden bir WhatsApp mesajında yürüyor, balayı fonuna katkı istemek ise genelde IBAN paylaşmak demek; bu hem misafire garip geliyor hem de çifte kimin ne verdiğine dair hiçbir kayıt bırakmıyor.",
+      "Armağan, çiftin ya da ebeveyn adayının ürün, deneyim ve katkı havuzu kalemlerinden bir liste kurmasını sağlar; bağlantı ya da davetiyeye basılan QR ile paylaşılır. Misafir üye olmadan listeyi açar, bir kalemi 'ben alıyorum' der (kalem herkes için kilitlenir) ya da havuza sabit veya serbest bir tutarla katkı yapar. Liste sahibi kimin ne verdiğini görür, tek dokunuşla WhatsApp'tan teşekkür eder."
+    ],
+    "features": [
+      {
+        "title": "Ürün, deneyim ve havuz bir arada",
+        "text": "Tek listede fiziksel hediyeler, deneyim kuponları ve balayı fonu ya da ev peşinatı gibi katkı havuzları birlikte durur."
+      },
+      {
+        "title": "Çift alım yok",
+        "text": "Bir misafir bir kalemi rezerve ettiğinde o kalem herkes için kilitlenir; çok adetli kalemde kalan adet açıkça görünür."
+      },
+      {
+        "title": "Üyeliksiz misafir sayfası",
+        "text": "Misafir bağlantı ya da QR'dan listeyi açar, kalemi rezerve eder ya da tutar gönderir, kısa bir not bırakır; hiçbir hesap açmaz."
+      },
+      {
+        "title": "Teşekkür takibi",
+        "text": "Liste sahibinin panelinde kimin ne verdiği ve kimin teşekkürünün bekleyen olduğu görünür; tek dokunuşla hazır WhatsApp mesajı açılır."
+      },
+      {
+        "title": "Etkinlik şablonları ve kapak temaları",
+        "text": "Çeyiz, bebek ve yeni ev listeleri için hazır kontrol listeleri, her biri farklı font eşleşmesine sahip yedi kapak teması."
+      },
+      {
+        "title": "Bağlantı, QR ve yazdırılabilir kart",
+        "text": "Liste bağlantısını kopyalayın, QR gösterin ya da davetiyeyle aynı zarfa giren bir kart paketi yazdırın."
+      }
+    ],
+    "audience": [
+      "Evlenecek çiftler",
+      "Ebeveyn adayları",
+      "Düğün organizatörleri",
+      "Çeyiz, züccaciye ve beyaz eşya mağazaları"
+    ],
+    "plans": "Liste başı 299 TL ya da çifte ücretsiz, misafirin katkısında küçük bir hizmet bedeli"
+  }
+}

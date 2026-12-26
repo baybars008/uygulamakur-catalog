@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import DemoCard from './DemoCard.astro';
 import { getCollection } from 'astro:content';
 import { categoryName, ui, type Lang } from '../i18n/ui';
+import { cardFacts } from '../pictures';
 
 interface Props {
   lang: Lang;
@@ -16,6 +17,8 @@ const allDemos = await getCollection('demos');
 const demos = allDemos
   .map((d) => ({ slug: d.id, ...d.data }))
   .sort((a, b) => Number(b.featured) - Number(a.featured) || a.name.localeCompare(b.name));
+
+const facts = await cardFacts(lang);
 
 const kitCount = demos.filter((d) => d.type === 'kit').length;
 const nuvexCount = demos.filter((d) => d.type === 'nuvex').length;
@@ -45,8 +48,9 @@ const nuvexCount = demos.filter((d) => d.type === 'nuvex').length;
             name={demo.name}
             type={demo.type}
             category={categoryName(lang, demo)}
-            description={lang === 'tr' && demo.descriptionTr ? demo.descriptionTr : demo.description}
-            screenshot={demo.screenshot}
+            description={facts.get(demo.slug)?.lead ?? (lang === 'tr' && demo.descriptionTr ? demo.descriptionTr : demo.description)}
+            audience={facts.get(demo.slug)?.audience}
+            screenshot={facts.get(demo.slug)?.picture ?? demo.screenshot}
             detailHref={`${prefix}/demos/${demo.slug}`}
             typeLabel={demo.type === 'kit' ? t.tag_kit : t.tag_sector}
           />

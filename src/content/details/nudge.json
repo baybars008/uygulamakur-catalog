@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Small social-proof popups for your site: recent sales, live visitor counts, reviews and low-stock urgency.",
+    "about": [
+      "Nudge adds the little toast notifications that show a visitor someone else just bought, signed up or left a review, plus live visitor counts and low-stock warnings, the kind of nudges that turn a browsing visitor into a buyer.",
+      "Campaigns can be toggled on and off from a dashboard that shows conversion charts and an A/B comparison, with an install snippet you drop into your site once. It connects to Shopify orders or Stripe payments through webhooks so real sales trigger real notifications, and works with demo data when nothing is connected."
+    ],
+    "features": [
+      {
+        "title": "Recent-sale popups",
+        "text": "A toast shows a visitor's recent purchase to build trust at the moment someone is deciding to buy."
+      },
+      {
+        "title": "Live visitor counts",
+        "text": "A running count of people currently on the page, shown as a small notification."
+      },
+      {
+        "title": "Signup and review streams",
+        "text": "Recent signups and reviews surface as the same style of toast notification."
+      },
+      {
+        "title": "Low-stock urgency",
+        "text": "A warning notification when stock on a product is running low."
+      },
+      {
+        "title": "A/B testing panel",
+        "text": "Compare notification variants against each other with conversion data behind each one."
+      },
+      {
+        "title": "One-line install snippet",
+        "text": "A single script tag wires the widget into any site; it streams live events from an edge endpoint."
+      }
+    ],
+    "audience": [
+      "E-commerce stores",
+      "SaaS products wanting social proof on their marketing pages"
+    ],
+    "plans": "Starter: free · Growth: $39/month · Scale: $129/month"
+  },
+  "tr": {
+    "lead": "Siteniz için küçük sosyal kanıt bildirimleri: son satışlar, canlı ziyaretçi sayısı, yorumlar ve az-kaldı uyarısı.",
+    "about": [
+      "Nudge, bir ziyaretçiye başka birinin az önce satın aldığını, kaydolduğunu ya da yorum bıraktığını gösteren küçük bildirimleri ekler; canlı ziyaretçi sayısı ve az-kaldı uyarısıyla birlikte, gezinen ziyaretçiyi alıcıya çeviren türden dürtüler verir.",
+      "Kampanyalar dönüşüm grafikleri ve A/B karşılaştırması gösteren bir panelden açılıp kapatılır; siteye bir kere eklenen kurulum kodu kullanılır. Shopify siparişleri ya da Stripe ödemeleriyle webhook üzerinden bağlanıp gerçek satışları gerçek bildirime dönüştürür, hiçbir şey bağlı değilken demo veriyle çalışır."
+    ],
+    "features": [
+      {
+        "title": "Son satış bildirimi",
+        "text": "Ziyaretçinin satın almaya karar verdiği anda başka birinin yakın zamanda aldığını gösteren bir bildirim."
+      },
+      {
+        "title": "Canlı ziyaretçi sayısı",
+        "text": "O anda sayfada olan kişi sayısını küçük bir bildirim olarak gösterir."
+      },
+      {
+        "title": "Kayıt ve yorum akışı",
+        "text": "Son kayıtlar ve yorumlar aynı bildirim tarzıyla gösterilir."
+      },
+      {
+        "title": "Az kaldı uyarısı",
+        "text": "Bir ürünün stoğu azaldığında uyarı bildirimi verir."
+      },
+      {
+        "title": "A/B test paneli",
+        "text": "Bildirim varyantlarını birbirine karşı, altlarındaki dönüşüm veriyle karşılaştırır."
+      },
+      {
+        "title": "Tek satır kurulum kodu",
+        "text": "Tek bir script etiketi widget'ı siteye bağlar; canlı olayları bir uç noktadan akıtır."
+      }
+    ],
+    "audience": [
+      "E-ticaret siteleri",
+      "Pazarlama sayfasına sosyal kanıt isteyen SaaS ürünleri"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 39 $/ay · Scale: 129 $/ay"
+  }
+}

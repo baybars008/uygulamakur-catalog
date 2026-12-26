@@ -1,5 +1,5 @@
 ---
-name: "Kaydir"
+name: "Kaydır"
 type: "kit"
 category: "SaaS Kit"
 description: "Studio that writes and designs Instagram and LinkedIn carousels."

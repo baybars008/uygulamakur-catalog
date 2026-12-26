@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "A sprint and interval coach for your phone, with a Turkish voice timer and a program that adapts each week.",
+    "about": [
+      "The thing stopping most people from getting back into shape is time: driving to a gym, or a long run with no real plan. Depar answers a short health screening, then builds an 8-12 week program around your age, level, goal and environment.",
+      "The workout screen shows a big countdown with sprint and rest colors and speaks the cues out loud in Turkish, so you don't have to look at your phone mid-run. After each week you rate the effort, and the next week gets easier or harder on its own."
+    ],
+    "features": [
+      {
+        "title": "Health screening",
+        "text": "A 7-question screening sets your starting level and flags anyone who should stick to walking or see a doctor first."
+      },
+      {
+        "title": "8-12 week program",
+        "text": "Builds a progressive plan from walk-run intervals up to short sprints, based on your level and goal."
+      },
+      {
+        "title": "Turkish voice timer",
+        "text": "Large countdown with sprint/rest colors and spoken cues, so the workout runs without looking at the screen."
+      },
+      {
+        "title": "Weekly auto-adaptation",
+        "text": "Rate each week's effort and the next week automatically gets lighter or stays on track."
+      },
+      {
+        "title": "Progress tracking",
+        "text": "Tracks a conditioning score, streaks, weekly workload and 100m/200m time trials over the program."
+      },
+      {
+        "title": "White-label for clubs",
+        "text": "Personal trainers, clubs and academies can distribute the same program under their own brand."
+      }
+    ],
+    "audience": [
+      "People who want to get fit without long training hours",
+      "Personal trainers",
+      "Sports clubs and football academies",
+      "Gyms offering running programs"
+    ],
+    "plans": "129 TL/month or 899 TL/year; club white-label from 1,990 TL/month"
+  },
+  "tr": {
+    "lead": "Telefonda sesli komutlu sprint ve aralık koçu; program her hafta kendi kendine ayarlanır.",
+    "about": [
+      "Çoğu kişiyi spora dönmekten alıkoyan şey zamandır: salona gidip gelmek ya da planı belirsiz uzun koşular. Depar kısa bir sağlık taramasıyla başlar, yaşına, düzeyine, hedefine ve ortamına göre 8-12 haftalık bir program kurar.",
+      "Antrenman ekranında sprint ve dinlenme renkleriyle büyük bir geri sayım görünür, Türkçe sesli komutlar koşarken telefona bakmanızı gerektirmez. Her hafta sonu zorluğu puanlarsınız, sonraki hafta buna göre kendiliğinden hafifler ya da aynı tempoda devam eder."
+    ],
+    "features": [
+      {
+        "title": "Sağlık taraması",
+        "text": "7 soruluk tarama başlangıç düzeyini belirler, yalnızca yürümesi gereken ya da hekimine danışması gerekenleri işaretler."
+      },
+      {
+        "title": "8-12 haftalık program",
+        "text": "Yürü-koş aralıklarından kısa sprintlere ilerleyen, düzey ve hedefe göre kurulan bir plan hazırlar."
+      },
+      {
+        "title": "Türkçe sesli zamanlayıcı",
+        "text": "Sprint ve dinlenme renkleriyle büyük geri sayım ve sesli komutlarla antrenman telefona bakmadan sürer."
+      },
+      {
+        "title": "Haftalık kendiliğinden ayar",
+        "text": "Haftanın zorluğunu puanlayın, sonraki hafta buna göre otomatik olarak hafifler ya da aynı kalır."
+      },
+      {
+        "title": "İlerleme takibi",
+        "text": "Kondisyon puanını, seri takvimini, haftalık iş yükünü ve 100m/200m zaman testlerini kaydeder."
+      },
+      {
+        "title": "Kulüpler için beyaz etiket",
+        "text": "Antrenörler, kulüpler ve akademiler aynı programı kendi markasıyla sporcularına dağıtabilir."
+      }
+    ],
+    "audience": [
+      "Kısa sürede formda kalmak isteyenler",
+      "Kişisel antrenörler",
+      "Spor kulüpleri ve futbol akademileri",
+      "Koşu programı sunmak isteyen spor salonları"
+    ],
+    "plans": "129 TL/ay ya da 899 TL/yıl; kulüp beyaz etiket 1.990 TL/aydan"
+  }
+}

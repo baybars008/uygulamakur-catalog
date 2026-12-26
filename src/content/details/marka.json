@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A brand generator that turns a one-line brief into a logo set, a color palette, a font pairing and social templates in seconds.",
+    "about": [
+      "Getting a brand identity made the old way means a freelancer's invoice, an agency's quote, or weeks of back-and-forth revisions before the colors and fonts even agree with each other. Marka collapses that into a single brief: describe the business in a sentence, pick an industry and a mood, and a full identity comes back in under a minute.",
+      "The output is a complete system, not just a logo: dozens of vector logo variants to choose from, an accessible five-color palette, a tested heading-and-body font pairing, and social templates with the brand already applied. Everything exports as SVG, PNG and a brand-guide PDF, with full rights staying with the person who made it. Live generation needs your own API keys; the demo itself runs on sample brands and logos."
+    ],
+    "features": [
+      {
+        "title": "Instant logo generation",
+        "text": "Dozens of geometric logo variants, monogram, emblem or wordmark, come back from a single brief as real, scalable vector files."
+      },
+      {
+        "title": "Color palette engine",
+        "text": "A five-color palette tuned to the industry and mood is generated with accessible contrast ratios, with HEX, RGB and OKLCH codes ready to copy."
+      },
+      {
+        "title": "Font pairing",
+        "text": "A tested heading, body and accent combination is suggested with a live type specimen, built on real licensed font families."
+      },
+      {
+        "title": "Social templates",
+        "text": "Post, story, cover and avatar templates come with the brand already applied and ready to download."
+      },
+      {
+        "title": "Brand board",
+        "text": "Logo, palette, fonts and templates sit on one shareable board that can be sent to a team or client with a single link."
+      },
+      {
+        "title": "Export & brand guide",
+        "text": "The full kit exports as SVG and PNG logos, font files and a ready brand-guide PDF, with full commercial rights included."
+      }
+    ],
+    "audience": [
+      "Founders launching a business without a design budget",
+      "Freelancers who want a consistent personal brand",
+      "Agencies pitching several directions quickly",
+      "Indie hackers who want logo and palette files straight into their codebase"
+    ],
+    "plans": "Free · Studio: $19/month · Agency: $59/month"
+  },
+  "tr": {
+    "lead": "Tek cümlelik bir brief'i saniyeler içinde logo setine, renk paletine, font eşleşmesine ve sosyal medya şablonlarına çeviren bir marka kimliği üretici.",
+    "about": [
+      "Eski yöntemle bir marka kimliği almak demek bir freelancer'ın faturası, bir ajansın teklifi ya da renklerle fontlar birbirini tutmadan önce haftalarca süren revizyon turları demektir. Marka bunu tek bir brief'e indirir: işi bir cümleyle anlatın, sektör ve ruh hali seçin, bir dakikadan kısa sürede tam bir kimlik gelsin.",
+      "Çıktı sadece bir logo değil, tam bir sistemdir: aralarından seçilecek düzinelerce vektör logo varyantı, erişilebilir beş renkli bir palet, denenmiş başlık-gövde font eşleşmesi ve markası otomatik uygulanmış sosyal medya şablonları. Her şey SVG, PNG ve bir marka kılavuzu PDF'i olarak dışa aktarılır, tam haklar üreten kişide kalır. Canlı üretim kendi API anahtarlarınızı gerektirir; demonun kendisi örnek markalar ve logolarla çalışır."
+    ],
+    "features": [
+      {
+        "title": "Anında logo üretimi",
+        "text": "Tek bir brief'ten monogram, amblem ya da harf işareti gibi düzinelerce geometrik logo varyantı, gerçek ve ölçeklenebilir vektör dosyası olarak gelir."
+      },
+      {
+        "title": "Renk paleti motoru",
+        "text": "Sektöre ve ruh haline göre beş renkli bir palet, erişilebilir kontrast oranlarıyla üretilir; HEX, RGB ve OKLCH kodları kopyalanmaya hazırdır."
+      },
+      {
+        "title": "Font eşleştirme",
+        "text": "Başlık, gövde ve vurgu için denenmiş bir kombinasyon, canlı bir tipografi örneğiyle önerilir; gerçek, lisanslı font ailelerine dayanır."
+      },
+      {
+        "title": "Sosyal medya şablonları",
+        "text": "Gönderi, story, kapak ve avatar şablonları markası otomatik uygulanmış halde indirmeye hazır gelir."
+      },
+      {
+        "title": "Marka panosu",
+        "text": "Logo, palet, fontlar ve şablonlar tek bir paylaşılabilir panoda toplanır, tek bir linkle ekibe ya da müşteriye gönderilebilir."
+      },
+      {
+        "title": "Dışa aktarma ve marka kılavuzu",
+        "text": "Tam kit SVG ve PNG logolar, font dosyaları ve hazır bir marka kılavuzu PDF'i olarak dışa aktarılır, tam ticari haklar dahildir."
+      }
+    ],
+    "audience": [
+      "Tasarım bütçesi olmadan iş kuran girişimciler",
+      "Tutarlı bir kişisel marka isteyen freelancer'lar",
+      "Birden fazla yönü hızlıca sunan ajanslar",
+      "Logo ve palet dosyalarını doğrudan koduna almak isteyen indie hacker'lar"
+    ],
+    "plans": "Free · Studio: 19 $/ay · Agency: 59 $/ay"
+  }
+}

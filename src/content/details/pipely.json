@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A drag-and-drop sales pipeline your team will actually keep updated, with contacts, daily tasks and a live quota tracker.",
+    "about": [
+      "Pipely is a sales CRM built around a visual pipeline you drag deals across, from lead to qualified, proposal, negotiation and won, instead of a spreadsheet that stops getting updated after the first week.",
+      "Every deal ties back to a contact and a company, daily tasks like calls and meetings appear right on the dashboard, and a quota card shows how much of this month's target is already closed. A rep leaderboard tracks wins and revenue per rep, so performance is visible across the team."
+    ],
+    "features": [
+      {
+        "title": "Drag-and-drop pipeline",
+        "text": "Move a deal across stages and watch pipeline value and win rate recompute live."
+      },
+      {
+        "title": "Deals and contacts",
+        "text": "Every deal links to a contact and a company, viewable from either direction."
+      },
+      {
+        "title": "Daily activities",
+        "text": "Calls, tasks and meetings due today appear as a checklist you work through."
+      },
+      {
+        "title": "Quota tracking",
+        "text": "A quota card on the dashboard shows how much of this month's target is already closed and exactly how much revenue is left to go."
+      },
+      {
+        "title": "Rep leaderboard",
+        "text": "Deals won, win rate and revenue closed per sales rep, ranked on the dashboard so performance is visible across the team."
+      },
+      {
+        "title": "Board or list view with owner filters",
+        "text": "Switch the pipeline between a Kanban board and a flat list, and filter every deal by owner to see exactly what each rep is working on."
+      }
+    ],
+    "audience": [
+      "Small and mid-size sales teams",
+      "Teams that have outgrown a spreadsheet-based pipeline"
+    ],
+    "plans": "Starter: free · Growth: $29/user/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Ekibinizin gerçekten güncel tuttuğu sürükle-bırak satış hattı; kişiler, günlük görevler ve canlı kota takibiyle birlikte.",
+    "about": [
+      "Pipely, aday'dan nitelikli, teklif, pazarlık ve kazanıldı'ya kadar sürükleyerek taşıdığınız görsel bir hat etrafında kurulmuş bir satış CRM'i; ilk hafta sonunda güncellenmeyi bırakan Excel yerine.",
+      "Her fırsat bir kişiye ve şirkete bağlanır, bugünün görüşme ve toplantıları doğrudan panelde görünür, bir kota kartı bu ayki hedefin ne kadarının kapandığını gösterir. Bir temsilci sıralaması her temsilcinin kazandığı fırsat sayısını ve gelirini gösterir, performans ekip genelinde görünür olur."
+    ],
+    "features": [
+      {
+        "title": "Sürükle-bırak satış hattı",
+        "text": "Fırsatı aşamalar arasında taşıyın; hat değeri ve kazanma oranı canlı yeniden hesaplanır."
+      },
+      {
+        "title": "Fırsat ve kişiler",
+        "text": "Her fırsat bir kişiye ve şirkete bağlanır, iki yönden de görüntülenir."
+      },
+      {
+        "title": "Günlük görevler",
+        "text": "Bugünün görüşme ve toplantıları bir kontrol listesi olarak görünür."
+      },
+      {
+        "title": "Kota takibi",
+        "text": "Panelde yer alan bir kota kartı, bu ayki hedefin ne kadarının kapandığını ve kalan gelir miktarını gösterir."
+      },
+      {
+        "title": "Temsilci sıralaması",
+        "text": "Her satış temsilcisinin kazandığı fırsat sayısı, kazanma oranı ve kapattığı gelir panelde sıralanır."
+      },
+      {
+        "title": "Pano veya liste görünümü, sahip filtresi",
+        "text": "Pipeline'ı pano (Kanban) ya da düz liste görünümünde izleyin, her fırsatı sahibine göre filtreleyerek kimin ne üzerinde çalıştığını görün."
+      }
+    ],
+    "audience": [
+      "Küçük ve orta ölçekli satış ekipleri",
+      "Excel tabanlı satış takibini aşan ekipler"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 29 $/kullanıcı/ay · Scale: teklif alınır"
+  }
+}

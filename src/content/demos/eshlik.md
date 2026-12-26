@@ -1,5 +1,5 @@
 ---
-name: "Eslik"
+name: "Eşlik"
 type: "kit"
 category: "Business SaaS"
 description: "Matches clients with the right psychologist. First session is free."

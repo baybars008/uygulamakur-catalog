@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Generates a professional email signature that actually survives Gmail and Outlook, ready to copy in one click.",
+    "about": [
+      "Enter your details, pick a template and a brand color, and get a signature built with tables and inline styles instead of modern CSS, the format that keeps Gmail and Outlook from breaking it. Copy it straight into your email client's signature box with rich formatting intact.",
+      "No design tools, no code and nothing billed per signature: everything runs in the browser, and a team's saved signatures stay there for reuse across the whole office."
+    ],
+    "features": [
+      {
+        "title": "3 templates, 6 brand colors",
+        "text": "Pick from Classic, Strip or Minimal layouts, each in six accent colors."
+      },
+      {
+        "title": "Gmail/Outlook-safe output",
+        "text": "Table-based, inline-styled, web-safe output that holds up in real email clients, not just a preview."
+      },
+      {
+        "title": "One-click copy",
+        "text": "Copy the signature with full rich formatting straight into your email client."
+      },
+      {
+        "title": "HTML download",
+        "text": "Download the signature as a single standalone HTML file."
+      },
+      {
+        "title": "Team signatures saved locally",
+        "text": "Save multiple team members' signatures for quick reuse."
+      },
+      {
+        "title": "No per-signature cost",
+        "text": "Runs entirely in the browser, with nothing billed per signature generated."
+      }
+    ],
+    "audience": [
+      "Corporate teams standardizing their email look",
+      "Real estate and insurance offices",
+      "Consultants and freelancers",
+      "Agencies"
+    ],
+    "plans": "Free trial · Pro 199 TL/month"
+  },
+  "tr": {
+    "lead": "Gmail ve Outlook'ta gerçekten bozulmayan, tek tıkla kopyalanan profesyonel e-posta imzası üretir.",
+    "about": [
+      "Bilgilerinizi girin, bir şablon ve marka rengi seçin; modern CSS yerine tablo ve satır içi stillerle kurulmuş bir imza alın, bu Gmail ve Outlook'un imzayı bozmasını engelleyen biçimdir. Zengin biçimlendirmesiyle birlikte doğrudan e-posta istemcinizin imza kutusuna yapıştırın.",
+      "Tasarım aracı, kod ya da imza başına ücret yok: her şey tarayıcıda çalışır, bir ekibin kaydettiği imzalar ofiste tekrar kullanmak için orada durur."
+    ],
+    "features": [
+      {
+        "title": "3 şablon, 6 marka rengi",
+        "text": "Klasik, Şerit ya da Sade düzenlerden birini, altı aksan renginden biriyle seçin."
+      },
+      {
+        "title": "Gmail/Outlook uyumlu çıktı",
+        "text": "Tablo tabanlı, satır içi stilli, web-safe çıktı; yalnızca önizlemede değil gerçek posta istemcisinde de bozulmaz."
+      },
+      {
+        "title": "Tek tıkla kopyalama",
+        "text": "İmzayı zengin biçimlendirmesiyle birlikte doğrudan e-posta istemcinize kopyalayın."
+      },
+      {
+        "title": "HTML indirme",
+        "text": "İmzayı tek bir bağımsız HTML dosyası olarak indirin."
+      },
+      {
+        "title": "Ekip imzaları yerelde saklanır",
+        "text": "Birden çok ekip üyesinin imzasını kaydedip hızlıca tekrar kullanın."
+      },
+      {
+        "title": "İmza başına ücret yok",
+        "text": "Tamamen tarayıcıda çalışır, üretilen imza başına hiçbir ücret yansımaz."
+      }
+    ],
+    "audience": [
+      "E-posta görünümünü standartlaştıran kurumsal ekipler",
+      "Emlak ve sigorta ofisleri",
+      "Danışmanlar ve serbest çalışanlar",
+      "Ajanslar"
+    ],
+    "plans": "Deneme ücretsiz · Pro 199 TL/ay"
+  }
+}

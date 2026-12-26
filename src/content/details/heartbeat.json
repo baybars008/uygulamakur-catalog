@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Know the second a cron job goes silent, with a single curl ping and instant multi-channel alerts.",
+    "about": [
+      "Heartbeat works on dead-man's-switch pings: your job calls a unique URL when it finishes, and if that ping doesn't arrive on schedule, Heartbeat fires an alert. This catches a job that never ran or hung silently, not just one that returned an error code, which is the failure mode most cron monitoring misses entirely.",
+      "You paste your exact cron expression so Heartbeat knows when to expect the next ping, and you give each job a grace period so a backup that runs a little late doesn't trigger a false alarm. When a ping really doesn't arrive, Heartbeat notifies you within seconds over Slack, email, PagerDuty, SMS or webhook, with no agent to install."
+    ],
+    "features": [
+      {
+        "title": "Dead-man's-switch pings",
+        "text": "Your job curls a unique URL when it finishes. If the ping doesn't arrive, the alarm fires, catching silence and not just error codes."
+      },
+      {
+        "title": "Cron expression checks",
+        "text": "Paste your exact crontab expression and Heartbeat computes the next expected run and watches against it."
+      },
+      {
+        "title": "Grace periods",
+        "text": "Give each job a grace window so a job that runs a little late doesn't trigger a false alarm; it only alerts when it truly goes silent."
+      },
+      {
+        "title": "Instant multi-channel alerts",
+        "text": "Slack, email, PagerDuty, webhook or SMS fire at once, with one-click escalation when nobody acknowledges."
+      },
+      {
+        "title": "On-call integrations",
+        "text": "Opsgenie, Discord, Microsoft Teams and signed webhooks plug Heartbeat into an existing on-call flow."
+      },
+      {
+        "title": "Public status badges",
+        "text": "Each check gets a public status badge and status page you can embed in your docs or a customer-facing page."
+      }
+    ],
+    "audience": [
+      "DevOps and SRE teams running scheduled jobs",
+      "Backend developers with cron-based nightly tasks",
+      "Data engineers running ETL pipelines on a schedule",
+      "Solo founders who can't watch logs around the clock"
+    ],
+    "plans": "Hobby: free · Pro: $29/month · Team: $99/month"
+  },
+  "tr": {
+    "lead": "Tek bir curl ping'iyle bir cron işinin sustuğu saniyeyi bilin, çok kanallı uyarı anında gelsin.",
+    "about": [
+      "Heartbeat ölü-adam-anahtarı ping'leriyle çalışır: işiniz bittiğinde benzersiz bir URL'yi çağırır, bu ping zamanında gelmezse Heartbeat uyarıyı tetikler. Bu, yalnızca hata koduyla dönen bir işi değil, hiç çalışmamış ya da sessizce takılmış bir işi de yakalar; çoğu cron izleme yöntemi bu türü tamamen kaçırır.",
+      "Tam crontab ifadenizi yapıştırırsınız, Heartbeat bir sonraki ping'in ne zaman beklendiğini hesaplar; her işe bir lütuf süresi verirsiniz ki biraz geç biten bir yedekleme yanlış alarm tetiklemesin. Ping gerçekten gelmediğinde Heartbeat, bir ajan kurmanıza gerek kalmadan saniyeler içinde Slack, e-posta, PagerDuty, SMS veya webhook ile haber verir."
+    ],
+    "features": [
+      {
+        "title": "Ölü-adam-anahtarı ping'leri",
+        "text": "İşiniz bittiğinde benzersiz bir URL'yi curl'ler. Ping gelmezse alarm çalar; bu, yalnızca hata kodlarını değil sessizliği de yakalar."
+      },
+      {
+        "title": "Cron ifadesi kontrolleri",
+        "text": "Tam crontab ifadenizi yapıştırın; Heartbeat bir sonraki beklenen çalışmayı hesaplar ve ona göre izler."
+      },
+      {
+        "title": "Lütuf süreleri",
+        "text": "Her işe bir lütuf penceresi verin, biraz geç biten bir iş yanlış alarm tetiklemesin; yalnızca gerçekten sustuğunda uyarır."
+      },
+      {
+        "title": "Anında çok kanallı uyarı",
+        "text": "Slack, e-posta, PagerDuty, webhook veya SMS aynı anda tetiklenir; kimse onaylamazsa tek tıkla eskalasyon devreye girer."
+      },
+      {
+        "title": "On-call entegrasyonları",
+        "text": "Opsgenie, Discord, Microsoft Teams ve imzalı webhook'lar Heartbeat'i mevcut nöbet akışınıza bağlar."
+      },
+      {
+        "title": "Herkese açık durum rozetleri",
+        "text": "Her kontrol, kendi dokümantasyonunuza ya da müşteriye açık bir sayfaya gömebileceğiniz bir durum rozeti ve status sayfası alır."
+      }
+    ],
+    "audience": [
+      "Zamanlanmış işler yürüten DevOps ve SRE ekipleri",
+      "Cron tabanlı gece işleri olan backend geliştiriciler",
+      "Zamanlanmış ETL hatları yürüten veri mühendisleri",
+      "Log'ları yirmi dört saat izleyemeyen tek kişilik SaaS kurucuları"
+    ],
+    "plans": "Hobby: ücretsiz · Pro: 29 $/ay · Team: 99 $/ay"
+  }
+}

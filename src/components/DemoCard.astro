@@ -4,17 +4,18 @@ interface Props {
   type: 'kit' | 'nuvex';
   category: string;
   description: string;
+  audience?: string[];
   screenshot: string;
   detailHref: string;
   typeLabel: string;
 }
 
-const { name, type, category, description, screenshot, detailHref, typeLabel } = Astro.props;
+const { name, type, category, description, audience = [], screenshot, detailHref, typeLabel } = Astro.props;
 ---
 
 <div
   class={`card type-${type}`}
-  data-search={`${name} ${category} ${description}`}
+  data-search={[name, category, description, ...audience].join(' ')}
   data-type={type}
 >
   <a href={detailHref} class="card-link">

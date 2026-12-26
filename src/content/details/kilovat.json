@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Sketch a roof, let the panel layout and production estimate calculate themselves, and print a line-item solar quote.",
+    "about": [
+      "A solar installer normally measures a roof by hand on site, sketches it on paper, works out how many panels fit with a calculator back at the office, and types up a quote in Word, redoing most of it for every new roof shape and region. Kilovat replaces that chain: draw the roof as a rectangle or polygon on a grid, set the slope and orientation for each surface, and the engine places panels automatically with the right spacing and edge margins.",
+      "From the panel count it estimates yearly production by province and orientation, compares it to the customer's bill, and works out self-consumption, savings, and a simple payback period. A line-item A4 quote (panels, inverter, mounting, electrical work, labor, VAT) is ready to print, and every request is tracked through intake, site visit, quote, contract, installation, and grid connection."
+    ],
+    "features": [
+      {
+        "title": "Roof sketching on a grid",
+        "text": "Draw one or more roof surfaces as rectangles or polygons, each with its own slope and orientation (south, southeast, southwest, east, west)."
+      },
+      {
+        "title": "Automatic panel placement",
+        "text": "The engine fits panels into each surface with proper edge margins and spacing, including row-to-row shade gaps for flat roofs and tilted ground mounts."
+      },
+      {
+        "title": "Production and payback estimate",
+        "text": "Estimated yearly production by province and orientation is compared against the customer's bill to calculate self-consumption, savings, and simple payback."
+      },
+      {
+        "title": "Line-item A4 quote",
+        "text": "A printable quote breaks down panels, inverter, mounting structure, electrical work, labor, project and permit fees, discount, and VAT."
+      },
+      {
+        "title": "Six-stage request pipeline",
+        "text": "Every request moves through intake, site visit, quote, contract, installation, and grid connection, with a site-visit calendar and loss-reason tracking."
+      },
+      {
+        "title": "Customer-facing request form",
+        "text": "A homeowner enters their roof size, slope, orientation, and bill, sees an instant rough estimate, and the request lands in your pipeline with the roof already sketched."
+      }
+    ],
+    "audience": [
+      "Solar installation companies",
+      "Solar equipment dealers",
+      "Electrical contracting firms doing solar work",
+      "Agricultural irrigation solar installers"
+    ],
+    "plans": "Free (5 quotes/month) · Installer 599 TL/month · Dealer 1.299 TL/month"
+  },
+  "tr": {
+    "lead": "Çatıyı çizin, panel yerleşimi ve üretim tahmini kendiliğinden hesaplansın, kalemli bir güneş enerjisi teklifi yazdırın.",
+    "about": [
+      "GES kurulumcusu normalde çatıyı metreyle ölçer, kağıda kroki çizer, ofiste hesap makinesiyle kaç panel sığacağını bulur, teklifi Word'de elle yazar ve her yeni çatı şeklinde bu işin çoğunu tekrarlar. Kilovat bu zinciri kısaltır: çatıyı ızgarada dikdörtgen ya da çokgen olarak çizin, her yüzeye eğim ve yön verin; motor paneli doğru kenar payı ve boşlukla kendiliğinden yerleştirir.",
+      "Panel sayısından yola çıkarak il ve yöne göre yıllık üretim tahmin edilir, müşterinin faturasıyla karşılaştırılıp öz tüketim, tasarruf ve basit bir geri ödeme süresi çıkarılır. Kalemli bir A4 teklif (panel, inverter, konstrüksiyon, elektrik işçiliği, KDV) yazdırılmaya hazır olur; her talep ise başvurudan keşfe, teklife, sözleşmeye, kuruluma ve şebeke bağlantısına kadar takip edilir."
+    ],
+    "features": [
+      {
+        "title": "Çatıyı ızgarada çizme",
+        "text": "Bir ya da daha fazla çatı yüzeyini dikdörtgen ya da çokgen olarak çizin, her birine kendi eğim ve yönünü (G, GD, GB, D, B) verin."
+      },
+      {
+        "title": "Otomatik panel yerleşimi",
+        "text": "Motor paneli her yüzeye doğru kenar payı ve boşlukla yerleştirir; düz çatı ve eğimli arazi kurulumlarında sıralar arası gölge boşluğunu da hesaba katar."
+      },
+      {
+        "title": "Üretim ve geri ödeme tahmini",
+        "text": "İl ve yöne göre tahmini yıllık üretim, müşterinin faturasıyla karşılaştırılarak öz tüketim, tasarruf ve basit geri ödeme süresi hesaplanır."
+      },
+      {
+        "title": "Kalemli A4 teklif",
+        "text": "Yazdırılabilir teklif panel, inverter, konstrüksiyon, elektrik işçiliği, proje/başvuru bedeli, iskonto ve KDV'yi ayrı kalemler halinde gösterir."
+      },
+      {
+        "title": "Altı aşamalı talep hattı",
+        "text": "Her talep başvuru, keşif, teklif, sözleşme, kurulum ve şebeke bağlantısı aşamalarından geçer; keşif takvimi ve kayıp nedeni takibi de dahildir."
+      },
+      {
+        "title": "Müşteriye açık talep formu",
+        "text": "Ev sahibi çatı ölçüsünü, eğimini, yönünü ve faturasını girer, anında kaba bir tahmin görür; talep çatısı çizilmiş olarak doğrudan talep hattınıza düşer."
+      }
+    ],
+    "audience": [
+      "Güneş enerjisi (GES) kurulum firmaları",
+      "Panel ve inverter bayileri",
+      "Elektrik taahhüt firmaları",
+      "Tarımsal sulama projesi yapan kurulumcular"
+    ],
+    "plans": "Ücretsiz (ayda 5 teklif) · Kurulumcu 599 TL/ay · Bayi 1.299 TL/ay"
+  }
+}

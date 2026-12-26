@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Turn one idea into a week of on-brand posts for X, LinkedIn and Instagram, scheduled from a single studio.",
+    "about": [
+      "Keeping three social accounts fed with on-brand posts usually means writing each caption from scratch for each platform, every single week. Threadly starts from one idea and drafts a week's worth of captions, hooks and visuals across X, LinkedIn and Instagram, so the marketing team edits instead of starting blank.",
+      "A calendar view holds the queue and what is already scheduled, a composer drafts new posts, and a visual library keeps the images and carousels in one place. Analytics track reach and growth so the team can see which posts actually worked."
+    ],
+    "features": [
+      {
+        "title": "One idea to a week of posts",
+        "text": "A single input is turned into a batch of drafted posts tailored to X, LinkedIn and Instagram."
+      },
+      {
+        "title": "Composer",
+        "text": "Drafts captions and hooks for a specific platform and post type, ready to edit before scheduling."
+      },
+      {
+        "title": "Content calendar",
+        "text": "An overview and queue view shows what is scheduled and what's waiting across every connected platform."
+      },
+      {
+        "title": "Visual asset library",
+        "text": "Post images and carousel visuals are kept in one library, reusable across future posts."
+      },
+      {
+        "title": "Reach and growth analytics",
+        "text": "Tracks how posts perform over time so content decisions can be based on what actually works."
+      },
+      {
+        "title": "Optional AI integrations",
+        "text": "With your own Anthropic key, captions and hooks are AI-drafted; with a fal.ai key, post visuals are AI-generated. Both work in demo mode without keys."
+      }
+    ],
+    "audience": [
+      "Marketing teams managing multiple social accounts",
+      "Agencies posting on behalf of clients",
+      "Small teams without a dedicated social media manager"
+    ],
+    "plans": "Solo: free · Creator: $24/month · Studio: $79/month"
+  },
+  "tr": {
+    "lead": "Tek fikirden X, LinkedIn ve Instagram için bir haftalık marka uyumlu gönderi üretin, tek panelden planlayın.",
+    "about": [
+      "Üç sosyal medya hesabını marka diliyle beslemek genelde her platform için her hafta sıfırdan metin yazmak demektir. Threadly tek bir fikirden başlayıp X, LinkedIn ve Instagram için bir haftalık başlık, giriş cümlesi ve görsel taslağı hazırlar; pazarlama ekibi boş sayfadan değil taslaktan düzenler.",
+      "Takvim görünümü sırayı ve zaten planlanmış gönderileri tutar, composer yeni gönderi taslağı hazırlar, görsel kütüphanesi gönderi görsellerini ve karuselleri tek yerde toplar. Analizler erişim ve büyümeyi takip eder, ekip hangi gönderinin gerçekten işe yaradığını görür."
+    ],
+    "features": [
+      {
+        "title": "Tek fikirden haftalık içerik",
+        "text": "Tek bir girdi, X, LinkedIn ve Instagram'a uyarlanmış bir grup taslak gönderiye dönüşür."
+      },
+      {
+        "title": "Composer",
+        "text": "Belirli bir platform ve gönderi türü için başlık ve giriş cümlesi taslağı hazırlar, planlanmadan önce düzenlenebilir."
+      },
+      {
+        "title": "İçerik takvimi",
+        "text": "Bağlı her platformda planlanan ve bekleyen gönderileri genel bakış ve sıra görünümünde gösterir."
+      },
+      {
+        "title": "Görsel kütüphanesi",
+        "text": "Gönderi görselleri ve karusel tasarımları tek kütüphanede tutulur, sonraki gönderilerde yeniden kullanılır."
+      },
+      {
+        "title": "Erişim ve büyüme analizleri",
+        "text": "Gönderilerin zaman içindeki performansını takip eder, içerik kararları gerçek sonuca dayanır."
+      },
+      {
+        "title": "Opsiyonel AI entegrasyonları",
+        "text": "Kendi Anthropic anahtarınızla başlık ve giriş cümlesi AI ile yazılır; fal.ai anahtarıyla gönderi görseli AI ile üretilir. İkisi de anahtarsız demo modda çalışır."
+      }
+    ],
+    "audience": [
+      "Birden çok sosyal hesabı yöneten pazarlama ekipleri",
+      "Müşteri adına paylaşım yapan ajanslar",
+      "Sosyal medya uzmanı olmayan küçük ekipler"
+    ],
+    "plans": "Solo: ücretsiz · Creator: 24 $/ay · Studio: 79 $/ay"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "A personal interview-prep plan, question bank and scored mock interviews built around your actual interview date.",
+    "about": [
+      "Enter the role, company, seniority and interview date, and get a day-by-day study plan up to interview day, a competency radar showing what that interview actually weighs, and a question bank filtered by sector and seniority. Answer by typing or speaking, and get feedback scored against a rubric.",
+      "Without an API key, answers are scored by a rule-based checker that looks at structure, concrete numbers, filler words and answer length; add your own key and AI scores the same rubric instead. Timed mock-interview rounds track your score over multiple attempts, and a notes tab includes a salary-negotiation calculator."
+    ],
+    "features": [
+      {
+        "title": "Day-by-day prep plan",
+        "text": "A study plan built from your interview date, weighted by what that interview type actually tests."
+      },
+      {
+        "title": "Competency radar",
+        "text": "See which competencies the interview weighs most, and how prepared you are in each."
+      },
+      {
+        "title": "Filtered question bank",
+        "text": "Questions filtered by sector, seniority and difficulty, plus company-specific questions."
+      },
+      {
+        "title": "Type or speak your answer",
+        "text": "Practice by typing or speaking your answer, with a timer running."
+      },
+      {
+        "title": "Scored feedback",
+        "text": "Every answer is scored against a rubric, rule-based without a key or by AI with your own key."
+      },
+      {
+        "title": "Timed mock interviews",
+        "text": "Run a timed multi-question round and track your score across attempts."
+      }
+    ],
+    "audience": [
+      "Job seekers",
+      "Recent graduates and interns",
+      "Career coaches",
+      "University career centers"
+    ],
+    "plans": "199 TL/month · 349 TL interview package (30 days) · institutional licensing"
+  },
+  "tr": {
+    "lead": "Mülakat tarihinize göre kurulan kişisel hazırlık planı, soru bankası ve puanlı prova.",
+    "about": [
+      "Pozisyonu, şirketi, kıdemi ve mülakat tarihini girin; mülakat gününe kadar gün gün çalışma planı, mülakatın gerçekte neyi ölçtüğünü gösteren bir yetkinlik radarı ve sektör/kıdeme göre filtrelenmiş bir soru bankası alın. Yazarak ya da sesle cevap verin, rubrikle puanlanan geri bildirim görün.",
+      "Anahtarsız cevaplar; yapıyı, somut rakamları, dolgu kelimeleri ve cevap uzunluğunu bakan kural tabanlı bir değerlendirmeyle puanlanır; kendi anahtarınızı eklerseniz aynı rubriği yapay zekâ puanlar. Zamanlı simülasyon turları puanınızı denemeler arasında takip eder, notlar sekmesinde maaş pazarlığı hesaplayıcı bulunur."
+    ],
+    "features": [
+      {
+        "title": "Gün gün hazırlık planı",
+        "text": "Mülakat tarihinize göre kurulan, mülakat tipinin gerçekte neyi ölçtüğüne göre ağırlıklandırılmış plan."
+      },
+      {
+        "title": "Yetkinlik radarı",
+        "text": "Mülakatın hangi yetkinlikleri en çok ölçtüğünü ve her birinde ne kadar hazır olduğunuzu görün."
+      },
+      {
+        "title": "Filtrelenmiş soru bankası",
+        "text": "Sektör, kıdem ve zorluğa göre filtrelenmiş sorular, artı şirkete özel sorular."
+      },
+      {
+        "title": "Yazarak ya da sesle cevap",
+        "text": "Süre sayacı çalışırken yazarak ya da sesle cevap verin."
+      },
+      {
+        "title": "Puanlı geri bildirim",
+        "text": "Her cevap bir rubrikle puanlanır; anahtarsız kural tabanlı, kendi anahtarınızla yapay zekâ ile."
+      },
+      {
+        "title": "Zamanlı simülasyon turları",
+        "text": "Zamanlı çok sorulu bir tur çalıştırın, puanınızı denemeler arasında takip edin."
+      }
+    ],
+    "audience": [
+      "İş arayanlar",
+      "Yeni mezunlar ve stajyerler",
+      "Kariyer koçları",
+      "Üniversite kariyer merkezleri"
+    ],
+    "plans": "199 TL/ay · 349 TL mülakat paketi (30 gün) · kurum lisansı"
+  }
+}

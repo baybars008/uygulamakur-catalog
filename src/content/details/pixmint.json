@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Upload one phone photo of your product and get a full set of studio-quality shots: lifestyle scenes, white backgrounds and campaign heroes.",
+    "about": [
+      "Most small brands can't afford a product photo shoot every time they add an item or run a campaign. Pixmint turns a single snapshot into a polished set of on-brand images, lifestyle scenes, clean white-background cut-outs and campaign hero shots, using your palette, props and mood as a reference.",
+      "Generated shots can be reviewed before they go live and pushed straight to the matching product in your Shopify catalog. The workspace runs on sample products and demo shots out of the box, so you can see Pixmint working before connecting your own fal.ai and Shopify keys; real generation and store sync happen once those are wired in."
+    ],
+    "features": [
+      {
+        "title": "One photo, a full set",
+        "text": "Drop in a single product photo and get a dozen angles, scenes and crops back, without a lightbox, a photographer or a reshoot."
+      },
+      {
+        "title": "Locked to your brand",
+        "text": "Set your palette, props and mood once; every shot generated afterward stays on-brand and consistent with your grid."
+      },
+      {
+        "title": "Lifestyle in any scene",
+        "text": "Describe a setting, marble, linen, a sunlit café table, a plain studio sweep, and Pixmint builds the scene around your product."
+      },
+      {
+        "title": "Clean cut-outs",
+        "text": "Crisp edges and pure white backgrounds for marketplace listings are generated automatically from the same source shot."
+      },
+      {
+        "title": "Synced to your store",
+        "text": "Approve a shot and it can be pushed straight to the matching product in your Shopify catalog, once your keys are connected."
+      },
+      {
+        "title": "Seasonal variants",
+        "text": "Spin up Black Friday, summer or gifting versions of a hero shot in seconds, all generated from the same source product."
+      }
+    ],
+    "audience": [
+      "Online stores and brand owners",
+      "E-commerce sellers refreshing a catalog",
+      "Small teams without a studio budget",
+      "Agencies managing several product catalogs"
+    ],
+    "plans": "Starter: free · Store: $39/month · Studio: $129/month"
+  },
+  "tr": {
+    "lead": "Ürününüzün tek bir telefon fotoğrafını stüdyo kalitesinde bir çekim setine dönüştürün: yaşam tarzı sahneleri, beyaz fon ve kampanya görselleri.",
+    "about": [
+      "Küçük markaların çoğu her yeni ürün ya da kampanya için stüdyo çekimi yaptıramıyor. Pixmint tek bir fotoğrafı markanıza uygun bir görsel setine çevirir: yaşam tarzı sahneleri, temiz beyaz fonlu kesimler ve kampanya görselleri; paletinizi, aksesuarlarınızı ve havanızı referans alarak.",
+      "Üretilen her çekim yayına girmeden önce incelenebilir ve onaylandığında Shopify kataloğunuzdaki ilgili ürüne gönderilebilir. Panel kurulumdan hemen sonra örnek ürün ve çekimlerle çalışır; kendi fal.ai ve Shopify anahtarlarınızı bağladığınızda gerçek üretim ve mağaza senkronu devreye girer."
+    ],
+    "features": [
+      {
+        "title": "Tek fotoğraf, tam set",
+        "text": "Tek bir ürün fotoğrafı bırakın, ışık kutusu veya fotoğrafçı olmadan bir düzine açı, sahne ve kırpım geri alın."
+      },
+      {
+        "title": "Markanıza kilitli",
+        "text": "Paletinizi, aksesuarlarınızı ve havanızı bir kez ayarlayın; sonrasında üretilen her çekim markanıza uygun ve tutarlı kalır."
+      },
+      {
+        "title": "Her sahnede yaşam tarzı",
+        "text": "Mermer, keten, güneşli bir kafe masası ya da sade bir stüdyo fonu tarif edin; Pixmint sahneyi ürününüzün etrafında kurar."
+      },
+      {
+        "title": "Temiz kesimler",
+        "text": "Pazaryeri listeleri için net kenarlı, saf beyaz fonlu görseller aynı kaynak çekimden otomatik üretilir."
+      },
+      {
+        "title": "Mağazanıza senkron",
+        "text": "Bir çekimi onaylayın; anahtarlarınız bağlıysa doğrudan Shopify kataloğunuzdaki ilgili ürüne gönderilsin."
+      },
+      {
+        "title": "Sezonluk varyantlar",
+        "text": "Aynı kaynak üründen saniyeler içinde Kara Cuma, yaz ya da hediye versiyonları üretin."
+      }
+    ],
+    "audience": [
+      "Online mağazalar ve marka sahipleri",
+      "Kataloğunu tazelemek isteyen e-ticaret satıcıları",
+      "Stüdyo bütçesi olmayan küçük ekipler",
+      "Birden çok ürün kataloğu yöneten ajanslar"
+    ],
+    "plans": "Starter: ücretsiz · Store: 39 $/ay · Studio: 129 $/ay"
+  }
+}

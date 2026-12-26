@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Give customers a branded returns portal, automate the labels, and turn more returns into exchanges instead of refunds.",
+    "about": [
+      "Returnly gives an online store a branded self-service returns flow: a customer opens a 5-step wizard, picks a reason, chooses a return label, and is offered an exchange before a refund. The dashboard tracks every return and its status, with a reasons breakdown and a most-returned-products list.",
+      "The app opens with sample returns, orders and reasons already loaded, so the whole cockpit, from the stat row to the branded portal preview, is visible immediately. Connecting Shopify or WooCommerce, a shipping-label provider and Stripe turns the demo returns into real orders, real labels and real refunds."
+    ],
+    "features": [
+      {
+        "title": "Branded returns portal",
+        "text": "A 5-step customer-facing wizard for starting a return, carrying your own brand."
+      },
+      {
+        "title": "Return reasons breakdown",
+        "text": "See why customers are returning items, broken down by reason."
+      },
+      {
+        "title": "Exchange offer before refund",
+        "text": "Offer an exchange in the same flow, before the customer settles for a refund."
+      },
+      {
+        "title": "Automated return labels",
+        "text": "Generate a carrier return label for the customer as part of the same flow, once connected."
+      },
+      {
+        "title": "Store credit and refunds",
+        "text": "Issue store credit or a refund and track it against the original order."
+      },
+      {
+        "title": "Most-returned products",
+        "text": "See which products get returned most often, to catch a sizing or quality issue early."
+      }
+    ],
+    "audience": [
+      "E-commerce brands handling returns manually",
+      "DTC stores wanting to convert returns to exchanges",
+      "Online stores on Shopify or WooCommerce",
+      "Customer service teams processing refunds"
+    ],
+    "plans": "Starter: free · Growth: $59/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Müşteriye markalı bir iade portalı sunun, etiketi otomatikleştirin, iadelerin bir kısmını değişime çevirin.",
+    "about": [
+      "Returnly bir online mağazaya markalı, kendi kendine işleyen bir iade akışı verir: müşteri 5 adımlık bir sihirbazı açar, sebebi seçer, kargo etiketini seçer ve iadeye geçmeden önce kendisine bir değişim teklif edilir. Panel her iadeyi ve durumunu izler, sebep dağılımı ve en çok iade edilen ürünler listesi dahildir.",
+      "Uygulama örnek iadeler, siparişler ve sebeplerle hazır gelir; istatistik şeridinden markalı portal önizlemesine kadar tüm kokpiti hemen görebilirsiniz. Shopify ya da WooCommerce, bir kargo etiketi sağlayıcısı ve Stripe bağladığınızda örnek iadeler gerçek siparişe, gerçek etikete ve gerçek iadeye döner."
+    ],
+    "features": [
+      {
+        "title": "Markalı iade portalı",
+        "text": "İadeyi başlatmak için müşteriye gösterilen, kendi markanızı taşıyan 5 adımlık bir sihirbaz."
+      },
+      {
+        "title": "İade sebebi dağılımı",
+        "text": "Müşterilerin ürünleri neden iade ettiğini sebebe göre bölünmüş görün."
+      },
+      {
+        "title": "İadeden önce değişim teklifi",
+        "text": "Müşteri iadeye razı olmadan önce aynı akış içinde bir değişim teklif edin."
+      },
+      {
+        "title": "Otomatik kargo etiketi",
+        "text": "Bağlandığında, aynı akışın parçası olarak müşteri için kargo iade etiketi üretin."
+      },
+      {
+        "title": "Mağaza kredisi ve iade",
+        "text": "Mağaza kredisi ya da para iadesi verin, orijinal siparişe bağlı olarak izleyin."
+      },
+      {
+        "title": "En çok iade edilen ürünler",
+        "text": "Hangi ürünün en sık iade edildiğini görün, beden ya da kalite sorununu erken yakalayın."
+      }
+    ],
+    "audience": [
+      "İadeleri elle yürüten e-ticaret markaları",
+      "İadeleri değişime çevirmek isteyen DTC mağazaları",
+      "Shopify ya da WooCommerce kullanan online mağazalar",
+      "İade işleyen müşteri hizmetleri ekipleri"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 59 $/ay · Scale: teklif alınır"
+  }
+}

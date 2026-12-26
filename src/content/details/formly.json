@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A block-based, no-code form and survey builder that's as easy to put together as a document.",
+    "about": [
+      "Build forms and surveys by dropping in blocks, no code required. Formly's dashboard gives you a forms list, a live builder preview, and a responses table, so you can see what people are filling in as it comes in.",
+      "Beyond collecting responses, you get a completion funnel showing where people drop off, a responses-over-time chart, and per-question summaries. Demo mode ships with sample forms and responses already loaded, so the whole workspace is explorable from the first click."
+    ],
+    "features": [
+      {
+        "title": "Block-based builder",
+        "text": "Build forms and surveys by dropping in question blocks, no code required."
+      },
+      {
+        "title": "Live builder preview",
+        "text": "See exactly what respondents will see as you build."
+      },
+      {
+        "title": "Responses table",
+        "text": "Every submission lands in a searchable table."
+      },
+      {
+        "title": "Completion funnel",
+        "text": "See exactly where people drop off before finishing a form."
+      },
+      {
+        "title": "Responses-over-time chart",
+        "text": "Track submission volume over time with a simple chart that highlights daily and weekly spikes."
+      },
+      {
+        "title": "Per-question summaries",
+        "text": "Get a breakdown of answers question by question."
+      }
+    ],
+    "audience": [
+      "Marketing teams",
+      "HR teams running surveys",
+      "Event organizers",
+      "Anyone collecting structured feedback"
+    ],
+    "plans": "Free · Pro: $29/month · Business: $89/month"
+  },
+  "tr": {
+    "lead": "Bloklarla kuran, kod gerektirmeyen, bir belge kadar kolay form ve anket oluşturucusu.",
+    "about": [
+      "Form ve anketleri soru bloklarını sürükleyerek kurun, kod yazmanıza gerek yok. Formly paneli size form listesi, canlı oluşturucu önizlemesi ve yanıt tablosu verir; yanıtlar geldikçe ne dolduğunu görürsünüz.",
+      "Yanıt toplamanın ötesinde, insanların nerede bıraktığını gösteren bir tamamlanma hunisi, zaman içindeki yanıt grafiği ve soru bazlı özetler alırsınız. Demo mod örnek formlar ve yanıtlarla gelir; tüm çalışma alanını ilk tıklamadan itibaren gezebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Blok tabanlı oluşturucu",
+        "text": "Form ve anketleri soru bloklarını sürükleyerek kurun, kod gerekmez."
+      },
+      {
+        "title": "Canlı oluşturucu önizlemesi",
+        "text": "Kurarken yanıt verenin tam olarak ne göreceğini görün."
+      },
+      {
+        "title": "Yanıt tablosu",
+        "text": "Her gönderim aranabilir bir tabloya düşer."
+      },
+      {
+        "title": "Tamamlanma hunisi",
+        "text": "İnsanların formu tam olarak nerede bıraktığını görün."
+      },
+      {
+        "title": "Zaman içinde yanıt grafiği",
+        "text": "Gönderim hacmini zaman içinde takip edin."
+      },
+      {
+        "title": "Soru bazlı özetler",
+        "text": "Yanıtların soru soru dökümünü alın, her sorunun en sık verilen cevaplarını tek bakışta görün."
+      }
+    ],
+    "audience": [
+      "Pazarlama ekipleri",
+      "Anket yürüten İK ekipleri",
+      "Etkinlik organizatörleri",
+      "Yapılandırılmış geri bildirim toplayan herkes"
+    ],
+    "plans": "Free · Pro: 29 $/ay · Business: 89 $/ay"
+  }
+}

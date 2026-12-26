@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Host your podcast episodes, distribute them from one RSS feed, and see downloads and your top episodes on one dashboard.",
+    "about": [
+      "Podly gives a show one place to live: upload episodes, keep a single RSS feed that reaches Spotify, Apple Podcasts and YouTube, and see how many times each episode has been downloaded on the dashboard. It opens with a sample show already loaded, so the episode library and dashboard are visible before you upload anything of your own.",
+      "The distribution page shows where an episode has been submitted and its status per platform. The dashboard brings together total downloads, subscriber count, top episodes and the platform split of your listeners."
+    ],
+    "features": [
+      {
+        "title": "Episode library",
+        "text": "Upload, schedule and publish episodes from one place, with cover art and a waveform shown for each."
+      },
+      {
+        "title": "One RSS, every platform",
+        "text": "Distribute a single feed to Spotify, Apple Podcasts and YouTube and track submission status per platform."
+      },
+      {
+        "title": "Dashboard overview",
+        "text": "The dashboard shows total downloads, subscriber count, episode count and average consumption rate, plus a 12-week downloads trend chart."
+      },
+      {
+        "title": "Top episodes & platform split",
+        "text": "See your top episodes ranked by downloads, and how listeners split across Spotify, Apple Podcasts, YouTube and RSS, right on the dashboard."
+      },
+      {
+        "title": "Recent activity feed",
+        "text": "A dashboard feed lists recent publishing and distribution events, such as an episode going live on a platform, in order."
+      },
+      {
+        "title": "Brand it yourself",
+        "text": "Name, logo, colors and copy live in one config file, so the whole show can be rebranded quickly."
+      }
+    ],
+    "audience": [
+      "Independent podcasters",
+      "Podcast networks with several shows",
+      "Creators moving a show off a closed platform",
+      "Brands running a branded podcast"
+    ],
+    "plans": "Starter: free · Producer: $19/month · Network: on request"
+  },
+  "tr": {
+    "lead": "Podcast bölümlerinizi barındırın, tek bir RSS akışından dağıtın, indirme rakamlarını ve en çok dinlenen bölümlerinizi tek panelde görün.",
+    "about": [
+      "Podly bir yayına tek bir ev verir: bölümleri yükleyin, Spotify, Apple Podcasts ve YouTube'a ulaşan tek bir RSS akışı tutun, panelde her bölümün kaç kez indirildiğini görün. Panel örnek bir yayınla hazır gelir; kendi bölümünüzü yüklemeden önce bölüm kütüphanesini ve panel görünümünü inceleyebilirsiniz.",
+      "Dağıtım sayfası bir bölümün hangi platforma gönderildiğini ve durumunu gösterir. Panel; toplam indirme, abone sayısı, en çok dinlenen bölümler ve platform bazlı dinleyici dağılımını bir arada sunar."
+    ],
+    "features": [
+      {
+        "title": "Bölüm kütüphanesi",
+        "text": "Bölümleri tek yerden yükleyin, zamanlayın ve yayınlayın; her biri kapak görseli ve ses dalgasıyla görünür."
+      },
+      {
+        "title": "Tek RSS, her platform",
+        "text": "Tek bir akışı Spotify, Apple Podcasts ve YouTube'a dağıtın, platform başına gönderim durumunu izleyin."
+      },
+      {
+        "title": "Panel özeti",
+        "text": "Panelde toplam indirme sayısını, abone sayısını, bölüm sayısını ve ortalama dinleme oranını; son 12 haftanın indirme eğrisiyle birlikte görürsünüz."
+      },
+      {
+        "title": "En çok dinlenen bölümler ve platform payı",
+        "text": "En çok indirilen bölümler sıralanır, Spotify, Apple Podcasts, YouTube ve RSS arasındaki dinleyici payı da aynı panelde görünür."
+      },
+      {
+        "title": "Son hareketler akışı",
+        "text": "Panelde bir akış, bölümlerin hangi platformda yayına girdiği gibi yayın ve dağıtım hareketlerini sırayla listeler."
+      },
+      {
+        "title": "Kendi markanızla",
+        "text": "Ad, logo, renk ve metinler tek bir yapılandırma dosyasında tutulur; tüm yayın hızlıca yeniden markalanır."
+      }
+    ],
+    "audience": [
+      "Bağımsız podcasterlar",
+      "Birden çok yayını olan podcast ağları",
+      "Kapalı bir platformdan taşınan yapımcılar",
+      "Markalı podcast yürüten şirketler"
+    ],
+    "plans": "Starter: ücretsiz · Producer: 19 $/ay · Network: teklif alınır"
+  }
+}

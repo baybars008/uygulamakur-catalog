@@ -1,0 +1,85 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Scan every cookie on your site, show a brand-matched consent banner, and log each choice audit-ready.",
+    "about": [
+      "A site's cookies rarely live in one list: analytics, ad pixels and chat widgets each drop their own, often without anyone noticing. Consently crawls the site, classifies every cookie by provider and category, and rescans on a schedule so a new tracker doesn't go unrecorded. The same banner adapts to GDPR in the EU, KVKK in Turkey and CCPA in California, applying the right rule by the visitor's region.",
+      "The banner's layout, position, color and text are edited in a live preview and go live with a one-line snippet pasted into the page head. Every accept, reject and custom choice is written to an append-only ledger with a timestamp, region and anonymized id, so a regulator's 'show proof of consent' request is answered with a CSV or PDF export instead of a scramble."
+    ],
+    "features": [
+      {
+        "title": "Automatic cookie scan",
+        "text": "Finds every cookie and tracker on the site and sorts them by provider and category, with scheduled rescans to catch new ones."
+      },
+      {
+        "title": "Brand-matched banner",
+        "text": "Choose a box or bar layout, position and accent color, and watch the live preview update as you adjust them."
+      },
+      {
+        "title": "Consent logging",
+        "text": "Every accept, reject and custom choice is stored with a timestamp, region and anonymized visitor id as audit evidence."
+      },
+      {
+        "title": "Regional rule matching",
+        "text": "Applies GDPR in the EU and UK, KVKK in Turkey, and CCPA's opt-out rule in California based on the visitor's location."
+      },
+      {
+        "title": "Consent rate trend",
+        "text": "The overview page charts the accept rate over the last six months, so you can see whether a banner change helped or hurt."
+      },
+      {
+        "title": "Audit export",
+        "text": "Exports the consent ledger as CSV or PDF and generates a privacy policy draft from the scan results."
+      }
+    ],
+    "audience": [
+      "E-commerce sites running analytics and ad pixels",
+      "Publishers managing many third-party trackers",
+      "Agencies deploying a branded banner to client sites",
+      "SaaS companies needing multi-region compliance from day one",
+      "Compliance teams who need to produce consent proof on request"
+    ],
+    "plans": "Free · Pro: $19/month · Agency: on request"
+  },
+  "tr": {
+    "lead": "Sitenizdeki her çerezi tarayın, markanıza uyan bir onay banner'ı gösterin, her seçimi denetime hazır kaydedin.",
+    "about": [
+      "Bir sitenin çerezleri nadiren tek listede durur: analitik, reklam pikseli ve sohbet widget'ının her biri genelde kimse fark etmeden ayrı bir çerez bırakır. Consently siteyi tarar, her çerezi sağlayıcı ve kategoriye göre sınıflandırır, belirli aralıklarla yeniden tarayarak yeni bir izleyicinin kayıt dışı kalmasını önler. Aynı banner AB'de GDPR, Türkiye'de KVKK, Kaliforniya'da CCPA kuralına uyar ve ziyaretçinin bölgesine göre doğru kuralı uygular.",
+      "Banner'ın düzeni, konumu, rengi ve metni canlı bir önizlemede düzenlenir ve sayfanın head bölümüne yapıştırılan tek satırlık bir snippet'le yayına alınır. Her kabul, ret ve özel seçim zaman damgası, bölge ve anonim kimlikle sadece-ekleme bir deftere yazılır; böylece bir denetçinin 'onay kanıtı gösterin' talebi telaşla değil CSV ya da PDF dışa aktarımla yanıtlanır."
+    ],
+    "features": [
+      {
+        "title": "Otomatik çerez taraması",
+        "text": "Sitedeki her çerez ve izleyiciyi bulur, sağlayıcı ve kategoriye göre sınıflandırır; zamanlanmış yeniden taramalar yeni çerezleri yakalar."
+      },
+      {
+        "title": "Markaya uyan banner",
+        "text": "Kutu ya da çubuk düzeni, konum ve vurgu rengi seçin; canlı önizlemenin anında güncellendiğini görün."
+      },
+      {
+        "title": "Onay kaydı",
+        "text": "Her kabul, ret ve özel seçim zaman damgası, bölge ve anonim ziyaretçi kimliğiyle denetim kanıtı olarak saklanır."
+      },
+      {
+        "title": "Bölgesel kural eşleme",
+        "text": "Ziyaretçinin konumuna göre AB ve Birleşik Krallık'ta GDPR, Türkiye'de KVKK, Kaliforniya'da CCPA'nın opt-out kuralını uygular."
+      },
+      {
+        "title": "Onay oranı trendi",
+        "text": "Genel bakış sayfası son altı ayın kabul oranını grafikle gösterir; bir banner değişikliğinin işe yarayıp yaramadığını görürsünüz."
+      },
+      {
+        "title": "Denetim dışa aktarımı",
+        "text": "Onay defterini CSV ya da PDF olarak dışa aktarır, tarama sonuçlarından bir gizlilik politikası taslağı oluşturur."
+      }
+    ],
+    "audience": [
+      "Analitik ve reklam pikseli kullanan e-ticaret siteleri",
+      "Çok sayıda üçüncü taraf izleyiciyi yöneten yayıncılar",
+      "Müşteri sitelerine markalı banner kuran ajanslar",
+      "İlk günden çok bölgeli uyum isteyen SaaS şirketleri",
+      "Talep üzerine onay kanıtı sunması gereken uyum ekipleri"
+    ],
+    "plans": "Free · Pro: 19 $/ay · Agency: teklif alınır"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Design one branded email signature and roll it out to every employee's Google Workspace or Microsoft 365 account.",
+    "about": [
+      "Every company ends up with a mess of email signatures: different fonts, old job titles, logos that break on mobile. Signa keeps one set of templates and pushes them out to the whole team, so every outgoing email looks the same and stays current when something changes.",
+      "Signatures aren't just a name and a title. Signa also runs small banner campaigns inside the signature (an event, a new product) and tracks how many people click them, so the signature becomes a small marketing channel instead of a static block of text."
+    ],
+    "features": [
+      {
+        "title": "Signature editor",
+        "text": "Build a signature from a template: name, title, photo or initials, social links and a banner, with a live preview as you type."
+      },
+      {
+        "title": "Company-wide rollout",
+        "text": "Push one signature design to everyone's Google Workspace or Microsoft 365 account instead of asking each person to copy-paste HTML."
+      },
+      {
+        "title": "Banner campaigns",
+        "text": "Add a small promotional banner to the bottom of signatures for a limited time, for an event or announcement."
+      },
+      {
+        "title": "Click analytics",
+        "text": "See how many people clicked a signature's links or banner, broken down by employee and by campaign."
+      },
+      {
+        "title": "Template library",
+        "text": "Keep a handful of approved signature templates so every department stays on-brand without redesigning from scratch."
+      },
+      {
+        "title": "Integration status",
+        "text": "A settings page shows which directory (Google Workspace or Microsoft 365) is connected and ready to deploy signatures."
+      }
+    ],
+    "audience": [
+      "Companies with more than a handful of employees",
+      "IT and operations teams managing shared accounts",
+      "Marketing teams running small internal campaigns",
+      "Agencies managing signatures for multiple clients"
+    ],
+    "plans": "Starter: free · Team: $2/employee/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Tek bir markalı email imzası tasarlayın, tüm ekibin Google Workspace veya Microsoft 365 hesabına aynı anda dağıtın.",
+    "about": [
+      "Her şirkette zamanla email imzaları karışır: farklı fontlar, eski unvanlar, mobilde bozulan logolar. Signa tek bir şablon setini elinizde tutar ve tüm ekibe dağıtır; böylece giden her email aynı görünür ve bir şey değiştiğinde hepsi birden güncellenir.",
+      "İmza sadece isim ve unvan değildir. Signa imzanın içine küçük banner kampanyaları da ekler (bir etkinlik, yeni bir ürün) ve kaç kişinin tıkladığını takip eder; imza böylece durağan bir metin yerine küçük bir pazarlama kanalına dönüşür."
+    ],
+    "features": [
+      {
+        "title": "İmza düzenleyici",
+        "text": "Bir şablondan imza oluşturun: isim, unvan, fotoğraf veya baş harfler, sosyal medya bağlantıları ve banner; yazarken canlı önizleme görün."
+      },
+      {
+        "title": "Şirket geneli dağıtım",
+        "text": "Herkesin HTML kopyalamasını beklemek yerine tek bir imza tasarımını tüm Google Workspace veya Microsoft 365 hesaplarına gönderin."
+      },
+      {
+        "title": "Banner kampanyaları",
+        "text": "Bir etkinlik ya da duyuru için imzaların altına belirli süreyle küçük bir tanıtım banner'ı ekleyin."
+      },
+      {
+        "title": "Tıklama analizi",
+        "text": "İmzadaki bağlantılara veya bannera kaç kişinin tıkladığını çalışana ve kampanyaya göre görün."
+      },
+      {
+        "title": "Şablon kütüphanesi",
+        "text": "Her departmanın sıfırdan tasarım yapmadan markaya uygun kalması için birkaç onaylı imza şablonu tutun."
+      },
+      {
+        "title": "Entegrasyon durumu",
+        "text": "Ayarlar sayfasında hangi dizin servisinin (Google Workspace veya Microsoft 365) bağlı ve dağıtıma hazır olduğunu görün."
+      }
+    ],
+    "audience": [
+      "Birkaç kişiden fazla çalışanı olan şirketler",
+      "Ortak hesapları yöneten IT ve operasyon ekipleri",
+      "Küçük iç kampanyalar yürüten pazarlama ekipleri",
+      "Birden çok müşteri için imza yöneten ajanslar"
+    ],
+    "plans": "Starter: ücretsiz · Team: 2 $/çalışan/ay · Enterprise: teklif alınır"
+  }
+}

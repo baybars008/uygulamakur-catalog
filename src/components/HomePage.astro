@@ -1,7 +1,9 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Contact from './Contact.astro';
 import { getCollection } from 'astro:content';
 import { ui, type Lang } from '../i18n/ui';
+import { cardFacts } from '../pictures';
 
 interface Props {
   lang: Lang;
@@ -12,7 +14,8 @@ const t = ui[lang];
 const prefix = lang === 'tr' ? '/tr' : '';
 
 const allDemos = await getCollection('demos');
-const demos = allDemos.map((d) => ({ slug: d.id, ...d.data }));
+const facts = await cardFacts(lang);
+const demos = allDemos.map((d) => ({ slug: d.id, ...d.data, screenshot: facts.get(d.id)?.picture ?? d.data.screenshot }));
 const kitCount = demos.filter((d) => d.type === 'kit').length;
 const nuvexCount = demos.filter((d) => d.type === 'nuvex').length;
 const totalCount = kitCount + nuvexCount;
@@ -112,11 +115,5 @@ const MARQUEE_REPEATS = 2;
     </div>
   </section>
 
-  <section class="band">
-    <div class="wrap contact" data-reveal>
-      <h2 class="s-title">{t.cta2_title}</h2>
-      <p class="s-lead" style="margin:0 auto 24px">{t.cta2_lead}</p>
-      <a class="btn btn-shine" href="mailto:info@revoria-limited.com?subject=Demo%20inquiry">info@revoria-limited.com</a>
-    </div>
-  </section>
+  <Contact lang={lang} />
 </Layout>

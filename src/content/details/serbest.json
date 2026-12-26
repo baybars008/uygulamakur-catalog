@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Keep a freelancer's income, invoices and tax reserve in sync in one calm panel, so nothing gets lost in a spreadsheet.",
+    "about": [
+      "Serbest gives freelancers a place to send branded invoices, track which client and project paid what, and automatically set aside a chosen share of every payment for tax. The demo opens with sample clients, invoices and a running tax reserve already in place, plus a live invoice builder you can try without signing up.",
+      "The moment a payment is marked as collected, Serbest moves the tax share into a separate reserve that never mixes with spendable income, flags overdue invoices with a reminder draft, and updates the dashboard so you always know who still owes you."
+    ],
+    "features": [
+      {
+        "title": "Invoices in a minute",
+        "text": "Pick a client, add line items and send a branded, VAT-ready invoice that can also collect payment by card."
+      },
+      {
+        "title": "Income, finally clear",
+        "text": "See which client and project brought in money, and which invoices are paid, sent or overdue, at a glance."
+      },
+      {
+        "title": "Auto tax set-aside",
+        "text": "A share you choose is quietly set aside from every payment, so the money is already there when tax is due."
+      },
+      {
+        "title": "No more late payments",
+        "text": "Overdue invoices get flagged automatically, with a reminder draft ready for you to send."
+      },
+      {
+        "title": "Client cards",
+        "text": "Each client's total billed amount, project count and payment habits sit together on one card."
+      },
+      {
+        "title": "Year-end ready",
+        "text": "A monthly income chart, yearly revenue and the current tax reserve stay ready to hand to your accountant."
+      }
+    ],
+    "audience": [
+      "Developers billing hourly or fixed-price work",
+      "Designers and consultants with branded, VAT-ready invoices",
+      "Translators managing many small invoices",
+      "Freelancers who want a clear month-end view"
+    ],
+    "plans": "Starter free (3 invoices/month) · Pro 199 TL/month · Studio 499 TL/month"
+  },
+  "tr": {
+    "lead": "Serbest çalışanın gelirini, faturalarını ve vergi rezervini tek sakin panelde senkronda tutun, hiçbir şey bir tabloda kaybolmasın.",
+    "about": [
+      "Serbest, serbest çalışanlara markalı fatura gönderme, hangi müşteri ve projenin ne kazandırdığını takip etme ve her ödemeden seçtiğiniz oranı otomatik olarak vergiye ayırma imkânı verir. Demo, örnek müşteriler, faturalar ve işleyen bir vergi rezerviyle açılır; ayrıca kayıt olmadan deneyebileceğiniz canlı bir fatura oluşturucu içerir.",
+      "Bir ödeme tahsil edildi olarak işaretlendiği anda Serbest vergiye düşen payı harcanabilir gelirle karışmayan ayrı bir rezerve taşır, gecikmiş faturaları bir hatırlatma taslağıyla işaretler ve paneli günceller; böylece kimin size hâlâ borçlu olduğunu her zaman bilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Dakikada fatura",
+        "text": "Müşteriyi seçer, kalemleri ekler ve kartla da tahsilat yapabilen, KDV'ye hazır markalı bir fatura gönderirsiniz."
+      },
+      {
+        "title": "Gelir, nihayet net",
+        "text": "Hangi müşterinin ve projenin ne kazandırdığını, hangi faturaların ödendiğini, gönderildiğini ya da geciktiğini tek bakışta görürsünüz."
+      },
+      {
+        "title": "Vergiye otomatik ayırma",
+        "text": "Seçtiğiniz oran her ödemeden sessizce kenara ayrılır, böylece vergi zamanı geldiğinde para zaten hazırdır."
+      },
+      {
+        "title": "Geciken ödeme kalmasın",
+        "text": "Vadesi geçen faturalar otomatik işaretlenir, göndermeniz için hazır bir hatırlatma taslağıyla birlikte."
+      },
+      {
+        "title": "Müşteri kartları",
+        "text": "Her müşterinin toplam faturalandığı tutar, proje sayısı ve ödeme alışkanlığı tek kartta toplanır."
+      },
+      {
+        "title": "Yıl sonuna hazır",
+        "text": "Aylık gelir grafiği, yıllık ciro ve güncel vergi rezervi, mali müşavirinize teslim etmeye her zaman hazır kalır."
+      }
+    ],
+    "audience": [
+      "Saatlik ya da sabit fiyatla çalışan geliştiriciler",
+      "Markalı, KDV'ye hazır fatura isteyen tasarımcı ve danışmanlar",
+      "Çok sayıda küçük fatura yöneten çevirmenler",
+      "Ay sonunda net bir görünüm isteyen serbest çalışanlar"
+    ],
+    "plans": "Başlangıç ücretsiz (ayda 3 fatura) · Pro 199 TL/ay · Stüdyo 499 TL/ay"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Upload a selfie and get a professional LinkedIn or CV photo in minutes, with your face kept intact.",
+    "about": [
+      "A proper studio headshot costs money and takes a scheduled appointment, but a selfie on LinkedIn or a CV can undercut how a candidate comes across. Vesika takes one selfie and changes the lighting, background and outfit to a studio look while keeping the actual face the same.",
+      "You pick a style, upload a selfie, and see a before/after comparison before downloading. Uploaded photos are not kept after processing. It works in demo mode without any key so you can see the result format first; a real fal.ai key turns on actual processing, billed per photo."
+    ],
+    "features": [
+      {
+        "title": "Style picker",
+        "text": "Choose a studio style before uploading, so the output matches the look you want."
+      },
+      {
+        "title": "Selfie upload",
+        "text": "Just one selfie is needed, no separate photoshoot or equipment."
+      },
+      {
+        "title": "Before/after preview",
+        "text": "See the original selfie next to the generated result before downloading."
+      },
+      {
+        "title": "Face kept intact",
+        "text": "The generation changes lighting, background and outfit, not the person's actual face."
+      },
+      {
+        "title": "Photos not retained",
+        "text": "Uploaded photos are not stored after the image is generated."
+      },
+      {
+        "title": "Demo mode without a key",
+        "text": "Try the full flow with a sample conversion before adding your own fal.ai key for real processing."
+      }
+    ],
+    "audience": [
+      "Job seekers updating their LinkedIn photo",
+      "Freelancers who need a professional profile picture",
+      "HR departments generating team headshots"
+    ],
+    "plans": "Free (3 photos/month) · Unlimited 129 TL/month"
+  },
+  "tr": {
+    "lead": "Bir selfie yükleyin, yüzünüz aynı kalarak dakikalar içinde profesyonel bir LinkedIn ya da CV fotoğrafı alın.",
+    "about": [
+      "Gerçek bir stüdyo fotoğrafı hem para hem randevu ister, ama LinkedIn'de ya da CV'de selfie kullanmak izlenimi zayıflatır. Vesika tek bir selfie alır, yüzü aynı tutarak ışığı, fonu ve kıyafeti stüdyo görünümüne çevirir.",
+      "Bir stil seçer, selfie yüklersiniz, indirmeden önce önce/sonra karşılaştırmasını görürsünüz. Yüklenen fotoğraflar işlemden sonra saklanmaz. Anahtarsız demo modda çalışır, önce sonucun biçimini görürsünüz; gerçek işlem için fal.ai anahtarı gerekir, işlem başına ücretlendirilir."
+    ],
+    "features": [
+      {
+        "title": "Stil seçici",
+        "text": "Yüklemeden önce stüdyo stilini seçin, çıktı istediğiniz görünüme uysun."
+      },
+      {
+        "title": "Selfie yükleme",
+        "text": "Tek bir selfie yeterli; ayrı bir fotoğraf çekimi ya da ekipman gerekmez."
+      },
+      {
+        "title": "Önce/sonra önizleme",
+        "text": "İndirmeden önce orijinal selfie ile üretilen sonucu yan yana görün."
+      },
+      {
+        "title": "Yüz aynı kalır",
+        "text": "Üretim ışığı, fonu ve kıyafeti değiştirir, kişinin gerçek yüzünü değiştirmez."
+      },
+      {
+        "title": "Fotoğraf saklanmaz",
+        "text": "Yüklenen fotoğraflar görsel üretildikten sonra saklanmaz."
+      },
+      {
+        "title": "Anahtarsız demo mod",
+        "text": "Önce örnek bir dönüşümle tüm akışı deneyin, gerçek işlem için kendi fal.ai anahtarınızı ekleyin."
+      }
+    ],
+    "audience": [
+      "LinkedIn fotoğrafını yenilemek isteyen iş arayanlar",
+      "Profesyonel profil fotoğrafı gereken freelancer'lar",
+      "Ekip fotoğrafı üreten İK departmanları"
+    ],
+    "plans": "Ücretsiz (ayda 3 fotoğraf) · Sınırsız 129 TL/ay"
+  }
+}

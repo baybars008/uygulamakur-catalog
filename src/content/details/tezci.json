@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Build a correct APA 7 or ISNAD 2 bibliography, catch citation mismatches, and check your thesis format before your advisor does.",
+    "about": [
+      "A thesis draft in Turkey gets caught between two citation systems: APA 7 and ISNAD 2 have different rules for authors, dates and page ranges, and a mismatch between an in-text citation and the bibliography is easy to miss until an advisor circles it in red. Tezci checks for exactly that, without writing the thesis for the student.",
+      "A bibliography generator covers six source types in both systems with correct Turkish conventions, a citation checker scans a pasted draft for mismatches, and a format checklist tracks institute rules and word-count targets. A fourth module suggests academic phrasing, but only as suggestions the student accepts or ignores one by one."
+    ],
+    "features": [
+      {
+        "title": "APA 7 / ISNAD 2 bibliography generator",
+        "text": "Six source types (book, article, book chapter, thesis, web, report) formatted correctly in either citation system, including Turkish-specific conventions."
+      },
+      {
+        "title": "In-text citation check",
+        "text": "A pasted draft is scanned for citations missing from the bibliography, unused sources, and common formatting mistakes like misused 'vd.'."
+      },
+      {
+        "title": "Format checklist and section plan",
+        "text": "An editable institute-guideline checklist plus a 15-step section order, with word-count targets per section."
+      },
+      {
+        "title": "Deadline-based word targets",
+        "text": "A daily word-count goal is calculated from the thesis deadline, with a progress bar per section."
+      },
+      {
+        "title": "Academic phrasing suggestions",
+        "text": "With your own Anthropic key, paragraphs get phrasing suggestions reviewed one by one; without a key, the module runs in demo mode."
+      },
+      {
+        "title": "Word-ready copying",
+        "text": "Bibliography entries copy into Word with italics preserved, or export as a plain text file."
+      }
+    ],
+    "audience": [
+      "Master's and PhD students writing a thesis",
+      "Thesis consulting offices",
+      "Academic editors"
+    ],
+    "plans": "199 TL/month, or a 6-month thesis-period package at 899 TL"
+  },
+  "tr": {
+    "lead": "APA 7 ya da ISNAD 2 kaynakçanızı doğru kurun, atıf uyuşmazlıklarını yakalayın, danışmanınızdan önce biçimi kontrol edin.",
+    "about": [
+      "Türkiye'de tez yazan öğrenci iki kaynakça sistemi arasında kalır: APA 7 ile ISNAD 2'nin yazar, tarih ve sayfa aralığı kuralları farklıdır, metin içi atıf ile kaynakça arasındaki uyuşmazlık danışman kırmızı kalemle işaretleyene kadar fark edilmez. Tezci tam olarak bunu denetler, tezi öğrenci yerine yazmaz.",
+      "Kaynakça üretici iki sistemde altı kaynak türünü Türkçe kurallarıyla doğru biçimlendirir, atıf denetimi yapıştırılan taslakta uyuşmazlıkları tarar, biçim kontrol listesi enstitü kurallarını ve kelime hedeflerini takip eder. Dördüncü modül akademik dil önerir ama yalnızca öneri olarak; öğrenci her birini tek tek kabul eder ya da geçer."
+    ],
+    "features": [
+      {
+        "title": "APA 7 / ISNAD 2 kaynakça üretici",
+        "text": "Altı kaynak türü (kitap, makale, kitap bölümü, tez, web, rapor) her iki sistemde Türkçeye özgü kurallarla doğru biçimlenir."
+      },
+      {
+        "title": "Metin içi atıf denetimi",
+        "text": "Yapıştırılan taslak, kaynakçada olmayan atıflar, hiç kullanılmamış kaynaklar ve yanlış 'vd.' kullanımı gibi hatalar için taranır."
+      },
+      {
+        "title": "Biçim kontrol listesi ve bölüm planı",
+        "text": "Düzenlenebilir enstitü kılavuzu kontrol listesi ve 15 adımlı bölüm sırası, bölüm başına kelime hedefiyle birlikte gelir."
+      },
+      {
+        "title": "Teslim tarihine göre kelime hedefi",
+        "text": "Tez teslim tarihinden günlük kelime hedefi hesaplanır, bölüm başına ilerleme çubuğu gösterilir."
+      },
+      {
+        "title": "Akademik dil önerisi",
+        "text": "Kendi Anthropic anahtarınızla paragraflara öneri gelir, tek tek incelenir; anahtar yoksa modül demo modda çalışır."
+      },
+      {
+        "title": "Word uyumlu kopyalama",
+        "text": "Kaynakça girdileri italikleri koruyarak Word'e kopyalanır ya da düz metin dosyası olarak indirilir."
+      }
+    ],
+    "audience": [
+      "Tez yazan yüksek lisans ve doktora öğrencileri",
+      "Tez danışmanlık ofisleri",
+      "Akademik editörler"
+    ],
+    "plans": "199 TL/ay ya da 6 aylık tez dönemi paketi 899 TL"
+  }
+}

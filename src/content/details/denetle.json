@@ -1,0 +1,85 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Branch audits with checklists, weighted scoring and corrective actions that someone is actually responsible for.",
+    "about": [
+      "Chain and franchise businesses usually run branch checks with a paper checklist, photos scattered in a WhatsApp group, and findings passed on by word of mouth. A month later the same problem shows up again, with no clear owner.",
+      "Denetle has an auditor fill out a checklist on their phone, photograph findings and get the branch manager's signature. The score is weighted and a single critical item can fail the whole audit; every finding becomes an action with an owner and a deadline, closed with photo proof."
+    ],
+    "features": [
+      {
+        "title": "Template builder",
+        "text": "Build checklists with sections, four score types, critical items and weighting; 5 ready templates are included."
+      },
+      {
+        "title": "Mobile audit flow",
+        "text": "Auditors fill out each item on their phone, attach photos, add notes and capture a signature on the spot."
+      },
+      {
+        "title": "Weighted scoring",
+        "text": "Section and overall scores are weighted, and a single critical failure fails the audit regardless of the score."
+      },
+      {
+        "title": "Finding to action",
+        "text": "Every finding becomes an action with an owner and a due date, closed by the branch manager with photo proof."
+      },
+      {
+        "title": "Branch comparison",
+        "text": "Compare up to four branches side by side and track each one's score trend over the last audits."
+      },
+      {
+        "title": "Printable report",
+        "text": "Generate a print-ready audit report with scores, findings, photos and the signature."
+      }
+    ],
+    "audience": [
+      "Chain cafes and restaurants",
+      "Franchise brands auditing dealers",
+      "Hotel groups",
+      "Retail and fuel station chains",
+      "Warehouse and logistics operators"
+    ],
+    "plans": "Free (2 branches) · Business 599 TL/month (up to 20 branches) · Chain: contact us"
+  },
+  "tr": {
+    "lead": "Kontrol listesi, ağırlıklı puan ve sorumlusu belli düzeltici aksiyonlarla şube denetimi.",
+    "about": [
+      "Zincir ve franchise işletmelerde şube denetimi genelde kağıt kontrol listesi, WhatsApp grubunda dağılan fotoğraflar ve sözlü aktarılan bulgularla yapılır. Bir ay sonra aynı eksik yine çıkar, kimin düzelteceği belli olmaz.",
+      "Denetle'de denetçi kontrol listesini telefonundan madde madde doldurur, bulguyu fotoğraflar ve şube müdürüne imzalatır. Puan ağırlıklı hesaplanır, tek kritik madde denetimin tamamını düşürür; her bulgu sorumlusu ve son tarihi olan bir aksiyona dönüşür, kanıt fotoğrafıyla kapanır."
+    ],
+    "features": [
+      {
+        "title": "Şablon editörü",
+        "text": "Bölüm, dört puan tipi, kritik madde ve ağırlıkla kendi kontrol listenizi kurun; 5 hazır şablon dahildir."
+      },
+      {
+        "title": "Mobil denetim akışı",
+        "text": "Denetçi her maddeyi telefonunda doldurur, fotoğraf ekler, not düşer ve yerinde imza alır."
+      },
+      {
+        "title": "Ağırlıklı puanlama",
+        "text": "Bölüm ve genel puan ağırlıklı hesaplanır; tek kritik madde puan ne olursa olsun denetimi düşürür."
+      },
+      {
+        "title": "Bulgudan aksiyona",
+        "text": "Her bulgu sorumlusu ve son tarihi olan bir aksiyona dönüşür, şube müdürü kanıt fotoğrafıyla kapatır."
+      },
+      {
+        "title": "Şube karşılaştırma",
+        "text": "Dört şubeyi yan yana karşılaştırın, son denetimlerdeki puan seyrini takip edin."
+      },
+      {
+        "title": "Yazdırılabilir rapor",
+        "text": "Puan, bulgu, fotoğraf ve imzayı içeren baskıya hazır denetim raporu oluşturun."
+      }
+    ],
+    "audience": [
+      "Kafe ve restoran zincirleri",
+      "Bayilerini denetleyen franchise markaları",
+      "Otel grupları",
+      "Market ve akaryakıt zincirleri",
+      "Depo ve lojistik firmaları"
+    ],
+    "plans": "Ücretsiz (2 şube) · İşletme 599 TL/ay (20 şubeye kadar) · Zincir teklif"
+  }
+}

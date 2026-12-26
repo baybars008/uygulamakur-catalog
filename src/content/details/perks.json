@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Points, tiers and rewards that turn a one-time buyer into a regular, with referrals and birthday perks built in.",
+    "about": [
+      "Perks gives a shop a full loyalty program: points earned on purchase, tiers that unlock better rewards as customers spend more, a rewards catalog they redeem from, and a referral program that rewards both sides.",
+      "Connect Shopify (or swap in your own POS or WooCommerce) and points post automatically as real orders come in; connect an email sender and customers get notified when they earn points, unlock a reward, or get a birthday perk. With nothing connected it runs on realistic demo data."
+    ],
+    "features": [
+      {
+        "title": "Points on purchase",
+        "text": "Customers earn points automatically from connected orders, or you can award them manually."
+      },
+      {
+        "title": "Member activity history",
+        "text": "Every member's profile shows a running history of points earned and redeemed, lifetime visits and total spend, right from the member directory."
+      },
+      {
+        "title": "Rewards catalog",
+        "text": "A catalog of redeemable rewards you can create, edit and toggle active or inactive."
+      },
+      {
+        "title": "Dashboard analytics",
+        "text": "Tier distribution, the repeat-purchase rate and a leaderboard of top members by points and visits are all visible at a glance on the dashboard."
+      },
+      {
+        "title": "Birthday perks",
+        "text": "An automatic perk tied to a customer's birthday, sent out if email is connected."
+      },
+      {
+        "title": "Member directory with filters",
+        "text": "A searchable member table filterable by tier, with a detail drawer per customer."
+      }
+    ],
+    "audience": [
+      "Retail stores",
+      "Cafés running repeat-customer programs",
+      "E-commerce stores on Shopify or WooCommerce"
+    ],
+    "plans": "Starter: free · Growth: $49/month · Pro: on request"
+  },
+  "tr": {
+    "lead": "Tek seferlik alıcıyı müdavime çeviren puan, seviye ve ödül sistemi; referans ve doğum günü ayrıcalığıyla birlikte.",
+    "about": [
+      "Perks bir mağazaya tam bir sadakat programı verir: alışverişte kazanılan puan, müşteri harcadıkça daha iyi ödülü açan seviyeler, müşterinin kullandığı bir ödül kataloğu ve her iki tarafı da ödüllendiren bir referans programı.",
+      "Shopify'ı (ya da kendi POS/WooCommerce bağlantınızı) bağladığınızda gerçek siparişler geldikçe puan otomatik işlenir; e-posta gönderici bağlandığında müşteri puan kazandığında, ödül açtığında ya da doğum gününde bildirim alır. Hiçbir şey bağlı değilken gerçekçi demo veriyle çalışır."
+    ],
+    "features": [
+      {
+        "title": "Alışverişte puan",
+        "text": "Bağlı siparişlerden müşteri otomatik puan kazanır, ya da puanı elle verebilirsiniz."
+      },
+      {
+        "title": "Üye hareket geçmişi",
+        "text": "Her üyenin profili, kazanılan ve kullanılan puanların, ömür boyu ziyaretin ve toplam harcamanın geçmişini üye dizininden gösterir."
+      },
+      {
+        "title": "Ödül kataloğu",
+        "text": "Oluşturabileceğiniz, düzenleyebileceğiniz ve aktif/pasif yapabileceğiniz ödüller kataloğu."
+      },
+      {
+        "title": "Panel analitiği",
+        "text": "Kademe dağılımı, tekrar alışveriş oranı ve puan ile ziyarete göre en iyi üyeler sıralaması panelde tek bakışta görünür."
+      },
+      {
+        "title": "Doğum günü ayrıcalığı",
+        "text": "Müşterinin doğum gününe bağlı otomatik ayrıcalık, e-posta bağlıysa gönderilir."
+      },
+      {
+        "title": "Filtrelenebilir üye dizini",
+        "text": "Seviyeye göre filtrelenebilen aranabilir üye tablosu, her müşteri için ayrıntı çekmecesiyle."
+      }
+    ],
+    "audience": [
+      "Perakende mağazaları",
+      "Tekrar müşteri programı yürüten kafeler",
+      "Shopify ya da WooCommerce üzerindeki e-ticaret siteleri"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 49 $/ay · Pro: teklif alınır"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "One dashboard that shows your stock, each vehicle's portal publish status, inbound leads and sales reports at a glance.",
+    "about": [
+      "Autolot's dashboard pulls a dealership's daily data onto one screen: every vehicle in stock with its mileage, days on lot and price; each vehicle's live status across Sahibinden, Arabam, Instagram and your own web listing; the inbound messages tied to that specific car; and the financing deals in progress.",
+      "Aging stock that has sat on the lot for 60+ days is flagged in its own list, and monthly sales and lead-source charts sit lower on the same dashboard. A separate settings screen handles your account."
+    ],
+    "features": [
+      {
+        "title": "Stock table",
+        "text": "The dashboard lists every vehicle in one table with mileage, days on lot, price and status (available, reserved, sold)."
+      },
+      {
+        "title": "Per-portal publish status",
+        "text": "Each vehicle's live status across Sahibinden, Arabam, Instagram and your own web listing is shown portal by portal."
+      },
+      {
+        "title": "Aging stock alert",
+        "text": "Vehicles that have sat on the lot for 60+ days are flagged in a separate list on the dashboard."
+      },
+      {
+        "title": "Vehicle-linked inquiries",
+        "text": "The vehicle detail panel shows the messages and calls for that car, with a hot-lead tag and a call/mark-sold action."
+      },
+      {
+        "title": "Financing & deal tracking",
+        "text": "Deals in progress are listed with down payment, loan term and status (application, approved, signed, funded)."
+      },
+      {
+        "title": "Sales and source charts",
+        "text": "A monthly sales/profit chart and a leads-by-source breakdown sit on the same dashboard for an at-a-glance view."
+      }
+    ],
+    "audience": [
+      "Independent used-car dealers",
+      "Multi-location dealer groups",
+      "Dealers with a used-car-heavy, fast-turn lot",
+      "Dealerships combining service and sales"
+    ],
+    "plans": "Solo: free · Lot: $99/month · Grup: on request"
+  },
+  "tr": {
+    "lead": "Stoğunuzu, her aracın portal yayın durumunu, gelen müşterilerinizi ve satış raporlarınızı tek panelde görün.",
+    "about": [
+      "Autolot'un panel ekranı galerinin günlük verisini tek sayfada toplar: kilometre, lotta geçen gün ve fiyatıyla stoktaki her araç; her aracın Sahibinden, Arabam, Instagram ve kendi web ilanındaki yayın durumu; o araca bağlı gelen mesajlar ve sürmekte olan finansman anlaşmaları aynı ekranda listelenir.",
+      "60 günden uzun süredir lotta bekleyen durağan stok ayrı bir listede işaretlenir, aylık satış ve kaynağa göre müşteri grafikleri panelin alt kısmında gösterilir. Hesap bilgileriniz ayrı bir ayarlar ekranından yönetilir."
+    ],
+    "features": [
+      {
+        "title": "Stok tablosu",
+        "text": "Panel, stoktaki her aracı kilometre, lotta geçen gün, fiyat ve durumuyla (müsait/rezerve/satıldı) tek tabloda listeler."
+      },
+      {
+        "title": "Portal yayın durumu",
+        "text": "Her aracın Sahibinden, Arabam, Instagram ve kendi web ilanındaki yayın durumu portal bazında panelde gösterilir."
+      },
+      {
+        "title": "Durağan stok uyarısı",
+        "text": "60 günden uzun süredir lotta bekleyen araçlar panelde ayrı bir listede işaretlenir."
+      },
+      {
+        "title": "Araca bağlı gelen müşteriler",
+        "text": "Araç detayında o araca gelen mesaj ve aramalar listelenir; sıcak müşteri etiketi ile arama/satış kapatma eylemi bulunur."
+      },
+      {
+        "title": "Finansman & anlaşma takibi",
+        "text": "Süren anlaşmalar peşinat, kredi süresi ve durumuyla (başvuru, onaylandı, imzalandı, finanse edildi) panelde listelenir."
+      },
+      {
+        "title": "Satış ve kaynak grafikleri",
+        "text": "Aylık satış/kâr grafiği ve kaynağa göre müşteri dağılımı aynı panelde tek bakışta gösterilir."
+      }
+    ],
+    "audience": [
+      "Bağımsız ikinci el araç galerileri",
+      "Çoklu lokasyonlu galeri grupları",
+      "İkinci el ağırlıklı, hızlı devir yapan galeriler",
+      "Servis ve satışı birlikte yürüten galeriler"
+    ],
+    "plans": "Solo: ücretsiz · Lot: 99 $/ay · Grup: teklif alınır"
+  }
+}

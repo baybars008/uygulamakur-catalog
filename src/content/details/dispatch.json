@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Run a field-service team from one screen: schedule jobs, dispatch technicians and turn quotes into invoices.",
+    "about": [
+      "Plumbing, cleaning and repair businesses juggle a crew's schedule, who's on which job, and the paperwork that turns a quote into a paid invoice, often across phone calls and separate spreadsheets. Dispatch puts scheduling, dispatching and work orders on one operational console built for that day-to-day.",
+      "A dispatch board shows every job's status live, from scheduled to en-route to done, while technician cards show who's available and what's on today's list. Jobs can be found on a map, tracked through a filterable list, and followed from quote to job to invoice."
+    ],
+    "features": [
+      {
+        "title": "Live dispatch board",
+        "text": "See every job's status at a glance: scheduled, en-route, in-progress or done."
+      },
+      {
+        "title": "Filterable job list",
+        "text": "Browse and filter work orders, with a detail drawer for each job's specifics."
+      },
+      {
+        "title": "Technician crew cards",
+        "text": "See each technician's trade, availability and the jobs assigned to them today."
+      },
+      {
+        "title": "Jobs map",
+        "text": "A map view of where jobs are located, with real geocoding available if you connect Mapbox."
+      },
+      {
+        "title": "Quote-to-invoice flow",
+        "text": "Turn a quote into a job and then an invoice, with on-site card payment if you connect Stripe."
+      },
+      {
+        "title": "Technician and customer SMS",
+        "text": "Send en-route and job-done text messages automatically if you connect Twilio."
+      }
+    ],
+    "audience": [
+      "Plumbing businesses",
+      "Cleaning service companies",
+      "Appliance and HVAC repair services",
+      "Electricians running a small crew"
+    ],
+    "plans": "Solo: $49/month · Crew: $129/month · Fleet: on request"
+  },
+  "tr": {
+    "lead": "Saha ekibinizi tek ekrandan yönetin: işleri planlayın, teknisyen görevlendirin, teklifi faturaya dönüştürün.",
+    "about": [
+      "Tesisatçı, temizlik ve tamir servisleri ekibin programını, kimin hangi işte olduğunu ve teklifin ödenmiş faturaya dönüşmesini genelde telefon trafiği ve ayrı tablolarla takip eder. Dispatch planlama, görevlendirme ve iş emirlerini bu günlük işe göre kurulmuş tek bir operasyon ekranında toplar.",
+      "Görevlendirme panosu her işin durumunu anlık gösterir: planlandı, yolda, devam ediyor ya da bitti. Teknisyen kartları kimin müsait olduğunu ve bugünkü listesini gösterir. İşler haritada bulunur, filtrelenebilir listeden izlenir, teklifden işe ve faturaya kadar takip edilir."
+    ],
+    "features": [
+      {
+        "title": "Canlı görevlendirme panosu",
+        "text": "Her işin durumunu tek bakışta görün: planlandı, yolda, devam ediyor ya da bitti."
+      },
+      {
+        "title": "Filtrelenebilir iş listesi",
+        "text": "İş emirlerini filtreleyin, her işin detayını yan panelden açın."
+      },
+      {
+        "title": "Teknisyen ekip kartları",
+        "text": "Her teknisyenin meslek alanını, müsaitliğini ve bugünkü işlerini görün."
+      },
+      {
+        "title": "İş haritası",
+        "text": "İşlerin konumunu haritada görün; Mapbox bağlarsanız gerçek konum eşlemesi devreye girer."
+      },
+      {
+        "title": "Teklif-iş-fatura akışı",
+        "text": "Teklifi işe, işi faturaya dönüştürün; Stripe bağlarsanız yerinde kart ödemesi alın."
+      },
+      {
+        "title": "Teknisyen ve müşteriye SMS",
+        "text": "Twilio bağlarsanız yolda ve iş bitti bildirimleri otomatik gider."
+      }
+    ],
+    "audience": [
+      "Tesisatçı işletmeleri",
+      "Temizlik hizmeti firmaları",
+      "Beyaz eşya ve klima tamir servisleri",
+      "Küçük ekip yöneten elektrikçiler"
+    ],
+    "plans": "Solo: 49 $/ay · Crew: 129 $/ay · Fleet: teklif alınır"
+  }
+}

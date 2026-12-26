@@ -1,0 +1,79 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "An intermittent fasting timer with a body-state timeline and an optional AI coach note, no medical claims attached.",
+    "about": [
+      "Intermittent fasting apps usually come in English and treat the coaching message as an afterthought. Ara starts from the opposite direction: pick a fasting window, watch the timer count down, and see where your body is on a simple timeline (fasting, fat-burning, deeper fasting) as the hours pass.",
+      "At each check-in, Ara can show a short, encouraging note about the current phase of your fast. Without an API key this note comes from a demo template; connect your own key and it's generated live by an AI model. Either way, nothing here is medical advice, just a timer and a plain-language explanation of where you are in the window."
+    ],
+    "features": [
+      {
+        "title": "Window picker",
+        "text": "Choose a common fasting pattern and start the clock; the window and your history stay on your own device."
+      },
+      {
+        "title": "Countdown timer",
+        "text": "A clear, large countdown shows exactly how much of the fasting or eating window is left."
+      },
+      {
+        "title": "Body-state timeline",
+        "text": "A visual chart marks where you are in the fast, from early fasting through to deeper fat-burning phases."
+      },
+      {
+        "title": "AI coach note",
+        "text": "A short message about your current phase; demo mode shows a sample note, your own API key switches it to live AI-generated text."
+      },
+      {
+        "title": "No medical claims",
+        "text": "The app explains common phases of fasting in plain language and never presents itself as medical or dietary advice."
+      },
+      {
+        "title": "Simple, local setup",
+        "text": "Runs without any account or server dependency for the timer and chart; only the live coach note needs an API key."
+      }
+    ],
+    "audience": [
+      "People trying intermittent fasting",
+      "Diet and healthy-lifestyle followers"
+    ],
+    "plans": "Free trial · Coached plan 69 TL/month"
+  },
+  "tr": {
+    "lead": "Pencere seçin, sayaç ve vücut durumu çizelgesiyle takip edin; isteğe bağlı yapay zekâ koç notu, tıbbi iddia yok.",
+    "about": [
+      "Aralıklı oruç uygulamaları genelde İngilizce gelir ve koçluk mesajını ikinci plana atar. Ara tam tersinden başlar: bir oruç penceresi seçin, sayacın geri saymasını izleyin, saatler ilerledikçe vücudunuzun basit bir çizelgede nerede olduğunu görün (oruç, yağ yakımı, derin oruç).",
+      "Her kontrolde Ara, o anki aşama hakkında kısa ve teşvik edici bir not gösterebilir. Anahtar girilmezse bu not demo bir şablondan gelir; kendi API anahtarınla bağlarsan not canlı olarak bir yapay zekâ modeliyle üretilir. Her iki durumda da bu bir tıbbi tavsiye değildir, yalnızca sayaç ve pencerede nerede olduğunun sade bir açıklamasıdır."
+    ],
+    "features": [
+      {
+        "title": "Pencere seçimi",
+        "text": "Yaygın bir oruç düzeni seçin ve sayacı başlatın; pencere ve geçmişin kendi cihazında kalır."
+      },
+      {
+        "title": "Geri sayım sayacı",
+        "text": "Büyük ve okunaklı bir geri sayım, oruç ya da yeme penceresinden ne kadar kaldığını net gösterir."
+      },
+      {
+        "title": "Vücut durumu çizelgesi",
+        "text": "Görsel bir çizelge, orucun erken aşamasından derin yağ yakım aşamasına kadar nerede olduğunu işaretler."
+      },
+      {
+        "title": "Yapay zekâ koç notu",
+        "text": "Bulunduğun aşama hakkında kısa bir mesaj; demo modda örnek bir not gösterilir, kendi API anahtarınla canlı üretilen metne geçer."
+      },
+      {
+        "title": "Tıbbi iddia yok",
+        "text": "Uygulama oruç aşamalarını sade dille açıklar, hiçbir zaman tıbbi ya da diyetisyen tavsiyesi olarak sunulmaz."
+      },
+      {
+        "title": "Sade ve yerel çalışma",
+        "text": "Sayaç ve çizelge için hesap ya da sunucu gerekmez; yalnızca canlı koç notu için API anahtarı gerekir."
+      }
+    ],
+    "audience": [
+      "Aralıklı oruç deneyen kişiler",
+      "Diyet ve sağlıklı yaşam takipçileri"
+    ],
+    "plans": "Deneme ücretsiz · Koçlu plan 69 TL/ay"
+  }
+}

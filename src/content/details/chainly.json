@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Store audits, checklists and task rollouts for multi-location and franchise brands, with a compliance view across branches.",
+    "about": [
+      "A chain brand running a dozen or more locations needs every branch to follow the same checklist, the same rollout, the same standard, but headquarters usually finds out which locations slipped only after a complaint or a regional visit. Audit results, photo verification and task completion end up scattered across phone calls and spreadsheets per region.",
+      "Chainly gives head office a dashboard across all locations: audit templates sent out as rollouts, a compliance heatmap showing which branches and which checklist items are falling behind, a leaderboard, and a score trend over time. Each location's detail drawer shows its own audits and open tasks."
+    ],
+    "features": [
+      {
+        "title": "Multi-location dashboard",
+        "text": "A single view of every branch's status, open audits and task completion, filterable by region."
+      },
+      {
+        "title": "Audit templates and rollouts",
+        "text": "Push the same checklist to every location at once and track which branches have completed it."
+      },
+      {
+        "title": "Compliance heatmap",
+        "text": "See at a glance which locations and which checklist items are underperforming across the whole chain."
+      },
+      {
+        "title": "Leaderboard and score trend",
+        "text": "Rank locations by compliance score and track how that score moves over time."
+      },
+      {
+        "title": "Location detail drawer",
+        "text": "Open any branch to see its own recent audits, open tasks and performance history."
+      },
+      {
+        "title": "Photo verification on audits",
+        "text": "Checklist items can require a photo as proof, with storage connected when you're ready to go live."
+      }
+    ],
+    "audience": [
+      "Multi-location chain brands",
+      "Franchise operators",
+      "Regional operations managers"
+    ],
+    "plans": "Starter: free · Growth: $12/location/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Zincir ve franchise markalar için şube denetimi, kontrol listesi ve görev dağıtımı, tüm şubelerde tek uyum görünümüyle.",
+    "about": [
+      "On ya da daha fazla şubesi olan bir zincir marka her şubenin aynı kontrol listesini, aynı dağıtımı, aynı standardı uygulamasını ister; ama merkez genelde hangi şubenin geride kaldığını ancak bir şikayetten ya da bölge ziyaretinden sonra öğrenir. Denetim sonuçları, fotoğraf doğrulaması ve görev tamamlama bölge bölge telefon görüşmeleri ve Excel tabloları arasında dağılır.",
+      "Chainly merkeze tüm şubeleri gösteren tek bir pano verir: dağıtım olarak gönderilen denetim şablonları, hangi şubenin ve hangi kontrol listesi maddesinin geride kaldığını gösteren bir uyum ısı haritası, bir skor tablosu ve zaman içindeki skor eğilimi. Her şubenin ayrıntı paneli kendi denetimlerini ve açık görevlerini gösterir."
+    ],
+    "features": [
+      {
+        "title": "Çok şubeli pano",
+        "text": "Her şubenin durumunu, açık denetimlerini ve görev tamamlamasını tek görünümde, bölgeye göre süzülebilir biçimde gösterir."
+      },
+      {
+        "title": "Denetim şablonları ve dağıtımlar",
+        "text": "Aynı kontrol listesini tüm şubelere aynı anda gönderin, hangi şubenin tamamladığını takip edin."
+      },
+      {
+        "title": "Uyum ısı haritası",
+        "text": "Zincirin tamamında hangi şubenin ve hangi kontrol listesi maddesinin geride kaldığını bir bakışta görün."
+      },
+      {
+        "title": "Skor tablosu ve eğilim",
+        "text": "Şubeleri uyum skoruna göre sıralayın, bu skorun zaman içinde nasıl değiştiğini takip edin."
+      },
+      {
+        "title": "Şube ayrıntı paneli",
+        "text": "Herhangi bir şubeyi açın, kendi son denetimlerini, açık görevlerini ve performans geçmişini görün."
+      },
+      {
+        "title": "Denetimde fotoğraf doğrulaması",
+        "text": "Kontrol listesi maddeleri kanıt olarak fotoğraf isteyebilir; canlıya geçtiğinde depolama bağlanır."
+      }
+    ],
+    "audience": [
+      "Çok şubeli zincir markalar",
+      "Franchise işletmecileri",
+      "Bölge operasyon yöneticileri"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 12 $/lokasyon/ay · Enterprise: teklif alınır"
+  }
+}

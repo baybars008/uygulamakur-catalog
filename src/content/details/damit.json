@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Turns a short conversation into a LinkedIn post written in your own voice, not a generic AI tone.",
+    "about": [
+      "Writing isn't the hard part of LinkedIn; finding the actual story is. Most people stare at a blank page, or ask a chatbot and get back a post that sounds like everyone else's announcement.",
+      "Damit interviews you with 4-6 questions about something that actually happened this week, then builds the post from your own answers and your measured writing style. Anything you didn't mention stays marked as a gap instead of being invented."
+    ],
+    "features": [
+      {
+        "title": "Voice profile",
+        "text": "Measures sentence length, tone and recurring phrasing from your past posts to build a style the engine writes in."
+      },
+      {
+        "title": "Guided interview",
+        "text": "Asks 4-6 questions about a real event, decision or mistake, by typing or speaking, with one follow-up to dig deeper."
+      },
+      {
+        "title": "No invented facts",
+        "text": "Builds the post only from what you said; anything missing is left as a visible gap instead of being made up."
+      },
+      {
+        "title": "LinkedIn-aware editor",
+        "text": "Shows the \"see more\" cutoff, character count, cliché detector and tone-consistency checks before you post."
+      },
+      {
+        "title": "Content calendar",
+        "text": "Plans drafts into a weekly schedule with rule-based time suggestions based on your own engagement data."
+      },
+      {
+        "title": "Idea bank",
+        "text": "Capture quick notes with tags and turn any of them into a full interview later."
+      }
+    ],
+    "audience": [
+      "Founders and consultants",
+      "Coaches",
+      "Sales and HR professionals",
+      "Agencies and ghostwriters managing multiple clients"
+    ],
+    "plans": "249 TL/ay bireysel · 990 TL/ay ajans"
+  },
+  "tr": {
+    "lead": "Kısa bir görüşmeyi, kendi sesinizle yazılmış bir LinkedIn gönderisine dönüştürür.",
+    "about": [
+      "LinkedIn'de zor olan yazmak değil, anlatılacak gerçek olayı bulmaktır. Çoğu kişi boş sayfanın karşısında kalır ya da bir sohbet botuna yazdırınca herkesinkine benzeyen bir duyuru metni çıkar.",
+      "Damıt, bu hafta gerçekten yaşanan bir şey üzerine 4-6 soruluk bir görüşme yapar, gönderiyi tamamen sizin cevaplarınızdan ve ölçülmüş yazım tarzınızdan kurar. Söylemediğiniz bir şey uydurulmaz, boşluk olarak işaretli kalır."
+    ],
+    "features": [
+      {
+        "title": "Ses profili",
+        "text": "Eski gönderilerinizden cümle uzunluğu, ton ve tekrarlayan kalıpları ölçer, motor bu tarzda yazar."
+      },
+      {
+        "title": "Rehberli görüşme",
+        "text": "Gerçek bir olay, karar ya da hata üzerine yazarak ya da konuşarak cevaplanan 4-6 soru sorar, gerekirse derinleştirir."
+      },
+      {
+        "title": "Uydurma yok",
+        "text": "Gönderiyi yalnızca söylediklerinizden kurar; eksik kalan yer uydurulmaz, görünür bir boşluk olarak kalır."
+      },
+      {
+        "title": "LinkedIn'e özel düzenleyici",
+        "text": "Paylaşmadan önce kesme noktasını, karakter sayısını, klişe sözcükleri ve hitap tutarlılığını gösterir."
+      },
+      {
+        "title": "İçerik takvimi",
+        "text": "Taslakları haftalık takvime yerleştirir, kendi etkileşim verinize göre kural tabanlı saat önerir."
+      },
+      {
+        "title": "Fikir bankası",
+        "text": "Hızlı notları etiketleyip saklayın, dilediğiniz zaman tam bir görüşmeye dönüştürün."
+      }
+    ],
+    "audience": [
+      "Kurucular ve danışmanlar",
+      "Koçlar",
+      "Satış ve İK profesyonelleri",
+      "Birden çok müşteriye yazan ajans ve gölge yazarlar"
+    ],
+    "plans": "249 TL/ay bireysel · 990 TL/ay ajans"
+  }
+}

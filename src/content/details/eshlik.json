@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Matches each client with the right therapist through an explainable quiz, and books a free 15-minute introduction first.",
+    "about": [
+      "Clients answer eight short questions about who the session is for, the topic, a safety check, preferred format and city, budget, available hours, approach and consent. The matching engine checks which therapists have verified credentials and open capacity, then recommends three, each with a 'why this therapist' explanation.",
+      "The client picks one and books a free 15-minute introduction straight from that therapist's calendar; if it's not a fit, they can switch to a second therapist for free. A coordinator panel tracks every request from first question to first paid session, with a pipeline board, therapist capacity and a crisis-flag counter."
+    ],
+    "features": [
+      {
+        "title": "Explainable 8-question quiz",
+        "text": "A short client questionnaire covering topic, format, city, budget, hours and approach, with a built-in safety question."
+      },
+      {
+        "title": "3 reasoned recommendations",
+        "text": "Each suggested therapist comes with a 'why this therapist' badge and notes on trade-offs like being over budget or outside the city."
+      },
+      {
+        "title": "Free 15-minute introduction",
+        "text": "Clients book directly from a therapist's real weekly availability, with a free switch to a second therapist if the first isn't a fit."
+      },
+      {
+        "title": "Crisis safety flow",
+        "text": "A crisis or suicide-risk answer stops the matching flow and shows an emergency-line screen instead."
+      },
+      {
+        "title": "Coordinator pipeline board",
+        "text": "Track every request across five stages, from new request to ongoing therapy, with full history per client."
+      },
+      {
+        "title": "Therapist directory and scheduling",
+        "text": "Add therapists, verify their credentials, set weekly availability, and manage capacity per expert."
+      }
+    ],
+    "audience": [
+      "Therapist networks",
+      "Multi-specialist counseling centers",
+      "Employee assistance program (EAP) providers",
+      "Entrepreneurs building their own therapist network"
+    ],
+    "plans": "1,990 TL/month (up to 25 therapists) plus a one-time setup fee"
+  },
+  "tr": {
+    "lead": "Danışanı açıklanabilir bir soru akışıyla doğru uzmana eşler, önce ücretsiz 15 dakikalık bir tanışma seansı ayarlar.",
+    "about": [
+      "Danışan sekiz kısa soruyu yanıtlar: kimin için, konu, bir güvenlik sorusu, görüşme biçimi ve şehir, bütçe, uygun saatler, yaklaşım ve açık rıza. Eşleştirme motoru belgeleri kontrol edilmiş ve boş kapasitesi olan uzmanlar arasından en uygun üçünü, her biri için 'neden bu uzman' gerekçesiyle önerir.",
+      "Danışan birini seçer ve o uzmanın gerçek haftalık takviminden 15 dakikalık ücretsiz bir tanışma seansı alır; uymazsa ikinci bir uzmana ücretsiz geçebilir. Koordinatör paneli her talebi ilk sorudan ilk ücretli seansa kadar; pano, uzman kapasitesi ve kriz bayrağı sayacıyla takip eder."
+    ],
+    "features": [
+      {
+        "title": "Açıklanabilir 8 soruluk akış",
+        "text": "Konu, biçim, şehir, bütçe, saat ve yaklaşımı kapsayan, içinde güvenlik sorusu da olan kısa bir danışan anketi."
+      },
+      {
+        "title": "Gerekçeli 3 öneri",
+        "text": "Önerilen her uzmanın yanında 'neden bu uzman' rozeti ve varsa not (bütçe üstü, şehir dışı gibi) bulunur."
+      },
+      {
+        "title": "Ücretsiz 15 dakikalık tanışma",
+        "text": "Danışan uzmanın gerçek haftalık müsaitliğinden doğrudan randevu alır; uymazsa ikinci uzmana ücretsiz geçiş vardır."
+      },
+      {
+        "title": "Kriz güvenlik akışı",
+        "text": "Kriz ya da intihar riski işaretlenirse eşleştirme durur, yerine acil durum hattı ekranı gösterilir."
+      },
+      {
+        "title": "Koordinatör panosu",
+        "text": "Her talebi beş aşamada, yeni talepten devam eden terapiye kadar, tam geçmişiyle takip edin."
+      },
+      {
+        "title": "Uzman dizini ve takvim",
+        "text": "Uzman ekleyin, belgelerini kontrol edin, haftalık müsaitliğini girin, kapasitesini yönetin."
+      }
+    ],
+    "audience": [
+      "Psikolog ağları",
+      "Çok uzmanlı danışmanlık merkezleri",
+      "Çalışan destek programı (EAP) sağlayıcıları",
+      "Kendi uzman ağını kuran girişimciler"
+    ],
+    "plans": "1.990 TL/ay (25 uzmana kadar) + kurulum ücreti"
+  }
+}

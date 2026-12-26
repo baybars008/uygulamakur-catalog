@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Turn rough notes about your work history into a polished CV, with an AI pass over the summary and bullet points.",
+    "about": [
+      "Writing a CV from scratch is slow and most people either copy an old template or struggle to turn 'I managed a small team and handled customer complaints' into language a recruiter actually responds to. The gap between what someone has done and how it reads on paper is where most applications lose their edge.",
+      "Başvur asks for the rough facts, your past roles, achievements and skills, and uses an AI pass to turn them into a professional summary and strong experience bullet points. Without an API key the writing comes from a demo template; with your own key it's generated live. The result previews as an A4 page ready to print or save as a PDF."
+    ],
+    "features": [
+      {
+        "title": "Rough notes in, polished text out",
+        "text": "Enter your work history in plain language and get back a professional summary plus experience bullet points."
+      },
+      {
+        "title": "AI-assisted writing",
+        "text": "Demo mode shows sample text with no key required; connect your own API key to generate the summary and bullets live."
+      },
+      {
+        "title": "A4 live preview",
+        "text": "See the CV laid out as a printable A4 page as you edit, instead of guessing how it will look on paper."
+      },
+      {
+        "title": "Print or save as PDF",
+        "text": "Export directly from the browser's print function, with print-ready styling already set up."
+      },
+      {
+        "title": "Structured CV sections",
+        "text": "Summary, experience, skills and the other standard sections are organized for you rather than left as a blank page."
+      },
+      {
+        "title": "Try before you commit",
+        "text": "The free trial lets you build and preview one full CV before deciding on a paid plan."
+      }
+    ],
+    "audience": [
+      "Job seekers",
+      "Recent graduates",
+      "Career coaches helping clients with their CVs"
+    ],
+    "plans": "Free trial (1 CV) · Candidate plan 89 TL/month"
+  },
+  "tr": {
+    "lead": "İş geçmişini kaba cümlelerle anlat, yapay zekâ profesyonel bir özet ve güçlü deneyim maddeleri yazsın.",
+    "about": [
+      "Sıfırdan CV yazmak yavaştır; çoğu kişi ya eski bir şablonu kopyalar ya da 'küçük bir ekibi yönettim, müşteri şikayetlerine baktım' cümlesini işe alanın tepki vereceği bir dile çeviremez. Yapılan işle kağıda dökülen metin arasındaki bu fark, çoğu başvurunun gücünü kaybettiği yerdir.",
+      "Başvur, kaba bilgiyi (geçmiş roller, başarılar, beceriler) sorar ve yapay zekâ bunları profesyonel bir özet ve güçlü deneyim maddelerine çevirir. Anahtar girilmezse metin demo bir şablondan gelir; kendi API anahtarınla canlı üretilir. Sonuç A4 önizlemede görünür, yazdırmaya ya da PDF'e hazırdır."
+    ],
+    "features": [
+      {
+        "title": "Kaba not girilir, düzgün metin çıkar",
+        "text": "İş geçmişini sade cümlelerle girin, karşılığında profesyonel bir özet ve deneyim maddeleri alın."
+      },
+      {
+        "title": "Yapay zekâ destekli yazım",
+        "text": "Demo modda örnek metin anahtarsız gösterilir; kendi API anahtarınla özet ve maddeler canlı üretilir."
+      },
+      {
+        "title": "Canlı A4 önizleme",
+        "text": "Düzenlerken CV'nin yazdırılabilir A4 sayfasında nasıl göründüğünü anında görürsünüz, tahmin etmek zorunda kalmazsınız."
+      },
+      {
+        "title": "Yazdır ya da PDF olarak kaydedin",
+        "text": "Tarayıcının yazdırma işleviyle doğrudan dışa aktarılır; yazdırmaya hazır biçim önceden kurulmuştur."
+      },
+      {
+        "title": "Düzenli CV bölümleri",
+        "text": "Özet, deneyim, beceriler ve diğer standart bölümler sizin için önceden düzenlenmiştir, boş sayfayla başlamazsınız."
+      },
+      {
+        "title": "Karar vermeden önce dene",
+        "text": "Ücretsiz deneme bir tam CV'yi oluşturup önizlemenize izin verir, ücretli plana geçmeden önce görürsünüz."
+      }
+    ],
+    "audience": [
+      "İş arayanlar",
+      "Yeni mezunlar",
+      "Danışanlarına CV hazırlayan kariyer koçları"
+    ],
+    "plans": "Deneme ücretsiz (1 CV) · Aday planı 89 TL/ay"
+  }
+}

@@ -1,5 +1,5 @@
 ---
-name: "Cerceve"
+name: "Çerçeve"
 type: "kit"
 category: "SaaS Kit"
 description: "Turns a screenshot into a polished, shareable image."

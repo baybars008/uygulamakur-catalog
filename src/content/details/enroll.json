@@ -1,0 +1,85 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "One dashboard that shows every student's enrollment, class, attendance and tuition balance at a glance, plus a settings screen.",
+    "about": [
+      "A school or course center juggles the same paperwork every term: enrollment lists, attendance registers, tuition balances and parent phone calls. Enroll keeps it simple on purpose: a single dashboard brings the student roster, classes, attendance rate and tuition summary together in one place, with a settings screen alongside it.",
+      "Opening a student shows their program, status, tuition balance and attendance history together, and the dashboard's charts track enrollment growth, attendance by weekday and collected-versus-outstanding tuition over the term."
+    ],
+    "features": [
+      {
+        "title": "Student roster",
+        "text": "The dashboard lists every student with their program, status (active, trial, paused, alumni), tuition balance and attendance rate."
+      },
+      {
+        "title": "Classes overview",
+        "text": "Each class is listed with its teacher, schedule and how full the roster is, so you see capacity at a glance."
+      },
+      {
+        "title": "Attendance rate",
+        "text": "The dashboard shows the overall attendance rate, a weekday breakdown, and each student's recent attendance history."
+      },
+      {
+        "title": "Tuition summary",
+        "text": "Collected, outstanding and this-month tuition are totaled on the dashboard, with a list of students who owe a balance."
+      },
+      {
+        "title": "Today's timetable",
+        "text": "A same-day schedule lists each class, its time and room, so you know what's running right now."
+      },
+      {
+        "title": "Student profile drill-down",
+        "text": "Opening a student shows their grades, payment history and recent attendance together in one view."
+      }
+    ],
+    "audience": [
+      "Schools and private course centers",
+      "Language schools and tutoring academies",
+      "Music and art conservatories",
+      "Exam-prep institutes",
+      "Administrators who currently track students in spreadsheets"
+    ],
+    "plans": "Starter: free · Academy: $79/month · District: on request"
+  },
+  "tr": {
+    "lead": "Her öğrencinin kaydını, sınıfını, devamını ve harç bakiyesini tek bakışta gösteren bir panel, yanında bir ayarlar ekranı.",
+    "about": [
+      "Bir okul ya da kurs merkezinde her dönem aynı iş tekrarlanır: kayıt listeleri, yoklama defterleri, harç bakiyeleri ve velilerle telefon trafiği. Enroll bilinçli olarak sade kalır: tek bir panel öğrenci listesini, sınıfları, devam oranını ve harç özetini bir araya getirir; yanında bir ayarlar ekranı bulunur.",
+      "Bir öğrenciyi açtığınızda programı, durumu, harç bakiyesi ve devam geçmişi birlikte görünür; panelin grafikleri dönem boyunca kayıt artışını, haftanın gününe göre devamı ve tahsil edilen/bekleyen harcı takip eder."
+    ],
+    "features": [
+      {
+        "title": "Öğrenci listesi",
+        "text": "Panel her öğrenciyi programı, durumu (aktif, deneme, donduruldu, mezun), harç bakiyesi ve devam oranıyla listeler."
+      },
+      {
+        "title": "Sınıflar görünümü",
+        "text": "Her sınıf öğretmeni, programı ve kontenjan doluluğuyla listelenir; kapasiteyi tek bakışta görürsünüz."
+      },
+      {
+        "title": "Devam oranı",
+        "text": "Panel genel devam oranını, haftanın gününe göre dökümü ve her öğrencinin son devam geçmişini gösterir."
+      },
+      {
+        "title": "Harç özeti",
+        "text": "Tahsil edilen, bekleyen ve bu ayki harç panelde toplanır; bakiyesi olan öğrenciler listelenir."
+      },
+      {
+        "title": "Bugünün programı",
+        "text": "Günün programı her dersi saati ve derslikle listeler; şu an ne işlediğini görürsünüz."
+      },
+      {
+        "title": "Öğrenci profili detayı",
+        "text": "Bir öğrenciyi açtığınızda notları, ödeme geçmişi ve son devam durumu birlikte görünür."
+      }
+    ],
+    "audience": [
+      "Okullar ve özel kurs merkezleri",
+      "Dil okulları ve özel ders akademileri",
+      "Müzik ve sanat konservatuvarları",
+      "Sınav hazırlık kurumları",
+      "Öğrencilerini hâlâ Excel'de takip eden yöneticiler"
+    ],
+    "plans": "Starter: ücretsiz · Academy: 79 $/ay · District: teklif alınır"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Turn a PNG or JPG logo into cut-ready SVG, PDF, EPS and DXF vectors, right in the browser.",
+    "about": [
+      "A customer sends a logo over WhatsApp, usually a screenshot or a blurry JPG, and the print shop, sign maker or laser workshop has to turn it into a clean vector before it can be cut or printed. Vektörle does that conversion in seconds, in the browser, and the file never leaves the device.",
+      "You choose a preset, Logo, Cut, Signature or Color drawing, adjust color count and edge detail with sliders, and preview the before/after at up to 16x zoom. A built-in cut-readiness check flags open paths, tiny fragments and color counts that would jam a laser or CNC machine before you export."
+    ],
+    "features": [
+      {
+        "title": "Browser-only conversion",
+        "text": "The image never uploads to a server; tracing runs entirely in your browser with a web worker so the interface stays responsive."
+      },
+      {
+        "title": "Cut-readiness check",
+        "text": "Flags open paths, fragments smaller than 2 mm² and excessive color counts before you send a file to a laser or CNC machine."
+      },
+      {
+        "title": "Multiple export formats",
+        "text": "Export SVG, PDF, EPS, DXF for laser/CNC, or large PNG, each sized in millimeters for exact-scale cutting."
+      },
+      {
+        "title": "Layer editing",
+        "text": "Recolor, hide, delete or merge selected layers after tracing, with undo."
+      },
+      {
+        "title": "Classic tracing, not AI",
+        "text": "Uses a deterministic tracing algorithm (imagetracerjs): the same settings always produce the same result, no AI guesswork."
+      },
+      {
+        "title": "Background removal with tolerance",
+        "text": "Strip the background with an adjustable tolerance and fill-holes option before tracing the subject."
+      }
+    ],
+    "audience": [
+      "Print shops and sign-making workshops",
+      "Laser cutting and CNC workshops",
+      "Embroidery and t-shirt/mug printing shops",
+      "Etsy sellers selling digital SVG files",
+      "Designers converting old logos to vector"
+    ],
+    "plans": "149 TL/month unlimited, or 29 TL per file; white-label for workshops"
+  },
+  "tr": {
+    "lead": "PNG veya JPG logoyu tarayıcıda kesime hazır SVG, PDF, EPS ve DXF vektöre çevirin.",
+    "about": [
+      "Müşteri logoyu WhatsApp'tan gönderir, genelde ekran görüntüsü ya da bulanık bir JPG, matbaa, tabelacı ya da lazer atölyesi kesime geçmeden önce bunu temiz bir vektöre çevirmek zorundadır. Vektörle bu dönüşümü saniyeler içinde tarayıcıda yapar, dosya hiçbir sunucuya gitmez.",
+      "Logo, Kesim, İmza ya da Renkli çizim hazır ayarlarından birini seçer, kaydırıcılarla renk sayısı ve kenar ayrıntısını ayarlar, önce/sonra önizlemesini 16 kata kadar yakınlaştırarak görürsünüz. Dışa aktarmadan önce yerleşik kesime uygunluk kontrolü kapalı yolları, küçük parçaları ve lazeri ya da CNC'yi tıkayacak renk sayısını işaretler."
+    ],
+    "features": [
+      {
+        "title": "Sadece tarayıcıda dönüşüm",
+        "text": "Görsel hiçbir sunucuya yüklenmez; izleme tamamen tarayıcıda, web worker içinde çalışır, arayüz donmaz."
+      },
+      {
+        "title": "Kesime uygunluk kontrolü",
+        "text": "Dosyayı lazere ya da CNC'ye göndermeden önce kapalı olmayan yolları, 2 mm²'den küçük parçaları ve aşırı renk sayısını işaretler."
+      },
+      {
+        "title": "Çok sayıda dışa aktarma biçimi",
+        "text": "SVG, PDF, EPS, lazer/CNC için DXF ya da büyük boy PNG; hepsi milimetre cinsinden tam ölçülü kesim için."
+      },
+      {
+        "title": "Katman düzenleme",
+        "text": "İzleme sonrası seçili katmanları yeniden renklendirin, gizleyin, silin ya da birleştirin, geri alma dahil."
+      },
+      {
+        "title": "Klasik izleme, yapay zeka değil",
+        "text": "Deterministik izleme algoritması kullanır (imagetracerjs); aynı ayarla her seferinde aynı sonuç çıkar."
+      },
+      {
+        "title": "Toleranslı arka plan kaldırma",
+        "text": "Konuyu izlemeden önce ayarlanabilir toleransla ve boşluk doldurmayla arka planı temizleyin."
+      }
+    ],
+    "audience": [
+      "Matbaa ve tabela atölyeleri",
+      "Lazer kesim ve CNC atölyeleri",
+      "Nakış ve tişört/kupa baskı dükkanları",
+      "Dijital SVG satan Etsy satıcıları",
+      "Eski logoları vektöre çeviren tasarımcılar"
+    ],
+    "plans": "149 TL/ay sınırsız ya da dosya başı 29 TL; atölyeye beyaz etiket"
+  }
+}

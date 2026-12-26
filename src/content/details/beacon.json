@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Check your endpoints from multiple regions every 30 seconds, open incidents automatically and keep customers informed on a branded status page.",
+    "about": [
+      "When something is slow or down, the gap between a user noticing and you actually finding out is where trust is lost. Beacon checks each endpoint every 30 seconds from several global regions. If one region reports a failure, it is confirmed against the others before anything fires, so an alert means a real outage and not a single flaky network hop.",
+      "Each confirmed failure opens an incident automatically with a running timeline, pages the right person through a multi-step escalation across Slack, SMS, voice and PagerDuty, and shows up on a branded public status page with 90-day uptime history. SSL certificates and domains are also watched so an expiring one never causes a silent outage."
+    ],
+    "features": [
+      {
+        "title": "Multi-region checks",
+        "text": "HTTP, ping, TCP port, keyword and cron heartbeat checks run every 30 seconds and are confirmed from several regions before an alert fires."
+      },
+      {
+        "title": "Automatic incident management",
+        "text": "A confirmed failure opens an incident with its own timeline automatically; your team comments, and the duration is logged for the post-mortem."
+      },
+      {
+        "title": "On-call escalation",
+        "text": "Set rotation schedules and a multi-step escalation path across Slack, SMS, voice calls and PagerDuty, so the right person is paged, not everyone at once."
+      },
+      {
+        "title": "Branded status page",
+        "text": "A public status page with your logo and domain, grouped services, 90-day uptime history and automatic incident updates for subscribers."
+      },
+      {
+        "title": "SSL and domain expiry tracking",
+        "text": "Certificates and domains are checked before they expire, so a silent TLS failure never catches you off guard."
+      },
+      {
+        "title": "Response time monitoring",
+        "text": "Track response times per monitor over the last hour, day, week or month to spot slowdowns before they become outages."
+      }
+    ],
+    "audience": [
+      "Engineering and DevOps teams running production services",
+      "On-call and SRE teams managing incident response",
+      "Product teams that need a public status page for customers",
+      "Agencies monitoring uptime for multiple client sites"
+    ],
+    "plans": "Free · Team: $29/month · Business: $99/month"
+  },
+  "tr": {
+    "lead": "Uç noktalarınızı birden çok bölgeden her 30 saniyede kontrol edin, olayları otomatik açın ve müşterilerinizi markalı bir durum sayfasıyla bilgilendirin.",
+    "about": [
+      "Bir şey yavaşladığında ya da çöktüğünde, kullanıcının bunu fark etmesi ile sizin öğrenmeniz arasındaki boşlukta güven kaybedilir. Beacon her uç noktayı birkaç küresel bölgeden 30 saniyede bir kontrol eder. Bir bölge hata bildirirse, herhangi bir uyarı gönderilmeden önce bu diğer bölgelerden doğrulanır; böylece bir uyarı tek bir ağ aksaklığını değil gerçek bir kesintiyi gösterir.",
+      "Doğrulanan her hata otomatik olarak çalışan bir zaman çizelgesiyle olay açar, Slack, SMS, sesli arama ve PagerDuty üzerinden adım adım doğru kişiye ulaşır ve 90 günlük çalışma geçmişiyle birlikte markanızı taşıyan, herkese açık durum sayfasında görünür. SSL sertifikaları ve alan adları da izlenir; böylece süresi dolan biri sessiz bir kesintiye yol açmaz."
+    ],
+    "features": [
+      {
+        "title": "Çok bölgeli kontroller",
+        "text": "HTTP, ping, TCP port, anahtar kelime ve cron kontrolleri 30 saniyede bir çalışır, uyarı gönderilmeden önce sonuç birkaç bölgeden doğrulanır."
+      },
+      {
+        "title": "Otomatik olay yönetimi",
+        "text": "Doğrulanan bir hata kendi zaman çizelgesiyle otomatik olarak olay açar; ekibiniz yorum yapar, süre sonraki inceleme için kaydedilir."
+      },
+      {
+        "title": "Nöbet yükseltmesi",
+        "text": "Nöbet takvimini ve Slack, SMS, sesli arama ile PagerDuty üzerinden ilerleyen uyarı sırasını kurun; herkes değil, doğru kişi uyarılsın."
+      },
+      {
+        "title": "Markalı durum sayfası",
+        "text": "Logonuz ve domaininizle, servisleri gruplayan, 90 günlük uptime geçmişi gösteren ve abonelere otomatik olay güncellemesi gönderen herkese açık bir durum sayfası."
+      },
+      {
+        "title": "SSL ve domain süre takibi",
+        "text": "Sertifikalar ve domain'ler süresi dolmadan önce kontrol edilir; sessiz bir TLS hatası sizi asla şaşırtmaz."
+      },
+      {
+        "title": "Yanıt süresi izleme",
+        "text": "Son bir saat, gün, hafta ya da ay için her monitörün yanıt süresini izleyin, kesintiye dönüşmeden yavaşlamaları yakalayın."
+      }
+    ],
+    "audience": [
+      "Canlı servisleri yürüten mühendislik ve DevOps ekipleri",
+      "Olay müdahalesini yöneten nöbet ve SRE ekipleri",
+      "Müşterileri için herkese açık durum sayfasına ihtiyaç duyan ürün ekipleri",
+      "Birden çok müşteri sitesinin uptime'ını izleyen ajanslar"
+    ],
+    "plans": "Free · Team: 29 $/ay · Business: 99 $/ay"
+  }
+}

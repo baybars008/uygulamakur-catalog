@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Builds a digital invitation with RSVP tracking in minutes, and sends it straight through WhatsApp.",
+    "about": [
+      "Printed invitations are slow and expensive, and keeping track of who's actually coming usually turns into a scattered WhatsApp group that nobody can follow. Davetiyem builds a nice-looking digital invitation in the browser and keeps every RSVP in one place.",
+      "Pick an event type and theme, fill in the names, date and venue, and watch the invitation render live. Share it through a WhatsApp link, then check the RSVP tab to see who's coming, who might, and who isn't."
+    ],
+    "features": [
+      {
+        "title": "Theme and motif picker",
+        "text": "Choose from ready-made themes and motifs for weddings, engagements, henna nights and birthdays."
+      },
+      {
+        "title": "Live preview",
+        "text": "See the invitation render as you type names, date and venue, before sharing it with anyone."
+      },
+      {
+        "title": "One-tap WhatsApp send",
+        "text": "Share the finished invitation through a ready WhatsApp link, no printing or courier needed."
+      },
+      {
+        "title": "RSVP tracking panel",
+        "text": "See live counts of who's coming, who might come and who declined, plus the total headcount."
+      },
+      {
+        "title": "Message suggestions",
+        "text": "Get a suggested invitation message built from your event details, with richer suggestions when connected to an AI key."
+      },
+      {
+        "title": "No per-invitation fee",
+        "text": "Invitations render entirely in the browser, so sending more guests doesn't cost more."
+      }
+    ],
+    "audience": [
+      "Engaged couples planning a wedding",
+      "Families organizing an event",
+      "Event planners",
+      "Invitation houses offering a white-label option"
+    ],
+    "plans": "Design free · sending 199 TL/event · invitation house: contact us"
+  },
+  "tr": {
+    "lead": "Dakikalar içinde LCV takipli dijital davetiye hazırlar, doğrudan WhatsApp'tan gönderir.",
+    "about": [
+      "Matbaa davetiyesi hem yavaş hem pahalı, kimin geleceğini takip etmek de genelde dağınık bir WhatsApp grubuna dönüşür. Davetiyem, tarayıcıda şık bir dijital davetiye kurar ve gelen tüm yanıtları tek panelde toplar.",
+      "Etkinlik türü ve tema seçin, isimleri, tarihi ve mekânı yazın; davetiye canlı olarak önizlensin. Hazır WhatsApp bağlantısıyla paylaşın, ardından LCV sekmesinden kimin geleceğini, kimin belki geleceğini görün."
+    ],
+    "features": [
+      {
+        "title": "Tema ve motif seçimi",
+        "text": "Düğün, nişan, kına ve doğum günü için hazır temalar ve motifler arasından seçin."
+      },
+      {
+        "title": "Canlı önizleme",
+        "text": "İsim, tarih ve mekânı yazarken davetiyenin nasıl göründüğünü anında izleyin."
+      },
+      {
+        "title": "Tek dokunuşla WhatsApp",
+        "text": "Hazır davetiyeyi WhatsApp bağlantısıyla paylaşın, baskı ya da kargo gerekmez."
+      },
+      {
+        "title": "LCV takip paneli",
+        "text": "Geliyor, belki geliyor ve gelmiyor sayılarını ve toplam kişi sayısını canlı görün."
+      },
+      {
+        "title": "Mesaj önerisi",
+        "text": "Etkinlik bilgilerinden hazır bir davet mesajı önerisi alın; yapay zekâ anahtarı eklenince öneriler zenginleşir."
+      },
+      {
+        "title": "İşlem başına ücret yok",
+        "text": "Davetiye tamamen tarayıcıda oluşturulur; daha fazla davetliye göndermek ek maliyet getirmez."
+      }
+    ],
+    "audience": [
+      "Düğün hazırlığındaki çiftler",
+      "Etkinlik düzenleyen aileler",
+      "Etkinlik planlayıcıları",
+      "Beyaz etiket teklifi arayan davet evleri"
+    ],
+    "plans": "Tasarım ücretsiz · gönderim 199 TL/etkinlik · davet evi teklif"
+  }
+}

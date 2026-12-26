@@ -1,5 +1,5 @@
 ---
-name: "Kadrajim"
+name: "Kadrajım"
 type: "kit"
 category: "Business SaaS"
 description: "Find-by-number event photo gallery and sales."

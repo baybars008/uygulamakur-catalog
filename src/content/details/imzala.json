@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Upload a PDF, sign it with your mouse or finger, and download the signed file in under a minute.",
+    "about": [
+      "The print, sign, scan, and email loop wastes time for freelancers, small offices, and anyone who needs a quick signature on a contract or form. İmzala skips all of it: open the PDF in your browser, place your signature where it belongs, and save the signed copy.",
+      "Nothing leaves your browser. The PDF stays on your device the entire time, your signature is drawn or typed locally, and the final file is assembled and downloaded without ever touching a server."
+    ],
+    "features": [
+      {
+        "title": "Drop in any PDF",
+        "text": "Upload your own document or start from a sample contract to see how placement and signing work."
+      },
+      {
+        "title": "Draw or type your signature",
+        "text": "Sign with a mouse or touchscreen, or type your name and get a handwriting-style signature instantly."
+      },
+      {
+        "title": "Click-to-place on the page",
+        "text": "Drop the signature exactly where it needs to go on any page of the document."
+      },
+      {
+        "title": "Download the signed PDF",
+        "text": "The signature is stamped into the file and you get a finished PDF ready to send."
+      },
+      {
+        "title": "Nothing uploaded to a server",
+        "text": "Document handling and signing both run in your browser, so the file and your signature never leave your device."
+      },
+      {
+        "title": "No per-document fee",
+        "text": "Sign as many documents as you need without being charged per signature."
+      }
+    ],
+    "audience": [
+      "Freelancers and consultants",
+      "Small offices and SMBs",
+      "Real estate agents",
+      "Anyone who needs a quick signature without a notarized process"
+    ],
+    "plans": "Free trial · Pro 149 TL/month"
+  },
+  "tr": {
+    "lead": "PDF'i yükleyin, imzanızı çizin ya da yazın, imzalı dosyayı bir dakikadan kısa sürede indirin.",
+    "about": [
+      "Yazdırma, imzalama, tarama, e-postayla gönderme döngüsü freelancer'lar, küçük ofisler ve bir sözleşmeye ya da forma hızlı imza atması gereken herkes için zaman kaybıdır. İmzala bütün bu adımları atlar: PDF'i tarayıcınızda açın, imzanızı sayfaya yerleştirin, imzalı kopyayı kaydedin.",
+      "Hiçbir dosya sunucuya gitmez. PDF boyunca cihazınızda kalır, imzanız tarayıcınızda çizilir ya da yazılır, son dosya da sunucuya hiç dokunmadan birleştirilip indirilir."
+    ],
+    "features": [
+      {
+        "title": "Herhangi bir PDF'i yükleyin",
+        "text": "Kendi belgenizi yükleyin ya da örnek bir sözleşmeyle yerleştirme ve imzalama adımlarını deneyin."
+      },
+      {
+        "title": "İmzanızı çizin ya da yazın",
+        "text": "Mouse ya da dokunmatik ekranla imzanızı çizin, ya da adınızı yazın, anında el yazısı stilinde imza alın."
+      },
+      {
+        "title": "Sayfaya tıklayarak yerleştirin",
+        "text": "İmzayı belgenin herhangi bir sayfasında tam istediğiniz yere bırakın."
+      },
+      {
+        "title": "İmzalı PDF'i indirin",
+        "text": "İmza dosyaya işlenir ve göndermeye hazır tamamlanmış bir PDF elinize geçer."
+      },
+      {
+        "title": "Hiçbir dosya sunucuya yüklenmez",
+        "text": "Belge işleme ve imzalama tarayıcınızda çalışır; dosya ve imzanız cihazınızdan hiç çıkmaz."
+      },
+      {
+        "title": "Belge başına ücret yok",
+        "text": "İstediğiniz kadar belgeyi, imza başına ücretlendirilmeden imzalayın."
+      }
+    ],
+    "audience": [
+      "Freelancer ve danışmanlar",
+      "Küçük ofisler ve KOBİ'ler",
+      "Emlakçılar",
+      "Noter gerektirmeyen hızlı imza ihtiyacı olan herkes"
+    ],
+    "plans": "Deneme ücretsiz · Pro 149 TL/ay"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Track every company formation file, its documents and deadlines, in one panel instead of scattered chat photos.",
+    "about": [
+      "An accountant handling a handful of company formations a month ends up tracking documents as photos in a chat app, with no clear record of what arrived and what is missing. Tescil replaces that with a single file per client: a client fills a short pre-application form, and the office opens a file with a ready step list for their company type in one click.",
+      "Each file tracks document status, deadlines and fees in one place, and the client gets a status link that shows progress without showing fees. At month end, a formation report rolls up every open and closed file for the office."
+    ],
+    "features": [
+      {
+        "title": "Client pre-application form",
+        "text": "The client fills in type, title options, partners and shares, capital and activity; the office turns it into a file with one click."
+      },
+      {
+        "title": "Ready step list by company type",
+        "text": "Limited and joint-stock companies get a 12-step flow, sole proprietorships get 10, each with responsible party and deadline."
+      },
+      {
+        "title": "Document tracking",
+        "text": "Each document shows as pending, arrived or missing, with a note visible to the client when something is missing."
+      },
+      {
+        "title": "Deadline warnings",
+        "text": "A deadline turns red once it has passed and amber when three days remain."
+      },
+      {
+        "title": "Client status page without fees",
+        "text": "Clients check progress and what's expected from them through a link, without seeing office fees or internal notes."
+      },
+      {
+        "title": "Month-end report and staff assignment",
+        "text": "A printable monthly report rolls up all files, and the Partnership plan lets work be assigned across up to 10 staff."
+      }
+    ],
+    "audience": [
+      "Certified public accountants (SMMM)",
+      "Company formation consultants",
+      "Accounting offices with multiple staff"
+    ],
+    "plans": "Free (3 files/month) · Office 499 TL/month · Partnership 1,199 TL/month"
+  },
+  "tr": {
+    "lead": "Her şirket kuruluş dosyasını, evrakını ve son tarihini dağınık sohbet fotoğrafları yerine tek panelde takip edin.",
+    "about": [
+      "Ayda birkaç kuruluş yapan bir mali müşavir, evrakı sohbet uygulamasında fotoğraf olarak takip eder, hangisinin geldiği hangisinin eksik olduğu net kalmaz. Tescil bunun yerine müşteri başına tek bir dosya sunar: müşteri kısa bir ön başvuru formu doldurur, büro türe göre hazır adım listesiyle tek tıkla dosya açar.",
+      "Her dosyada evrak durumu, son tarih ve ücret aynı yerde takip edilir, müşteri ücretleri görmeden durum bağlantısından ilerlemeye bakar. Ay sonunda açık ve kapalı bütün dosyalar bir kuruluş raporunda toplanır."
+    ],
+    "features": [
+      {
+        "title": "Müşteri ön başvuru formu",
+        "text": "Müşteri tür, unvan önerileri, ortaklar ve pay oranları, sermaye ve faaliyet konusunu girer; büro tek tıkla dosyaya çevirir."
+      },
+      {
+        "title": "Türe göre hazır adım listesi",
+        "text": "Limited ve anonim şirkette 12 adım, şahıs şirketinde 10 adım, her adımda sorumlu taraf ve son tarih belirtilir."
+      },
+      {
+        "title": "Evrak takibi",
+        "text": "Her evrak bekliyor, geldi ya da eksik olarak görünür; eksik olduğunda müşteriye görünür bir not eklenir."
+      },
+      {
+        "title": "Son tarih uyarıları",
+        "text": "Son tarih geçtiğinde kırmızı, üç gün kala amber renge döner."
+      },
+      {
+        "title": "Ücretsiz müşteri durum sayfası",
+        "text": "Müşteri bir bağlantıdan ilerlemeye ve kendisinden beklenen evraka bakar, büro ücretlerini ve iç notları görmez."
+      },
+      {
+        "title": "Ay sonu raporu ve personel ataması",
+        "text": "Yazdırılabilir aylık rapor bütün dosyaları toplar, Ortaklık planında iş 10 personele kadar dağıtılabilir."
+      }
+    ],
+    "audience": [
+      "Serbest muhasebeci mali müşavirler (SMMM)",
+      "Şirket kuruluş danışmanları",
+      "Birden çok personeli olan muhasebe büroları"
+    ],
+    "plans": "Ücretsiz (ayda 3 dosya) · Büro 499 TL/ay · Ortaklık 1.199 TL/ay"
+  }
+}

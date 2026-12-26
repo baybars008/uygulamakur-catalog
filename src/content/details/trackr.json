@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Start a timer with one click, turn tracked hours into billable amounts, and send approved time straight to an invoice.",
+    "about": [
+      "When hours live in a spreadsheet or in memory, teams lose track of what actually got billed. Work gets forgotten, budgets burn without anyone noticing, and a client dispute over an invoice turns into a guessing game with no record to point to.",
+      "Trackr keeps one timer running across your devices, lets you fix and submit a weekly timesheet in a simple grid, and converts every billable hour into an amount the moment it's logged, using the rate you set per person, project or client. Reports show who's busy and who has room, budgets warn you before they're blown, and approved hours flow straight into an invoice you can send out."
+    ],
+    "features": [
+      {
+        "title": "One-click timer",
+        "text": "Pick a project and start; the timer keeps counting across your devices until you stop, and it nudges you if it's been left running idle."
+      },
+      {
+        "title": "Weekly timesheets",
+        "text": "Enter or correct hours in a simple projects-by-day grid, then submit the whole week for approval in one click."
+      },
+      {
+        "title": "Project and client tracking",
+        "text": "Attribute every hour to the right project and client, and get an alert as soon as a budget starts burning through."
+      },
+      {
+        "title": "Billable rates",
+        "text": "Set an hourly rate per person, project or client, so billable time converts into an amount the moment it's logged."
+      },
+      {
+        "title": "Reports and utilization",
+        "text": "Break hours down by project, client or teammate and see at a glance who's busy, who has room, and where the margin is."
+      },
+      {
+        "title": "One-click invoicing",
+        "text": "Bundle approved, billable hours into an invoice ready to send and collect, or export it as a draft for your own records."
+      }
+    ],
+    "audience": [
+      "Agencies and studios billing multiple clients",
+      "Freelancers who want invoicing without errors",
+      "Software teams tracking real cost per sprint",
+      "Consultants separating billable hours per client"
+    ],
+    "plans": "Free · Team: $9/user/month · Agency: on request"
+  },
+  "tr": {
+    "lead": "Tek tıkla bir zamanlayıcı başlatın, takip edilen saatleri faturalanabilir tutara çevirin, onaylanan saatleri doğrudan faturaya aktarın.",
+    "about": [
+      "Saatler bir tabloda ya da hafızada kaldığında, ekip gerçekte neyin faturalandığını kaybeder. Yapılan iş unutulur, bütçeler kimse fark etmeden eriyip gider, bir fatura anlaşmazlığında elinizde dayanacak bir kayıt olmadan tahmin yürütmek zorunda kalırsınız.",
+      "Trackr tüm cihazlarınızda aynı zamanlayıcıyı çalışır tutar, haftalık çalışma saatlerinizi basit bir tabloda düzeltip onaya gönderme imkânı verir ve her faturalanabilir saati, kişi, proje ya da müşteriye göre belirlediğiniz ücretle kaydedildiği anda tutara çevirir. Raporlar kimin yoğun kimin müsait olduğunu gösterir, bütçeler tükenmeden önce sizi uyarır, onaylanan saatler doğrudan gönderebileceğiniz bir faturaya akar."
+    ],
+    "features": [
+      {
+        "title": "Tek tıkla zamanlayıcı",
+        "text": "Bir proje seçip başlatın; zamanlayıcı siz durdurana kadar tüm cihazlarınızda saymaya devam eder, boşta uzun süre kalırsa sizi uyarır."
+      },
+      {
+        "title": "Haftalık çalışma saatleri",
+        "text": "Saatlerinizi proje ve gün bazlı basit bir tabloda girin ya da düzeltin, ardından haftanın tamamını tek tıkla onaya gönderin."
+      },
+      {
+        "title": "Proje ve müşteri bazlı takip",
+        "text": "Her saati doğru proje ve müşteriye bağlayın, bir bütçe erimeye başladığı anda uyarı alın."
+      },
+      {
+        "title": "Faturalanabilir ücretler",
+        "text": "Kişi, proje ya da müşteri bazında saatlik ücret belirleyin; faturalanabilir saat kaydedildiği anda tutara dönüşsün."
+      },
+      {
+        "title": "Raporlar ve doluluk oranı",
+        "text": "Saatleri proje, müşteri ya da ekip üyesine göre kırın; kimin yoğun, kimin müsait olduğunu ve kârın nerede kaldığını tek bakışta görün."
+      },
+      {
+        "title": "Tek tıkla faturalama",
+        "text": "Onaylanan, faturalanabilir saatleri gönderime hazır bir faturada toplayın ya da kendi kayıtlarınız için taslak olarak dışa aktarın."
+      }
+    ],
+    "audience": [
+      "Birden çok müşteriye fatura kesen ajans ve stüdyolar",
+      "Hatasız fatura kesmek isteyen serbest çalışanlar",
+      "Sprint başına gerçek maliyeti takip eden yazılım ekipleri",
+      "Müşteri bazında faturalanabilir saati ayıran danışmanlar"
+    ],
+    "plans": "Free · Team: 9 $/kullanıcı/ay · Agency: teklif alınır"
+  }
+}

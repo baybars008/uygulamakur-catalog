@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Track stock, locations, low-stock alerts and purchase orders for a small warehouse in one dashboard.",
+    "about": [
+      "Small businesses tracking inventory in a spreadsheet lose track of what's actually on the shelf, where it is, and when to reorder. Crate keeps items, stock levels, locations and purchase orders in one dashboard instead of scattered tabs.",
+      "Each item opens into a detail view with stock history, its locations, a generated barcode and QR code, and a control to adjust stock directly. A low-stock alert panel and a stock-movement log keep you ahead of running out."
+    ],
+    "features": [
+      {
+        "title": "Inventory dashboard",
+        "text": "Stat row for items, stock value, low stock and out-of-stock counts, plus a table with stock-level bars."
+      },
+      {
+        "title": "Item detail drawer",
+        "text": "Stock history, locations, a generated barcode and QR code, and a stock-adjust control per item."
+      },
+      {
+        "title": "Low-stock alerts",
+        "text": "A dedicated panel flags items that have dropped below their reorder point."
+      },
+      {
+        "title": "Stock movement log",
+        "text": "Every stock change is logged, so you can see what moved and when."
+      },
+      {
+        "title": "Locations widget",
+        "text": "The dashboard breaks stock value and unit count down by location instead of showing one flat total."
+      },
+      {
+        "title": "Purchase orders",
+        "text": "A PO list with status filters and a supplier scorecard."
+      }
+    ],
+    "audience": [
+      "Small and mid-size businesses",
+      "Ecommerce sellers managing their own stock",
+      "Small retail shops and warehouses"
+    ],
+    "plans": "Starter: free · Growth: $39/month · Business: on request"
+  },
+  "tr": {
+    "lead": "Küçük bir depo için stok, konum, düşük stok uyarısı ve satın alma siparişlerini tek panoda takip edin.",
+    "about": [
+      "Stoğu tabloda takip eden küçük işletmeler rafta gerçekte ne olduğunu, nerede olduğunu ve ne zaman yeniden sipariş vermesi gerektiğini kaybeder. Crate ürünleri, stok seviyelerini, konumları ve satın alma siparişlerini dağınık sekmeler yerine tek panoda toplar.",
+      "Her ürün; stok geçmişi, bulunduğu konumlar, üretilen barkod ve QR kodu ile stoğu doğrudan düzenleme kontrolü içeren bir detay ekranına açılır. Düşük stok uyarı paneli ve stok hareket kaydı, stoğunuz tükenmeden önce sizi uyarır."
+    ],
+    "features": [
+      {
+        "title": "Envanter paneli",
+        "text": "Ürün, stok değeri, düşük stok ve tükenen ürün sayıları; stok seviyesi çubuklu bir tablo."
+      },
+      {
+        "title": "Ürün detay ekranı",
+        "text": "Stok geçmişi, konumlar, üretilen barkod ve QR kodu, her ürün için stok düzenleme kontrolü."
+      },
+      {
+        "title": "Düşük stok uyarıları",
+        "text": "Ayrı bir panel, yeniden sipariş noktasının altına düşen ürünleri işaretler."
+      },
+      {
+        "title": "Stok hareket kaydı",
+        "text": "Her stok değişikliği kaydedilir, neyin ne zaman hareket ettiğini görürsünüz."
+      },
+      {
+        "title": "Konumlar widget'ı",
+        "text": "Panel stok değerini ve birim sayısını tek bir toplam yerine konuma göre ayrıştırır."
+      },
+      {
+        "title": "Satın alma siparişleri",
+        "text": "Durum filtreli sipariş listesi ve tedarikçi karnesi."
+      }
+    ],
+    "audience": [
+      "Küçük ve orta ölçekli işletmeler",
+      "Kendi stoğunu yöneten e-ticaret satıcıları",
+      "Küçük perakende mağazaları ve depolar"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 39 $/ay · Business: teklif alınır"
+  }
+}

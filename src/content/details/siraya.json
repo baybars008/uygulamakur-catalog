@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Line up your Instagram, X, LinkedIn and TikTok posts on one calendar and let the queue publish each one at its best hour.",
+    "about": [
+      "Running four social accounts usually means four open tabs, posting by hand and guessing at the right hour, so consistency slips and the calendar only ever lives in your head. Sıraya replaces that with one shared calendar and one queue.",
+      "Drop a post into the queue and it is placed into the next open, best performing slot automatically, based on a heatmap built from your own channels' past engagement. The demo lets you write a sample post, pick platforms and watch it land on the strongest hour on a mini weekly calendar."
+    ],
+    "features": [
+      {
+        "title": "One shared calendar",
+        "text": "See every connected channel on one month or week view, drag a post to move it and spot clashes before they happen."
+      },
+      {
+        "title": "Smart queue",
+        "text": "Drop a post into the queue and Sıraya slots it into the next open, best performing time for you automatically."
+      },
+      {
+        "title": "Best-time heatmap",
+        "text": "A heatmap built from your channels' past engagement shows which hours your audience is most active, and shifts new posts there."
+      },
+      {
+        "title": "Four platforms, one flow",
+        "text": "Instagram, X, LinkedIn and TikTok connect once, and each post goes out in the right format and length for that platform."
+      },
+      {
+        "title": "Clear analytics",
+        "text": "Reach, engagement rate and your best time windows sit in one panel, so you can see why a post worked instead of guessing."
+      },
+      {
+        "title": "Draft approvals",
+        "text": "Send a draft to a teammate for review before it goes live, so nothing gets published by mistake."
+      }
+    ],
+    "audience": [
+      "Social media managers running several brands",
+      "Agencies managing client calendars",
+      "Small businesses running campaigns",
+      "Independent creators and personal brands"
+    ],
+    "plans": "Solo: free · Creator: $15/month · Team: $39/month"
+  },
+  "tr": {
+    "lead": "Instagram, X, LinkedIn ve TikTok gönderilerinizi tek takvimde sıraya dizin, kuyruk her birini en iyi saatinde yayınlasın.",
+    "about": [
+      "Dört sosyal hesabı yönetmek genelde dört açık sekme, elle gönderi atma ve doğru saati tahmin etmeye dönüşür; tutarlılık kaçar, takvim yalnızca kafanızda kalır. Sıraya bunun yerine tek paylaşımlı takvim ve tek kuyruk sunar.",
+      "Bir gönderiyi kuyruğa attığınızda, kanallarınızın geçmiş etkileşiminden oluşturulan ısı haritasına göre bir sonraki boş ve en iyi performans gösteren saate otomatik yerleştirilir. Demoda örnek bir gönderi yazabilir, platformları seçebilir ve gönderinin mini haftalık takvimde en güçlü saate yerleştiğini görebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Tek paylaşımlı takvim",
+        "text": "Bağlı tüm kanalları tek aylık ya da haftalık görünümde görün, gönderiyi sürükleyerek taşıyın ve çakışmaları önceden fark edin."
+      },
+      {
+        "title": "Akıllı kuyruk",
+        "text": "Bir gönderiyi kuyruğa atın, Sıraya sizin için bir sonraki boş ve en iyi performans gösteren saate yerleştirsin."
+      },
+      {
+        "title": "En iyi saat ısı haritası",
+        "text": "Kanallarınızın geçmiş etkileşiminden oluşan ısı haritası, kitlenizin en aktif olduğu saatleri gösterir ve yeni gönderileri oraya kaydırır."
+      },
+      {
+        "title": "Dört platform, tek akış",
+        "text": "Instagram, X, LinkedIn ve TikTok bir kez bağlanır, her gönderi o platforma uygun biçim ve uzunlukta yayınlanır."
+      },
+      {
+        "title": "Net analitik",
+        "text": "Erişim, etkileşim oranı ve en iyi saat pencereleriniz tek panelde toplanır, bir gönderinin neden işe yaradığını tahmin etmeden görürsünüz."
+      },
+      {
+        "title": "Taslak onayı",
+        "text": "Bir taslağı yayınlanmadan önce ekip arkadaşınızın onayına gönderin, yanlışlıkla hiçbir şey yayınlanmasın."
+      }
+    ],
+    "audience": [
+      "Birden çok markayı yöneten sosyal medya yöneticileri",
+      "Müşteri takvimlerini yöneten ajanslar",
+      "Kampanya yürüten küçük işletmeler",
+      "Bağımsız içerik üreticileri ve kişisel markalar"
+    ],
+    "plans": "Solo: ücretsiz · Creator: 15 $/ay · Team: 39 $/ay"
+  }
+}

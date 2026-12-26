@@ -1,0 +1,85 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Sell event tickets with ticket types and capacity limits, then scan each one at the door with a phone camera.",
+    "about": [
+      "A small organizer running a stand-up night, a workshop or a graduation ball usually sells tickets through bank transfers, screenshots of receipts sent over WhatsApp, and a spreadsheet of names. At the door, staff search a paper list by name, the same receipt sometimes gets sent to two people, and capacity is tracked by hand. Big ticketing platforms either turn small events away or charge a commission that eats the margin.",
+      "Biletle lets an organizer set up ticket types with price and capacity, share a sales link, and let the door staff scan each ticket's QR code with their phone. The screen says clearly whether it's valid, already used (with the time it was scanned), or not recognized at all, so a copied or guessed code never gets a second entry."
+    ],
+    "features": [
+      {
+        "title": "Ticket types with capacity limits",
+        "text": "Set up early-bird, regular and VIP tiers with their own price and capacity, and the sales page enforces the limit automatically."
+      },
+      {
+        "title": "QR code per ticket",
+        "text": "Every ticket gets a unique, checksum-protected code, so a mistyped or made-up code is rejected at the door as invalid."
+      },
+      {
+        "title": "Phone-camera door scanning",
+        "text": "Door staff scan tickets right from a phone browser, no app install needed; a clear screen shows valid, already used with the scan time, or invalid."
+      },
+      {
+        "title": "Organizer dashboard",
+        "text": "Tickets sold, revenue, occupancy, check-ins and a 14-day sales chart, with per-type breakdowns and an attendee list with CSV export."
+      },
+      {
+        "title": "Public sales page",
+        "text": "Buyers choose a ticket type and quantity, enter their details, pay, and get QR-coded tickets to download or share on WhatsApp."
+      },
+      {
+        "title": "Typographic event posters",
+        "text": "Posters are generated automatically from the event name, date and venue in six layouts, no photo needed."
+      }
+    ],
+    "audience": [
+      "Stand-up and small concert organizers",
+      "Workshop and course instructors",
+      "Clubs and student societies",
+      "Graduation and ball committees",
+      "Small festivals and neighborhood events"
+    ],
+    "plans": "499 TL/month flat, or 4% per ticket for lower-volume organizers"
+  },
+  "tr": {
+    "lead": "Bilet türü ve kontenjanla etkinlik bileti sat, kapıda telefonun kamerasıyla QR okut.",
+    "about": [
+      "Stand-up gecesi, atölye ya da mezuniyet balosu düzenleyen küçük bir organizatör bileti genelde havale, WhatsApp'tan dekont ve Excel listesiyle satar. Kapıda görevli kağıt listede isim arar, aynı dekont bazen iki kişiye gönderilir, kontenjan elle takip edilir. Büyük bilet platformları ise küçük etkinliği ya kabul etmez ya da komisyonla marjı eritir.",
+      "Biletle organizatörün bilet türlerini fiyat ve kontenjanla kurmasını, satış bağlantısını paylaşmasını ve kapıdaki görevlinin her bileti telefonuyla okutmasını sağlar. Ekran net söyler: geçerli, zaten kullanıldı (saatiyle) ya da tanınmıyor; kopyalanmış ya da uydurulmuş kod kapıda ikinci kez giriş yapamaz."
+    ],
+    "features": [
+      {
+        "title": "Kontenjanlı bilet türleri",
+        "text": "Erken kayıt, normal ve VIP türlerini kendi fiyatı ve kontenjanıyla kurun; satış sayfası sınırı kendiliğinden uygular."
+      },
+      {
+        "title": "Bilet başına QR kod",
+        "text": "Her bilet sağlama haneli benzersiz bir kod alır; yanlış yazılan ya da uydurulan kod kapıda geçersiz olarak döner."
+      },
+      {
+        "title": "Telefon kamerasıyla kapı okuma",
+        "text": "Kapı görevlisi uygulama indirmeden telefon tarayıcısından okutur; ekran geçerli, saatiyle zaten kullanıldı ya da geçersiz sonucunu net gösterir."
+      },
+      {
+        "title": "Organizatör paneli",
+        "text": "Satılan bilet, gelir, doluluk, kapıdan giriş ve 14 günlük satış grafiği; tür bazında döküm ve CSV'li katılımcı listesi."
+      },
+      {
+        "title": "Herkese açık satış sayfası",
+        "text": "Alıcı bilet türü ve adedi seçer, bilgilerini girer, öder, QR'lı biletini indirir ya da WhatsApp'tan paylaşır."
+      },
+      {
+        "title": "Fotoğrafsız tipografik afişler",
+        "text": "Afişler etkinlik adı, tarih ve mekandan altı kalıpla otomatik çizilir, fotoğraf gerekmez."
+      }
+    ],
+    "audience": [
+      "Stand-up ve küçük konser organizatörleri",
+      "Atölye ve kurs verenler",
+      "Kulüpler ve öğrenci toplulukları",
+      "Mezuniyet ve balo komiteleri",
+      "Küçük festival ve mahalle etkinlikleri"
+    ],
+    "plans": "499 TL/ay sabit ya da az etkinlik yapan için bilet başı %4"
+  }
+}

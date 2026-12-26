@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import WhatsApp from '../components/WhatsApp.astro';
 import { ui, languages, type Lang } from '../i18n/ui';
 
 interface Props {
@@ -52,7 +53,7 @@ const switchHref = `${otherPrefix}${currentPath}`.replace(/\/{2,}/g, '/');
           <a href={`${prefix}/demos`}>{t.nav_catalog}</a>
           <a href="https://revoria-limited.com" target="_blank" rel="noopener noreferrer">{t.nav_about}</a>
           <a class="lang-switch" href={switchHref} aria-label="Switch language">{languages[otherLang]}</a>
-          <a class="btn" href="mailto:info@revoria-limited.com?subject=Demo%20inquiry">{t.nav_cta}</a>
+          <WhatsApp lang={lang}>{t.nav_cta}</WhatsApp>
         </nav>
       </div>
     </header>

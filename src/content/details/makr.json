@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Run your shop floor from one screen: production orders, work stages, materials and the machine schedule.",
+    "about": [
+      "A workshop or small factory usually tracks jobs across a whiteboard, a spreadsheet and a few phone calls. Makr puts the whole production order in one place: what was ordered, which bill of materials it needs, which stage it's in and who is working on it.",
+      "The cockpit shows every open order, a work-stage board you can move jobs across, raw-material stock against what upcoming orders need, and a machine and operator schedule, so a bottleneck shows up before it delays shipping."
+    ],
+    "features": [
+      {
+        "title": "Production orders",
+        "text": "Each order carries its bill of materials and stage history, with a detail view you open from the list."
+      },
+      {
+        "title": "Work-stage board",
+        "text": "A kanban of stages from raw material to shipped, so you see at a glance what's stuck and where."
+      },
+      {
+        "title": "Material inventory",
+        "text": "On-hand quantities checked against what's needed for upcoming orders, with reorder flags."
+      },
+      {
+        "title": "Machine and operator schedule",
+        "text": "A timeline of who and what is booked, so new orders get slotted where there's real capacity."
+      },
+      {
+        "title": "Output and bottleneck view",
+        "text": "Charts of what shipped and where orders pile up, drawn without photos or a charting library."
+      },
+      {
+        "title": "Brand and integration settings",
+        "text": "Your logo and colors live in one settings page, alongside the status of any connected accounting or scanning system."
+      }
+    ],
+    "audience": [
+      "Small manufacturers",
+      "Workshops with multiple production stages",
+      "Owners currently tracking jobs on paper or spreadsheets"
+    ],
+    "plans": "Workshop: free · Shop Floor: $49/month · Factory: on request"
+  },
+  "tr": {
+    "lead": "Üretim siparişlerini, iş aşamalarını, malzeme stoğunu ve makine takvimini tek ekrandan yönetin.",
+    "about": [
+      "Atölyeler genelde işi beyaz tahta, Excel ve birkaç telefonla takip eder. Makr siparişin tamamını tek yerde tutar: ne sipariş edildi, hangi malzeme listesine ihtiyacı var, hangi aşamada ve kim üzerinde çalışıyor.",
+      "Panel açık siparişleri, sürükleyerek değiştirebileceğiniz bir iş-aşaması tahtasını, gelecek siparişlerin ihtiyacına göre hammadde stoğunu ve makine/operatör takvimini gösterir; bir tıkanıklık teslimatı geciktirmeden görünür."
+    ],
+    "features": [
+      {
+        "title": "Üretim siparişleri",
+        "text": "Her sipariş kendi malzeme listesini ve aşama geçmişini taşır; listeden tek tıkla ayrıntıya girersiniz."
+      },
+      {
+        "title": "İş aşaması tahtası",
+        "text": "Hammaddeden sevkiyata kadar aşamaların kanban görünümü; neyin takıldığı tek bakışta anlaşılır."
+      },
+      {
+        "title": "Malzeme stoğu",
+        "text": "Eldeki miktar, gelecek siparişlerin ihtiyacıyla karşılaştırılır; stoğu azalan kalemler işaretlenir."
+      },
+      {
+        "title": "Makine ve operatör takvimi",
+        "text": "Kimin ve hangi makinenin dolu olduğunu gösteren bir zaman çizelgesi; yeni sipariş gerçek kapasiteye göre yerleşir."
+      },
+      {
+        "title": "Çıktı ve darboğaz grafiği",
+        "text": "Neyin sevk edildiğini ve siparişlerin nerede biriktiğini gösteren, fotoğrafsız çizilmiş grafikler."
+      },
+      {
+        "title": "Marka ve entegrasyon ayarları",
+        "text": "Logonuz ve renkleriniz tek ayar sayfasında, bağlı bir muhasebe ya da barkod sisteminin durumuyla birlikte durur."
+      }
+    ],
+    "audience": [
+      "Küçük üreticiler",
+      "Birden çok üretim aşaması olan atölyeler",
+      "İşi hâlâ kağıt ya da Excel'de takip eden işletme sahipleri"
+    ],
+    "plans": "Workshop: ücretsiz · Shop Floor: 49 $/ay · Factory: teklif alınır"
+  }
+}

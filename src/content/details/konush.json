@@ -1,0 +1,79 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Practice English by talking through real scenarios with an AI partner that corrects every sentence in Turkish and scores it.",
+    "about": [
+      "Someone who understands English but freezes up when they actually have to speak it doesn't need another grammar course, they need low-stakes practice. Konuş drops you into a scenario, ordering at a cafe, going through airport check-in, a job interview, asking for directions, and lets you respond by typing or speaking.",
+      "After every sentence you get a Turkish correction and a score, so you see exactly what went wrong and why, instead of a vague overall grade at the end. Running real conversations needs your own Anthropic API key; without one the app works in demo mode with example responses so you can try the flow first."
+    ],
+    "features": [
+      {
+        "title": "Real-world scenarios",
+        "text": "Choose a scenario like a cafe order, airport check-in, a job interview, or asking for directions, and respond in character."
+      },
+      {
+        "title": "Sentence-by-sentence correction",
+        "text": "Each response you give gets a Turkish-language correction explaining what to fix, not just a right-or-wrong flag."
+      },
+      {
+        "title": "Per-sentence scoring",
+        "text": "Every sentence is scored individually, so progress through a scenario is visible rather than a single end-of-session grade."
+      },
+      {
+        "title": "Type or speak your response",
+        "text": "Respond either by typing or speaking, depending on what kind of practice you want that session."
+      },
+      {
+        "title": "Demo mode without a key",
+        "text": "The practice screen works with example responses out of the box, so you can see exactly how a session flows before adding your own API key."
+      },
+      {
+        "title": "Low cost per session with your own key",
+        "text": "With your own Anthropic API key connected, each exchange runs on a fast, inexpensive model, keeping per-message cost low."
+      }
+    ],
+    "audience": [
+      "People learning English who can read but struggle to speak",
+      "Professionals preparing for interviews or work abroad"
+    ],
+    "plans": "Free trial (1 scenario/day) · Fluent 129 TL/month"
+  },
+  "tr": {
+    "lead": "Gerçek senaryolarda İngilizce konuşarak pratik yapın; yapay zeka partneriniz her cümlenizi Türkçe düzeltip puanlasın.",
+    "about": [
+      "İngilizceyi anlayan ama konuşma sırası gelince donan birinin ihtiyacı bir gramer dersi değil, risksiz bir pratik ortamıdır. Konuş sizi bir senaryonun içine bırakır (kafede sipariş vermek, havalimanı check-in, iş mülakatı, yol tarifi istemek) ve yazarak ya da konuşarak cevap vermenizi sağlar.",
+      "Her cümlenizden sonra Türkçe bir düzeltme ve bir puan alırsınız; böylece oturum sonunda belirsiz tek bir not yerine, neyin ne zaman yanlış gittiğini tam olarak görürsünüz. Gerçek konuşmaların çalışması için kendi Anthropic API anahtarınız gerekir; anahtar yoksa uygulama demo modda örnek cevaplarla çalışır, akışı önce böyle deneyebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Gerçek hayat senaryoları",
+        "text": "Kafede sipariş, havalimanı check-in, iş mülakatı ya da yol tarifi isteme gibi bir senaryo seçin, rolünüzle cevap verin."
+      },
+      {
+        "title": "Cümle cümle düzeltme",
+        "text": "Verdiğiniz her cevaba, yalnız doğru/yanlış değil neyi nasıl düzelteceğinizi anlatan Türkçe bir düzeltme gelir."
+      },
+      {
+        "title": "Cümle başına puan",
+        "text": "Her cümle ayrı puanlanır; oturum sonunda tek bir not yerine senaryo boyunca ilerlemeniz görünür olur."
+      },
+      {
+        "title": "Yazarak ya da konuşarak cevap",
+        "text": "O oturumda ne tür pratik istediğinize göre yazarak ya da konuşarak cevap verin."
+      },
+      {
+        "title": "Anahtarsız demo mod",
+        "text": "Pratik ekranı kurulumsuz, örnek cevaplarla çalışır; kendi anahtarınızı eklemeden önce bir oturumun tam olarak nasıl aktığını görürsünüz."
+      },
+      {
+        "title": "Kendi anahtarınızla düşük maliyet",
+        "text": "Kendi Anthropic API anahtarınız bağlandığında her alışveriş hızlı ve ucuz bir modelde çalışır, mesaj başına maliyet düşük kalır."
+      }
+    ],
+    "audience": [
+      "İngilizceyi okuyup anlayan ama konuşmakta zorlanan dil öğrenenler",
+      "Mülakat ya da yurt dışı hazırlığı yapan profesyoneller"
+    ],
+    "plans": "Deneme ücretsiz (günde 1 senaryo) · Akıcı 129 TL/ay"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A customer-facing help center with public articles, instant search and article analytics, to deflect repeat support tickets.",
+    "about": [
+      "Helply gives you a public knowledge base organized into categories, with instant search for visitors and AI-suggested answers drawn from your articles. The dashboard tracks what people are searching for and how well the articles are answering it.",
+      "Demo mode loads with realistic sample articles, categories and searches already in place, bilingual TR/EN with a live toggle, so you can see the whole help center working before connecting a database or AI provider."
+    ],
+    "features": [
+      {
+        "title": "Public help center",
+        "text": "A customer-facing site with articles organized into categories."
+      },
+      {
+        "title": "Instant search",
+        "text": "Visitors get fast search across all published articles as they type."
+      },
+      {
+        "title": "AI-suggested answers",
+        "text": "Answers drawn from your own articles, powered by your chosen LLM provider."
+      },
+      {
+        "title": "Article analytics",
+        "text": "See which articles get read, which searches come up empty, and where to add content."
+      },
+      {
+        "title": "Category collections",
+        "text": "Group related articles into collections for easier browsing."
+      },
+      {
+        "title": "Bilingual TR/EN",
+        "text": "A live language toggle, built in from the start."
+      }
+    ],
+    "audience": [
+      "Customer support teams",
+      "SaaS companies building a self-serve help center",
+      "Teams trying to reduce repeat support tickets"
+    ],
+    "plans": "Starter: free · Growth: $49/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Tekrar eden destek taleplerini azaltmak için herkese açık makaleler, anlık arama ve makale analitiği sunan bir yardım merkezi.",
+    "about": [
+      "Helply size kategorilere ayrılmış herkese açık bir bilgi tabanı verir; ziyaretçi için anlık arama ve makalelerinizden üretilen yapay zeka önerili cevaplar içerir. Panel, insanların ne aradığını ve makalelerin bunu ne kadar iyi cevapladığını takip eder.",
+      "Demo mod örnek makaleler, kategoriler ve aramalarla gelir, canlı geçişli TR/EN iki dillidir; veritabanı ya da yapay zeka sağlayıcısı bağlamadan tüm yardım merkezinin nasıl çalıştığını görebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Herkese açık yardım merkezi",
+        "text": "Makalelerin kategorilere ayrıldığı, müşteriye açık bir site."
+      },
+      {
+        "title": "Anlık arama",
+        "text": "Ziyaretçi yazarken yayındaki tüm makalelerde hızlı arama yapar."
+      },
+      {
+        "title": "Yapay zeka önerili cevaplar",
+        "text": "Seçtiğiniz LLM sağlayıcısıyla, kendi makalelerinizden üretilen cevaplar."
+      },
+      {
+        "title": "Makale analitiği",
+        "text": "Hangi makalelerin okunduğunu, hangi aramaların sonuçsuz kaldığını ve nereye içerik eklemeniz gerektiğini görün."
+      },
+      {
+        "title": "Kategori koleksiyonları",
+        "text": "İlgili makaleleri daha kolay gezinmek için koleksiyonlarda gruplayın."
+      },
+      {
+        "title": "İki dilli TR/EN",
+        "text": "Baştan kurulu, canlı geçişli dil seçeneği."
+      }
+    ],
+    "audience": [
+      "Müşteri destek ekipleri",
+      "Kendi hizmetli yardım merkezini kuran SaaS şirketleri",
+      "Tekrar eden destek taleplerini azaltmak isteyen ekipler"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 49 $/ay · Scale: teklif alınır"
+  }
+}

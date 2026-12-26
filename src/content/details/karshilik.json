@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Draft a professional, specific reply to a Google, Trendyol, Yemeksepeti, or Tripadvisor review in under two minutes.",
+    "about": [
+      "An unanswered bad review quietly pushes customers away, and most business owners simply don't know what to write back or keep putting it off. Karşılık reads the review and drafts a reply that follows an apology-plus-fix-plus-invitation structure while referencing the actual detail the customer mentioned, instead of a generic template.",
+      "The reply is a draft you read and edit before posting anywhere, nothing is sent automatically. Running it needs your own Anthropic API key; without one it shows example replies in demo mode so you can see exactly how the flow works before connecting a key."
+    ],
+    "features": [
+      {
+        "title": "Multi-platform review support",
+        "text": "Paste in a review from Google, Trendyol, Yemeksepeti, or Tripadvisor and get a draft reply for that platform's tone."
+      },
+      {
+        "title": "Structured reply drafting",
+        "text": "Each draft follows an apology, fix, and invitation-to-return structure instead of a generic thank-you line."
+      },
+      {
+        "title": "References the actual complaint",
+        "text": "The draft mentions the specific detail the reviewer raised rather than a one-size-fits-all response."
+      },
+      {
+        "title": "Tone field alongside the reply",
+        "text": "The response comes back with both the suggested reply text and a tone label so you can judge fit before posting."
+      },
+      {
+        "title": "Demo mode without a key",
+        "text": "No Anthropic API key is required to try it; demo mode shows example replies so the flow is clear before you connect your own key."
+      },
+      {
+        "title": "Low cost per reply with your own key",
+        "text": "With your own key, the drafting runs on a fast, inexpensive AI model, keeping the cost per review low."
+      }
+    ],
+    "audience": [
+      "Restaurant, cafe, and hotel owners",
+      "Salons and small retail shops",
+      "Agencies managing reviews for clients"
+    ],
+    "plans": "Free trial (10 draft replies/month) · Business 149 TL/month"
+  },
+  "tr": {
+    "lead": "Google, Trendyol, Yemeksepeti ya da Tripadvisor yorumuna iki dakikada profesyonel ve kişisel bir cevap taslağı yazdırın.",
+    "about": [
+      "Cevapsız kalan kötü bir yorum müşteriyi sessizce kaçırır; çoğu işletme sahibi ne yazacağını bilemez ve geciktirir. Karşılık yorumu okur, kalıp bir teşekkürden değil özür, düzeltme ve davet kalıbından oluşan, müşterinin yorumdaki somut detayına değinen bir cevap taslağı yazar.",
+      "Cevap, siz okuyup düzenledikten sonra paylaşacağınız bir taslaktır; hiçbir şey otomatik gönderilmez. Çalışması için kendi Anthropic API anahtarınız gerekir; anahtar yoksa demo modda örnek cevaplar gösterilir, böylece anahtarı bağlamadan önce akışı görebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Çoklu platform desteği",
+        "text": "Google, Trendyol, Yemeksepeti ya da Tripadvisor yorumunu yapıştırın, platforma uygun tonda bir cevap taslağı alın."
+      },
+      {
+        "title": "Yapılandırılmış cevap kalıbı",
+        "text": "Her taslak, tek düze bir teşekkür cümlesi yerine özür, düzeltme ve geri davet kalıbını izler."
+      },
+      {
+        "title": "Gerçek şikayete değinir",
+        "text": "Taslak, yorumcunun belirttiği somut detaya değinir, herkese aynı giden genel bir cevap vermez."
+      },
+      {
+        "title": "Cevapla birlikte ton bilgisi",
+        "text": "Yanıt hem önerilen metinle hem de bir ton etiketiyle gelir; paylaşmadan önce uygunluğunu değerlendirirsiniz."
+      },
+      {
+        "title": "Anahtarsız demo mod",
+        "text": "Denemek için Anthropic API anahtarı gerekmez; demo modda örnek cevaplar gösterilir, akış anahtar bağlamadan önce net görülür."
+      },
+      {
+        "title": "Kendi anahtarınızla düşük maliyet",
+        "text": "Kendi anahtarınızla çalıştırıldığında hızlı ve ucuz bir yapay zeka modeli kullanılır, yorum başına maliyet düşük kalır."
+      }
+    ],
+    "audience": [
+      "Restoran, kafe ve otel sahipleri",
+      "Kuaförler ve küçük mağazalar",
+      "Müşterileri için yorum yöneten ajanslar"
+    ],
+    "plans": "Deneme ücretsiz (ayda 10 cevap taslağı) · İşletme 149 TL/ay"
+  }
+}

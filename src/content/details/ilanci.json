@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Writes your secondhand listing for every platform, calculates your real profit, and tracks stock and sales in one panel.",
+    "about": [
+      "Enter a few details about an item you're reselling on Dolap, Instagram, Letgo or similar, and İlancı writes the title, description, tags and size table formatted for each platform's own rules, then suggests a target price, a lowest-acceptable price and your real net profit after commission and shipping. The item goes into stock with a shelf/box code.",
+      "Unsold items get price-drop reminders, incoming offers show you exactly what you'd keep if you accept, and ready-made replies are a click away. At month end, revenue, net profit and the split by platform are already calculated. İlancı never connects to the platforms themselves or publishes anything automatically; you copy the text and post it yourself."
+    ],
+    "features": [
+      {
+        "title": "Per-platform listing text",
+        "text": "Title, description, tags and size table, formatted to each platform's own rules."
+      },
+      {
+        "title": "Profit-aware pricing",
+        "text": "A suggested price and lowest-acceptable price that already account for commission, shipping and your margin."
+      },
+      {
+        "title": "Stock with shelf codes",
+        "text": "Every item tracked in stock with its own shelf/box code and status."
+      },
+      {
+        "title": "Price-drop reminders",
+        "text": "Unsold items get a reminder to drop the price after a set number of days."
+      },
+      {
+        "title": "Offer calculator",
+        "text": "See your real net profit before accepting, countering or rejecting an offer."
+      },
+      {
+        "title": "Monthly profit report",
+        "text": "Revenue, net profit and the split by platform, exportable as CSV."
+      }
+    ],
+    "audience": [
+      "Dolap/Instagram secondhand sellers",
+      "Vintage boutiques",
+      "Secondhand book and electronics sellers"
+    ],
+    "plans": "Free (10 listings/month) · Seller 149 TL/month · Boutique 349 TL/month"
+  },
+  "tr": {
+    "lead": "Her platform için ilan metnini yazan, gerçek kârınızı hesaplayan, stok ve satışları tek panelde takip eden ikinci el aracı.",
+    "about": [
+      "Dolap, Instagram, Letgo gibi platformlarda sattığınız ürün hakkında birkaç bilgi girin; İlancı başlığı, açıklamayı, etiketleri ve ölçü tablosunu her platformun kendi kurallarına göre yazar, sonra hedef fiyat, en düşük kabul fiyatı ve komisyon ile kargo düşüldükten sonraki gerçek net kârınızı önerir. Ürün bir raf/kutu koduyla stoğa girer.",
+      "Satılmayan ürün için fiyat düşürme hatırlatması gelir, gelen teklifte kabul ederseniz elinizde ne kalacağını önceden görürsünüz, hazır cevaplar tek tıkla kopyalanır. Ay sonunda ciro, net kâr ve platforma göre dağılım hazırdır. İlancı platformlara bağlanmaz ve hiçbir şeyi otomatik yayınlamaz; metni siz kopyalayıp kendiniz paylaşırsınız."
+    ],
+    "features": [
+      {
+        "title": "Platforma göre ilan metni",
+        "text": "Başlık, açıklama, etiket ve ölçü tablosu, her platformun kendi kurallarına göre biçimlenir."
+      },
+      {
+        "title": "Kâr hesaplı fiyatlandırma",
+        "text": "Komisyon, kargo ve kârınızı zaten hesaba katan hedef fiyat ve en düşük kabul fiyatı."
+      },
+      {
+        "title": "Raf kodlu stok",
+        "text": "Her ürün kendi raf/kutu kodu ve durumuyla stokta takip edilir."
+      },
+      {
+        "title": "Fiyat düşürme hatırlatması",
+        "text": "Belirlediğiniz gün sayısı sonunda satılmayan ürün için indirim hatırlatması gelir."
+      },
+      {
+        "title": "Teklif hesaplayıcı",
+        "text": "Bir teklifi kabul etmeden önce elinizde kalacak gerçek net kârı görün."
+      },
+      {
+        "title": "Aylık kâr raporu",
+        "text": "Ciro, net kâr ve platforma göre dağılım, CSV olarak dışa aktarılabilir."
+      }
+    ],
+    "audience": [
+      "Dolap/Instagram ikinci el satıcıları",
+      "Vintage butikler",
+      "İkinci el kitap ve elektronik satıcıları"
+    ],
+    "plans": "Ücretsiz (ayda 10 ilan) · Satıcı 149 TL/ay · Butik 349 TL/ay"
+  }
+}

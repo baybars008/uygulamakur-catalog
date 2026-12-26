@@ -1,5 +1,5 @@
 ---
-name: "Coz"
+name: "Çöz"
 type: "kit"
 category: "Consumer App"
 description: "Photo math solver with step-by-step solutions."

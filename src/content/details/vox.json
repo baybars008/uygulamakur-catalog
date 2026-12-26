@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "An AI voice agent that answers your phone, books appointments and qualifies leads, 24/7.",
+    "about": [
+      "A missed call is a lost customer for a clinic, a real estate office or a restaurant that cannot staff a phone line every hour it is open. Vox builds voice agents that answer calls, ask the right questions, book appointments on a connected calendar and route or transfer when a human is actually needed.",
+      "The dashboard shows a live call log with full transcripts, an agent builder, and real-time call activity, all on realistic demo data by default, so you can see exactly what the cockpit looks like before connecting a phone number. Connecting a telephony provider, an LLM and a calendar turns the same dashboard into a live phone line."
+    ],
+    "features": [
+      {
+        "title": "Call log with transcripts",
+        "text": "Every call is logged with a full transcript you can open from the dashboard."
+      },
+      {
+        "title": "Live call view",
+        "text": "See calls in progress in real time, not just after they end."
+      },
+      {
+        "title": "Voice agent builder",
+        "text": "Configure what an agent asks and how it responds from a dedicated builder screen."
+      },
+      {
+        "title": "Calendar-based booking",
+        "text": "Connect Cal.com or Google Calendar so the agent checks real availability and books appointments directly."
+      },
+      {
+        "title": "Telephony integration",
+        "text": "Wire in Vapi or Twilio for real phone numbers, transfers and realtime voice; the dashboard works fully in demo mode without it."
+      },
+      {
+        "title": "Lead qualification and routing",
+        "text": "Agents ask qualifying questions and route the call to the right place instead of just taking a message."
+      }
+    ],
+    "audience": [
+      "Clinics that cannot staff phones at all hours",
+      "Real estate offices handling high call volume",
+      "Restaurants taking reservation calls",
+      "Agencies fielding new-business calls"
+    ],
+    "plans": "$99–499/ay"
+  },
+  "tr": {
+    "lead": "Telefonunuza 24/7 cevap veren, randevu alan ve talebi niteleyen bir yapay zeka sesli ajan.",
+    "about": [
+      "Her saat telefona bakacak personeli olmayan bir klinik, emlak ofisi ya da restoran için kaçan her çağrı kaybedilen bir müşteridir. Vox çağrıları cevaplayan, doğru soruları soran, bağlı takvimden randevu alan ve gerektiğinde gerçek bir kişiye yönlendiren sesli ajanlar kurar.",
+      "Panelde tam transkriptli canlı çağrı günlüğü, ajan oluşturma ekranı ve gerçek zamanlı çağrı akışı görünür; varsayılan olarak kurgusal örnek veriyle gelir, bir telefon numarası bağlamadan önce panelin nasıl çalıştığını tam görürsünüz. Telefon sağlayıcı, dil modeli ve takvim bağlandığında aynı panel gerçek bir telefon hattına dönüşür."
+    ],
+    "features": [
+      {
+        "title": "Transkriptli çağrı günlüğü",
+        "text": "Her çağrı tam transkriptiyle kaydedilir, panelden açıp okuyabilirsiniz."
+      },
+      {
+        "title": "Canlı çağrı görünümü",
+        "text": "Çağrıları bittikten sonra değil, devam ederken gerçek zamanlı görün."
+      },
+      {
+        "title": "Sesli ajan oluşturucu",
+        "text": "Ajanın ne soracağını ve nasıl cevap vereceğini ayrı bir oluşturucu ekranından ayarlayın."
+      },
+      {
+        "title": "Takvime bağlı randevu",
+        "text": "Cal.com ya da Google Calendar bağlayın; ajan gerçek müsaitliği kontrol edip doğrudan randevu alsın."
+      },
+      {
+        "title": "Telefon entegrasyonu",
+        "text": "Gerçek numara, aktarma ve gerçek zamanlı ses için Vapi ya da Twilio bağlayın; bağlamadan panel demo modda tam çalışır."
+      },
+      {
+        "title": "Talep niteleme ve yönlendirme",
+        "text": "Ajan sadece mesaj almaz, niteleyici sorular sorup çağrıyı doğru yere yönlendirir."
+      }
+    ],
+    "audience": [
+      "Her saat telefona bakamayan klinikler",
+      "Yoğun çağrı alan emlak ofisleri",
+      "Rezervasyon çağrısı alan restoranlar",
+      "Yeni iş çağrısı karşılayan ajanslar"
+    ],
+    "plans": "$99–499/ay"
+  }
+}

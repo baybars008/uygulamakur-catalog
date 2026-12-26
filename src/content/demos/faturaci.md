@@ -1,5 +1,5 @@
 ---
-name: "Faturaci"
+name: "Faturacı"
 type: "kit"
 category: "Business SaaS"
 description: "Professional invoices in 30 seconds."

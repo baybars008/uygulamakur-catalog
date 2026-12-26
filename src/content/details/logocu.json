@@ -1,0 +1,79 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Type your business name, pick an industry, and get a full brand identity, logo, palette, and fonts, in under a minute.",
+    "about": [
+      "A new business usually has a name before it has any visual identity, and hiring a designer for a first logo is slow and expensive. Logocu takes your name and industry and generates logo variants, a color palette, a font pairing, and ready social media and business card mockups, all without any design software.",
+      "Every logo is produced entirely in the browser using a deterministic engine, the same name and industry always produce the same set of variants, and a 'shuffle' option tries a different starting point if nothing fits. There's no per-generation cost, so you can try as many names and industries as you want before settling on one."
+    ],
+    "features": [
+      {
+        "title": "Name and industry to 12 logo variants",
+        "text": "Type your business name, pick an industry, and get twelve logo variants built from icon, palette, and layout combinations suited to that industry."
+      },
+      {
+        "title": "Full brand kit per logo",
+        "text": "Each chosen logo comes with a color palette, a font pairing, and three logo display modes (full lockup, icon only, wordmark)."
+      },
+      {
+        "title": "Ready social and business card mockups",
+        "text": "See the chosen brand applied to social media post templates and a business card mockup before downloading anything."
+      },
+      {
+        "title": "Deterministic generation",
+        "text": "The same business name and industry always generate the same twelve variants, so results are reproducible rather than random each time."
+      },
+      {
+        "title": "Optional AI name suggestions",
+        "text": "A 'suggest a name' button helps brainstorm with your own Anthropic API key; without one it shows a ready-made example list."
+      },
+      {
+        "title": "PNG export, no extra software",
+        "text": "Download logo and mockup files as PNG directly from the browser using canvas rendering, no design tool required."
+      }
+    ],
+    "audience": [
+      "People starting a new business",
+      "Small and medium-sized businesses needing a first brand identity"
+    ],
+    "plans": "Free trial · Brand package 249 TL"
+  },
+  "tr": {
+    "lead": "İşletmenizin adını yazın, sektörünü seçin; logo, renk paleti ve fontlarıyla eksiksiz bir marka kimliğini bir dakikadan kısa sürede alın.",
+    "about": [
+      "Yeni bir işletmenin genelde görsel kimliğinden önce adı vardır ve ilk logo için tasarımcı tutmak hem yavaş hem pahalıdır. Logocu, isminizi ve sektörünüzü alır; logo varyantları, renk paleti, font çifti ve hiçbir tasarım programı gerektirmeden hazır sosyal medya ve kartvizit mockuplarını üretir.",
+      "Her logo tamamen tarayıcıda, deterministik bir motorla üretilir; aynı isim ve sektör her zaman aynı varyant setini verir, hiçbir şey beğenmezseniz 'yenile' farklı bir başlangıç noktası dener. Üretim başına bir maliyet olmadığı için istediğiniz kadar isim ve sektör deneyip sonra birine karar verebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "İsim ve sektörden 12 logo varyantı",
+        "text": "İşletme adınızı yazın, sektörünüzü seçin; o sektöre uygun ikon, palet ve düzen kombinasyonlarından oluşan on iki logo varyantı alın."
+      },
+      {
+        "title": "Logo başına tam marka kiti",
+        "text": "Seçtiğiniz her logo kendi renk paleti, font çifti ve üç logo gösterim moduyla (tam lockup, yalnız ikon, yazı tipi) gelir."
+      },
+      {
+        "title": "Hazır sosyal medya ve kartvizit mockupları",
+        "text": "Hiçbir şey indirmeden önce, seçtiğiniz markanın sosyal medya gönderi şablonlarına ve bir kartvizit mockupuna nasıl uygulandığını görün."
+      },
+      {
+        "title": "Deterministik üretim",
+        "text": "Aynı işletme adı ve sektör her zaman aynı on iki varyantı üretir; sonuçlar rastgele değil tekrarlanabilirdir."
+      },
+      {
+        "title": "İsteğe bağlı yapay zeka isim önerisi",
+        "text": "'İsim öner' butonu kendi Anthropic API anahtarınızla fikir üretmenize yardım eder; anahtar yoksa hazır bir örnek liste gösterilir."
+      },
+      {
+        "title": "Ekstra yazılım gerektirmeyen PNG indirme",
+        "text": "Logo ve mockup dosyalarını, hiçbir tasarım aracı gerektirmeden doğrudan tarayıcıdan PNG olarak indirin."
+      }
+    ],
+    "audience": [
+      "Yeni işletme açanlar",
+      "İlk marka kimliğine ihtiyacı olan KOBİ'ler"
+    ],
+    "plans": "Deneme ücretsiz · Marka paketi 249 TL"
+  }
+}

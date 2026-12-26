@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Connect Notion, Drive, Slack and Confluence so your team gets plain-language answers with links back to the real source document.",
+    "about": [
+      "Company knowledge usually lives scattered across a wiki, a drive, a dozen Slack channels and old runbooks, so the same question gets asked and re-answered every week. Brain indexes Notion, Google Drive, Slack, Confluence, GitHub and public web pages through one authorized connection, respects each source's existing permissions, and re-indexes automatically whenever a document changes.",
+      "When someone asks a question in plain language, Brain finds the closest matching passages across your sources and combines them into one answer with numbered citations back to the exact document. If no source actually answers the question, it says so instead of guessing, and a freshness score flags documents that may be out of date and routes them to the right expert for review."
+    ],
+    "features": [
+      {
+        "title": "Six source connectors",
+        "text": "Index Notion, Google Drive, Slack, Confluence, GitHub and public web pages through one authorized connection that stays in sync as sources change."
+      },
+      {
+        "title": "Cited answers",
+        "text": "Every answer links back to the exact source document, so anyone can verify where it came from with one click."
+      },
+      {
+        "title": "Permission-aware indexing",
+        "text": "Access permissions are inherited from the original source, so an answer never surfaces something the asker should not see."
+      },
+      {
+        "title": "Freshness scoring on the dashboard",
+        "text": "Each source document carries a freshness score, and a verification queue on the dashboard lists cards awaiting review by the right expert."
+      },
+      {
+        "title": "Ask from anywhere",
+        "text": "Ask from the web panel, with a Slack command, or from the browser extension without leaving your current tab."
+      },
+      {
+        "title": "Unanswered-question tracking",
+        "text": "The dashboard and the Questions page both list frequently asked but unanswered questions, so you know exactly what to document next."
+      }
+    ],
+    "audience": [
+      "Support teams cutting repeat-ticket volume",
+      "HR and people teams answering policy questions",
+      "Engineering teams surfacing runbooks and on-call knowledge",
+      "Teams onboarding new hires who need quick, sourced answers"
+    ],
+    "plans": "Starter: free · Team: $12/seat/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Notion, Drive, Slack ve Confluence'ı bağlayın; ekibiniz düz dille sorduğu soruların yanıtını gerçek kaynak belgeye bağlantılı olarak alsın.",
+    "about": [
+      "Şirket bilgisi genellikle bir wiki'de, bir drive'da, onlarca Slack kanalında ve eski runbook'larda dağınık durur; bu yüzden aynı soru her hafta yeniden sorulur ve yeniden yanıtlanır. Brain, Notion, Google Drive, Slack, Confluence, GitHub ve genel web sayfalarını tek bir yetkilendirilmiş bağlantıyla indeksler, her kaynağın mevcut izinlerine saygı duyar ve bir belge değiştiğinde otomatik olarak yeniden indeksler.",
+      "Biri düz dille bir soru sorduğunda, Brain kaynaklarınız arasında en yakın eşleşen pasajları bulur ve bunları kaynak belgeye numaralı bağlantılarla tek bir yanıta birleştirir. Hiçbir kaynak soruyu gerçekten yanıtlamıyorsa tahmin yürütmek yerine bunu söyler; bir tazelik puanı eskimiş olabilecek belgeleri işaretler ve doğru uzmana inceleme için yönlendirir."
+    ],
+    "features": [
+      {
+        "title": "Altı kaynak konnektörü",
+        "text": "Notion, Google Drive, Slack, Confluence, GitHub ve genel web sayfalarını tek bir yetkilendirilmiş bağlantıyla indeksleyin; kaynaklar değiştikçe senkron kalır."
+      },
+      {
+        "title": "Kaynak gösteren yanıtlar",
+        "text": "Her yanıt, geldiği kaynak belgeye bağlanır; herkes tek tıkla nereden geldiğini doğrulayabilir."
+      },
+      {
+        "title": "İzne duyarlı indeksleme",
+        "text": "Erişim izinleri orijinal kaynaktan miras alınır; bir yanıt, soran kişinin görmemesi gereken bir şeyi asla yüzeye çıkarmaz."
+      },
+      {
+        "title": "Panelde tazelik puanlaması",
+        "text": "Her kaynak belge bir tazelik puanı taşır; panel üzerindeki doğrulama kuyruğu, incelemeyi bekleyen kartları ilgili uzmana atanmış şekilde listeler."
+      },
+      {
+        "title": "Her yerden erişim",
+        "text": "Web panelinden, bir Slack komutuyla ya da tarayıcı eklentisinden, bulunduğunuz sekmeyi terk etmeden sorularınızı sorun."
+      },
+      {
+        "title": "Yanıtsız soru takibi",
+        "text": "Panel ve Sorular sayfası, sık sorulan ama yanıtsız kalan soruları listeler; bir sonraki hangi belgeyi yazmanız gerektiğini gösterir."
+      }
+    ],
+    "audience": [
+      "Tekrarlı destek talebi hacmini azaltan destek ekipleri",
+      "Politika sorularını yanıtlayan İK ve insan kaynakları ekipleri",
+      "Runbook ve nöbet bilgisini yüzeye çıkaran mühendislik ekipleri",
+      "Hızlı, kaynaklı yanıta ihtiyaç duyan yeni başlayanları işe alıştıran ekipler"
+    ],
+    "plans": "Starter: ücretsiz · Team: 12 $/koltuk/ay · Enterprise: teklif alınır"
+  }
+}

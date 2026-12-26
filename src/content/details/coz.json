@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Snap a photo of a math problem and get the solution broken down into numbered steps in Turkish.",
+    "about": [
+      "Students stuck on a homework problem often have no one to walk them through it in their own language, step by step. Çöz reads a photo of the problem and breaks the solution into numbered steps instead of just the final answer.",
+      "Connect your own AI key and every solution is generated from the actual photo; without a key the app runs in demo mode with a sample problem and solution so you can see how the step-by-step screen and hint work. A limited number of free questions are available each day before a paid plan is needed."
+    ],
+    "features": [
+      {
+        "title": "Photo capture",
+        "text": "Take a photo of a math problem directly from the step-by-step solver screen."
+      },
+      {
+        "title": "Step-by-step solution",
+        "text": "The solution is broken into numbered steps in Turkish, not just a final answer."
+      },
+      {
+        "title": "Subject recognition",
+        "text": "Each problem is tagged by topic so you know what kind of math you're looking at."
+      },
+      {
+        "title": "Hint mode",
+        "text": "A hint is shown before the full solution, for students who want to try first."
+      },
+      {
+        "title": "Demo mode",
+        "text": "Runs with a sample problem and solution with no key connected, so you can try the flow first."
+      },
+      {
+        "title": "Daily free questions",
+        "text": "A limited number of questions are free each day before a paid plan is needed."
+      }
+    ],
+    "audience": [
+      "Students needing homework help",
+      "Parents who can't solve the problem themselves",
+      "Exam-prep students"
+    ],
+    "plans": "Free trial (5 questions/day) · Student plan 69 TL/month"
+  },
+  "tr": {
+    "lead": "Bir matematik sorusunun fotoğrafını çekin, adım adım Türkçe çözümünü görün.",
+    "about": [
+      "Öğrenciler ev ödevinde takıldığında çoğu zaman kendi dilinde, adım adım anlatan birini bulamaz. Çöz, sorunun fotoğrafını okur ve çözümü sadece sonucu vermek yerine numaralı adımlara böler.",
+      "Kendi yapay zeka anahtarınızı bağlarsanız her çözüm gerçek fotoğraftan üretilir; anahtar yoksa uygulama demo modda örnek bir soru ve çözümle çalışır, böylece adım adım ekranının ve ipucunun nasıl çalıştığını önce görürsünüz. Ücretli plana geçmeden önce her gün sınırlı sayıda soru ücretsizdir."
+    ],
+    "features": [
+      {
+        "title": "Fotoğraf çekme",
+        "text": "Matematik sorusunun fotoğrafını adım adım çözüm ekranından doğrudan çekin."
+      },
+      {
+        "title": "Adım adım çözüm",
+        "text": "Çözüm sadece sonuç değil, Türkçe numaralı adımlara bölünür."
+      },
+      {
+        "title": "Konu tanıma",
+        "text": "Her soru konusuna göre etiketlenir, hangi matematik alanına baktığınızı görürsünüz."
+      },
+      {
+        "title": "İpucu modu",
+        "text": "Tam çözümden önce bir ipucu gösterilir, önce kendisi denemek isteyenler için."
+      },
+      {
+        "title": "Demo modu",
+        "text": "Anahtar bağlanmadığında örnek bir soru ve çözümle çalışır, önce akışı deneyebilirsiniz."
+      },
+      {
+        "title": "Günlük ücretsiz sorular",
+        "text": "Ücretli plana geçmeden önce her gün sınırlı sayıda soru ücretsizdir."
+      }
+    ],
+    "audience": [
+      "Ev ödevinde yardıma ihtiyaç duyan öğrenciler",
+      "Soruyu kendisi çözemeyen veliler",
+      "Sınava hazırlanan öğrenciler"
+    ],
+    "plans": "Deneme ücretsiz (günde 5 soru) · Öğrenci 69 TL/ay"
+  }
+}

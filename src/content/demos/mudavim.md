@@ -1,5 +1,5 @@
 ---
-name: "Mudavim"
+name: "Müdavim"
 type: "kit"
 category: "Business SaaS"
 description: "Digital stamp cards, QR check-in and a till screen for local shops."

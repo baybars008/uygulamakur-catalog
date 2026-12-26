@@ -1,0 +1,79 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Photographers upload event photos tagged by bib or table number, and each participant finds and buys only their own shots.",
+    "about": [
+      "After a race, wedding, or graduation, a photographer usually ends up fielding dozens of direct messages asking for individual photos, then sending files one by one over chat. Kadrajım replaces that with a single link: the photographer uploads and tags photos by the number visible in each shot, and the event link goes out to everyone who attended.",
+      "A participant opens the link, types their bib, table, or seat number, and sees only their own photos, watermarked until purchase. They pick a single photo, a 5-pack, or an all-photos bundle, pay, and download the watermark-free files immediately."
+    ],
+    "features": [
+      {
+        "title": "Tag by number, not by face",
+        "text": "Each uploaded photo is tagged with the number visible in it (bib, table, row, badge); matching photos surface instantly by number search."
+      },
+      {
+        "title": "Participant search page",
+        "text": "Participants type their number and see a watermarked grid of just their photos, with a large preview and arrow navigation."
+      },
+      {
+        "title": "Smart bundle pricing",
+        "text": "The cheapest combination of single photos and packs is calculated automatically, with a nudge like 'two more photos and the 5-pack is only a few lira more.'"
+      },
+      {
+        "title": "Photographer dashboard",
+        "text": "Revenue, commission, net earnings, tagging progress, a 14-day sales chart, and a best-selling-numbers view, all in one panel."
+      },
+      {
+        "title": "Printable event QR card",
+        "text": "A ready-to-print QR card for the finish line or event table, plus a share link and announcement text."
+      },
+      {
+        "title": "Selfie search screen, matching engine not included",
+        "text": "The consent-based selfie search screen is built, but the face-matching engine itself is a further setup step; no results are shown until it's wired in."
+      }
+    ],
+    "audience": [
+      "Sports, wedding, and graduation photographers",
+      "Event and race organization companies"
+    ],
+    "plans": "499 TL/month + 5% per sale, or 10% commission only"
+  },
+  "tr": {
+    "lead": "Fotoğrafçı etkinlik karelerini numarayla etiketler, katılımcı kendi numarasını yazıp yalnızca kendi fotoğraflarını bulur ve satın alır.",
+    "about": [
+      "Bir koşu, düğün ya da mezuniyetten sonra fotoğrafçı genelde onlarca DM'e tek tek fotoğraf göndererek cevap verir. Kadrajım'da bunun yerine tek bir bağlantı vardır: fotoğrafçı kareleri yükler, her karedeki numarayı (göğüs, masa, sıra, yaka kartı) yazar, etkinlik bağlantısı katılımcılarla paylaşılır.",
+      "Katılımcı bağlantıyı açar, numarasını yazar, yalnızca kendi fotoğraflarını filigranlı görür. Tek fotoğraf, 5'li paket ya da tüm fotoğraflarım seçeneğinden birini seçip öder, filigransız dosyaları hemen indirir."
+    ],
+    "features": [
+      {
+        "title": "Yüze değil numaraya göre etiketleme",
+        "text": "Yüklenen her kareye içindeki numara (göğüs, masa, sıra, yaka kartı) yazılır; numara aramasında eşleşen kareler anında çıkar."
+      },
+      {
+        "title": "Katılımcı arama sayfası",
+        "text": "Katılımcı numarasını yazar, yalnızca kendi filigranlı karelerini ızgara halinde görür, büyük önizleme ve ok tuşlarıyla gezer."
+      },
+      {
+        "title": "Akıllı paket fiyatlandırma",
+        "text": "Tek fotoğraf ve paketlerin en ucuz karışımı otomatik hesaplanır; 'iki fotoğraf daha seç, birkaç liraya 5'li paket olsun' gibi ipuçları gösterilir."
+      },
+      {
+        "title": "Fotoğrafçı paneli",
+        "text": "Brüt gelir, komisyon, net kazanç, etiketleme durumu, 14 günlük satış grafiği ve en çok satan numaralar tek ekranda."
+      },
+      {
+        "title": "Yazdırılabilir QR kartı",
+        "text": "Bitiş çizgisine ya da etkinlik masasına konacak hazır QR kartı, ayrıca paylaşım bağlantısı ve duyuru metni."
+      },
+      {
+        "title": "Selfie arama hazır, eşleştirme motoru ayrı",
+        "text": "Açık rızaya dayalı selfie arama ekranı mevcut, ama yüz eşleştirme motoru ileri kurulum adımıdır; motor eklenene kadar hiçbir sonuç gösterilmez."
+      }
+    ],
+    "audience": [
+      "Spor, düğün ve mezuniyet fotoğrafçıları",
+      "Etkinlik ve koşu organizasyon firmaları"
+    ],
+    "plans": "499 TL/ay + satış başı %5 ya da yalnız %10 komisyon"
+  }
+}

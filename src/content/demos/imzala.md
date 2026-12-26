@@ -1,5 +1,5 @@
 ---
-name: "Imzala"
+name: "İmzala"
 type: "kit"
 category: "Business SaaS"
 description: "E-sign PDFs."

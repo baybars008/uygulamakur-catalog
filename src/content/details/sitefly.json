@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Describe your business, get an AI-generated website, then let a monthly SEO subscription keep it climbing Google.",
+    "about": [
+      "Most small businesses either pay a lot for a custom site or build one themselves and never touch the SEO side. Sitefly generates a professional site from a short description and then keeps working on it every month: new content, keyword tracking and SEO tasks, instead of a one-time build you forget about.",
+      "The dashboard is built around that ongoing work: you see the live site, how your target keywords are ranking, the traffic trend, a content calendar and the leads that came in, all in one cockpit."
+    ],
+    "features": [
+      {
+        "title": "AI site generator",
+        "text": "Describe the business and get a generated website with sections you can edit and preview live."
+      },
+      {
+        "title": "Keyword rankings",
+        "text": "Track where your site ranks for the keywords that matter, with a detail view per keyword and position history."
+      },
+      {
+        "title": "Traffic dashboard",
+        "text": "See organic traffic trends over time alongside the keyword and content work driving it."
+      },
+      {
+        "title": "Content calendar",
+        "text": "A monthly schedule of blog posts and SEO tasks so the site keeps getting fresh content instead of sitting still."
+      },
+      {
+        "title": "Lead tracking",
+        "text": "Capture and list the leads that come in through the generated site in one place."
+      },
+      {
+        "title": "Website editor",
+        "text": "Edit site sections directly and see the live preview update as you change copy and layout."
+      }
+    ],
+    "audience": [
+      "Small businesses without an in-house web or SEO team",
+      "Local businesses that need a site fast",
+      "Agencies offering website + SEO as a bundled service",
+      "Freelancers reselling managed websites"
+    ],
+    "plans": "Launch: $49/month · Grow: $99/month · Scale: $199/month"
+  },
+  "tr": {
+    "lead": "İşinizi anlatın, yapay zekâ bir web sitesi oluşturur, aylık SEO aboneliği siteyi Google'da yukarı taşır.",
+    "about": [
+      "Çoğu küçük işletme ya özel tasarıma çok para öder ya da siteyi kendi yapar ve SEO tarafına hiç dokunmaz. Sitefly kısa bir açıklamadan profesyonel bir site oluşturur, sonra her ay üzerinde çalışmaya devam eder: yeni içerik, anahtar kelime takibi ve SEO görevleri; tek seferlik bir yapım değil.",
+      "Panel tam olarak bu sürekli çalışmaya göre kurulmuş: canlı siteyi, hedef anahtar kelimelerin sıralamasını, trafik eğilimini, içerik takvimini ve gelen talepleri tek ekranda görürsünüz."
+    ],
+    "features": [
+      {
+        "title": "Yapay zekâ site oluşturucu",
+        "text": "İşinizi anlatın, düzenleyip canlı önizleyebileceğiniz bölümlerden oluşan bir site elde edin."
+      },
+      {
+        "title": "Anahtar kelime sıralaması",
+        "text": "Önemli anahtar kelimelerde sitenizin nerede olduğunu, kelime bazlı detay ve sıralama geçmişiyle takip edin."
+      },
+      {
+        "title": "Trafik paneli",
+        "text": "Organik trafiğin zaman içindeki eğilimini, onu tetikleyen anahtar kelime ve içerik çalışmasıyla birlikte görün."
+      },
+      {
+        "title": "İçerik takvimi",
+        "text": "Site durağan kalmasın diye aylık blog yazısı ve SEO görevi planı."
+      },
+      {
+        "title": "Talep takibi",
+        "text": "Oluşturulan site üzerinden gelen talepleri tek yerde toplayın ve listeleyin."
+      },
+      {
+        "title": "Site düzenleyici",
+        "text": "Site bölümlerini doğrudan düzenleyin, metni ve düzeni değiştirdikçe canlı önizlemeyi görün."
+      }
+    ],
+    "audience": [
+      "Kendi web/SEO ekibi olmayan küçük işletmeler",
+      "Hızlıca siteye ihtiyacı olan yerel işletmeler",
+      "Site + SEO'yu paket olarak sunan ajanslar",
+      "Yönetilen siteleri yeniden satan freelancer'lar"
+    ],
+    "plans": "Launch: 49 $/ay · Grow: 99 $/ay · Scale: 199 $/ay"
+  }
+}

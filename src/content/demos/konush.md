@@ -1,5 +1,5 @@
 ---
-name: "Konus"
+name: "Konuş"
 type: "kit"
 category: "Consumer App"
 description: "AI English conversation partner."

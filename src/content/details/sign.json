@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Send documents for signature, follow every view in real time and keep a full audit trail without printers or scanners.",
+    "about": [
+      "Every contract used to mean printing, signing, scanning and mailing back and forth, and the paper trail was never complete. Sign puts the whole process in the browser: upload a document, mark the fields, choose who signs in what order and send.",
+      "The demo shows a live dashboard where every document you send is tracked status by status: viewed, signed, declined. Signers get a link and sign straight in the browser, no account needed, while you watch the audit trail record each step with name and time."
+    ],
+    "features": [
+      {
+        "title": "Signature requests",
+        "text": "Upload a document, drag in signature and date fields, assign each to a signer and send it out in the order you choose."
+      },
+      {
+        "title": "Reusable templates",
+        "text": "Turn the contracts you send often into templates with fields and signer roles already in place, so you can send in seconds next time."
+      },
+      {
+        "title": "Signing order",
+        "text": "Build sequential or parallel signing flows. Each signer only gets their invitation once it is their turn to sign."
+      },
+      {
+        "title": "Full audit trail",
+        "text": "Every view, signature and download is logged with who did it and when, giving you a record you can rely on later."
+      },
+      {
+        "title": "Automatic reminders",
+        "text": "Pending signatures get automatic reminders, so you do not have to chase anyone yourself to get a document signed."
+      },
+      {
+        "title": "Document dashboard",
+        "text": "See every document's status at a glance, from sent to signed, along with completion rate and your most used templates."
+      }
+    ],
+    "audience": [
+      "Sales teams sending quotes and contracts",
+      "Legal and compliance teams",
+      "HR and onboarding teams",
+      "Agencies and freelancers signing client work"
+    ],
+    "plans": "Free · Business: $24/user/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Belgeleri imzaya gönderin, her görüntülemeyi anlık izleyin, yazıcı ya da tarayıcı olmadan tam bir denetim kaydı tutun.",
+    "about": [
+      "Eskiden her sözleşme yazdırma, imzalama, tarama ve postalama anlamına gelirdi, kağıt izi hiçbir zaman tam olmazdı. Sign bütün süreci tarayıcıya taşır: belgeyi yükleyin, alanları işaretleyin, kimin hangi sırayla imzalayacağını seçin ve gönderin.",
+      "Demoda, gönderdiğiniz her belgenin durumunu adım adım gösteren canlı bir panel bulunur: görüntülendi, imzalandı, reddedildi. İmzalayanlar bir bağlantı alır ve hesap açmadan doğrudan tarayıcıdan imzalar; siz ise denetim kaydının her adımı kim ve ne zaman olarak kaydettiğini izlersiniz."
+    ],
+    "features": [
+      {
+        "title": "İmza talepleri",
+        "text": "Belgeyi yükleyin, imza ve tarih alanlarını sürükleyin, her birini bir imzalayana atayın ve seçtiğiniz sırayla gönderin."
+      },
+      {
+        "title": "Yeniden kullanılır şablonlar",
+        "text": "Sık gönderdiğiniz sözleşmeleri, alanları ve imzalayan rolleri hazır gelen şablonlara dönüştürün, bir sonrakinde saniyeler içinde gönderin."
+      },
+      {
+        "title": "İmzalayan sırası",
+        "text": "Sıralı ya da paralel imza akışları kurun. Her imzalayan davetini ancak kendi sırası geldiğinde alır."
+      },
+      {
+        "title": "Tam denetim kaydı",
+        "text": "Her görüntüleme, imza ve indirme kimin ve ne zaman yaptığıyla birlikte kaydedilir, sonradan güvenebileceğiniz bir kayıt oluşur."
+      },
+      {
+        "title": "Otomatik hatırlatmalar",
+        "text": "Bekleyen imzalar için otomatik hatırlatmalar gönderilir, belgeyi imzalatmak için kimseyi kendiniz takip etmeniz gerekmez."
+      },
+      {
+        "title": "Belge paneli",
+        "text": "Her belgenin durumunu gönderimden imzaya kadar tek bakışta görün, tamamlanma oranı ve en çok kullanılan şablonlarınızla birlikte."
+      }
+    ],
+    "audience": [
+      "Teklif ve sözleşme gönderen satış ekipleri",
+      "Hukuk ve uyum ekipleri",
+      "İK ve işe alım ekipleri",
+      "Müşteri işini imzalatan ajans ve freelancer'lar"
+    ],
+    "plans": "Free · Business: 24 $/kullanıcı/ay · Enterprise: teklif alınır"
+  }
+}

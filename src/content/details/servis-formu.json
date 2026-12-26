@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "A technician fills out a service report on their phone and hands the customer a signed PDF before leaving the job.",
+    "about": [
+      "Servis Formu is built for technicians who still work from a carbon-copy pad: boiler, AC, appliance, pest-control and electrical service companies. On site, a technician picks the customer, fills in the device and the checklist for that service type, takes before/after photos, and has the customer sign with a finger. A clean report is generated, saved as a PDF and sent over WhatsApp.",
+      "It opens with a sample company and eight sample reports already loaded, which can be cleared from settings. All data lives in the browser, so the same device needs to be used each time, or a backup exported and restored on a new one; this generates a job-completion report, not a formal invoice, and the WhatsApp link carries only a text summary, the technician still attaches the saved PDF to the same chat."
+    ],
+    "features": [
+      {
+        "title": "Per-service checklist",
+        "text": "A ready checklist loads for the service type picked, boiler, AC, appliance, pest control or electrical, and items are added or skipped on the spot."
+      },
+      {
+        "title": "Before/after photos",
+        "text": "Take up to six photos on the job, automatically resized to keep reports light."
+      },
+      {
+        "title": "Finger signature",
+        "text": "The customer signs on the technician's phone before the job is marked done."
+      },
+      {
+        "title": "Instant pricing",
+        "text": "Parts, labor and the right VAT rate are entered and the total is calculated as you go."
+      },
+      {
+        "title": "PDF and WhatsApp",
+        "text": "Save the finished report as a PDF and share a ready summary over WhatsApp in one tap."
+      },
+      {
+        "title": "Customer history",
+        "text": "Search past reports by name, phone or serial number, and see a customer's full service and payment history."
+      }
+    ],
+    "audience": [
+      "Boiler and AC service companies",
+      "Appliance repair technicians",
+      "Pest-control companies",
+      "Electricians doing field call-outs"
+    ],
+    "plans": "299 TL/month per technician"
+  },
+  "tr": {
+    "lead": "Teknisyen sahada telefondan servis raporu doldurur, müşteriye işten çıkmadan imzalı PDF'i bırakır.",
+    "about": [
+      "Servis Formu hâlâ karbon kopyalı koçan kullanan teknisyenler için kuruldu: kombi, klima, beyaz eşya, ilaçlama ve elektrik servisleri. Teknisyen sahada müşteriyi seçer, hizmet türüne göre cihaz bilgisini ve kontrol listesini doldurur, önce/sonra fotoğrafı çeker, müşteriye parmağıyla imzalatır. Temiz bir rapor oluşur, PDF olarak kaydedilir ve WhatsApp ile gönderilir.",
+      "İlk açılışta örnek bir firma ve sekiz örnek rapor yüklenir, ayarlardan silinebilir. Bütün veri tarayıcıda durur; aynı cihazın her seferinde kullanılması ya da bir yedeğin alınıp yeni cihaza yüklenmesi gerekir. Bu bir e-fatura değil, iş teslim raporudur; WhatsApp bağlantısı yalnızca metin özeti taşır, teknisyen kaydettiği PDF'i aynı sohbete kendisi ekler."
+    ],
+    "features": [
+      {
+        "title": "Hizmete özel kontrol listesi",
+        "text": "Seçilen hizmet türüne göre (kombi, klima, beyaz eşya, ilaçlama, elektrik) hazır bir kontrol listesi gelir, madde eklenir ya da atlanır."
+      },
+      {
+        "title": "Önce/sonra fotoğraf",
+        "text": "Sahada en fazla altı fotoğraf çekilir, rapor hafif kalsın diye otomatik küçültülür."
+      },
+      {
+        "title": "Parmakla imza",
+        "text": "Müşteri, iş tamamlanmış sayılmadan önce teknisyenin telefonunda imza atar."
+      },
+      {
+        "title": "Anında ücret hesabı",
+        "text": "Parça, işçilik ve doğru KDV oranı girilir, toplam anında hesaplanır."
+      },
+      {
+        "title": "PDF ve WhatsApp",
+        "text": "Biten raporu PDF olarak kaydedin, hazır özeti tek dokunuşla WhatsApp'tan paylaşın."
+      },
+      {
+        "title": "Müşteri geçmişi",
+        "text": "Geçmiş raporları ad, telefon ya da seri numarasıyla arayın, bir müşterinin tüm servis ve ödeme geçmişini görün."
+      }
+    ],
+    "audience": [
+      "Kombi ve klima servisleri",
+      "Beyaz eşya tamircileri",
+      "İlaçlama firmaları",
+      "Sahada çalışan elektrikçiler"
+    ],
+    "plans": "299 TL/ay teknisyen başı"
+  }
+}

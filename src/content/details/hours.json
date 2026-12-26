@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Leave requests, attendance and weekly timesheets for small teams, in one clean panel instead of a spreadsheet.",
+    "about": [
+      "Hours gives SMB people-ops a single cockpit: today's attendance, a leave-approvals queue you can approve or deny on the spot, leave balances, weekly timesheets and a who's-off calendar. The demo ships with 12 sample employees already loaded.",
+      "A team roster and attendance trend give managers a quick read on the whole org, while employees see their own balances and timesheets. Supabase handles the database and auth; Slack notifications, Google Calendar sync and payroll/biometric device hooks are all optional add-ons."
+    ],
+    "features": [
+      {
+        "title": "Leave-approvals queue",
+        "text": "Approve or deny time-off requests from a single queue."
+      },
+      {
+        "title": "Attendance and clock-in",
+        "text": "Track daily attendance and clock-in/out per employee."
+      },
+      {
+        "title": "Leave balances",
+        "text": "See how much leave each employee has left at a glance."
+      },
+      {
+        "title": "Weekly timesheets",
+        "text": "Review each employee's hours for the week at a glance, then export straight to payroll."
+      },
+      {
+        "title": "Who's-off calendar",
+        "text": "See who on the team is off over the next two weeks, right from the dashboard."
+      },
+      {
+        "title": "Team roster",
+        "text": "A full organization roster with team cards per employee."
+      }
+    ],
+    "audience": [
+      "SMB HR teams",
+      "Small to mid-size companies without a full HRIS",
+      "Operations managers tracking shift attendance"
+    ],
+    "plans": "Starter: free · Team: $4/employee/month · Business: on request"
+  },
+  "tr": {
+    "lead": "Küçük ekipler için izin talepleri, PDKS ve haftalık puantaj; Excel yerine tek temiz panel.",
+    "about": [
+      "Hours, KOBİ İK'ya tek bir kokpit verir: günün devam durumu, yerinde onaylayıp reddedebileceğiniz bir izin onay kuyruğu, izin bakiyeleri, haftalık puantajlar ve kimin izinli olduğunu gösteren bir takvim. Demo, 12 örnek çalışanla hazır gelir.",
+      "Ekip listesi ve devamlılık eğilimi, yöneticiye tüm organizasyon hakkında hızlı bir bakış verirken çalışan kendi bakiyesini ve puantajını görür. Veritabanı ve giriş Supabase ile çalışır; Slack bildirimleri, Google Takvim senkronu ve bordro/biyometrik cihaz bağlantıları isteğe bağlı eklentilerdir."
+    ],
+    "features": [
+      {
+        "title": "İzin onay kuyruğu",
+        "text": "İzin taleplerini tek bir kuyruktan onaylayın ya da reddedin."
+      },
+      {
+        "title": "Devam ve giriş-çıkış",
+        "text": "Her çalışan için günlük devam ve giriş/çıkışı takip edin."
+      },
+      {
+        "title": "İzin bakiyeleri",
+        "text": "Her çalışanın kalan izninin ne kadar olduğunu bir bakışta görün."
+      },
+      {
+        "title": "Haftalık puantaj",
+        "text": "Her çalışanın bu haftaki saatlerini bir bakışta inceleyin, ardından doğrudan bordroya aktarın."
+      },
+      {
+        "title": "Kimler izinli takvimi",
+        "text": "Önümüzdeki iki hafta boyunca ekipte kimin izinli olduğunu panelden görün."
+      },
+      {
+        "title": "Ekip listesi",
+        "text": "Her çalışan için kart içeren tam bir organizasyon listesi."
+      }
+    ],
+    "audience": [
+      "KOBİ İK ekipleri",
+      "Tam bir İK sistemine ihtiyaç duymayan küçük/orta işletmeler",
+      "Vardiya devamlılığını takip eden operasyon yöneticileri"
+    ],
+    "plans": "Starter: ücretsiz · Team: 4 $/çalışan/ay · Business: teklif alınır"
+  }
+}

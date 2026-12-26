@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Turn a WhatsApp chat export into a dated, readable timeline and a printable PDF report, without uploading the file anywhere.",
+    "about": [
+      "In disputes over renovation work, a rental, or freelance agreements, the whole paper trail often lives in a months-long WhatsApp thread with no real contract behind it. Kayıtta takes WhatsApp's own 'export chat' file and turns it into a day-by-day timeline, a summary of decisions, amounts, promised dates, and open questions, and a page-numbered PDF report.",
+      "The exported file is opened and parsed entirely in the browser, nothing is uploaded to a server. Card numbers, IBANs, national ID numbers, and phone numbers are automatically masked, and the file's SHA-256 checksum is printed on the report for reference."
+    ],
+    "features": [
+      {
+        "title": "Reads WhatsApp's own export format",
+        "text": "Opens Android and iPhone chat exports (.txt or .zip) directly in the browser, handling different date and time formats automatically."
+      },
+      {
+        "title": "Day-by-day searchable timeline",
+        "text": "Messages are organized under day headers with search, date-range, sender, and detected-item filters, plus bookmarking."
+      },
+      {
+        "title": "Automatic extraction of key facts",
+        "text": "Amounts, promised dates, delivery-date changes, confirmations, objections, and unanswered questions are pulled out and shown as structured lists."
+      },
+      {
+        "title": "Automatic masking of sensitive numbers",
+        "text": "Card numbers, IBANs, national ID numbers, and phone numbers are detected and masked before anything is summarized or exported."
+      },
+      {
+        "title": "Printable PDF report with a checksum",
+        "text": "A page-numbered A4 report with a title and preparer field, plus the file's SHA-256 checksum printed on the cover for verification."
+      },
+      {
+        "title": "Optional AI paragraph summary, with consent",
+        "text": "A short narrative summary can be generated from the masked text using your own Anthropic API key, only after you explicitly approve sending the masked text."
+      }
+    ],
+    "audience": [
+      "Individuals in renovation, rental, or freelance disputes",
+      "Law firms and mediators",
+      "Real estate and renovation companies archiving client chats"
+    ],
+    "plans": "99 TL per report · Law firm/mediator white-label 990 TL/month"
+  },
+  "tr": {
+    "lead": "WhatsApp sohbet dışa aktarımını hiçbir yere yüklemeden, tarihli bir zaman çizelgesine ve yazdırılabilir PDF rapora çevirin.",
+    "about": [
+      "Tadilat, kiralama ya da serbest çalışma anlaşmazlıklarında bütün yazışma geçmişi genelde aylarca süren bir WhatsApp sohbetinde, arkasında gerçek bir sözleşme olmadan durur. Kayıtta, WhatsApp'ın kendi 'sohbeti dışa aktar' dosyasını alır; gün başlıklı bir zaman çizelgesine, kararlar/tutarlar/söz verilen tarihler/açık sorulardan oluşan bir özete ve sayfa numaralı bir PDF rapora dönüştürür.",
+      "Dışa aktarılan dosya tamamen tarayıcıda açılır ve ayrıştırılır; hiçbir sunucuya yüklenmez. Kart numarası, IBAN, T.C. kimlik no ve telefonlar otomatik maskelenir, dosyanın SHA-256 özeti doğrulama için rapora basılır."
+    ],
+    "features": [
+      {
+        "title": "WhatsApp'ın kendi dışa aktarma biçimini okur",
+        "text": "Android ve iPhone sohbet dışa aktarımlarını (.txt ya da .zip) doğrudan tarayıcıda açar, farklı tarih ve saat biçimlerini otomatik tanır."
+      },
+      {
+        "title": "Gün başlıklı, aranabilir zaman çizelgesi",
+        "text": "Mesajlar gün başlıkları altında sıralanır; arama, tarih aralığı, gönderen ve tespit filtreleriyle süzülür, yer imi konur."
+      },
+      {
+        "title": "Önemli bilgilerin otomatik çıkarımı",
+        "text": "Tutarlar, söz verilen tarihler, teslim tarihi değişiklikleri, onaylar, itirazlar ve cevapsız kalan sorular çıkarılıp düzenli listeler halinde gösterilir."
+      },
+      {
+        "title": "Hassas numaraların otomatik maskelenmesi",
+        "text": "Kart numarası, IBAN, T.C. kimlik no ve telefonlar, herhangi bir özet ya da dışa aktarma yapılmadan önce tespit edilip maskelenir."
+      },
+      {
+        "title": "Özet kontrollü yazdırılabilir PDF rapor",
+        "text": "Başlık ve hazırlayan alanı olan, sayfa numaralı A4 rapor; kapağına doğrulama için dosyanın SHA-256 özeti basılır."
+      },
+      {
+        "title": "Onayla çalışan isteğe bağlı yapay zeka özeti",
+        "text": "Kendi Anthropic API anahtarınızla, maskeli metinden kısa bir paragraf özet üretilebilir; yalnızca maskeli metni göndermeyi açıkça onayladığınızda."
+      }
+    ],
+    "audience": [
+      "Tadilat, kiralama ya da serbest çalışma anlaşmazlığı yaşayan bireyler",
+      "Avukatlık büroları ve arabulucular",
+      "Müşteri yazışmalarını arşivleyen emlak ve tadilat firmaları"
+    ],
+    "plans": "Rapor başı 99 TL · Büro/arabulucu beyaz etiket 990 TL/ay"
+  }
+}

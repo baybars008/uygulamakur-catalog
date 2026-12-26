@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Build an interactive proposal, send it, watch it get opened, and close it with an e-signature.",
+    "about": [
+      "A proposal sent as a PDF disappears into an inbox: no one knows if it was opened, read past page one, or forgotten. Tender keeps the proposal as a live page instead, so the agency or freelancer who sent it can see exactly when a client opened it and how far they got.",
+      "Drafting, sending, viewing and signing live in one panel. A client accepts right on the page with a legally binding e-signature, and if the integration is turned on, payment can be collected the moment they sign."
+    ],
+    "features": [
+      {
+        "title": "Interactive proposal builder",
+        "text": "Proposals are built from a template library, not a blank document, with sections for pricing, scope and timeline."
+      },
+      {
+        "title": "View tracking",
+        "text": "Every open of a sent proposal is logged, so you know whether a client has actually looked at it."
+      },
+      {
+        "title": "Built-in e-signature",
+        "text": "Clients accept a proposal with a legally binding signature directly inside the page, no separate tool."
+      },
+      {
+        "title": "AI-assisted drafting",
+        "text": "With your own Anthropic key, sections and rewrites can be drafted and refined by AI; without a key, drafting still works manually."
+      },
+      {
+        "title": "Automatic charge on signature",
+        "text": "With a Stripe key connected, an accepted proposal or deposit can be charged the moment a client signs."
+      },
+      {
+        "title": "Pipeline dashboard",
+        "text": "A cockpit view shows every proposal's stage, win rate by template, and a filterable list of all proposals."
+      }
+    ],
+    "audience": [
+      "Agencies sending client proposals",
+      "Freelancers quoting project work",
+      "Sales teams closing deals with written offers"
+    ],
+    "plans": "Solo: free · Studio: $39/seat/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Etkileşimli bir teklif hazırlayın, gönderin, açılıp açılmadığını görün, e-imzayla kapatın.",
+    "about": [
+      "PDF olarak gönderilen bir teklif gelen kutusunda kaybolur: açılıp açılmadığı, ilk sayfadan öteye geçilip geçilmediği bilinmez. Tender teklifi canlı bir sayfa olarak tutar, gönderen ajans ya da freelancer müşterinin teklifi ne zaman açtığını ve ne kadar okuduğunu görür.",
+      "Taslak hazırlama, gönderme, görüntülenme takibi ve imzalama tek panelde yürür. Müşteri sayfanın üzerinde yasal geçerliliği olan bir e-imzayla onaylar; entegrasyon açıksa imza anında tahsilat da başlar."
+    ],
+    "features": [
+      {
+        "title": "Etkileşimli teklif oluşturucu",
+        "text": "Teklifler boş bir belge yerine şablon kütüphanesinden kurulur; fiyat, kapsam ve takvim bölümleriyle gelir."
+      },
+      {
+        "title": "Görüntülenme takibi",
+        "text": "Gönderilen teklifin her açılışı kaydedilir, müşterinin teklife gerçekten bakıp bakmadığı görülür."
+      },
+      {
+        "title": "İçinde e-imza",
+        "text": "Müşteri teklifi ayrı bir araca geçmeden, sayfanın içinde yasal geçerliliği olan imzayla onaylar."
+      },
+      {
+        "title": "AI destekli taslak",
+        "text": "Kendi Anthropic anahtarınızla bölümler ve yeniden yazımlar AI ile hazırlanır; anahtar yoksa taslak elle de hazırlanır."
+      },
+      {
+        "title": "İmzalanınca otomatik tahsilat",
+        "text": "Stripe anahtarı bağlıysa onaylanan teklif ya da kapora, müşteri imzaladığı anda tahsil edilebilir."
+      },
+      {
+        "title": "Hat (pipeline) panosu",
+        "text": "Her teklifin aşaması, şablon bazında kazanma oranı ve filtrelenebilir tam liste tek ekranda görünür."
+      }
+    ],
+    "audience": [
+      "Müşteriye teklif gönderen ajanslar",
+      "Proje fiyatlaması yapan freelancerlar",
+      "Yazılı teklifle anlaşma kapatan satış ekipleri"
+    ],
+    "plans": "Solo: ücretsiz · Studio: 39 $/koltuk/ay · Scale: teklif alınır"
+  }
+}

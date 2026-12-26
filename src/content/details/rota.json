@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Build the week's shift schedule in minutes, handle swap requests, and keep an eye on labor cost as you go.",
+    "about": [
+      "Rota is built for shift-based teams like retail, cafés and clinics: build a week's schedule on a grid, post open shifts for anyone to pick up, and handle swap requests and time-off in one place instead of a group chat. It opens with a realistic sample roster already loaded, a seven-person café team with a full Monday-to-Sunday grid, open shifts and pending requests.",
+      "A labor-cost figure updates as the schedule changes, so you can see the budget impact of a shift before confirming it. Connecting your own database replaces the sample roster with your real team, their roles, rates and availability."
+    ],
+    "features": [
+      {
+        "title": "Weekly shift grid",
+        "text": "Build the whole week's schedule on one grid, role by role, instead of a spreadsheet or a group chat."
+      },
+      {
+        "title": "Open shifts",
+        "text": "Post a shift nobody's assigned to yet and let the team pick it up."
+      },
+      {
+        "title": "Swap requests",
+        "text": "Employees can request a swap and a manager approves it in the same view as the schedule."
+      },
+      {
+        "title": "Time-off tracking",
+        "text": "See who's off and when, right alongside the shift grid, before you schedule around it."
+      },
+      {
+        "title": "Labor-cost budget",
+        "text": "Watch the labor-cost total update as the schedule changes, before you confirm a shift."
+      },
+      {
+        "title": "Team roster & availability",
+        "text": "Every employee's role, hourly rate, weekly availability and hours worked this week sit in one roster, so next week's schedule starts from a clear picture."
+      }
+    ],
+    "audience": [
+      "Retail stores scheduling hourly staff",
+      "Cafés and restaurants with shift workers",
+      "Clinics coordinating part-time staff",
+      "Agencies staffing shift-based client teams"
+    ],
+    "plans": "Starter: free · Team: $3/employee/month · Business: on request"
+  },
+  "tr": {
+    "lead": "Haftanın vardiya planını dakikalar içinde kurun, değişim taleplerini yönetin, işçilik maliyetini yoldan görün.",
+    "about": [
+      "Rota, perakende, kafe ve klinik gibi vardiyalı ekipler için tasarlandı: haftanın planını bir ızgarada kurun, kimseye atanmamış vardiyaları herkesin alabileceği şekilde açın, vardiya değişim taleplerini ve izinleri bir grup sohbeti yerine tek yerde yönetin. Panel örnek bir kadroyla açılır: yedi kişilik bir kafe ekibi, tam Pazartesi-Pazar ızgarası, açık vardiyalar ve bekleyen talepler.",
+      "Plan değiştikçe işçilik maliyeti rakamı güncellenir; bir vardiyayı onaylamadan önce bütçeye etkisini görürsünüz. Kendi veritabanınızı bağladığınızda örnek kadronun yerini gerçek ekibiniz, rolleriniz, ücretleriniz ve uygunluğunuz alır."
+    ],
+    "features": [
+      {
+        "title": "Haftalık vardiya ızgarası",
+        "text": "Haftanın tüm planını bir tabloya ya da grup sohbetine değil, tek bir ızgaraya, role göre kurun."
+      },
+      {
+        "title": "Açık vardiyalar",
+        "text": "Henüz kimseye atanmamış bir vardiyayı açın, ekibin kendisi alsın."
+      },
+      {
+        "title": "Vardiya değişim talebi",
+        "text": "Çalışanlar değişim isteyebilir, yönetici bunu plan ile aynı ekrandan onaylar."
+      },
+      {
+        "title": "İzin takibi",
+        "text": "Kimin ne zaman izinli olduğunu vardiya ızgarasının hemen yanında görün, plana göre buna uyun."
+      },
+      {
+        "title": "İşçilik bütçesi",
+        "text": "Plan değiştikçe güncellenen işçilik maliyeti toplamını, vardiyayı onaylamadan önce izleyin."
+      },
+      {
+        "title": "Ekip kadrosu ve uygunluk",
+        "text": "Her çalışanın rolü, saatlik ücreti, haftalık uygunluğu ve bu hafta çalıştığı saat tek bir kadroda görünür; gelecek haftanın planı net bir tablodan başlar."
+      }
+    ],
+    "audience": [
+      "Saatlik personel planlayan perakende mağazaları",
+      "Vardiyalı çalışanı olan kafe ve restoranlar",
+      "Yarı zamanlı personelini koordine eden klinikler",
+      "Vardiyalı müşteri ekiplerine personel sağlayan ajanslar"
+    ],
+    "plans": "Starter: ücretsiz · Team: 3 $/çalışan/ay · Business: teklif alınır"
+  }
+}

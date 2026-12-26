@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Run influencer campaigns from creator discovery to payment in one panel instead of spreadsheets and DMs.",
+    "about": [
+      "Brands and agencies running influencer campaigns usually track everything across direct messages, spreadsheets and email threads: which creator agreed to what, which deliverable is late, which invoice is unpaid. Collably replaces that scatter with one campaign panel.",
+      "You discover creators, move a campaign from brief to agreed deliverables to payment, and track every post against its deadline. A dashboard rolls up budget usage, deliverable progress and return on spend across every active campaign."
+    ],
+    "features": [
+      {
+        "title": "Creator discovery",
+        "text": "Search and browse a creator roster in the panel instead of hunting across social platforms by hand."
+      },
+      {
+        "title": "Campaign tracking",
+        "text": "Move each campaign from brief to agreed deliverables to payment, with status at a glance."
+      },
+      {
+        "title": "Deliverable tracking",
+        "text": "See which posts are due, which are live and which are late, per creator and per campaign."
+      },
+      {
+        "title": "Budget & ROI",
+        "text": "Budget usage and return on spend roll up on the dashboard for every active campaign."
+      },
+      {
+        "title": "Creator roster",
+        "text": "Keep creator contact details, past campaigns and performance in one list."
+      },
+      {
+        "title": "Payment tracking",
+        "text": "Track what each creator is owed and what's been paid, without a separate spreadsheet."
+      }
+    ],
+    "audience": [
+      "Brands running influencer marketing",
+      "Marketing and social media agencies",
+      "In-house social teams managing multiple creators"
+    ],
+    "plans": "Solo: free · Growth: $79/month · Agency: on request"
+  },
+  "tr": {
+    "lead": "Influencer kampanyalarını, içerik üretici bulmaktan ödemeye kadar DM ve tabloya değil tek panele sığdırın.",
+    "about": [
+      "Influencer kampanyası yürüten markalar ve ajanslar genelde her şeyi DM, tablo ve e-posta arasında takip eder: hangi içerik üreticisi neyi kabul etti, hangi teslimat gecikti, hangi fatura ödenmedi. Collably bu dağınıklığı tek bir kampanya paneline toplar.",
+      "İçerik üreticilerini keşfeder, kampanyayı brief'ten teslimata, teslimattan ödemeye taşır, her paylaşımı son tarihine göre takip edersiniz. Panelde bütçe kullanımı, teslimat ilerlemesi ve harcama getirisi aktif tüm kampanyalar için tek ekranda toplanır."
+    ],
+    "features": [
+      {
+        "title": "İçerik üretici keşfi",
+        "text": "Sosyal platformlarda tek tek aramak yerine panel içindeki içerik üretici listesinde arayın, filtreleyin."
+      },
+      {
+        "title": "Kampanya takibi",
+        "text": "Her kampanyayı brief'ten teslimata, teslimattan ödemeye taşıyın, durumu tek bakışta görün."
+      },
+      {
+        "title": "Teslimat takibi",
+        "text": "Hangi paylaşımın son tarihi geldi, hangisi yayında, hangisi gecikti; kişi ve kampanya bazında görün."
+      },
+      {
+        "title": "Bütçe ve getiri",
+        "text": "Bütçe kullanımı ve harcama getirisi her aktif kampanya için panelde toplanır."
+      },
+      {
+        "title": "İçerik üretici listesi",
+        "text": "İletişim bilgilerini, geçmiş kampanyaları ve performansı tek listede tutun."
+      },
+      {
+        "title": "Ödeme takibi",
+        "text": "Her içerik üreticisine ne ödeneceğini ve ne ödendiğini ayrı bir tablo olmadan takip edin."
+      }
+    ],
+    "audience": [
+      "Influencer pazarlaması yürüten markalar",
+      "Pazarlama ve sosyal medya ajansları",
+      "Birden çok içerik üreticisi yöneten şirket içi ekipler"
+    ],
+    "plans": "Solo: ücretsiz · Growth: 79 $/ay · Agency: teklif alınır"
+  }
+}

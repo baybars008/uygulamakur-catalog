@@ -1,5 +1,5 @@
 ---
-name: "Secki"
+name: "Seçki"
 type: "kit"
 category: "SaaS Kit"
 description: "Niche directory site with moderation, paid featured listings and a newsletter."

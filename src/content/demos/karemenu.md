@@ -1,5 +1,5 @@
 ---
-name: "Karemenu"
+name: "Karemenü"
 type: "kit"
 category: "Business SaaS"
 description: "QR digital menu with live price editing."

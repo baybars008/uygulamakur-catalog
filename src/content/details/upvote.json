@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Let customers post feedback, vote on it, and watch it move across a public roadmap and changelog.",
+    "about": [
+      "Product teams collect feature requests everywhere except in one place: a support ticket here, a tweet there, a Slack message that gets forgotten. Upvote gives customers one board to post ideas, vote on existing ones, and see where their request actually stands.",
+      "Behind the board, the team works from a kanban view with a detail drawer per post, moves items onto a public roadmap, and publishes a changelog when something ships. Everything runs on realistic demo data out of the box, so the board, roadmap and changelog all show real-looking content before you connect anything."
+    ],
+    "features": [
+      {
+        "title": "Public feedback board",
+        "text": "Customers post ideas and upvote the ones they also want; popular requests rise to the top on their own."
+      },
+      {
+        "title": "Kanban feedback cockpit",
+        "text": "The team triages posts in a kanban board with a full detail drawer for each one."
+      },
+      {
+        "title": "Public roadmap",
+        "text": "Show customers which ideas are planned, in progress, or shipped, as a kanban they can browse."
+      },
+      {
+        "title": "Changelog",
+        "text": "Publish what shipped so customers see their feedback turn into an actual release."
+      },
+      {
+        "title": "Status pill on every post",
+        "text": "Each idea carries a visible status, so a customer never has to ask what happened to their request."
+      },
+      {
+        "title": "Comment threads",
+        "text": "Discuss a post with the customer right where the idea lives, instead of in a separate support channel."
+      }
+    ],
+    "audience": [
+      "SaaS product teams",
+      "Indie makers collecting feature requests",
+      "Teams that want a public roadmap instead of private spreadsheets"
+    ],
+    "plans": "Starter: free · Growth: $49/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Müşterilerinizin geri bildirim paylaşmasını ve oy vermesini sağlayın; isteklerinin nereye geldiğini herkese açık yol haritasında ve güncelleme günlüğünde görsünler.",
+    "about": [
+      "Özellik istekleri her yere dağılır, tek bir yere değil: bir destek talebine, bir tweet'e, unutulan bir Slack mesajına. Upvote müşterilere tek bir pano verir; fikir yazarlar, mevcut fikirlere oy verirler ve isteklerinin gerçekte nerede olduğunu görürler.",
+      "Panonun arkasında ekip kanban görünümünde çalışır, her gönderi için detay paneli açar, öğeleri herkese açık yol haritasına taşır, bir şey yayına girince güncelleme günlüğüne ekler. Her şey kurgusal örnek veriyle gelir; hiçbir şey bağlamadan önce pano, yol haritası ve güncelleme günlüğü gerçekçi içerikle dolu görünür."
+    ],
+    "features": [
+      {
+        "title": "Herkese açık geri bildirim panosu",
+        "text": "Müşteriler fikir yazar, istediklerine oy verir; popüler istekler kendiliğinden üste çıkar."
+      },
+      {
+        "title": "Kanban geri bildirim merkezi",
+        "text": "Ekip gönderileri kanban panoda önceliklendirir, her biri için tam detay paneli açar."
+      },
+      {
+        "title": "Herkese açık yol haritası",
+        "text": "Hangi fikirlerin planlandığını, üzerinde çalışıldığını ya da yayınlandığını müşteriye kanban olarak gösterin."
+      },
+      {
+        "title": "Güncelleme günlüğü",
+        "text": "Yayına giren özellikleri duyurun; müşteri kendi geri bildiriminin gerçek bir sürüme dönüştüğünü görsün."
+      },
+      {
+        "title": "Her gönderide durum etiketi",
+        "text": "Her fikir görünür bir durum taşır; müşteri isteğine ne olduğunu sormak zorunda kalmaz."
+      },
+      {
+        "title": "Yorum akışı",
+        "text": "Fikrin tam bulunduğu yerde müşteriyle konuşun, ayrı bir destek kanalına geçmeden."
+      }
+    ],
+    "audience": [
+      "SaaS ürün ekipleri",
+      "Özellik isteği toplayan bağımsız geliştiriciler",
+      "Özel tablolar yerine herkese açık yol haritası isteyen ekipler"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 49 $/ay · Scale: teklif alınır"
+  }
+}

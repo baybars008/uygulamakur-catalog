@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Upload a long podcast or stream and get it cut into vertical clips with burned-in captions, ready for Reels and Shorts.",
+    "about": [
+      "Turning a one-hour podcast or stream into several short-form clips normally means scrubbing through the whole recording, cutting each moment by hand, reframing it to vertical, and adding captions one clip at a time. Klipa automates that pipeline: it processes the source video, surfaces candidate moments worth clipping, reframes them to 9:16, and burns in animated captions.",
+      "The app runs in demo mode out of the box so you can see the full workflow, the clip grid, caption styles, and the review screens, without any setup. Turning on real transcription, reframing, and rendering needs your own API keys for the processing and AI-scoring services; without them the app stays in demo mode and the title/description/hashtag suggestions and virality scores shown are examples, not live analysis."
+    ],
+    "features": [
+      {
+        "title": "Source video and stream library",
+        "text": "Upload long-form video or audio and keep every source organized in one library before clipping."
+      },
+      {
+        "title": "Candidate moment detection",
+        "text": "The processing pipeline flags moments in the source worth turning into a short clip, so you don't scrub the whole recording by hand."
+      },
+      {
+        "title": "Vertical 9:16 reframing",
+        "text": "Selected moments are reframed from landscape to vertical automatically, sized for Reels and Shorts."
+      },
+      {
+        "title": "Animated caption styles",
+        "text": "Pick a caption style from the style picker and preview it live on the clip before burning it in."
+      },
+      {
+        "title": "Clip grid and publishing queue",
+        "text": "Every generated clip lands in a vertical clip grid with its own status, ready to review before it goes into a publishing queue."
+      },
+      {
+        "title": "Demo mode, real processing needs your own keys",
+        "text": "Everything is explorable without setup; connecting your own processing and AI-scoring API keys turns on real transcription, reframing, and suggested titles/descriptions instead of the example output."
+      }
+    ],
+    "audience": [
+      "Content creators with long-form video",
+      "Agencies producing clips for clients"
+    ],
+    "plans": "Starter: free · Creator: $29/month · Studio: $99/month"
+  },
+  "tr": {
+    "lead": "Uzun bir podcast ya da yayın yükleyin; Reels ve Shorts için dikey kesilmiş, altyazılı klipler halinde geri alın.",
+    "about": [
+      "Bir saatlik podcast ya da yayını birkaç kısa klibe çevirmek normalde kaydı baştan sona izlemek, her anı elle kesmek, dikeye çevirmek ve klip klip altyazı eklemek demektir. Klipa bu hattı otomatikleştirir: kaynak videoyu işler, klip olmaya aday anları öne çıkarır, 9:16 dikey formata çevirir ve üstüne hareketli altyazı basar.",
+      "Uygulama kurulum yapmadan demo modda çalışır; klip ızgarasını, altyazı stillerini ve inceleme ekranlarını kurulumsuz görebilirsiniz. Gerçek transkripsiyon, dikey çevirme ve render için işleme ve yapay zeka puanlama servislerinin kendi API anahtarlarınız gerekir; anahtar eklenmeden gösterilen başlık/açıklama/hashtag önerileri ve viralite puanları gerçek analiz değil örnektir."
+    ],
+    "features": [
+      {
+        "title": "Kaynak video ve yayın kütüphanesi",
+        "text": "Uzun video ya da ses dosyalarını yükleyin, kesime başlamadan önce tüm kaynakları tek kütüphanede düzenleyin."
+      },
+      {
+        "title": "Aday an tespiti",
+        "text": "İşleme hattı, kaynaktaki kısa klip olmaya değer anları işaretler; kaydı baştan sona elle izlemenize gerek kalmaz."
+      },
+      {
+        "title": "9:16 dikey çevirme",
+        "text": "Seçilen anlar yatay formattan Reels ve Shorts için uygun dikey formata otomatik çevrilir."
+      },
+      {
+        "title": "Hareketli altyazı stilleri",
+        "text": "Stil seçicisinden bir altyazı stili seçin, basılmadan önce klip üzerinde canlı önizleyin."
+      },
+      {
+        "title": "Klip ızgarası ve yayın kuyruğu",
+        "text": "Üretilen her klip kendi durumuyla dikey bir ızgaraya düşer; incelendikten sonra yayın kuyruğuna girer."
+      },
+      {
+        "title": "Demo mod, gerçek işleme kendi anahtarınızla",
+        "text": "Her şey kurulumsuz gezilebilir; kendi işleme ve yapay zeka puanlama anahtarlarınızı bağladığınızda gerçek transkripsiyon, dikey çevirme ve önerilen başlık/açıklamalar devreye girer."
+      }
+    ],
+    "audience": [
+      "Uzun video üreten içerik üreticileri",
+      "Müşterileri için klip üreten ajanslar"
+    ],
+    "plans": "Starter: ücretsiz · Creator: 29 $/ay · Studio: 99 $/ay"
+  }
+}

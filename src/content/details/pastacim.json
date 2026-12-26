@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "One link for your Instagram bio: customers pick a cake, a date and pay a deposit, while you keep your daily capacity full but never overbooked.",
+    "about": [
+      "Home bakers and boutique bakeries usually take orders through Instagram DMs: the price gets quoted over and over, deposit screenshots get lost, and too many orders land on the same Saturday. Pastacım gives you one storefront link where a customer picks a product, size and date, sees the total and a deposit upfront, and sends a confirmation over WhatsApp.",
+      "Days that are already full or closed simply aren't selectable, so double-booking can't happen. On your side, a calendar shows daily capacity, orders move through a clear status flow from new to delivered, and custom cake requests become itemized quotes you can send and print."
+    ],
+    "features": [
+      {
+        "title": "Public order storefront",
+        "text": "A shareable link where customers pick a product, size and date, with closed or full days already blocked."
+      },
+      {
+        "title": "Automatic deposit calculation",
+        "text": "The deposit percentage and total are shown before checkout, with your bank details and an order code ready to copy."
+      },
+      {
+        "title": "Capacity-aware calendar",
+        "text": "Each product counts toward a daily workload score, so a day closes to new orders once it's full."
+      },
+      {
+        "title": "Order status tracking",
+        "text": "Orders move from new to deposit pending, confirmed, in progress and delivered, with a timestamped history."
+      },
+      {
+        "title": "Custom quotes for boutique cakes",
+        "text": "Build an itemized quote for a custom request and send it as a printable link over WhatsApp."
+      },
+      {
+        "title": "Workshop registrations",
+        "text": "Run a baking workshop with a date, capacity and per-person price, with registrations capped automatically."
+      }
+    ],
+    "audience": [
+      "Home bakers selling through Instagram",
+      "Boutique bakeries",
+      "Cupcake and cookie workshops",
+      "Catering and dessert-table businesses"
+    ],
+    "plans": "249 TL/month, no commission (2.490 TL/year)"
+  },
+  "tr": {
+    "lead": "Instagram biyografinize tek bir bağlantı: müşteri pasta, boyut ve tarih seçer, kapora öder; siz günlük kapasitenizi dolu ama asla taşmayan tutarsınız.",
+    "about": [
+      "Ev pastacıları ve butik pastaneler genelde siparişi Instagram DM'den alır: fiyat tekrar tekrar sorulur, kapora dekontu kaybolur, aynı cumartesiye fazla sipariş birikir. Pastacım size tek bir vitrin bağlantısı verir; müşteri ürünü, boyutu ve tarihi seçer, toplamı ve kaporayı görür, onayını WhatsApp'tan yollar.",
+      "Dolu ya da kapalı günler zaten seçilemez, böylece çakışma yaşanmaz. Sizin tarafınızda takvim günlük kapasiteyi gösterir, siparişler yeni'den teslim edildi'ye net bir durum akışında ilerler, özel pasta istekleri kalemli tekliflere dönüşür."
+    ],
+    "features": [
+      {
+        "title": "Herkese açık sipariş vitrini",
+        "text": "Müşterinin ürün, boyut ve tarih seçtiği paylaşılabilir bağlantı; dolu ya da kapalı günler zaten kapalı görünür."
+      },
+      {
+        "title": "Otomatik kapora hesabı",
+        "text": "Ödeme öncesi kapora yüzdesi ve toplam gösterilir; IBAN bilgisi ve sipariş kodu kopyalamaya hazır durur."
+      },
+      {
+        "title": "Kapasiteyi gözeten takvim",
+        "text": "Her ürün günlük bir iş puanına katkı yapar; gün dolunca yeni siparişe kapanır."
+      },
+      {
+        "title": "Sipariş durumu takibi",
+        "text": "Siparişler yeni, kapora bekliyor, onaylandı, hazırlanıyor ve teslim edildi arasında saatli bir geçmişle ilerler."
+      },
+      {
+        "title": "Butik pasta için teklif",
+        "text": "Özel istek için kalemli bir teklif hazırlayıp yazdırılabilir bağlantı olarak WhatsApp'tan gönderirsiniz."
+      },
+      {
+        "title": "Atölye kayıtları",
+        "text": "Tarih, kontenjan ve kişi başı fiyatla bir pasta atölyesi açarsınız; kayıtlar kontenjanı otomatik aşamaz."
+      }
+    ],
+    "audience": [
+      "Instagram'dan satan ev pastacıları",
+      "Butik pastaneler",
+      "Cupcake ve kurabiye atölyeleri",
+      "Catering ve tatlı masası işletmeleri"
+    ],
+    "plans": "249 TL/ay, komisyonsuz (yıllık 2.490 TL)"
+  }
+}

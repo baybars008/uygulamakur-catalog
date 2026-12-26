@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Spaced-repetition flashcards that bring back what you're about to forget, right when you're about to forget it.",
+    "about": [
+      "Ezber schedules your cards with the Leitner method: cards you know move to longer intervals, cards you struggle with come back sooner. It's built for exam prep (KPSS, YDS, YÖKDİL-style sets, YÖKDİL being a Turkish foreign-language proficiency exam) and language vocabulary, but works for any deck you build yourself.",
+      "Studying is just flip the card, mark Know / Don't know, and let the algorithm plan the next review. You can also generate a starter deck from a topic; with your own API key the deck is written for you, and without one you get a ready-made sample set instead."
+    ],
+    "features": [
+      {
+        "title": "Leitner spaced repetition",
+        "text": "Cards you know move to longer review gaps; cards you miss come back sooner."
+      },
+      {
+        "title": "Study by flip",
+        "text": "Flip a card, mark Know or Don't know, and the schedule updates itself."
+      },
+      {
+        "title": "Deck editor",
+        "text": "Build and edit your own card sets by hand."
+      },
+      {
+        "title": "Generate a deck from a topic",
+        "text": "With your own API key, generate a starter deck from any topic; without one, a ready-made demo deck is shown instead."
+      },
+      {
+        "title": "Exam-ready sets",
+        "text": "Works well for exam prep decks (KPSS, YDS, YÖKDİL, a Turkish foreign-language exam) as well as language vocabulary."
+      },
+      {
+        "title": "No per-use cost",
+        "text": "Studying and scheduling run entirely in your browser, with nothing billed per card reviewed."
+      }
+    ],
+    "audience": [
+      "Students preparing for exams",
+      "Language learners",
+      "Private tutoring centers",
+      "Anyone building their own memorization deck"
+    ],
+    "plans": "Free · Pro 89 TL/month · Custom pricing for tutoring centers"
+  },
+  "tr": {
+    "lead": "Unutmaya başladığınız tam anda kartı önünüze getiren aralıklı tekrar flashcard'ı.",
+    "about": [
+      "Ezber kartlarınızı Leitner yöntemiyle planlar: bildiğiniz kart daha uzun aralıklara gider, zorlandığınız kart daha sık karşınıza çıkar. KPSS, YDS, YÖKDİL gibi sınav setleri ve dil kelimeleri için uygun, ama kendi oluşturduğunuz her set için de çalışır.",
+      "Çalışmak kartı çevirmek, Biliyorum/Bilmiyorum demek ve planın kendini güncellemesinden ibaret. İsterseniz bir konudan başlangıç seti de üretebilirsiniz: kendi anahtarınızla set sizin için yazılır, anahtar yoksa hazır bir örnek set gösterilir."
+    ],
+    "features": [
+      {
+        "title": "Leitner aralıklı tekrar",
+        "text": "Bildiğiniz kart daha uzun aralıklara gider, zorlandığınız kart daha sık döner."
+      },
+      {
+        "title": "Çevirerek çalışma",
+        "text": "Kartı çevirin, Biliyorum ya da Bilmiyorum deyin, plan kendini günceller."
+      },
+      {
+        "title": "Set düzenleyici",
+        "text": "Kendi kart setlerinizi elle oluşturun ve düzenleyin."
+      },
+      {
+        "title": "Konudan set üretme",
+        "text": "Kendi anahtarınızla bir konudan başlangıç seti üretin; anahtar yoksa hazır bir demo set gösterilir."
+      },
+      {
+        "title": "Sınava hazır setler",
+        "text": "KPSS, YDS, YÖKDİL gibi sınav setleri kadar dil kelimeleri için de uygundur."
+      },
+      {
+        "title": "İşlem başına ücret yok",
+        "text": "Çalışma ve planlama tamamen tarayıcınızda çalışır, kart başına hiçbir ücret yansımaz."
+      }
+    ],
+    "audience": [
+      "Sınava hazırlanan öğrenciler",
+      "Dil öğrenenler",
+      "Özel ders / dershane merkezleri",
+      "Kendi ezber setini oluşturan herkes"
+    ],
+    "plans": "Ücretsiz · Pro 89 TL/ay · Dershane/eğitmen için özel teklif"
+  }
+}

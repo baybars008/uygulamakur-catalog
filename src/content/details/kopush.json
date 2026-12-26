@@ -1,0 +1,79 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Track your no-contact streak after a breakup, and when the urge to text hits, Kopuş gives you ten minutes before you can.",
+    "about": [
+      "The hardest moment after a breakup is usually late at night, the urge to send just one message to check how they're doing. Kopuş starts a streak counter from your last contact date, and when the urge shows up, it opens a ten-minute delay screen with a breathing exercise, your own written list of reasons you ended things, and a message box with no send button at all, just a space to write it out and let it go.",
+      "Every logged urge feeds a pattern view that surfaces things like 'your urges peak around 23:00 on Sunday nights,' so you can see it coming next time. If contact does happen, the current streak is logged to history and a new one starts without judgment or any record being deleted, and your longest streak always stays visible."
+    ],
+    "features": [
+      {
+        "title": "Streak counter from your last contact",
+        "text": "A running counter in days, hours, and minutes since your last contact, with badges at 1, 3, 7, 14, 30, 60, and 90 days."
+      },
+      {
+        "title": "Ten-minute urge delay",
+        "text": "Tapping 'I want to text' opens a guided ten-minute pause with a breathing exercise and a message box that has no send button."
+      },
+      {
+        "title": "Your own reasons list",
+        "text": "Write and keep your own list of reasons the relationship ended, in your own words, to read back during an urge."
+      },
+      {
+        "title": "Urge pattern tracking",
+        "text": "Logged urges build a day-and-hour heatmap and a plain-language pattern sentence like 'your urges peak on Sunday night.'"
+      },
+      {
+        "title": "Non-judgmental streak history",
+        "text": "If contact happens, the streak is logged and a new one starts immediately; nothing is deleted, and your longest streak stays visible."
+      },
+      {
+        "title": "Everything stays on your device",
+        "text": "There's no account and no server; an optional PIN adds a privacy screen on top, and emergency-help numbers are shown on every page."
+      }
+    ],
+    "audience": [
+      "People aged 18-35 going through a breakup",
+      "Relationship coaches and counselors recommending a tool to clients"
+    ],
+    "plans": "Free basic tier · Premium 79 TL/month or 399 TL lifetime · Coach package 499 TL/month"
+  },
+  "tr": {
+    "lead": "Ayrılık sonrası temas yok sürenizi sayaçla takip edin; yazma dürtüsü geldiğinde Kopuş size önce on dakika verir.",
+    "about": [
+      "Ayrılıktan sonra en zor an genelde gece geç saatlerde, 'sadece nasıl olduğunu soracağım' diye bir mesaj atma dürtüsüdür. Kopuş son temas tarihinizden itibaren bir sayaç başlatır; dürtü geldiğinde kutu nefes egzersizi, kendi yazdığınız 'neden ayrıldım' listesi ve gönder tuşu hiç olmayan bir mesaj kutusu içeren on dakikalık bir erteleme ekranı açar; yazıp içinizden atmanız için bir alan sunar.",
+      "Kaydedilen her dürtü, 'dürtülerin pazar gecesi 23:00 civarında zirve yapıyor' gibi bir örüntü görünümü oluşturur, böylece bir sonrakini önceden görürsünüz. Temas olursa şu anki seriniz geçmişe yazılır ve yargılanmadan yeni bir seri başlar; hiçbir şey silinmez, en uzun seriniz her zaman görünür kalır."
+    ],
+    "features": [
+      {
+        "title": "Son temastan itibaren sayaç",
+        "text": "Son temasınızdan bu yana gün, saat ve dakika olarak işleyen bir sayaç; 1, 3, 7, 14, 30, 60 ve 90 günde rozetler."
+      },
+      {
+        "title": "On dakikalık dürtü erteleme",
+        "text": "'Yazmak istiyorum' dediğinizde kutu nefes egzersizi ve gönder tuşu olmayan bir mesaj kutusuyla rehberli on dakikalık bir mola açılır."
+      },
+      {
+        "title": "Kendi neden listeniz",
+        "text": "İlişkinin neden bittiğine dair kendi cümlelerinizle bir liste yazın ve dürtü anında geri okuyun."
+      },
+      {
+        "title": "Dürtü örüntüsü takibi",
+        "text": "Kaydedilen dürtüler gün ve saate göre bir ısı haritası ve 'dürtülerin pazar gecesi zirve yapıyor' gibi sade bir örüntü cümlesi oluşturur."
+      },
+      {
+        "title": "Suçlamayan seri geçmişi",
+        "text": "Temas olursa seri geçmişe yazılır ve yeni bir seri hemen başlar; hiçbir şey silinmez, en uzun seriniz görünür kalır."
+      },
+      {
+        "title": "Her şey cihazınızda kalır",
+        "text": "Hesap ve sunucu yoktur; isteğe bağlı PIN mahremiyet perdesi ekler, acil destek numaraları her ekranda gösterilir."
+      }
+    ],
+    "audience": [
+      "Ayrılık yaşayan 18-35 yaş arası kişiler",
+      "Danışanlarına araç öneren ilişki koçları ve psikolojik danışmanlar"
+    ],
+    "plans": "Ücretsiz temel; Premium 79 TL/ay ya da 399 TL ömür boyu; Koç paketi 499 TL/ay"
+  }
+}

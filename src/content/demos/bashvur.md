@@ -1,5 +1,5 @@
 ---
-name: "Basvur"
+name: "Başvur"
 type: "kit"
 category: "SaaS Kit"
 description: "AI resume builder."

@@ -1,5 +1,5 @@
 ---
-name: "Kopus"
+name: "Kopuş"
 type: "kit"
 category: "SaaS Kit"
 description: "No-contact streak counter and urge tracker after a breakup."

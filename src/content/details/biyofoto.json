@@ -1,0 +1,81 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Turn a phone photo into a correctly sized passport, ID or visa photo, measured and cropped entirely in your browser.",
+    "about": [
+      "A passport, ID, driver's license or visa application needs a biometric photo with exact proportions: head size, eye line, a plain white background and often a strict pixel and file-size limit. The usual fix is a trip to a photo studio, and a wrong measurement can mean a rejected application and a second trip.",
+      "Biyofoto picks the document type, Turkish passport, ID and license at 50×60mm, Schengen at 35×45mm, a US visa at 2×2 inches and several others, then takes a phone photo, finds the face, marks the crown, eyes and chin, replaces the background with white, and crops to that document's proportions. Nine automated checks flag issues like head size, eye line, lighting balance and resolution. The photo never leaves the browser."
+    ],
+    "features": [
+      {
+        "title": "Ten built-in document formats",
+        "text": "Turkish passport/ID/license, Schengen visa, US visa and more, each with its own size, head ratio, background and file-size rule."
+      },
+      {
+        "title": "Automatic face and background detection",
+        "text": "On-device face landmark and background segmentation models find the crown, eyes, chin and background without a server."
+      },
+      {
+        "title": "Nine quality checks",
+        "text": "Checks head proportion, eye line, framing, centering, flat and light background, lighting balance and resolution, each with a plain-language explanation."
+      },
+      {
+        "title": "Manual override",
+        "text": "If the detection models don't load, markers can be dragged by hand and the measurement and output still work."
+      },
+      {
+        "title": "Digital file and print sheet",
+        "text": "Download a DPI-tagged digital JPG within the document's size limit, plus a print-ready sheet with cut marks or a true-scale PDF."
+      },
+      {
+        "title": "Everything stays in the browser",
+        "text": "No photo is uploaded to a server; detection, cropping and export all run on the device, which keeps things private."
+      }
+    ],
+    "audience": [
+      "People applying for a passport, ID or visa",
+      "Photo studios and stationery shops",
+      "Visa consultancy offices"
+    ],
+    "plans": "79 TL per document (digital + print sheet) · White-label for studios 499 TL/month"
+  },
+  "tr": {
+    "lead": "Telefon fotoğrafından ölçüsünde pasaport, kimlik ve vize fotoğrafı; ölçüm ve kırpma tamamen tarayıcıda.",
+    "about": [
+      "Pasaport, kimlik, ehliyet ya da vize başvurusu, başın oranı, göz çizgisi, düz beyaz zemin ve genelde sıkı bir piksel/dosya boyutu sınırı isteyen biyometrik bir fotoğraf ister. Bugünkü çözüm genelde bir fotoğrafçıya gitmek; yanlış ölçü ise reddedilen başvuru ve ikinci bir ziyaret demektir.",
+      "Biyofoto belgeyi seçer (Türkiye pasaport/kimlik/ehliyet 50×60mm, Schengen 35×45mm, ABD vizesi 2×2 inç ve diğerleri), telefon fotoğrafını alır, yüzü bulur, baş tepesini, gözleri ve çeneyi işaretler, zemini beyaza çevirir ve belgenin oranına göre kırpar. Dokuz otomatik kontrol baş oranı, göz çizgisi, ışık dengesi ve çözünürlük gibi sorunları işaretler. Fotoğraf hiçbir sunucuya gitmez."
+    ],
+    "features": [
+      {
+        "title": "On hazır belge formatı",
+        "text": "Türkiye pasaport/kimlik/ehliyet, Schengen vizesi, ABD vizesi ve daha fazlası; her biri kendi ölçü, baş oranı, zemin ve dosya kuralıyla."
+      },
+      {
+        "title": "Otomatik yüz ve zemin tanıma",
+        "text": "Cihaz üzerinde çalışan yüz noktası ve zemin ayırma modelleri sunucu olmadan baş tepesini, gözleri, çeneyi ve zemini bulur."
+      },
+      {
+        "title": "Dokuz kalite kontrolü",
+        "text": "Baş oranı, göz çizgisi, kadraj, ortalama, düz ve açık zemin, ışık dengesi ve çözünürlüğü sade dilde açıklanmış biçimde kontrol eder."
+      },
+      {
+        "title": "Elle düzeltme seçeneği",
+        "text": "Tanıma modelleri açılmazsa işaretler elle sürüklenir; ölçüm ve çıktı yine de çalışır."
+      },
+      {
+        "title": "Dijital dosya ve baskı sayfası",
+        "text": "Belgenin sınırına uyan DPI etiketli dijital JPG, kesim işaretli baskı sayfası ya da gerçek ölçülü PDF indirilir."
+      },
+      {
+        "title": "Her şey tarayıcıda kalır",
+        "text": "Fotoğraf hiçbir sunucuya yüklenmez; tanıma, kırpma ve çıktı cihazda çalışır, gizlilik konusunu sadeleştirir."
+      }
+    ],
+    "audience": [
+      "Pasaport, kimlik ya da vize başvurusu yapanlar",
+      "Fotoğraf stüdyoları ve kırtasiyeler",
+      "Vize danışmanlık ofisleri"
+    ],
+    "plans": "Belge başı 79 TL (dijital + baskı sayfası) · Stüdyolara beyaz etiket 499 TL/ay"
+  }
+}

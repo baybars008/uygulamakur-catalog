@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Email list verification that checks syntax, MX and SMTP layers to flag invalid, risky, disposable and catch-all addresses before you send.",
+    "about": [
+      "Verify runs every address on your list through three layers before a single email goes out: syntax validation against RFC 5322, a live MX lookup to confirm the domain can receive mail, and a real SMTP handshake to check whether the mailbox exists.",
+      "Addresses are also checked against disposable-provider databases and tested for catch-all and role mailboxes, so a cleaned list comes back with a clear valid, invalid, risky or catch-all verdict for every address, ready to export or sync back to your sending tool."
+    ],
+    "features": [
+      {
+        "title": "Bulk list verification",
+        "text": "Upload a CSV or sync from Mailchimp, HubSpot or Klaviyo and verify millions of addresses in parallel, each scored against every check layer."
+      },
+      {
+        "title": "Real-time verification API",
+        "text": "Validate an address inline at signup with a single API call, works with your own API key, so a bad email never makes it into your list in the first place."
+      },
+      {
+        "title": "Catch-all detection",
+        "text": "Spot accept-all mail servers that would otherwise report every address as valid, and mark them as risky instead of deliverable."
+      },
+      {
+        "title": "Disposable mailbox detection",
+        "text": "Catch throwaway providers like Mailinator against a live-updated database, before they ever bounce or waste a send."
+      },
+      {
+        "title": "Dedupe and normalize",
+        "text": "Collapse duplicate addresses, aliases and dot-variants before verifying, so you never pay a credit to check the same inbox twice."
+      },
+      {
+        "title": "Four-layer accuracy check",
+        "text": "Syntax, MX, SMTP and catch-all/role checks run on every address; when layers disagree, the result is marked risky rather than guessed as valid."
+      }
+    ],
+    "audience": [
+      "Email marketing teams",
+      "SaaS signup and onboarding flows",
+      "Cold outreach and sales teams",
+      "Agencies managing client mailing lists"
+    ],
+    "plans": "Free · Growth: $49/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Göndermeden önce listenizdeki her adresi syntax, MX ve SMTP katmanında kontrol eden; geçersiz, riskli, tek kullanımlık ve catch-all kutuları işaretleyen araç.",
+    "about": [
+      "Verify, tek bir e-posta gönderilmeden önce listenizdeki her adresi üç katmandan geçirir: RFC 5322'ye göre syntax doğrulama, alan adının posta alıp alamadığını doğrulayan canlı MX sorgusu ve kutunun var olup olmadığını anlayan gerçek bir SMTP el sıkışması.",
+      "Adresler ayrıca tek kullanımlık sağlayıcı veritabanlarına karşı kontrol edilir ve catch-all ile rol kutuları için test edilir; böylece her adres için geçerli, geçersiz, riskli ya da catch-all sonucuyla temizlenmiş bir liste elde edersiniz, dışa aktarmaya veya gönderim aracınıza geri senkronize etmeye hazır."
+    ],
+    "features": [
+      {
+        "title": "Toplu liste doğrulama",
+        "text": "Bir CSV yükleyin ya da Mailchimp, HubSpot veya Klaviyo'dan senkronize edin; milyonlarca adresi paralel olarak doğrulayın, her biri tüm katmanlara göre puanlanır."
+      },
+      {
+        "title": "Gerçek zamanlı doğrulama API'si",
+        "text": "Kayıt formunda tek bir API çağrısıyla bir adresi anında doğrulayın, kendi API anahtarınızla çalışır; kötü bir e-posta listenize hiç girmemiş olur."
+      },
+      {
+        "title": "Catch-all tespiti",
+        "text": "Her adresi geçerli gösterecek şekilde her şeyi kabul eden sunucuları tespit edin ve bunları teslim edilebilir yerine riskli olarak işaretleyin."
+      },
+      {
+        "title": "Tek kullanımlık kutu tespiti",
+        "text": "Mailinator gibi at-listesi sağlayıcılarını güncel tutulan bir veritabanına karşı, bounce olmadan ya da bir gönderimi boşa harcamadan önce yakalayın."
+      },
+      {
+        "title": "Tekilleştirme ve normalleştirme",
+        "text": "Doğrulamadan önce yinelenen adresleri, takma adları ve nokta varyantlarını birleştirin; aynı kutuyu iki kez doğrulamak için kredi harcamayın."
+      },
+      {
+        "title": "Dört katmanlı doğruluk kontrolü",
+        "text": "Her adreste syntax, MX, SMTP ve catch-all/rol kontrolleri çalışır; katmanlar çelişirse sonuç geçerli diye tahmin edilmez, riskli olarak işaretlenir."
+      }
+    ],
+    "audience": [
+      "E-posta pazarlama ekipleri",
+      "SaaS kayıt ve onboarding akışları",
+      "Soğuk e-posta ve satış ekipleri",
+      "Müşteri e-posta listelerini yöneten ajanslar"
+    ],
+    "plans": "Free · Growth: 49 $/ay · Scale: teklif alınır"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Centralize logs from every source into one dark, searchable console with live tail and level-aware alerts.",
+    "about": [
+      "A dev or DevOps team debugging an incident usually jumps between several machines' log files or separate dashboards per service, losing time just finding where the relevant line lives. Logly centralizes logs from every connected source into one console, with a live stream you can watch scroll in real time and a structured search to narrow it down.",
+      "Saved searches can be turned into alert rules tied to specific log levels, so a spike in errors from a given source reaches a Slack or PagerDuty channel instead of waiting to be noticed in a dashboard nobody's watching."
+    ],
+    "features": [
+      {
+        "title": "Centralized log stream",
+        "text": "Logs from every connected source flow into one dashboard instead of staying scattered across separate per-service views."
+      },
+      {
+        "title": "Live tail with filtering",
+        "text": "Toggle live tail and type a filter to watch the stream narrow in real time as new log lines arrive."
+      },
+      {
+        "title": "Structured search",
+        "text": "Search logs by field and value rather than scanning raw text, making it faster to isolate the lines that matter."
+      },
+      {
+        "title": "Source-level health view",
+        "text": "Each connected source shows its own ingestion rate, error percentage, retention, and status at a glance."
+      },
+      {
+        "title": "Level-aware alert rules",
+        "text": "Save a search as an alert rule tied to a log level, and route it to a Slack or PagerDuty channel when it fires."
+      },
+      {
+        "title": "Demo mode with a live sample stream",
+        "text": "The console runs with a simulated log stream, sources, and alerts out of the box, so the whole workflow is visible before any real logs are connected."
+      }
+    ],
+    "audience": [
+      "Development teams",
+      "DevOps and SRE teams monitoring production services"
+    ],
+    "plans": "Free · Pro: $29/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Her kaynaktan gelen logu tek, koyu temalı ve aranabilir bir konsolda toplayın; canlı akış ve seviyeye duyarlı uyarılarla izleyin.",
+    "about": [
+      "Bir sorunu çözmeye çalışan dev ya da DevOps ekibi genelde birkaç sunucunun log dosyası ya da servis başına ayrı panolar arasında geçiş yapıp ilgili satırı bulmakla zaman kaybeder. Logly, bağlı her kaynaktan gelen logu tek bir konsolda toplar; gerçek zamanlı akan canlı bir akış ve daraltmak için yapılandırılmış bir arama sunar.",
+      "Kaydedilen aramalar belirli bir log seviyesine bağlı uyarı kurallarına dönüştürülebilir; bir kaynaktaki hata sıçraması kimsenin izlemediği bir panoda fark edilmeyi beklemek yerine doğrudan bir Slack ya da PagerDuty kanalına düşer."
+    ],
+    "features": [
+      {
+        "title": "Merkezi log akışı",
+        "text": "Bağlı her kaynaktan gelen loglar, servis başına dağınık görünümler yerine tek bir panelde akar."
+      },
+      {
+        "title": "Süzgeçli canlı akış",
+        "text": "Canlı akışı açın, bir süzgeç yazın; yeni log satırları geldikçe akışın gerçek zamanlı daraldığını görün."
+      },
+      {
+        "title": "Yapılandırılmış arama",
+        "text": "Logları ham metin taramak yerine alan ve değere göre arayın; ilgili satırı bulmak daha hızlı olur."
+      },
+      {
+        "title": "Kaynak bazlı sağlık görünümü",
+        "text": "Bağlı her kaynağın alım hızı, hata yüzdesi, saklama süresi ve durumu tek bakışta görünür."
+      },
+      {
+        "title": "Seviyeye duyarlı uyarı kuralları",
+        "text": "Bir aramayı belirli bir log seviyesine bağlı uyarı kuralına dönüştürün, tetiklendiğinde Slack ya da PagerDuty kanalına yönlendirin."
+      },
+      {
+        "title": "Canlı örnek akışlı demo mod",
+        "text": "Konsol kurulumsuz, simüle bir log akışı, kaynak ve uyarıyla çalışır; gerçek loglar bağlanmadan önce tüm akış görünür."
+      }
+    ],
+    "audience": [
+      "Geliştirme ekipleri",
+      "Üretim servislerini izleyen DevOps ve SRE ekipleri"
+    ],
+    "plans": "Free · Pro: 29 $/ay · Scale: teklif alınır"
+  }
+}

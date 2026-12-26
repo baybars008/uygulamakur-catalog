@@ -1,0 +1,21 @@
+---
+import WhatsApp from './WhatsApp.astro';
+import { ui, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  demo?: { name: string; address: string };
+}
+
+const { lang, demo } = Astro.props;
+const t = ui[lang];
+---
+
+<section class="band">
+  <div class="wrap contact" data-reveal>
+    <h2 class="s-title">{t.cta2_title}</h2>
+    <p class="s-lead" style="margin:0 auto 24px">{t.cta2_lead}</p>
+    <WhatsApp lang={lang} demo={demo} look="btn btn-shine" />
+    <p class="contact-mail"><a href="mailto:info@revoria-limited.com">info@revoria-limited.com</a></p>
+  </div>
+</section>

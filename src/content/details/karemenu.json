@@ -1,0 +1,79 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Build a QR digital menu for your cafe or restaurant and update prices from one screen whenever they change.",
+    "about": [
+      "Printed menus get expensive and go out of date the moment a price changes. Karemenü lets a cafe or restaurant owner enter categories and products, pick a theme, and generate a QR code that opens the menu on a customer's phone the moment they scan it.",
+      "Because the menu lives in the app rather than on paper, a price or item change takes effect instantly without reprinting anything, and there's no per-scan or per-customer charge."
+    ],
+    "features": [
+      {
+        "title": "Category and product builder",
+        "text": "Add categories and products with prices, tags, and descriptions, and see the live phone preview update as you type."
+      },
+      {
+        "title": "Theme picker",
+        "text": "Choose from several ready-made visual themes so the menu matches your brand without any design work."
+      },
+      {
+        "title": "One QR code, print once",
+        "text": "Download a QR code linked to your menu; print it once, and any future content change still points to the same code."
+      },
+      {
+        "title": "Live phone preview",
+        "text": "See exactly how the menu looks on a customer's phone while you're still editing categories and products."
+      },
+      {
+        "title": "AI-assisted descriptions, your own key",
+        "text": "A button suggests product descriptions; with your own Anthropic API key it writes real suggestions, otherwise it shows ready-made sample text."
+      },
+      {
+        "title": "No per-transaction cost",
+        "text": "Menu building, theme rendering, and QR generation all run in the browser, so there's no cost per scan or per update."
+      }
+    ],
+    "audience": [
+      "Cafe owners",
+      "Restaurant owners"
+    ],
+    "plans": "Free trial · Pro 149 TL/month"
+  },
+  "tr": {
+    "lead": "Kafe ya da restoranınız için QR dijital menü oluşturun, fiyat değişince tek ekrandan güncelleyin.",
+    "about": [
+      "Baskı menü pahalıdır ve fiyat değişir değişmez eskir. Karemenü ile kategorileri ve ürünleri girer, bir tema seçer, QR kodu oluşturursunuz; müşteri okuttuğu anda menü telefonunda açılır.",
+      "Menü kağıtta değil uygulamada tutulduğu için fiyat ya da ürün değişikliği hiçbir şey yeniden basılmadan anında geçerli olur; okutma ya da müşteri başına bir ücret yoktur."
+    ],
+    "features": [
+      {
+        "title": "Kategori ve ürün oluşturucu",
+        "text": "Kategorileri ve ürünleri fiyat, etiket ve açıklamayla ekleyin, yazarken canlı telefon önizlemesinin güncellendiğini görün."
+      },
+      {
+        "title": "Tema seçimi",
+        "text": "Hazır temalardan birini seçin; menü hiçbir tasarım işi yapmadan markanıza uysun."
+      },
+      {
+        "title": "Tek QR kod, bir kez bas",
+        "text": "Menünüze bağlı QR kodu indirin; bir kez basın, içerik sonradan değişse de QR aynı kalır."
+      },
+      {
+        "title": "Canlı telefon önizlemesi",
+        "text": "Kategorileri ve ürünleri düzenlerken menünün müşterinin telefonunda tam olarak nasıl göründüğünü görün."
+      },
+      {
+        "title": "Kendi anahtarınızla yapay zeka açıklama önerisi",
+        "text": "Bir buton ürün açıklaması önerir; kendi Anthropic API anahtarınızı eklerseniz gerçek öneri üretir, eklemezseniz hazır örnek metin gösterilir."
+      },
+      {
+        "title": "İşlem başına ücret yok",
+        "text": "Menü oluşturma, tema görüntüleme ve QR üretimi tarayıcıda çalışır; okutma ya da güncelleme başına ücret alınmaz."
+      }
+    ],
+    "audience": [
+      "Kafe sahipleri",
+      "Restoran sahipleri"
+    ],
+    "plans": "Deneme ücretsiz · Pro 149 TL/ay"
+  }
+}

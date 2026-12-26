@@ -1,5 +1,5 @@
 ---
-name: "Hazirim"
+name: "Hazırım"
 type: "kit"
 category: "SaaS Kit"
 description: "Personal interview prep plan, question bank and scored mock interviews."

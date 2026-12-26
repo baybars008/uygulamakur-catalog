@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Snap a photo of your meal and get calories, macros and a short health note in seconds.",
+    "about": [
+      "Most calorie apps ask you to weigh food or search a database for every bite, and most give up on Turkish dishes. Tabak skips both: take a photo, and the AI reads the plate, including local meals, and returns calories plus protein, carbs and fat.",
+      "Every logged meal adds to a daily goal bar so you can see where the day stands at a glance. Without an API key the app runs in demo mode and shows a sample analysis, enough to try the flow before connecting your own key."
+    ],
+    "features": [
+      {
+        "title": "Photo-based analysis",
+        "text": "Take or upload a photo of your meal and the AI estimates calories, protein, carbs and fat, plus a short note."
+      },
+      {
+        "title": "Turkish cuisine aware",
+        "text": "The AI is prompted to recognize Turkish dishes, not just generic Western plates."
+      },
+      {
+        "title": "Daily goal bar",
+        "text": "Each logged meal adds to a daily calorie target so progress is visible at a glance."
+      },
+      {
+        "title": "No scale, no manual entry",
+        "text": "No weighing food and no searching a food database for every ingredient."
+      },
+      {
+        "title": "Health disclaimer built in",
+        "text": "The app states clearly it is informational, not medical or dietary advice, and this notice stays in place."
+      },
+      {
+        "title": "Works without a key",
+        "text": "Without an API key the app shows a sample analysis so you can try the flow before connecting your own."
+      }
+    ],
+    "audience": [
+      "People trying to lose weight",
+      "Athletes and fitness enthusiasts",
+      "Anyone who wants a quick macro check without logging every gram"
+    ],
+    "plans": "Free trial (3 photos/day) · Follower plan 99 TL/month"
+  },
+  "tr": {
+    "lead": "Yemeğinizin fotoğrafını çekin, saniyeler içinde kalori ve kısa bir sağlık notu alın.",
+    "about": [
+      "Çoğu kalori uygulaması her lokma için tartma ya da veritabanında arama ister, Türk yemeklerinde de genelde yetersiz kalır. Tabak ikisini de atlar: fotoğrafı çekin, yapay zeka tabağı tanır (Türk mutfağı dahil) ve kalori ile protein/karbonhidrat/yağ değerlerini döner.",
+      "Kaydedilen her öğün günlük hedef çubuğuna işlenir, böylece gün içinde nerede durduğunuzu bir bakışta görürsünüz. API anahtarı yoksa uygulama demo modda çalışır ve örnek bir analiz gösterir; kendi anahtarınızı eklemeden önce akışı denemeniz için yeterlidir."
+    ],
+    "features": [
+      {
+        "title": "Fotoğrafla analiz",
+        "text": "Yemeğinizin fotoğrafını çekin ya da yükleyin; yapay zeka kalori, protein, karbonhidrat, yağ ve kısa bir not çıkarır."
+      },
+      {
+        "title": "Türk mutfağı tanır",
+        "text": "Yapay zeka yalnızca Batı tipi tabaklar için değil, Türk yemekleri için de tanımaya ayarlıdır."
+      },
+      {
+        "title": "Günlük hedef çubuğu",
+        "text": "Kaydedilen her öğün günlük kalori hedefine işlenir, ilerleme bir bakışta görünür."
+      },
+      {
+        "title": "Tartı yok, elle giriş yok",
+        "text": "Her malzeme için yemek tartmaya ya da veritabanında aramaya gerek kalmaz."
+      },
+      {
+        "title": "Sağlık uyarısı dahil",
+        "text": "Uygulama bilgilendirme amaçlı olduğunu, tıbbi/diyet tavsiyesi vermediğini açıkça belirtir ve bu uyarı korunur."
+      },
+      {
+        "title": "Anahtarsız da çalışır",
+        "text": "API anahtarı yoksa uygulama örnek bir analiz gösterir; kendi anahtarınızı eklemeden önce akışı denemeniz yeterlidir."
+      }
+    ],
+    "audience": [
+      "Kilo vermeye çalışanlar",
+      "Sporcular ve fitness takipçileri",
+      "Her gramı tek tek kaydetmeden hızlı makro kontrolü isteyenler"
+    ],
+    "plans": "Deneme ücretsiz (günde 3 fotoğraf) · Takipçi 99 TL/ay"
+  }
+}

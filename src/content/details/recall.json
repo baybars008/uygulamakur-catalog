@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A meeting tool that joins video calls, transcribes them, and writes a summary, the decisions made and owner-assigned action items automatically.",
+    "about": [
+      "Taking notes during a call means choosing between listening and writing. Recall's bot joins Zoom, Google Meet or Microsoft Teams calls straight from the calendar, records and transcribes them live with speaker labels, and nothing needs to be typed during the conversation.",
+      "The moment a call ends, a short summary, the decisions made and action items with a suggested owner and due date are ready; every past transcript stays fully searchable by keyword, speaker or date. Summaries push to Slack, email or Notion, and action items can be sent straight to a task manager. Generating the summary and action items needs your own connected keys for transcription and language processing; the demo itself runs on a sample meeting."
+    ],
+    "features": [
+      {
+        "title": "Auto-join & record",
+        "text": "The bot joins Zoom, Meet and Teams calls straight from the calendar and starts recording without a click."
+      },
+      {
+        "title": "Accurate transcription",
+        "text": "Speaker-labeled, timestamped transcripts are produced in over 30 languages, holding up well against accents."
+      },
+      {
+        "title": "Automatic summary",
+        "text": "A short summary, topic headers and the decisions made are ready within seconds of the call ending."
+      },
+      {
+        "title": "Action item extraction",
+        "text": "Commitment phrases like 'I'll handle this' are caught automatically and turned into a task with a suggested owner and due date."
+      },
+      {
+        "title": "Full-text meeting search",
+        "text": "Every past transcript is searchable by keyword, with results jumping straight to that moment in the recording."
+      },
+      {
+        "title": "Share & integrate",
+        "text": "Summaries push to Slack, email or Notion, and action items can be sent straight to a task manager."
+      }
+    ],
+    "audience": [
+      "Sales teams who want every discovery and demo call searchable",
+      "Product and engineering teams tracking standup and planning decisions",
+      "Customer success teams sharing call summaries with the team and CRM",
+      "Consultants and freelancers documenting client meetings and billable time"
+    ],
+    "plans": "Free · Pro: $18/month · Business: on request"
+  },
+  "tr": {
+    "lead": "Görüşmelere katılan, deşifre eden ve bir özet, alınan kararlar ile sahibi atanmış yapılacakları otomatik olarak yazan bir toplantı aracı.",
+    "about": [
+      "Bir görüşme sırasında not tutmak, dinlemekle yazmak arasında seçim yapmak demektir. Recall'ın botu takvimden doğrudan Zoom, Google Meet ya da Microsoft Teams görüşmesine katılır, konuşmacı etiketli şekilde canlı kaydeder ve deşifre eder; konuşma sırasında hiçbir şey yazılması gerekmez.",
+      "Görüşme biter bitmez kısa bir özet, alınan kararlar ve önerilen sahibi ve son tarihiyle yapılacaklar hazır olur; geçmiş her deşifre anahtar kelimeye, konuşmacıya ya da tarihe göre tam metin aranabilir kalır. Özetler Slack, e-posta ya da Notion'a aktarılır, yapılacaklar doğrudan bir görev yöneticisine gönderilebilir. Özet ve yapılacakların üretilmesi deşifre ve dil işleme için kendi bağladığınız anahtarları gerektirir; demonun kendisi örnek bir toplantıyla çalışır."
+    ],
+    "features": [
+      {
+        "title": "Otomatik katılım ve kayıt",
+        "text": "Bot, takvimden doğrudan Zoom, Meet ve Teams görüşmelerine katılır ve tek tık gerekmeden kaydı başlatır."
+      },
+      {
+        "title": "Doğru deşifre",
+        "text": "Konuşmacı etiketli, zaman damgalı deşifreler 30'dan fazla dilde üretilir, aksanlara karşı dayanıklıdır."
+      },
+      {
+        "title": "Otomatik özet",
+        "text": "Görüşme biter bitmez kısa bir özet, konu başlıkları ve alınan kararlar hazır olur."
+      },
+      {
+        "title": "Yapılacak çıkarımı",
+        "text": "'Bunu ben halledeceğim' gibi taahhüt cümleleri otomatik yakalanır, önerilen sahibi ve son tarihiyle bir göreve dönüşür."
+      },
+      {
+        "title": "Toplantılarda tam metin arama",
+        "text": "Geçmiş her deşifre anahtar kelimeyle aranabilir, sonuçlar kayıttaki o ana doğrudan atlar."
+      },
+      {
+        "title": "Paylaşma ve entegrasyon",
+        "text": "Özetler Slack, e-posta ya da Notion'a aktarılır, yapılacaklar doğrudan bir görev yöneticisine gönderilebilir."
+      }
+    ],
+    "audience": [
+      "Her keşif ve demo görüşmesini aranabilir yapmak isteyen satış ekipleri",
+      "Standup ve planlama kararlarını takip eden ürün ve mühendislik ekipleri",
+      "Görüşme özetlerini ekip ve CRM ile paylaşan müşteri başarı ekipleri",
+      "Müşteri görüşmelerini ve faturalanabilir saatleri belgeleyen danışman ve freelancer'lar"
+    ],
+    "plans": "Free · Pro: 18 $/ay · Business: teklif alınır"
+  }
+}

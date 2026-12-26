@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Write posts, send them to your subscribers, gate the paid ones, and watch your newsletter grow.",
+    "about": [
+      "Quill gives a writer one publishing desk instead of juggling a separate editor, mailing tool and paywall. Posts are written in a distraction-free, markdown-friendly editor, sent out as a clean email, and can be gated so only paying members read the full piece.",
+      "The dashboard opens in demo mode with sample posts, subscribers and revenue already loaded, so the publishing cockpit, post list and subscriber growth chart are visible right away. Connecting your own Stripe, email and storage keys turns the demo subscribers and payments into real ones."
+    ],
+    "features": [
+      {
+        "title": "Distraction-free editor",
+        "text": "Write in a calm, markdown-friendly editor with a native paywall built in."
+      },
+      {
+        "title": "Email newsletters",
+        "text": "Every post can go out as a clean email, with opens and clicks tracked per issue."
+      },
+      {
+        "title": "Paid subscriptions",
+        "text": "Gate a post for paying members only and charge through your connected Stripe account."
+      },
+      {
+        "title": "Free and paid tiers",
+        "text": "Run free and paid membership tiers side by side, with coupons and member management."
+      },
+      {
+        "title": "Your own domain",
+        "text": "Publish on your own custom domain instead of a shared one."
+      },
+      {
+        "title": "Growth and revenue analytics",
+        "text": "Track subscriber growth, open rates, top links and revenue in real time."
+      }
+    ],
+    "audience": [
+      "Independent writers and newsletter authors",
+      "Creators moving off a closed platform",
+      "Niche publications with a paying audience",
+      "Small media teams running several newsletters"
+    ],
+    "plans": "Starter: free · Publisher: $29/month · Scale: $99/month"
+  },
+  "tr": {
+    "lead": "Yazılarınızı yazın, abonelerinize gönderin, paralı olanları kilitleyin, bültenin büyümesini izleyin.",
+    "about": [
+      "Quill bir yazara ayrı bir editör, ayrı bir e-posta aracı ve ayrı bir ödeme duvarı yerine tek bir yayın masası verir. Yazılar dikkat dağıtmayan, markdown destekli bir editörde yazılır, temiz bir e-posta olarak gönderilir, istenirse sadece paralı üyelerin okuyabileceği şekilde kilitlenir.",
+      "Panel örnek yazılar, aboneler ve gelir rakamlarıyla demo modda açılır; yayın masası, yazı listesi ve abone büyüme grafiği hemen görünür. Kendi Stripe, e-posta ve depolama anahtarlarınızı bağladığınızda örnek aboneler ve ödemeler gerçeğe döner."
+    ],
+    "features": [
+      {
+        "title": "Sade editör",
+        "text": "Dikkat dağıtmayan, markdown destekli bir editörde yazın; ödeme duvarı editörün içinde hazır gelir."
+      },
+      {
+        "title": "E-posta bülteni",
+        "text": "Her yazı temiz bir e-posta olarak gönderilebilir, her sayının açılma ve tıklanma oranı izlenir."
+      },
+      {
+        "title": "Paralı abonelik",
+        "text": "Bir yazıyı sadece paralı üyelere açın, bağlı Stripe hesabınızla ücretlendirin."
+      },
+      {
+        "title": "Ücretsiz ve paralı katman",
+        "text": "Ücretsiz ve paralı üyelikleri yan yana yürütün; kupon ve üye yönetimi dahil."
+      },
+      {
+        "title": "Kendi alan adınız",
+        "text": "Paylaşılan bir adres yerine kendi özel alan adınızdan yayın yapın."
+      },
+      {
+        "title": "Büyüme ve gelir analitiği",
+        "text": "Abone büyümesini, açılma oranını, en çok tıklanan bağlantıları ve geliri gerçek zamanlı izleyin."
+      }
+    ],
+    "audience": [
+      "Bağımsız yazarlar ve bülten sahipleri",
+      "Kapalı bir platformdan taşınan içerik üreticileri",
+      "Paralı kitlesi olan niş yayınlar",
+      "Birden çok bülten yürüten küçük medya ekipleri"
+    ],
+    "plans": "Starter: ücretsiz · Publisher: 29 $/ay · Scale: 99 $/ay"
+  }
+}

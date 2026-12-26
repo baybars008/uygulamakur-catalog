@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Paste a job post and get a personal application and a pipeline to track where every offer stands.",
+    "about": [
+      "Freelancers tend to paste the same cover letter into every listing, and clients stop reading when the first line isn't about their job. Talip reads the posting and builds a fit score, the questions worth asking the client, a first line written for that specific job, and a price and timeline suggestion.",
+      "You still copy the text and send it yourself on the platform, so your account never sends anything automatically. A pipeline with six stages then tracks every application from saved to won or lost, with CSV export for your own records."
+    ],
+    "features": [
+      {
+        "title": "Fit score from the posting",
+        "text": "Matches the job text against your skill vault and scores the fit, flagging missing skills instead of claiming them."
+      },
+      {
+        "title": "Client questions",
+        "text": "Suggests 2-3 questions to ask the client based on what the posting leaves unclear, like deadline or budget."
+      },
+      {
+        "title": "Personalized opening line",
+        "text": "Writes a first line and short application text built only from your own profile and portfolio, specific to that job."
+      },
+      {
+        "title": "Price and timeline suggestion",
+        "text": "Estimates hours and a price from your hourly rate and the job size, and compares it against the budget in the posting."
+      },
+      {
+        "title": "Application pipeline",
+        "text": "Six-stage board (saved, applied, replied, interview, won, lost) with search, filters and CSV export."
+      },
+      {
+        "title": "Profile vault and templates",
+        "text": "Store your bio, rates, skills and portfolio links once, plus reusable templates for opening, process and closing."
+      }
+    ],
+    "audience": [
+      "Turkish freelancers: developers, designers, translators, video editors, copywriters",
+      "Small agencies with 2-5 people",
+      "Freelancers bidding on Upwork, Fiverr, Bionluk or Armut"
+    ],
+    "plans": "Free (10 applications/month) · Freelancer 149 TL/month · Agency 449 TL/month (3 profiles)"
+  },
+  "tr": {
+    "lead": "İlanı yapıştırın, ilana özel bir başvuru ve hangi teklifin nerede olduğunu gösteren bir hat alın.",
+    "about": [
+      "Freelancer'lar genelde her ilana aynı ön yazıyı yapıştırıyor, müşteri de ilk cümlede ilana özel bir şey görmeyince okumayı bırakıyor. Talip ilanı okur; uyum puanı, müşteriye sorulacak sorular, o ilana özel yazılmış ilk cümle ve fiyat/süre önerisi çıkarır.",
+      "Metni yine siz kopyalarsınız, platformda kendiniz gönderirsiniz; hesabınız adına otomatik bir şey gönderilmez. Altı aşamalı bir hat, her başvuruyu kaydedildiğinden kazanılana ya da kaybedilene kadar takip eder, CSV ile dışa aktarılır."
+    ],
+    "features": [
+      {
+        "title": "İlandan uyum puanı",
+        "text": "İlan metnini profil kasandaki yeteneklerle karşılaştırır, uyumu puanlar; eksik yetenekleri iddia etmez, işaretler."
+      },
+      {
+        "title": "Müşteriye sorulacak sorular",
+        "text": "İlanda eksik kalan noktaya göre (teslim tarihi, bütçe gibi) 2-3 soru önerir."
+      },
+      {
+        "title": "İlana özel ilk cümle",
+        "text": "Yalnızca kendi profilinden ve portföyünden kurulu, o ilana özel bir ilk cümle ve kısa başvuru metni yazar."
+      },
+      {
+        "title": "Fiyat ve süre önerisi",
+        "text": "Saatlik ücretin ve iş büyüklüğünden saat ve fiyat tahmini çıkarır, ilandaki bütçeyle karşılaştırır."
+      },
+      {
+        "title": "Başvuru hattı",
+        "text": "Altı sütunlu pano (kaydedildi, başvuruldu, yanıt geldi, görüşme, kazanıldı, kaybedildi); arama, filtre ve CSV."
+      },
+      {
+        "title": "Profil kasası ve şablonlar",
+        "text": "Tanıtımınızı, ücretinizi, yeteneklerinizi ve portföy bağlantılarınızı bir kez kaydedin; açılış, süreç ve kapanış için tekrar kullanılabilir şablonlar."
+      }
+    ],
+    "audience": [
+      "Türk freelancer'lar: yazılımcı, tasarımcı, çevirmen, video editörü, metin yazarı",
+      "2-5 kişilik küçük ajanslar",
+      "Upwork, Fiverr, Bionluk ya da Armut'ta teklif veren herkes"
+    ],
+    "plans": "Ücretsiz (ayda 10 başvuru) · Freelancer 149 TL/ay · Ajans 449 TL/ay (3 profil)"
+  }
+}

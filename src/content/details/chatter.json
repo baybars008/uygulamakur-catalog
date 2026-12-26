@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A website live chat widget with a shared team inbox, canned replies and an optional AI reply suggestion.",
+    "about": [
+      "A visitor with a question on a website usually leaves rather than waits for an email reply, and a support team juggling chat across several tabs or tools tends to answer the same question a dozen different ways because no one sees what a teammate already said.",
+      "Chatter puts a chat widget on the site and routes every conversation into a three-pane inbox: the conversation list, the live thread with typing indicators and canned-reply chips, and a visitor-context panel. An optional AI assist can draft a suggested reply from past conversations once connected, and canned replies keep common answers consistent across the team."
+    ],
+    "features": [
+      {
+        "title": "Website chat widget",
+        "text": "A chat bubble any site can embed, so a visitor gets an answer the moment they have a question."
+      },
+      {
+        "title": "Three-pane support inbox",
+        "text": "Conversation list, live thread and a visitor-context panel in one cockpit, built for a team working chats together."
+      },
+      {
+        "title": "Canned replies",
+        "text": "Save common answers once and insert them into a conversation with one click, consistent across every agent."
+      },
+      {
+        "title": "AI reply suggestions",
+        "text": "Once connected, an AI assist drafts a suggested reply drawn from the team's own past conversations and docs."
+      },
+      {
+        "title": "Typing indicators and live thread",
+        "text": "See when a visitor is typing and reply in a thread that updates live once a realtime connection is set up."
+      },
+      {
+        "title": "Team and stats dashboard",
+        "text": "A stats view and a team list sit alongside the inbox, with charts covering conversation volume and response activity."
+      }
+    ],
+    "audience": [
+      "E-commerce stores",
+      "SaaS companies",
+      "Support teams managing website chat"
+    ],
+    "plans": "Starter: free · Growth: $39/seat/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Web sitesi için canlı sohbet widget'ı, ortak bir ekip gelen kutusu, hazır yanıtlar ve isteğe bağlı yapay zekâ önerisi.",
+    "about": [
+      "Sitede sorusu olan bir ziyaretçi genelde e-posta yanıtını beklemek yerine siteyi terk eder; birkaç sekme ya da araç arasında sohbeti kovalayan bir destek ekibi ise aynı soruyu her seferinde farklı yanıtlar, çünkü kimse arkadaşının az önce ne yazdığını görmez.",
+      "Chatter siteye bir sohbet balonu ekler ve her konuşmayı üç bölmeli bir gelen kutusuna yönlendirir: konuşma listesi, yazıyor göstergesi ve hazır yanıt çipleriyle canlı sohbet, bir de ziyaretçi bağlam paneli. Bağlandığında isteğe bağlı yapay zekâ desteği ekibin geçmiş konuşmalarından bir yanıt taslağı önerir, hazır yanıtlar ise sık sorulanları tüm ekipte tutarlı tutar."
+    ],
+    "features": [
+      {
+        "title": "Web sitesi sohbet widget'ı",
+        "text": "Herhangi bir sitenin gömebileceği bir sohbet balonu; ziyaretçi sorusu olduğu anda yanıt alır."
+      },
+      {
+        "title": "Üç bölmeli destek gelen kutusu",
+        "text": "Konuşma listesi, canlı sohbet ve ziyaretçi bağlam paneli tek panoda; birlikte sohbet yöneten bir ekip için kurulu."
+      },
+      {
+        "title": "Hazır yanıtlar",
+        "text": "Sık sorulan cevapları bir kez kaydedin, tek tıkla konuşmaya ekleyin; tüm temsilcilerde tutarlı kalsın."
+      },
+      {
+        "title": "Yapay zekâ yanıt önerisi",
+        "text": "Bağlandığında yapay zekâ desteği ekibin kendi geçmiş konuşma ve dokümanlarından bir yanıt taslağı önerir."
+      },
+      {
+        "title": "Yazıyor göstergesi ve canlı sohbet",
+        "text": "Ziyaretçinin yazdığını görün, gerçek zamanlı bağlantı kurulduğunda canlı güncellenen bir sohbette yanıtlayın."
+      },
+      {
+        "title": "Ekip ve istatistik panosu",
+        "text": "Gelen kutusunun yanında bir istatistik görünümü ve ekip listesi; konuşma hacmi ve yanıt etkinliğini gösteren grafikler."
+      }
+    ],
+    "audience": [
+      "E-ticaret siteleri",
+      "SaaS şirketleri",
+      "Web sitesi sohbetini yöneten destek ekipleri"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 39 $/koltuk/ay · Scale: teklif alınır"
+  }
+}

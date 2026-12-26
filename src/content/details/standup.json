@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Collect your team's daily standup answers asynchronously in Slack or on the web, and get one clean digest instead of a meeting.",
+    "about": [
+      "A daily meeting forces everyone onto the same clock, even across timezones, and most of what gets said never gets written down. Standup asks each member the same questions at their own time and turns the answers into one readable digest.",
+      "The demo dashboard shows a live check-in feed with participation, open blockers and a team mood score, plus a page where you can fill in a sample check-in yourself and watch it land in the digest in real time."
+    ],
+    "features": [
+      {
+        "title": "Async check-ins",
+        "text": "Members answer yesterday, today and blockers questions on their own time, in Slack or on the web, with no meeting required."
+      },
+      {
+        "title": "Slack and Teams integration",
+        "text": "The bot asks where your team already works, answers come back threaded, and the digest posts straight to the channel."
+      },
+      {
+        "title": "Blocker tracking",
+        "text": "A flagged blocker rises to the top of the digest with its owner and how long it has been open, and stays visible until resolved."
+      },
+      {
+        "title": "Mood tracking",
+        "text": "One emoji per check-in is aggregated at team level into a trend line over time, so a dip in morale is easy to spot early."
+      },
+      {
+        "title": "Daily and weekly digests",
+        "text": "Answers are posted as one readable digest to the channel, sent by email, or read any time in the dashboard."
+      },
+      {
+        "title": "Timezone-friendly scheduling",
+        "text": "Each member is asked at their own local time, with custom questions and a gentle reminder for anyone who has not replied."
+      }
+    ],
+    "audience": [
+      "Remote and distributed teams",
+      "Engineering teams tracking daily blockers",
+      "Startups wanting a quick daily overview",
+      "Agencies running separate client standups"
+    ],
+    "plans": "Free · Pro: $3/member/month · Business: on request"
+  },
+  "tr": {
+    "lead": "Ekibinizin günlük standup cevaplarını Slack ya da web üzerinden zaman dilimine bakmadan toplayın, toplantı yerine tek bir temiz özet alın.",
+    "about": [
+      "Günlük bir toplantı herkesi aynı saate zorlar, saat dilimi farkı olsa bile, ve söylenenlerin çoğu hiçbir zaman yazıya dökülmez. Standup her üyeye aynı soruları kendi saatinde sorar ve cevapları okunabilir tek bir özete dönüştürür.",
+      "Demo panelinde katılımı, açık engelleri ve ekip ruh hali puanını gösteren canlı bir check-in akışı bulunur; ayrıca örnek bir check-in'i kendiniz doldurup özete anında eklendiğini görebileceğiniz bir sayfa yer alır."
+    ],
+    "features": [
+      {
+        "title": "Async check-in",
+        "text": "Üyeler dün, bugün ve engel sorularını kendi saatlerinde, Slack ya da web üzerinden cevaplar; toplantıya gerek kalmaz."
+      },
+      {
+        "title": "Slack ve Teams entegrasyonu",
+        "text": "Bot ekibinizin zaten çalıştığı yerde sorar, cevaplar mesaj dizisinde toplanır, özet doğrudan kanala paylaşılır."
+      },
+      {
+        "title": "Engel takibi",
+        "text": "İşaretlenen bir engel, sahibi ve ne kadar süredir açık olduğuyla birlikte özetin en üstüne çıkar ve çözülene kadar görünür kalır."
+      },
+      {
+        "title": "Ruh hali takibi",
+        "text": "Her check-in'deki tek bir emoji ekip seviyesinde toplanarak zaman içinde bir trend çizgisine dönüşür, moral düşüşü erken fark edilir."
+      },
+      {
+        "title": "Günlük ve haftalık özetler",
+        "text": "Cevaplar kanala okunabilir tek bir özet olarak paylaşılır, e-postayla gönderilir ya da istediğiniz zaman panelden okunur."
+      },
+      {
+        "title": "Saat dilimine duyarlı planlama",
+        "text": "Her üyeye kendi yerel saatinde sorulur, özel sorular tanımlanabilir ve cevap vermeyenlere nazik bir hatırlatma gider."
+      }
+    ],
+    "audience": [
+      "Uzaktan ve dağınık çalışan ekipler",
+      "Günlük engelleri takip eden mühendislik ekipleri",
+      "Hızlı günlük özet isteyen startup'lar",
+      "Müşteri bazında ayrı standup yürüten ajanslar"
+    ],
+    "plans": "Free · Pro: 3 $/üye/ay · Business: teklif alınır"
+  }
+}

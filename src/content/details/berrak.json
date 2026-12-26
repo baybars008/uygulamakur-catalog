@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Route planning, visit reports and progress billing for pool and garden maintenance companies.",
+    "about": [
+      "A villa in Bodrum or a site in Antalya has its pool serviced while the owner is away in Istanbul. Did the crew show up, what did they do, and is the water actually fine? Today the answer lives in scattered WhatsApp photos, chlorine and pH readings that get measured but never written down, and a route that two or three vans figure out by phone call each morning.",
+      "Berrak lets a company enter its customers and maintenance packages once, then hands each crew a daily route on their phone. The crew starts the visit, records chlorine, pH and temperature, checks off the work done, adds a photo and flags any problem. The customer gets a price-free visit report link, and at month's end the billing list is already there."
+    ],
+    "features": [
+      {
+        "title": "Daily route by crew",
+        "text": "Each morning's addresses are split across crews with drag-and-drop reordering, right on the phone."
+      },
+      {
+        "title": "On-site visit screen",
+        "text": "The crew logs chlorine, pH and temperature with plus/minus steppers, checks off pool and garden tasks, adds a photo and notes."
+      },
+      {
+        "title": "Price-free customer report",
+        "text": "A shareable report link shows the readings, work done and any issue to the customer, with no price or billing information visible."
+      },
+      {
+        "title": "Chemical stock tracking",
+        "text": "Tracks on-hand quantity, low-stock threshold, this month's usage and how many weeks of stock remain, with a per-crew breakdown."
+      },
+      {
+        "title": "Seasonal calendar",
+        "text": "A month view shows visits per day and marks the opening and closing dates for seasonal packages."
+      },
+      {
+        "title": "Progress billing list",
+        "text": "Monthly totals with VAT, paid and pending amounts, a paid toggle and CSV export ready for the office's accounting."
+      }
+    ],
+    "audience": [
+      "Pool maintenance companies in coastal resort towns",
+      "Garden maintenance companies",
+      "Independent pool technicians",
+      "Site and villa management companies"
+    ],
+    "plans": "Free (10 customers) · Team 499 TL/month · Company 999 TL/month"
+  },
+  "tr": {
+    "lead": "Havuz ve bahçe bakım firmalarına rota planı, ziyaret raporu ve hakediş listesi tek ekranda.",
+    "about": [
+      "Bodrum'daki villanın ya da Antalya'daki sitenin havuzuna bakılıyor ama villa sahibi İstanbul'da. Ekip geldi mi, ne yaptı, su gerçekten iyi mi? Bugün cevap dağınık WhatsApp fotoğraflarında, ölçülüp hiç yazılmayan klor ve pH değerlerinde, her sabah telefonla kararlaştırılan iki üç araçlık bir rotada saklı.",
+      "Berrak firmanın müşterilerini ve bakım paketlerini bir kez girmesini sağlar, sonra her ekibe günlük rotayı telefonundan verir. Ekip ziyareti başlatır, klor, pH ve sıcaklığı kaydeder, yapılan işi işaretler, fotoğraf ekler ve sorun bildirir. Müşteriye fiyatsız bir ziyaret raporu bağlantısı gider, ay sonunda hakediş listesi zaten hazırdır."
+    ],
+    "features": [
+      {
+        "title": "Ekip başına günlük rota",
+        "text": "Her sabahın adresleri ekiplere dağılır, sırası telefon ekranından sürükle bırakla değiştirilir."
+      },
+      {
+        "title": "Sahada ziyaret ekranı",
+        "text": "Ekip artı eksi tuşlarla klor, pH ve sıcaklık ölçümünü girer, havuz ve bahçe işlerini işaretler, fotoğraf ve not ekler."
+      },
+      {
+        "title": "Fiyatsız müşteri raporu",
+        "text": "Paylaşılan rapor bağlantısı ölçümleri, yapılan işi ve varsa sorunu müşteriye gösterir; fiyat ya da hakediş bilgisi görünmez."
+      },
+      {
+        "title": "Kimyasal stok takibi",
+        "text": "Eldeki miktarı, alt sınırı, bu ay harcananı ve kaç hafta yettiğini ekip başına özetle gösterir."
+      },
+      {
+        "title": "Sezon takvimi",
+        "text": "Ay görünümünde gün başına ziyaret sayısı görünür, sezonluk paketlerin açılış ve kapanış tarihleri işaretlenir."
+      },
+      {
+        "title": "Hakediş listesi",
+        "text": "KDV dahil aylık toplam, ödenen ve bekleyen tutar, ödendi işareti ve muhasebeye hazır CSV çıktısı."
+      }
+    ],
+    "audience": [
+      "Sahil ilçelerinde havuz bakımı yapan firmalar",
+      "Bahçe bakım firmaları",
+      "Bağımsız havuz teknisyenleri",
+      "Site ve villa yönetim şirketleri"
+    ],
+    "plans": "Ücretsiz (10 müşteri) · Ekip 499 TL/ay · Firma 999 TL/ay"
+  }
+}

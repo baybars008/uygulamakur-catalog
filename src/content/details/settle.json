@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Accept stablecoin payments from any chain and let them auto-sweep into your treasury, already reconciled.",
+    "about": [
+      "Settle is for businesses getting paid in crypto: a customer pays in USDC, USDT, DAI or ETH on Base, Ethereum, Polygon or Solana, the payment is confirmed on-chain, and it's auto-swept to a treasury address under rules you set, by threshold, interval or destination. Settle is non-custodial, you hold the keys and set the sweep address; it only orchestrates settlement and reconciliation.",
+      "The dashboard opens with sample accounts, invoices and payment activity already loaded, so the whole flow, from a hosted checkout link to a reconciled invoice, is visible immediately. Connecting a hosted-checkout provider and an on-chain RPC provider turns the demo payments into real on-chain settlement, and every payment ties to an invoice and a transaction so the books stay balanced."
+    ],
+    "features": [
+      {
+        "title": "Multi-chain checkout",
+        "text": "Accept USDC, USDT, ETH and DAI across Base, Ethereum, Polygon and Solana from one payment link."
+      },
+      {
+        "title": "Automatic sweeps",
+        "text": "Every confirmed payment auto-routes to your treasury address under rules you set, by threshold, interval or destination."
+      },
+      {
+        "title": "Non-custodial by design",
+        "text": "You hold the keys and set the sweep address; Settle never takes custody of the funds."
+      },
+      {
+        "title": "Optional stablecoin conversion",
+        "text": "Convert an incoming payment to stablecoin on arrival to keep your books in a stable unit and carry no FX risk."
+      },
+      {
+        "title": "Auto-reconciliation",
+        "text": "Every payment ties to an invoice and an on-chain transaction, so the books always balance."
+      },
+      {
+        "title": "Accounting export",
+        "text": "Export payments as CSV or pipe webhooks into your accounting software."
+      }
+    ],
+    "audience": [
+      "Web3 and crypto-native businesses",
+      "International freelancers getting paid in stablecoin",
+      "Businesses wanting to avoid FX exposure",
+      "Finance teams reconciling on-chain payments"
+    ],
+    "plans": "Starter: free · Growth: $99/month · Treasury: on request"
+  },
+  "tr": {
+    "lead": "Herhangi bir zincirden gelen stablecoin ödemelerini kabul edin, hazinenize otomatik süpürülüp mutabakatlı halde gelsin.",
+    "about": [
+      "Settle kripto ile ödeme alan işletmeler içindir: müşteri Base, Ethereum, Polygon ya da Solana üzerinde USDC, USDT, DAI ya da ETH ile öder, ödeme zincir üzerinde onaylanır ve belirlediğiniz kurala göre (eşik, aralık ya da hedef) hazine adresine otomatik süpürülür. Settle non-custodial çalışır; anahtarları siz tutar, süpürme adresini siz belirlersiniz, Settle yalnızca uzlaşmayı ve mutabakatı yönetir.",
+      "Panel örnek hesaplar, faturalar ve ödeme hareketleriyle hazır gelir; barındırılan ödeme bağlantısından mutabakatlı bir faturaya kadar tüm akışı hemen görürsünüz. Barındırılan ödeme sağlayıcınızı ve bir RPC sağlayıcısını bağladığınızda örnek ödemeler gerçek zincir üstü uzlaşmaya döner, her ödeme bir faturaya ve işleme bağlanır, defterler her zaman denk kalır."
+    ],
+    "features": [
+      {
+        "title": "Çoklu zincir kabul",
+        "text": "Base, Ethereum, Polygon ve Solana üzerinden USDC, USDT, ETH ve DAI'yi tek bir ödeme bağlantısıyla kabul edin."
+      },
+      {
+        "title": "Otomatik süpürme",
+        "text": "Onaylanan her ödeme, belirlediğiniz kurala (eşik, aralık, hedef) göre hazine adresinize otomatik aktarılır."
+      },
+      {
+        "title": "Tasarımdan non-custodial",
+        "text": "Anahtarları siz tutar, süpürme adresini siz belirlersiniz; Settle fonların vesayetini hiç almaz."
+      },
+      {
+        "title": "İsteğe bağlı stablecoin'e çevirme",
+        "text": "Gelen ödemeyi varışta stablecoin'e çevirin, defterleriniz sabit birimde kalsın, kur riski taşımayın."
+      },
+      {
+        "title": "Otomatik mutabakat",
+        "text": "Her ödeme bir faturaya ve zincir üstü işleme bağlanır, defterler her zaman denk kalır."
+      },
+      {
+        "title": "Muhasebe dışa aktarımı",
+        "text": "Ödemeleri CSV olarak dışa aktarın ya da webhook'ları muhasebe yazılımınıza bağlayın."
+      }
+    ],
+    "audience": [
+      "Web3 ve kripto odaklı işletmeler",
+      "Stablecoin ile ödeme alan uluslararası serbest çalışanlar",
+      "Kur riskinden kaçınmak isteyen işletmeler",
+      "Zincir üstü ödemeleri mutabakata bağlayan finans ekipleri"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 99 $/ay · Treasury: teklif alınır"
+  }
+}

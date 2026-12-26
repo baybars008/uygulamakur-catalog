@@ -1,0 +1,81 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Track a home sale from deposit to deed in one file, with a status page buyers and sellers can check without calling you.",
+    "about": [
+      "Finding a buyer is only half the job. After the deposit, an agent spends 2 to 6 weeks chasing the seller's housing-registry papers, insurance, an appraisal, the buyer's loan approval, the deed office appointment and the fee payment, all at once. Today that juggling happens across WhatsApp groups, notebooks and spreadsheets, and the result is missing paperwork on deed day, a missed appointment, or a buyer calling every day to ask what's going on.",
+      "Anahtar turns each sale into one file with an 8-stage timeline, a sample checklist, deadline and owner for every stage, a status link that shows the buyer and seller where things stand without revealing the price or commission, ready WhatsApp messages, a cost and deed-fee calculator, and commission tracking for the office."
+    ],
+    "features": [
+      {
+        "title": "One file per sale",
+        "text": "Property, buyer, seller, price, deposit, commission rate and each party's own agent live in a single file that moves through the sale."
+      },
+      {
+        "title": "8-stage timeline with checklists",
+        "text": "Every stage has a sample checklist, a deadline and a responsible person; cash sales skip the appraisal and loan stages automatically."
+      },
+      {
+        "title": "A status page without the price",
+        "text": "A shareable link shows the stage, dates and missing documents to both sides, so the buyer checks a page instead of calling."
+      },
+      {
+        "title": "Cost and deed-fee calculator",
+        "text": "Estimates the buyer's and seller's expected costs from editable assumptions, and can fill itself from an open file."
+      },
+      {
+        "title": "Commission tracking",
+        "text": "Tracks earned, collected and pending commission per side the office represents, with a monthly chart and a per-agent breakdown."
+      },
+      {
+        "title": "Office dashboard and calendar",
+        "text": "See stuck files, this month's closings, a monthly closing and commission chart, and every deed, appraisal and delivery appointment on one calendar."
+      }
+    ],
+    "audience": [
+      "Independent real estate agents",
+      "2-5 agent real estate offices",
+      "New-build project sales offices"
+    ],
+    "plans": "Free (3 active files) · Agent 299 TL/month · Office 799 TL/month (5 agents)"
+  },
+  "tr": {
+    "lead": "Konut satışını kaporadan tapuya tek dosyada yürüt; alıcı ve satıcı sizi aramadan durum sayfasından takip etsin.",
+    "about": [
+      "Alıcıyı bulmak işin yarısı. Kapora alındıktan sonra danışman 2-6 hafta boyunca satıcının iskan ve borç yazılarını, DASK poliçesini, ekspertizi, alıcının kredi onayını, tapu randevusunu ve harç ödemesini aynı anda kovalar. Bugün bu takip WhatsApp grupları, defter ve Excel arasında dağınık; sonuç tapu günü eksik evrak, kaçan randevu ve her gün 'ne durumdayız' diye arayan alıcı olur.",
+      "Anahtar her satışı tek dosyaya indirir: 8 aşamalı hat, her aşamada örnek kontrol listesi, son tarih ve sorumlu; alıcı ve satıcıya fiyatın ve komisyonun görünmediği bir durum sayfası, hazır WhatsApp metinleri, masraf ve tapu harcı hesaplayıcı, ofis için komisyon takibi."
+    ],
+    "features": [
+      {
+        "title": "Satış başına tek dosya",
+        "text": "Mülk, alıcı, satıcı, bedel, kapora, komisyon oranı ve her tarafın kendi danışmanı satış boyunca aynı dosyada ilerler."
+      },
+      {
+        "title": "Kontrol listeli 8 aşamalı hat",
+        "text": "Her aşamanın örnek kontrol listesi, son tarihi ve sorumlusu var; peşin alımda ekspertiz ve kredi aşamaları otomatik atlanır."
+      },
+      {
+        "title": "Fiyatsız durum sayfası",
+        "text": "Paylaşılan bağlantı aşamayı, tarihleri ve eksik evrakı iki tarafa da gösterir; alıcı aramak yerine sayfaya bakar."
+      },
+      {
+        "title": "Masraf ve tapu harcı hesaplayıcı",
+        "text": "Alıcı ve satıcının tahmini masrafını düzenlenebilir varsayımlardan hesaplar, açık bir dosyadan da kendini doldurabilir."
+      },
+      {
+        "title": "Komisyon takibi",
+        "text": "Ofisin temsil ettiği taraftan kazanılan, tahsil edilen ve bekleyen komisyonu aylık grafikle ve danışman başına gösterir."
+      },
+      {
+        "title": "Ofis panosu ve takvim",
+        "text": "Takılan dosyaları, bu ayın kapanışlarını, aylık kapanış-komisyon grafiğini ve tüm tapu, ekspertiz, teslim randevularını tek takvimde görürsünüz."
+      }
+    ],
+    "audience": [
+      "Bağımsız emlak danışmanları",
+      "2-5 danışmanlı emlak ofisleri",
+      "Proje ve yeni konut satış ofisleri"
+    ],
+    "plans": "Ücretsiz (3 aktif dosya) · Danışman 299 TL/ay · Ofis 799 TL/ay (5 danışman)"
+  }
+}

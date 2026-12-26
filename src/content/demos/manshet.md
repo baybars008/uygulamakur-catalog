@@ -1,5 +1,5 @@
 ---
-name: "Manset"
+name: "Manşet"
 type: "kit"
 category: "Business SaaS"
 description: "Write press releases, publish a press room and track journalist outreach."

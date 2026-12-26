@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Drop in screenshots, pick a motion style, download a promo video in seconds, no editing needed.",
+    "about": [
+      "Showing off a product or a design job usually means a PDF portfolio or a pile of static screenshots that get scrolled past on social media. Tanıtla turns the same screenshots into a moving promo video without a camera, a microphone or any video editing skill.",
+      "Everything renders in the browser: nothing is uploaded to a server, which matters when the screenshots are an unreleased client project. Pick one of seven motion styles, adjust the settings, and export a video ready for a portfolio, a proposal or social media."
+    ],
+    "features": [
+      {
+        "title": "Drag-and-drop screenshots",
+        "text": "Drop in screenshots and short screen recordings, reorder them, and the preview updates live."
+      },
+      {
+        "title": "Seven motion styles",
+        "text": "Ring, stack, device frame, wall, Ken Burns zoom, split panel and rolodex, each a real-time render, not a template image."
+      },
+      {
+        "title": "Runs entirely in the browser",
+        "text": "Rendering happens on canvas in the browser; files are never uploaded to a server."
+      },
+      {
+        "title": "Social-ready aspect ratios",
+        "text": "16:9, 9:16, 1:1 and 4:5, plus opening and closing cards with your brand name and tagline."
+      },
+      {
+        "title": "Video export",
+        "text": "Exports MP4 or WEBM depending on the browser, at 720p or 1080p, with a live progress bar."
+      },
+      {
+        "title": "No camera, no AI needed",
+        "text": "No camera, microphone or AI is required; the input is screenshots you already have."
+      }
+    ],
+    "audience": [
+      "Design and software agencies",
+      "Freelance designers and developers",
+      "App and SaaS founders launching a product",
+      "E-commerce brands selling on social media"
+    ],
+    "plans": "199 TL/month or 1,490 TL/year, watermark-free video on the paid plan"
+  },
+  "tr": {
+    "lead": "Ekran görüntülerini bırakın, bir hareket stili seçin, montaj yapmadan saniyeler içinde tanıtım videosu indirin.",
+    "about": [
+      "Bir ürünü ya da tasarım işini göstermek genelde bir PDF portföye ya da sosyal medyada kaydırılıp geçilen tek tek ekran görüntülerine kalıyor. Tanıtla aynı ekran görüntülerini kamera, mikrofon ya da montaj bilgisi gerektirmeden hareketli bir tanıtım videosuna çeviriyor.",
+      "Her şey tarayıcıda işleniyor: dosyalar hiçbir sunucuya yüklenmiyor, bu da ekran görüntüleri henüz yayınlanmamış bir müşteri işiyse önemli. Yedi hareket stilinden birini seçin, ayarları düzenleyin, portföy, teklif ya da sosyal medya için hazır bir video indirin."
+    ],
+    "features": [
+      {
+        "title": "Sürükle-bırak ekran görüntüsü",
+        "text": "Ekran görüntülerini ve kısa ekran kayıtlarını bırakın, sırasını değiştirin; önizleme anında güncellenir."
+      },
+      {
+        "title": "Yedi hareket stili",
+        "text": "Halka, yığın, cihaz çerçevesi, duvar, Ken Burns yakınlaşma, bölünmüş panel ve rolodeks; her biri canlı render, hazır şablon görseli değil."
+      },
+      {
+        "title": "Tamamen tarayıcıda çalışır",
+        "text": "Görüntü tarayıcıda canvas üzerinde işlenir; dosyalar hiçbir sunucuya yüklenmez."
+      },
+      {
+        "title": "Sosyal medyaya hazır oranlar",
+        "text": "16:9, 9:16, 1:1 ve 4:5 oranları, marka adı ve sloganını taşıyan açılış ve kapanış kartlarıyla birlikte."
+      },
+      {
+        "title": "Video dışa aktarma",
+        "text": "Tarayıcıya göre MP4 ya da WEBM, 720p ya da 1080p, canlı ilerleme çubuğuyla dışa aktarılır."
+      },
+      {
+        "title": "Kamera ve yapay zeka gerekmez",
+        "text": "Kamera, mikrofon ya da yapay zeka gerekmez; girdi zaten elinde olan ekran görüntüleridir."
+      }
+    ],
+    "audience": [
+      "Tasarım ve yazılım ajansları",
+      "Freelance tasarımcı ve yazılımcılar",
+      "Uygulama ve SaaS kurucuları",
+      "Sosyal medyada satan e-ticaret markaları"
+    ],
+    "plans": "199 TL/ay ya da 1.490 TL/yıl, filigransız video ücretli planda"
+  }
+}

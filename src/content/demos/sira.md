@@ -1,5 +1,5 @@
 ---
-name: "Sira"
+name: "Sıra"
 type: "kit"
 category: "SaaS Kit"
 description: "Product waitlist with viral referrals."

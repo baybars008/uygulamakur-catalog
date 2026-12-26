@@ -1,0 +1,81 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Turn a customer's item list into cubic volume, vehicle size, and a line-item moving quote, then track the job on a calendar.",
+    "about": [
+      "A moving company usually gets a WhatsApp message asking 'how much will this cost,' then either guesses a number on the spot or goes to inspect the home and works out volume and price by hand that evening. Koli replaces the guesswork: a customer fills in a request form with the move details, and during the site survey the crew counts items room by room, with total cubic volume, suggested vehicle, crew size, and duration calculated automatically.",
+      "The quote goes out over WhatsApp with optional extras, packing, insurance, an exterior elevator, that the customer can pick and approve on their own page, watching the price update live. Once approved, the job is scheduled on a vehicle-and-crew calendar that flags double-bookings, and it closes with a checklist and a signed handover record."
+    ],
+    "features": [
+      {
+        "title": "Room-by-room item counting",
+        "text": "During the site survey, items are counted room by room against a built-in item library, and total cubic volume is calculated from the count."
+      },
+      {
+        "title": "Automatic vehicle and crew sizing",
+        "text": "From the calculated volume, the engine suggests the right vehicle (van, pickup truck, or truck, splitting across several if needed), crew size, and estimated duration."
+      },
+      {
+        "title": "Customer approval page with live pricing",
+        "text": "The customer picks optional extras on their own page, sees the total price update instantly, and approves or declines by typing their name."
+      },
+      {
+        "title": "Vehicle and crew calendar with conflict warnings",
+        "text": "A 14-day calendar by vehicle or crew flags when the same vehicle or person is booked for two jobs at once."
+      },
+      {
+        "title": "Line-item pricing with seasonal and weekend rates",
+        "text": "Every quote breaks down price by item, with seasonal and weekend multipliers, a minimum job price, and an estimated insurance premium shown separately from the policy itself."
+      },
+      {
+        "title": "Signed handover record on move day",
+        "text": "A printable, signed handover document closes out the job, giving both sides a record of condition at delivery."
+      }
+    ],
+    "audience": [
+      "Home and office moving companies",
+      "Intercity movers",
+      "Piano and specialty-item moving crews"
+    ],
+    "plans": "Free (5 quotes/month) · Company 349 TL/month · Fleet (5+ vehicles) 799 TL/month"
+  },
+  "tr": {
+    "lead": "Müşterinin eşya listesinden m³, araç ve kalemli bir nakliyat teklifi çıkarın, işi takvimde takip edin.",
+    "about": [
+      "Bir nakliyat firması genelde WhatsApp'tan 'kaç para tutar' mesajı alır, ya anında göz kararı bir rakam söyler ya da eve gidip akşam hesap makinesiyle hacim ve fiyat çıkarır. Koli bu tahmin işini bitirir: müşteri taşıma detaylarını talep formuna yazar, keşifte ekip eşyayı oda oda sayar; toplam m³, önerilen araç, ekip büyüklüğü ve süre kendiliğinden çıkar.",
+      "Teklif, müşterinin paketleme, sigorta, dış cephe asansörü gibi ek opsiyonları kendi sayfasında seçip onaylayabileceği şekilde WhatsApp'tan gider; fiyat canlı güncellenir. Onaylanan iş araç ve ekip takvimine yazılır, çakışma varsa uyarı verir; taşıma günü kontrol listesi ve imzalı teslim tutanağıyla kapanır."
+    ],
+    "features": [
+      {
+        "title": "Oda oda eşya sayımı",
+        "text": "Keşifte eşya, dahili bir eşya kütüphanesine göre oda oda sayılır; toplam m³ bu sayımdan hesaplanır."
+      },
+      {
+        "title": "Otomatik araç ve ekip boyutlandırma",
+        "text": "Hesaplanan hacimden yola çıkarak motor uygun aracı (panelvan, kamyonet ya da kamyon, gerekirse birden fazla), ekip sayısını ve tahmini süreyi önerir."
+      },
+      {
+        "title": "Canlı fiyatlı müşteri onay sayfası",
+        "text": "Müşteri kendi sayfasında ek opsiyonları seçer, toplam fiyatın anında değiştiğini görür, adını yazıp onaylar ya da reddeder."
+      },
+      {
+        "title": "Çakışma uyarılı araç ve ekip takvimi",
+        "text": "Araç ya da ekip bazında 14 günlük takvim, aynı aracın ya da kişinin aynı anda iki işe yazıldığını fark edip uyarır."
+      },
+      {
+        "title": "Sezon ve hafta sonu katsayılı kalemli fiyatlandırma",
+        "text": "Her teklif kalem kalem fiyat döker; sezon ve hafta sonu katsayısı, en düşük iş tutarı ve poliçeden ayrı gösterilen tahmini sigorta primi dahildir."
+      },
+      {
+        "title": "Taşıma günü imzalı teslim tutanağı",
+        "text": "Yazdırılabilir, imzalı bir teslim belgesi işi kapatır; her iki tarafa da teslim anındaki durumun kaydını verir."
+      }
+    ],
+    "audience": [
+      "Evden eve ve ofis taşıma firmaları",
+      "Şehirler arası taşımacılar",
+      "Piyano ve özel eşya taşıyan ekipler"
+    ],
+    "plans": "Ücretsiz (ayda 5 teklif) · Firma 349 TL/ay · Filo (5 araç+) 799 TL/ay"
+  }
+}

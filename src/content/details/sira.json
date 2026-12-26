@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Collect pre-launch signups and turn your biggest fans into a referral leaderboard before you've shipped anything.",
+    "about": [
+      "A waitlist that just collects emails doesn't do much. Sıra ranks everyone by how many people they've referred, shows a live leaderboard and rewards the top referrers, so people have a reason to share your waitlist link instead of just signing up and forgetting about it.",
+      "Everything needed to run the loop is in one place: the signup widget you embed on your own site, the leaderboard, lifecycle emails that nudge people to refer more, and settings for your brand and rewards."
+    ],
+    "features": [
+      {
+        "title": "Waitlist dashboard",
+        "text": "See total signups, growth over time and how many came from referrals versus direct signups."
+      },
+      {
+        "title": "Referral leaderboard",
+        "text": "Rank everyone on the list by referrals and show a live leaderboard with positions and viral coefficient."
+      },
+      {
+        "title": "Lifecycle emails",
+        "text": "Pre-written email templates for welcome, referral milestones and launch-day announcements."
+      },
+      {
+        "title": "Embeddable widget",
+        "text": "A copy-paste signup widget you drop into your own landing page, no iframe hosting needed."
+      },
+      {
+        "title": "Reward tiers",
+        "text": "Set referral milestones that unlock rewards, so the people who share the most get recognized first."
+      },
+      {
+        "title": "Settings & branding",
+        "text": "Match the widget and leaderboard to your own colors and logo from one settings page."
+      }
+    ],
+    "audience": [
+      "Indie hackers launching a new product",
+      "Startups building a pre-launch list",
+      "Newsletter and community founders",
+      "Anyone who needs signups before they have a product"
+    ],
+    "plans": "Launch: free · Growth: $29/month · Scale: $89/month"
+  },
+  "tr": {
+    "lead": "Lansman öncesi kayıtları toplayın, en çok davet eden kullanıcıları canlı bir referans sıralamasıyla ödüllendirin.",
+    "about": [
+      "Sadece email toplayan bir bekleme listesi fazla bir şey yapmaz. Sıra, herkesi kaç kişiyi davet ettiğine göre sıralar, canlı bir liderlik tablosu gösterir ve en çok davet edenleri ödüllendirir; böylece insanların bağlantınızı paylaşmak için bir sebebi olur.",
+      "Döngüyü çalıştırmak için gereken her şey tek yerde: kendi sitenize gömdüğünüz kayıt widget'ı, liderlik tablosu, insanları daha fazla davet etmeye teşvik eden emailler ve marka/ödül ayarları."
+    ],
+    "features": [
+      {
+        "title": "Bekleme listesi paneli",
+        "text": "Toplam kayıt sayısını, zaman içindeki büyümeyi ve kayıtların ne kadarının referanstan geldiğini görün."
+      },
+      {
+        "title": "Referans liderlik tablosu",
+        "text": "Herkesi davet sayısına göre sıralayın; sıralamayı ve viral katsayıyı canlı gösterin."
+      },
+      {
+        "title": "Email şablonları",
+        "text": "Hoş geldin, referans eşiği ve lansman günü duyurusu için hazır email şablonları."
+      },
+      {
+        "title": "Gömülebilir widget",
+        "text": "Ayrı bir barındırma gerekmeden kendi landing sayfanıza yapıştırdığınız bir kayıt widget'ı."
+      },
+      {
+        "title": "Ödül eşikleri",
+        "text": "Belirli davet sayısına ulaşanlara açılan ödül eşikleri belirleyin, en çok paylaşanlar öne çıksın."
+      },
+      {
+        "title": "Ayarlar ve marka",
+        "text": "Widget'ı ve liderlik tablosunu tek bir ayarlar sayfasından kendi renginize ve logonuza uydurun."
+      }
+    ],
+    "audience": [
+      "Yeni ürün lansmanı yapan indie hacker'lar",
+      "Lansman öncesi liste oluşturan girişimler",
+      "Bülten ve topluluk kurucuları",
+      "Ürünü olmadan önce kayıt toplamak isteyen herkes"
+    ],
+    "plans": "Launch: ücretsiz · Growth: 29 $/ay · Scale: 89 $/ay"
+  }
+}

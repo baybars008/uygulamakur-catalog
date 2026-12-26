@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Turn a video topic into bold, clickable YouTube thumbnails and scored titles, then test which design actually wins the click.",
+    "about": [
+      "A strong video with a flat thumbnail slips past in the feed as a grey rectangle. Viewers judge in under two seconds, mostly on the thumbnail and title alone, so a video that never gets the click might as well not exist. Guessing which colors, text or face expression works best wastes hours you don't have.",
+      "Thumbly turns one topic into nine thumbnail designs with bold text, strong color blocks and a face-focused layout, plus ten scored title options. Put two thumbnails head to head to see which one earns more clicks, lock your palette and font so every upload still looks like your channel, and track real click performance for published videos on one dashboard."
+    ],
+    "features": [
+      {
+        "title": "Topic to thumbnail in seconds",
+        "text": "Type a topic and get nine thumbnail designs with bold text, a color block and a face-focused layout, ready to compare side by side."
+      },
+      {
+        "title": "Titles with a click score",
+        "text": "Ten title options per topic, each scored for curiosity, numbers and bracket phrasing, so you pick the one most likely to earn a click."
+      },
+      {
+        "title": "Head-to-head testing",
+        "text": "Put two thumbnails up against each other, split the audience between them, and see which one actually gets the higher click rate."
+      },
+      {
+        "title": "One consistent channel look",
+        "text": "Lock in your palette, font and face style once so every thumbnail you produce afterward still reads as the same channel."
+      },
+      {
+        "title": "Click performance in one place",
+        "text": "Track real click rate, views and thumbnail results for your published videos together on a single dashboard."
+      },
+      {
+        "title": "Try now, connect later",
+        "text": "The demo you see runs on ready-made sample thumbnails and title scores; add your own keys afterward to produce real designs for your own channel."
+      }
+    ],
+    "audience": [
+      "Individual YouTubers growing a channel",
+      "Agencies running several client channels from one panel",
+      "Online course creators and educators",
+      "Gaming and clip channels needing reaction-style thumbnails"
+    ],
+    "plans": "Creator: free · Pro: $24/month · Studio: $79/month"
+  },
+  "tr": {
+    "lead": "Bir video konusunu çarpıcı YouTube kapak görselleri ve puanlı başlıklara dönüştürün, hangisinin daha çok tıklandığını test edin.",
+    "about": [
+      "İyi çekilmiş bir video, sönük bir kapak görseliyle akışta gri bir dikdörtgen gibi geçip gider. İzleyici kararını iki saniyeden kısa sürede, çoğunlukla sadece kapak görseli ve başlığa bakarak verir; yani tıklanmayan bir video neredeyse hiç yayınlanmamış gibidir. Hangi renk, yazı ya da ifadenin işe yarayacağını tahmin etmeye çalışmak, sizin için vakti olmayan saatleri tüketir.",
+      "Thumbly tek bir konudan kalın yazı, güçlü renk blokları ve yüz odaklı bir yerleşime sahip dokuz kapak görseli ile on puanlı başlık seçeneği çıkarır. İki kapak görselini karşı karşıya koyarak hangisinin daha çok tıklandığını görebilir, paletinizi ve yazı tipinizi kilitleyerek her yüklemenin aynı kanala ait göründüğünden emin olabilir, yayınlanmış videolarınızın gerçek tıklanma performansını tek panelde takip edebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Konudan kapak görseline saniyeler içinde",
+        "text": "Bir konu yazın, kalın yazı, renk bloğu ve yüz odaklı yerleşime sahip dokuz kapak görseli yan yana karşılaştırmanız için hazır gelsin."
+      },
+      {
+        "title": "Puanlanmış başlıklar",
+        "text": "Her konu için on başlık seçeneği; merak uyandırma, sayı ve parantez kullanımına göre puanlanır, en çok tıklanacak olanı siz seçersiniz."
+      },
+      {
+        "title": "Karşılaştırmalı test",
+        "text": "İki kapak görselini karşı karşıya koyun, izleyiciyi ikisi arasında bölün ve hangisinin gerçekten daha çok tıklandığını görün."
+      },
+      {
+        "title": "Kanala özgü tutarlı görünüm",
+        "text": "Paletinizi, yazı tipinizi ve yüz ifadesi stilinizi bir kez kilitleyin; sonrasında ürettiğiniz her kapak görseli aynı kanala ait gibi görünsün."
+      },
+      {
+        "title": "Tıklanma performansı tek yerde",
+        "text": "Yayınladığınız videoların gerçek tıklanma oranını, izlenmesini ve kapak görseli sonuçlarını tek panelde birlikte takip edin."
+      },
+      {
+        "title": "Önce deneyin, sonra bağlayın",
+        "text": "Gördüğünüz demo hazır örnek kapak görselleri ve başlık puanlarıyla çalışır; kendi anahtarlarınızı eklediğinizde kendi kanalınız için gerçek tasarımlar üretebilirsiniz."
+      }
+    ],
+    "audience": [
+      "Kanalını büyüten bireysel YouTuber'lar",
+      "Birden çok müşteri kanalını tek panelden yöneten ajanslar",
+      "Online kurs hazırlayan eğitimciler",
+      "Tepki tarzı kapak görseline ihtiyaç duyan oyun ve klip kanalları"
+    ],
+    "plans": "Creator: ücretsiz · Pro: 24 $/ay · Studio: 79 $/ay"
+  }
+}

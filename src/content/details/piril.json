@@ -1,0 +1,81 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "An instant price, a real open time slot, and a crew checklist for your own cleaning company's booking site.",
+    "about": [
+      "Cleaning companies usually quote by phone: how many rooms, how many bathrooms, is there a pet, and the price shifts from customer to customer while negotiation drags on. Pırıl gives your company its own branded site where a customer describes their home, sees a fixed price and estimated duration instantly, and picks a time slot your crews are actually free for.",
+      "On your side, a calendar shows crew lanes and real capacity so a double-booking can't happen, recurring customers get their jobs created automatically, and your crew's phone screen walks them through a room-by-room checklist with before/after photos as proof of work done."
+    ],
+    "features": [
+      {
+        "title": "Instant price calculator",
+        "text": "Price and estimated duration are calculated live from service type, rooms, bathrooms, size, pets and extras."
+      },
+      {
+        "title": "Capacity-aware booking",
+        "text": "Time slots reflect real crew availability; a fully booked slot is already closed on the booking page."
+      },
+      {
+        "title": "Crew-lane calendar",
+        "text": "A weekly view with a lane per crew, job statuses and drag-to-reschedule."
+      },
+      {
+        "title": "Recurring customer jobs",
+        "text": "Weekly or biweekly plans generate upcoming jobs automatically up to four weeks ahead."
+      },
+      {
+        "title": "Crew phone checklist",
+        "text": "A room-by-room checklist on the crew's phone with before and after photos attached to each job."
+      },
+      {
+        "title": "Service-area waitlist",
+        "text": "Requests from outside your current service area are captured on a waitlist instead of being lost."
+      }
+    ],
+    "audience": [
+      "Home and office cleaning companies",
+      "Post-renovation cleaning crews",
+      "Businesses servicing short-term rental turnovers"
+    ],
+    "plans": "699 TL/month (up to 3 crews)"
+  },
+  "tr": {
+    "lead": "Kendi temizlik şirketinizin sitesinde anlık fiyat, gerçekten boş bir saat ve ekip kontrol listesi.",
+    "about": [
+      "Temizlik şirketleri genelde fiyatı telefonda verir: kaç oda, kaç banyo, evcil hayvan var mı diye sorulur, fiyat müşteriden müşteriye değişir, pazarlık uzar. Pırıl, firmanıza kendi markasıyla açılan bir site verir; müşteri evini anlatır, sabit fiyatı ve tahmini süreyi anında görür, ekiplerinizin gerçekten boş olduğu bir saati seçer.",
+      "Sizin tarafınızda takvim ekip şeritleri ve gerçek kapasiteyle çift rezervasyonu engeller, düzenli müşterinin işleri otomatik oluşur, ekibinizin telefon ekranı oda oda kontrol listesini önce/sonra fotoğraflarla yürütür."
+    ],
+    "features": [
+      {
+        "title": "Anlık fiyat hesaplayıcı",
+        "text": "Fiyat ve tahmini süre; hizmet türü, oda, banyo, m², evcil hayvan ve ekstralardan canlı hesaplanır."
+      },
+      {
+        "title": "Kapasiteyi gözeten rezervasyon",
+        "text": "Saat seçenekleri gerçek ekip müsaitliğini yansıtır; dolu saat rezervasyon sayfasında zaten kapalıdır."
+      },
+      {
+        "title": "Ekip şeritli takvim",
+        "text": "Her ekip için ayrı şerit, iş durumları ve sürükleyerek tarih değiştirme olan haftalık görünüm."
+      },
+      {
+        "title": "Düzenli müşteri işleri",
+        "text": "Haftalık ya da iki haftalık planlar, dört hafta ilerisine kadar işleri otomatik oluşturur."
+      },
+      {
+        "title": "Ekip telefon kontrol listesi",
+        "text": "Ekibin telefonunda oda oda kontrol listesi, her işe eklenen önce/sonra fotoğraflarla."
+      },
+      {
+        "title": "Hizmet bölgesi bekleme listesi",
+        "text": "Mevcut hizmet bölgenizin dışından gelen talepler kaybolmaz, bekleme listesinde tutulur."
+      }
+    ],
+    "audience": [
+      "Ev ve ofis temizlik şirketleri",
+      "Tadilat sonrası temizlik ekipleri",
+      "Kısa dönem kiralık devir temizliği yapan işletmeler"
+    ],
+    "plans": "699 TL/ay (3 ekibe kadar)"
+  }
+}

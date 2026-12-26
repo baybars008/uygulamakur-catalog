@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A dark, dense terminal for watching new on-chain token pairs, liquidity and volume as they happen.",
+    "about": [
+      "Onchain is built for the kind of trader who wants to see new token pairs the moment they appear, with market cap, liquidity, volume and basic rug-check signals laid out in one dense, dark dashboard rather than scattered across several sites.",
+      "The demo runs entirely on realistic sample data, so every chart, table and filter works without connecting a wallet or an API key; wiring it to live chains and exchanges is a setup step you do afterward."
+    ],
+    "features": [
+      {
+        "title": "New-pair feed",
+        "text": "A live-style feed of newly listed token pairs, shown as they would appear in real time."
+      },
+      {
+        "title": "Market cap, liquidity and volume",
+        "text": "Key numbers for each token laid out together instead of requiring several separate lookups."
+      },
+      {
+        "title": "Basic rug-check signals",
+        "text": "Flags meant to surface common warning signs on a new token before you act on it."
+      },
+      {
+        "title": "One-click buy flow",
+        "text": "A streamlined action to act on a token directly from the discovery screen, built for speed."
+      },
+      {
+        "title": "Dense, dark terminal layout",
+        "text": "A dashboard-style layout built for scanning many tokens quickly, not a consumer-friendly list."
+      },
+      {
+        "title": "Chart-backed dashboard",
+        "text": "Visual charts throughout the dashboard, built with a standard charting library on sample data."
+      }
+    ],
+    "audience": [
+      "Crypto traders tracking new token launches",
+      "Memecoin-focused traders watching liquidity and volume"
+    ],
+    "plans": "Scout: free · Degen: $49/month · Whale: $199/month"
+  },
+  "tr": {
+    "lead": "Yeni on-chain token çiftlerini, likiditeyi ve hacmi anlık izlemek için koyu, yoğun bir terminal.",
+    "about": [
+      "Onchain, yeni token çiftlerini ortaya çıktığı anda görmek isteyen trader için kurulmuş: piyasa değeri, likidite, hacim ve temel rug-check sinyalleri birkaç siteye dağılmak yerine tek, koyu ve yoğun bir panelde durur.",
+      "Demo tamamen gerçekçi örnek veriyle çalışır; her grafik, tablo ve filtre cüzdan ya da API anahtarı bağlamadan çalışır. Gerçek zincirlere ve borsalara bağlamak sonradan yapılacak bir kurulum adımıdır."
+    ],
+    "features": [
+      {
+        "title": "Yeni çift akışı",
+        "text": "Yeni listelenen token çiftlerini, gerçek zamanlı görüneceği şekilde gösteren bir akış."
+      },
+      {
+        "title": "Piyasa değeri, likidite ve hacim",
+        "text": "Her token için ayrı ayrı bakmak yerine birlikte gösterilen temel rakamlar."
+      },
+      {
+        "title": "Temel rug-check sinyalleri",
+        "text": "Yeni bir tokende harekete geçmeden önce yaygın uyarı işaretlerini öne çıkaran bayraklar."
+      },
+      {
+        "title": "Tek tıkla alım akışı",
+        "text": "Keşif ekranından doğrudan işlem yapmak için hız odaklı sadeleştirilmiş adım."
+      },
+      {
+        "title": "Yoğun, koyu terminal düzeni",
+        "text": "Çok sayıda tokeni hızlı taramak için kurulmuş panel düzeni, tüketici dostu basit bir liste değil."
+      },
+      {
+        "title": "Grafik destekli panel",
+        "text": "Panelin her yerinde, standart bir grafik kütüphanesiyle örnek veri üzerinden çizilen görseller."
+      }
+    ],
+    "audience": [
+      "Yeni token lansmanlarını takip eden kripto trader'lar",
+      "Likidite ve hacmi izleyen memecoin avcıları"
+    ],
+    "plans": "Scout: ücretsiz · Degen: 49 $/ay · Whale: 199 $/ay"
+  }
+}

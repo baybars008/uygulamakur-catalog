@@ -1,0 +1,85 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Instant browser-based mastering: upload a track, pick a style, A/B it against the original, and download a WAV.",
+    "about": [
+      "A home-studio musician, beat maker or podcaster finishing a mix usually faces two options: pay a mastering engineer per track, or release it unmastered and have it sound noticeably quieter and duller next to everything else on a Spotify or YouTube playlist. Most mastering services also want the file uploaded to a server and charge in foreign currency.",
+      "Cila measures the track's loudness, true peak and frequency balance right in the browser using real signal-processing math, the same ITU-R BS.1770 loudness standard broadcasters use, applies a style preset (Pop, Rap/Trap, Rock, Electronic, Acoustic, Turkish folk/arabesque, Podcast), and exports a 24- or 16-bit WAV targeted to Spotify, YouTube, Apple or club loudness. The audio file never leaves the device."
+    ],
+    "features": [
+      {
+        "title": "Real loudness measurement",
+        "text": "ITU-R BS.1770 integrated loudness and true-peak measurement, matched against ffmpeg's own numbers, shown before and after."
+      },
+      {
+        "title": "Seven style presets",
+        "text": "Pop, Rap/Trap, Rock, Electronic, Acoustic, Turkish folk/arabesque and Podcast presets, each tuned with its own tonal balance."
+      },
+      {
+        "title": "Honest A/B comparison",
+        "text": "Switch between the original and the mastered version with level-matching on, so a louder master doesn't just sound better by being louder."
+      },
+      {
+        "title": "Target-loudness export",
+        "text": "Export tuned to Spotify, YouTube, Apple or club loudness targets, with a custom brickwall limiter that avoids clipping at the peak."
+      },
+      {
+        "title": "Full mastering chain visible",
+        "text": "Gain, filters, EQ bands, compression, stereo width and limiter are shown as real chain blocks with an actual EQ curve, not a black box."
+      },
+      {
+        "title": "Entirely in the browser",
+        "text": "No file upload, no server cost; the whole analysis and mastering process runs on the device, and the file never leaves it."
+      }
+    ],
+    "audience": [
+      "Home-studio musicians",
+      "Beat makers",
+      "Podcasters",
+      "Wedding and event DJs",
+      "Recording studios wanting white-label mastering"
+    ],
+    "plans": "49 TL per track, or 199 TL/month unlimited"
+  },
+  "tr": {
+    "lead": "Tarayıcıda anında mastering: parçanızı yükleyin, tarz seçin, orijinaliyle A/B dinleyin, WAV indirin.",
+    "about": [
+      "Miksini bitiren bir ev stüdyosu müzisyeni, beat yapımcısı ya da podcast'çi genelde iki seçenekle karşılaşır: parça başına mastering mühendisine ödeme yapmak ya da hiç masterlamadan çıkarıp parçanın Spotify ya da YouTube listesindeki diğer parçalardan belirgin şekilde daha sessiz ve donuk duyulmasına razı olmak. Çoğu mastering servisi ayrıca dosyayı sunucuya yüklemeyi ve dövizle ödeme yapmayı ister.",
+      "Cila parçanın loudness, true peak ve frekans dengesini tarayıcıda gerçek sinyal işleme matematiğiyle ölçer (yayıncıların kullandığı ITU-R BS.1770 standardının aynısı), bir tarz ön ayarı uygular (Pop, Rap/Trap, Rock, Elektronik, Akustik, Türk Halk/Arabesk, Podcast) ve Spotify, YouTube, Apple ya da kulüp seviyesine hedeflenmiş 24 ya da 16 bit bir WAV indirir. Ses dosyası hiçbir zaman cihazdan çıkmaz."
+    ],
+    "features": [
+      {
+        "title": "Gerçek loudness ölçümü",
+        "text": "ITU-R BS.1770 entegre loudness ve true peak ölçümü, ffmpeg'in verdiği rakamla eşleşir; önce ve sonra ekranda gösterilir."
+      },
+      {
+        "title": "Yedi tarz ön ayarı",
+        "text": "Pop, Rap/Trap, Rock, Elektronik, Akustik, Türk Halk/Arabesk ve Podcast; her biri kendi ton dengesiyle ayarlanmış."
+      },
+      {
+        "title": "Dürüst A/B karşılaştırma",
+        "text": "Seviye eşitleme açıkken orijinal ve masterlanmış sürüm arasında geçiş yapın; master sadece daha yüksek olduğu için iyi duyulmaz."
+      },
+      {
+        "title": "Hedef loudness'a göre dışa aktarma",
+        "text": "Spotify, YouTube, Apple ya da kulüp hedefine göre dışa aktarılır; tepede aşımı önleyen kendi yazdığımız brickwall limiter kullanılır."
+      },
+      {
+        "title": "Görünür mastering zinciri",
+        "text": "Kazanç, filtreler, EQ bantları, sıkıştırma, stereo genişlik ve limiter gerçek zincir blokları ve gerçek bir EQ eğrisiyle gösterilir, kara kutu değildir."
+      },
+      {
+        "title": "Tamamen tarayıcıda",
+        "text": "Dosya yükleme yok, sunucu maliyeti yok; analiz ve mastering tamamen cihazda çalışır, dosya cihazdan çıkmaz."
+      }
+    ],
+    "audience": [
+      "Ev stüdyosu müzisyenleri",
+      "Beat yapımcıları",
+      "Podcast'çiler",
+      "Düğün ve organizasyon DJ'leri",
+      "Beyaz etiket mastering isteyen kayıt stüdyoları"
+    ],
+    "plans": "Parça başı 49 TL ya da 199 TL/ay sınırsız"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Self-hosted, cookie-free web analytics that keeps pageviews and events in your own database.",
+    "about": [
+      "Most analytics tools ask you to drop a cookie banner on your site and send visitor data to a third party. Vellum skips the cookie entirely and keeps every pageview and event in your own Postgres database, so you control the data and avoid the consent-banner conversation altogether.",
+      "You get a dashboard with sites, goals and settings, all driven by one config file for your brand and colors. It runs out of the box on realistic demo analytics, so you can see exactly what the dashboard looks like before connecting a real site."
+    ],
+    "features": [
+      {
+        "title": "No cookies required",
+        "text": "Tracks pageviews and events without setting a cookie, so there is no consent banner to show visitors."
+      },
+      {
+        "title": "Self-hosted data",
+        "text": "Pageviews and events are stored in your own Postgres database, not sent to a third-party vendor."
+      },
+      {
+        "title": "Multi-site dashboard",
+        "text": "Manage analytics for more than one site from the same panel."
+      },
+      {
+        "title": "Goal tracking",
+        "text": "Define goals and see conversion numbers alongside raw traffic."
+      },
+      {
+        "title": "Inline SVG charts",
+        "text": "All charts are hand-built inline SVG, no external chart library and no image assets to load."
+      },
+      {
+        "title": "Runs on demo data first",
+        "text": "Boots straight into a dashboard full of realistic sample analytics, so you can evaluate it before wiring up a real site."
+      }
+    ],
+    "audience": [
+      "SaaS and website owners who want their own analytics",
+      "Teams that care about staying privacy-compliant",
+      "Agencies offering analytics as part of a client site"
+    ],
+    "plans": "Starter: $9/month · Growth: $19/month · Business: $49/month"
+  },
+  "tr": {
+    "lead": "Çerez kullanmayan, kendi veritabanınızda tuttuğunuz self-hosted web analitiği.",
+    "about": [
+      "Çoğu analitik aracı sitenize çerez banner'ı koymanızı ve ziyaretçi verisini üçüncü bir tarafa göndermenizi ister. Vellum çerezi tamamen devre dışı bırakır, her sayfa görüntülemesini ve olayı kendi Postgres veritabanınızda tutar; veriyi siz kontrol edersiniz, onay banner'ı tartışmasına hiç girmezsiniz.",
+      "Siteler, hedefler ve ayarlardan oluşan bir panel gelir, hepsi marka ve renklerinizi belirleyen tek bir yapılandırma dosyasıyla yönetilir. Kurgusal örnek analitik verisiyle doğrudan çalışır; gerçek bir siteyi bağlamadan önce panelin nasıl göründüğünü tam olarak görürsünüz."
+    ],
+    "features": [
+      {
+        "title": "Çerez gerektirmez",
+        "text": "Sayfa görüntülemelerini ve olayları çerez koymadan takip eder; ziyaretçiye onay banner'ı göstermeniz gerekmez."
+      },
+      {
+        "title": "Kendi veritabanınızda veri",
+        "text": "Sayfa görüntülemeleri ve olaylar üçüncü bir sağlayıcıya değil, kendi Postgres veritabanınıza yazılır."
+      },
+      {
+        "title": "Çoklu site paneli",
+        "text": "Birden fazla sitenin analitiğini aynı panelden yönetin."
+      },
+      {
+        "title": "Hedef takibi",
+        "text": "Hedefler tanımlayın, ham trafiğin yanında dönüşüm rakamlarını görün."
+      },
+      {
+        "title": "Satır içi SVG grafikler",
+        "text": "Tüm grafikler elle çizilmiş satır içi SVG'dir; dış kütüphane ya da yüklenecek görsel yoktur."
+      },
+      {
+        "title": "Önce demo veriyle çalışır",
+        "text": "Doğrudan kurgusal örnek analitik dolu bir panelle açılır; gerçek siteyi bağlamadan önce değerlendirme yaparsınız."
+      }
+    ],
+    "audience": [
+      "Kendi analitik aracını isteyen SaaS ve site sahipleri",
+      "Gizlilik uyumuna önem veren ekipler",
+      "Müşteri sitesine analitik ekleyen ajanslar"
+    ],
+    "plans": "Starter: 9 $/ay · Growth: 19 $/ay · Business: 49 $/ay"
+  }
+}

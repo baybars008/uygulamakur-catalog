@@ -1,5 +1,5 @@
 ---
-name: "Ilanci"
+name: "İlancı"
 type: "kit"
 category: "Consumer App"
 description: "Listings, pricing, stock and profit dashboard for secondhand sellers."

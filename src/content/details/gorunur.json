@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Checks whether AI assistants recommend your business when customers ask, and gives you a plan to fix what's missing.",
+    "about": [
+      "Görünür writes realistic, local-language customer questions for your sector and neighborhood, like 'which is the best dental clinic in this neighborhood?', asks each one to an AI assistant, and reads whether your business shows up, where it ranks, which competitors beat you, and what tone the answer takes.",
+      "The result is a visibility score, a share-of-voice breakdown against named competitors, a question-by-question table, and a prioritized fix-it plan with ready-to-edit drafts such as service page copy, FAQ answers and Google Business Profile text. This version measures one AI assistant using your own AI key; other assistants and live web search can be added during setup."
+    ],
+    "features": [
+      {
+        "title": "AI-generated local questions",
+        "text": "Realistic customer questions generated for your sector, neighborhood and competitors."
+      },
+      {
+        "title": "Visibility score",
+        "text": "A score based on whether and where your business ranks in each answer."
+      },
+      {
+        "title": "Share-of-voice tracking",
+        "text": "See how often you're recommended versus each named competitor."
+      },
+      {
+        "title": "Score history",
+        "text": "Track your visibility score over time, audit after audit."
+      },
+      {
+        "title": "Fix-it plan with drafts",
+        "text": "A prioritized action list with ready-to-edit drafts for the content gaps it finds."
+      },
+      {
+        "title": "White-label reports",
+        "text": "Agencies get a printable report under their own name and logo."
+      }
+    ],
+    "audience": [
+      "Digital marketing agencies",
+      "Dental and aesthetic clinics",
+      "Law firms",
+      "Local service businesses such as clinics and repair shops"
+    ],
+    "plans": "Business 399 TL/month · Agency 1,490 TL/month (10 clients, white-label)"
+  },
+  "tr": {
+    "lead": "Müşteriler sorduğunda yapay zeka asistanları işletmenizi öneriyor mu, ölçer ve eksikleri düzeltecek bir plan verir.",
+    "about": [
+      "Görünür, sektörünüz ve semtiniz için müşteri ağzından gerçekçi Türkçe sorular yazar; örneğin 'Kadıköy'de en iyi diş kliniği hangisi?' gibi. Her soruyu bir yapay zeka asistanına sorar, cevapta işletmenizin geçip geçmediğini, kaçıncı sırada olduğunu, hangi rakiplerin önde çıktığını ve cevabın tonunu okur.",
+      "Sonuç; bir görünürlük puanı, adı geçen rakiplere karşı ses payı dökümü, soru soru bir tablo ve yayına hazır taslaklarla (hizmet sayfası metni, SSS cevapları, Google İşletme Profili metni) önceliklendirilmiş bir düzeltme planıdır. Bu sürüm kendi yapay zekâ anahtarınızla bir asistanı ölçer; diğer asistanlar ve canlı web araması kurulumda eklenebilir."
+    ],
+    "features": [
+      {
+        "title": "Yapay zeka üretimi yerel sorular",
+        "text": "Sektörünüz, semtiniz ve rakipleriniz için üretilen gerçekçi müşteri soruları."
+      },
+      {
+        "title": "Görünürlük puanı",
+        "text": "İşletmenizin her cevapta geçip geçmediğine ve kaçıncı sırada olduğuna dayalı bir puan."
+      },
+      {
+        "title": "Ses payı takibi",
+        "text": "Adı geçen her rakibe karşı ne sıklıkla önerildiğinizi görün."
+      },
+      {
+        "title": "Puan geçmişi",
+        "text": "Görünürlük puanınızı denetimden denetime takip edin."
+      },
+      {
+        "title": "Taslaklı düzeltme planı",
+        "text": "Bulunan içerik boşlukları için yayına hazır taslaklarla önceliklendirilmiş bir iş listesi."
+      },
+      {
+        "title": "Beyaz etiket rapor",
+        "text": "Ajanslar kendi adı ve logosuyla yazdırılabilir bir rapor alır."
+      }
+    ],
+    "audience": [
+      "Dijital pazarlama ajansları",
+      "Diş ve estetik klinikleri",
+      "Avukatlık büroları",
+      "Klinik ve servis gibi yerel hizmet işletmeleri"
+    ],
+    "plans": "İşletme 399 TL/ay · Ajans 1.490 TL/ay (10 müşteri, beyaz etiket)"
+  }
+}

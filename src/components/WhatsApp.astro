@@ -1,0 +1,17 @@
+---
+// The way to write to us: WhatsApp, at the number for the language of the page.
+import { ui, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  /** The demo the visitor is reading about. Two demos can have the same name, so its address goes along. */
+  demo?: { name: string; address: string };
+  look?: string;
+}
+
+const { lang, demo, look = 'btn' } = Astro.props;
+const t = ui[lang];
+const message = demo ? `${t.whatsapp_about_demo.replace('{name}', demo.name)}\n${demo.address}` : t.whatsapp_about_demos;
+---
+
+<a class={look} href={`https://wa.me/${t.whatsapp_number}?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener"><slot>{t.whatsapp_ask}</slot></a>

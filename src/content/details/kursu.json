@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A course and membership platform for creators that collects payments via Stripe, streams video, tracks progress and issues certificates automatically.",
+    "about": [
+      "Creators juggle a different tool for every piece of selling a course: payments, video hosting, who-watched-what tracking, certificates, refunds. Kürsü collapses all of that into a single panel so a creator can publish lessons and memberships in minutes instead of weeks.",
+      "Lessons are organized into modules with drag-and-drop reordering; video, PDF and quizzes sit in one flow and students resume where they left off. Each course gets a ready sales page, and finishing a course drops a branded, shareable certificate automatically."
+    ],
+    "features": [
+      {
+        "title": "Courses & modules",
+        "text": "Lessons are split into modules and reordered by drag-and-drop; video, PDF and quizzes sit in one flow while students resume where they left off."
+      },
+      {
+        "title": "Payments & memberships",
+        "text": "Courses can be sold one-time, as a membership or as a bundle, with payments collected through your own Stripe account."
+      },
+      {
+        "title": "Protected video streaming",
+        "text": "Video is delivered through Mux for smooth playback on any connection, with watch time tracked and downloads blocked."
+      },
+      {
+        "title": "Student & community tracking",
+        "text": "A panel shows who is on which lesson, who is stuck and who finished, with the option to message the whole group."
+      },
+      {
+        "title": "Automatic certificates",
+        "text": "Finishing a course drops a branded, shareable and verifiable certificate without any manual step."
+      },
+      {
+        "title": "Revenue dashboard",
+        "text": "Monthly recurring revenue, the best-selling course, conversion and the next payout date sit on one screen."
+      }
+    ],
+    "audience": [
+      "Educators moving a classroom online",
+      "Coaches running memberships or cohorts",
+      "Community leaders turning a following into a paying audience",
+      "Creators packaging what they already teach into a paid course"
+    ],
+    "plans": "Start 0 TL/mo · Creator 349 TL/mo · Academy 899 TL/mo"
+  },
+  "tr": {
+    "lead": "Ödemeyi Stripe ile toplayan, videoyu akıtan, ilerlemeyi takip eden ve sertifikayı otomatik veren bir içerik üreticisi kurs ve üyelik platformu.",
+    "about": [
+      "İçerik üreticileri bir kurs satmanın her parçası için ayrı bir araç kullanır: ödeme, video barındırma, kim ne izledi takibi, sertifika, iade. Kürsü bunların hepsini tek panelde toplar; böylece bir üretici dersini haftalar değil dakikalar içinde yayına alabilir.",
+      "Dersler modüllere ayrılır ve sürükle-bırakla sıralanır; video, PDF ve quiz tek akışta yer alır, öğrenci kaldığı yerden devam eder. Her kursa hazır bir satış sayfası gelir, kursu bitiren öğrenciye ise markalı ve paylaşılabilir bir sertifika otomatik düşer."
+    ],
+    "features": [
+      {
+        "title": "Kurslar ve modüller",
+        "text": "Dersler modüllere bölünür, sürükle-bırakla sıralanır; video, PDF ve quiz tek akışta yer alır, öğrenci kaldığı yerden devam eder."
+      },
+      {
+        "title": "Ödeme ve üyelik",
+        "text": "Kurslar tek seferlik, üyelik ya da paket olarak satılabilir; ödeme kendi Stripe hesabınıza akar."
+      },
+      {
+        "title": "Korumalı video akışı",
+        "text": "Video, her bağlantıda akıcı oynatma için Mux üzerinden sunulur; izlenme süresi kaydedilir, indirme engellenir."
+      },
+      {
+        "title": "Öğrenci ve topluluk takibi",
+        "text": "Hangi öğrencinin hangi derste olduğu, kimin takıldığı ve kimin bitirdiği tek panelden görülür, toplu mesaj gönderilebilir."
+      },
+      {
+        "title": "Otomatik sertifika",
+        "text": "Kursu bitiren öğrenciye markalı, paylaşılabilir ve doğrulanabilir bir sertifika elle uğraşmadan düşer."
+      },
+      {
+        "title": "Gelir paneli",
+        "text": "Aylık tekrarlayan gelir, en çok satan kurs, dönüşüm oranı ve bir sonraki ödeme tarihi tek ekranda görülür."
+      }
+    ],
+    "audience": [
+      "Sınıfını dijitale taşıyan eğitmenler",
+      "Üyelik ya da kohort yürüten koçlar",
+      "Takipçi kitlesini ödeyen topluluğa çeviren topluluk liderleri",
+      "Zaten öğrettiği işi ücretli bir kursa paketleyen üreticiler"
+    ],
+    "plans": "Başla 0 TL/ay · Üretici 349 TL/ay · Akademi 899 TL/ay"
+  }
+}

@@ -1,5 +1,5 @@
 ---
-name: "Piril"
+name: "Pırıl"
 type: "kit"
 category: "Business SaaS"
 description: "Instant pricing, booking and crew dashboard for cleaning companies."

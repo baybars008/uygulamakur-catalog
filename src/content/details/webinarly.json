@@ -1,0 +1,81 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Run registration pages, live or on-demand webinars and in-session engagement from one panel, built to convert.",
+    "about": [
+      "A webinar tool that only streams video misses the part that actually turns attendees into customers: registration pages that set expectations, chat and polls that keep people watching, and a replay that keeps converting after the live session ends. Webinarly covers that whole path in one panel instead of stitching a streaming tool to a separate landing page builder.",
+      "The dashboard tracks every webinar, live, automated or on-demand, alongside registrants with lead scores and a conversion funnel from registration to attendance to action. It runs on realistic sample webinars and an engagement timeline out of the box, so the panel is fully explorable before you connect streaming and CRM integrations."
+    ],
+    "features": [
+      {
+        "title": "Registration pages",
+        "text": "Config-driven landing pages for each webinar, built to convert sign-ups, not just display a schedule."
+      },
+      {
+        "title": "Live, automated and on-demand webinars",
+        "text": "Run a real-time session, a pre-recorded one that behaves like live, or a pure on-demand replay, from the same panel."
+      },
+      {
+        "title": "In-session engagement",
+        "text": "Chat, polls and CTAs during the session keep attendees active instead of passively watching."
+      },
+      {
+        "title": "Conversion funnel",
+        "text": "Track the drop-off from registration to attendance to the final action you care about."
+      },
+      {
+        "title": "Registrants with lead scores",
+        "text": "Every registrant is scored, so follow-up can prioritize the leads most likely to convert."
+      },
+      {
+        "title": "Replay and lead capture",
+        "text": "Recorded sessions keep capturing leads after the live webinar ends."
+      }
+    ],
+    "audience": [
+      "Marketing teams running lead-generation webinars",
+      "SaaS companies doing product demos at scale",
+      "Agencies running webinars for multiple clients"
+    ],
+    "plans": "$49–299/ay"
+  },
+  "tr": {
+    "lead": "Kayıt sayfası, canlı ya da talep üzerine webinar ve oturum içi etkileşimi tek panelden, dönüşüm odaklı yönetin.",
+    "about": [
+      "Yalnızca video yayınlayan bir webinar aracı işin asıl dönüşüm kısmını kaçırır: beklenti oluşturan kayıt sayfası, izleyiciyi tutan sohbet ve anket, canlı oturum bittikten sonra da dönüşüm üretmeye devam eden kayıt. Webinarly bu tüm yolu, ayrı bir yayın aracını ayrı bir landing sayfası oluşturucuya bağlamak yerine tek panelde toplar.",
+      "Panel canlı, otomatik ya da talep üzerine her webinarı, lead puanlı katılımcıları ve kayıttan katılıma, katılımdan eyleme giden dönüşüm hunisini izler. Kurgusal örnek webinarlar ve etkileşim zaman çizelgesiyle gelir; yayın ve CRM entegrasyonlarını bağlamadan önce panel baştan sona incelenebilir."
+    ],
+    "features": [
+      {
+        "title": "Kayıt sayfaları",
+        "text": "Her webinar için yapılandırmaya dayalı, sadece takvim göstermek yerine kayıt almak üzere kurulmuş landing sayfaları."
+      },
+      {
+        "title": "Canlı, otomatik ve talep üzerine webinar",
+        "text": "Aynı panelden gerçek zamanlı oturum, canlı gibi davranan kayıtlı oturum ya da saf talep üzerine kayıt çalıştırın."
+      },
+      {
+        "title": "Oturum içi etkileşim",
+        "text": "Oturum sırasında sohbet, anket ve harekete geçirici çağrılar izleyiciyi pasif değil aktif tutar."
+      },
+      {
+        "title": "Dönüşüm hunisi",
+        "text": "Kayıttan katılıma, katılımdan hedeflediğiniz eyleme kadar kaybı izleyin."
+      },
+      {
+        "title": "Lead puanlı katılımcılar",
+        "text": "Her katılımcı puanlanır; takip dönüşme ihtimali en yüksek kişiye öncelik verebilir."
+      },
+      {
+        "title": "Kayıt ve potansiyel müşteri toplama",
+        "text": "Kayıtlı oturumlar canlı webinar bittikten sonra da potansiyel müşteri toplamaya devam eder."
+      }
+    ],
+    "audience": [
+      "Lead toplama webinarı düzenleyen pazarlama ekipleri",
+      "Ölçekli ürün demosu yapan SaaS firmaları",
+      "Birden çok müşteri için webinar düzenleyen ajanslar"
+    ],
+    "plans": "$49–299/ay"
+  }
+}

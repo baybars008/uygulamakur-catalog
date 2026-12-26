@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Track food cost, recipe margins and supplier orders across every restaurant branch from one panel.",
+    "about": [
+      "Every restaurant chain fights the same battle: ingredient prices change, recipes drift out of cost and nobody notices until the margin is gone. Kitchn counts stock by location, costs every recipe down to the gram, and keeps the food-cost percentage visible before it becomes a problem.",
+      "The demo walks through a full loop: count your stock, cost your recipes, order from suppliers when items drop below par, and track waste by reason code. Branches can be compared side by side so the best-performing kitchen becomes the standard for the rest."
+    ],
+    "features": [
+      {
+        "title": "Multi-branch inventory",
+        "text": "Every item, par level and unit cost rolls up across all locations into a single list, with low-stock items flagged automatically."
+      },
+      {
+        "title": "Recipe costing to the gram",
+        "text": "Each dish is broken into its ingredients; when a supplier price changes, the food-cost percentage and margin recalculate instantly."
+      },
+      {
+        "title": "Supplier ordering",
+        "text": "Items that drop below par turn into a purchase order you can send to the supplier and track through to delivery."
+      },
+      {
+        "title": "Waste tracking with reason codes",
+        "text": "Spoilage, prep trim and over-portioning break down by reason code on the dashboard, showing exactly where money leaks each week."
+      },
+      {
+        "title": "Location benchmarking",
+        "text": "Branches are compared side by side on food cost, waste and margin so the best-run kitchen sets the bar."
+      },
+      {
+        "title": "Theoretical vs. actual usage",
+        "text": "Theoretical usage is compared against POS sales to catch the gap between what should have been used and what actually was."
+      }
+    ],
+    "audience": [
+      "Restaurant and cafe owners with more than one branch",
+      "Multi-unit kitchen operations managers",
+      "Head chefs who cost their own menu",
+      "Franchise groups centralizing food cost"
+    ],
+    "plans": "Single: free · Multi: $129/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Her restoran şubesinde yemek maliyetini, reçete marjını ve tedarikçi siparişlerini tek panelden takip eden bir maliyet-yönetim platformu.",
+    "about": [
+      "Her restoran zincirinde aynı sorun yaşanır: malzeme fiyatları değişir, reçeteler maliyetinden sapar ve marj eriyene kadar kimse fark etmez. Kitchn her lokasyonda stoğu sayar, her reçeteyi gramına kadar maliyetlendirir ve yemek maliyeti yüzdesini sorun büyümeden önce görünür kılar.",
+      "Demo tam bir döngüyü gösterir: stoğu sayın, reçeteleri maliyetlendirin, par seviyesinin altına düşen ürünler için tedarikçiye sipariş verin ve israfı sebep koduna göre takip edin. Şubeler yan yana karşılaştırılabilir, böylece en iyi performans gösteren mutfak diğerleri için standart haline gelir."
+    ],
+    "features": [
+      {
+        "title": "Çok şubeli envanter",
+        "text": "Her ürün, par seviyesi ve birim maliyet tüm lokasyonlarda tek listede toplanır, düşük stoklu ürünler otomatik işaretlenir."
+      },
+      {
+        "title": "Gramına kadar reçete maliyetlendirme",
+        "text": "Her tabak malzeme malzeme ayrıştırılır; bir tedarikçi fiyatı değiştiğinde yemek maliyeti yüzdesi ve marj anında yeniden hesaplanır."
+      },
+      {
+        "title": "Tedarikçi siparişi",
+        "text": "Par seviyesinin altına düşen ürünler satınalma siparişine dönüşür, tedarikçiye gönderilir ve teslimata kadar izlenir."
+      },
+      {
+        "title": "Sebep kodlu israf takibi",
+        "text": "Bozulma, hazırlık fire ve fazla porsiyon panelde sebep koduna göre ayrılır; paranın her hafta nereden kaçtığı net görülür."
+      },
+      {
+        "title": "Lokasyon karşılaştırma",
+        "text": "Şubeler yemek maliyeti, israf ve marj üzerinden yan yana karşılaştırılır, en iyi yönetilen mutfak standart olur."
+      },
+      {
+        "title": "Teorik ve gerçek kullanım",
+        "text": "Teorik kullanım POS satışlarıyla karşılaştırılır, olması gereken ile gerçekte kullanılan arasındaki fark yakalanır."
+      }
+    ],
+    "audience": [
+      "Birden fazla şubesi olan restoran ve kafe sahipleri",
+      "Çok şubeli mutfak operasyon yöneticileri",
+      "Kendi menüsünü maliyetlendiren şefler",
+      "Yemek maliyetini merkezileştiren franchise grupları"
+    ],
+    "plans": "Single: ücretsiz · Multi: 129 $/ay · Enterprise: teklif alınır"
+  }
+}

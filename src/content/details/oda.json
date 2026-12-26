@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A room restyling tool that turns a photo of a room into a believable before/after in a chosen design style.",
+    "about": [
+      "Staring at an empty or tired room and wondering what it could look like usually means getting lost on Pinterest, guessing at furniture, or paying for an interior design consultation that takes weeks to deliver a mood board. Oda shortens that to a single photo: upload a picture of the room, pick one of over a dozen styles, and a believable restyled version appears next to the original within seconds.",
+      "The structure of the room is always kept intact: windows, layout and perspective don't change, only the furniture, color and light. Beyond a single look, different flooring and wall-color variants can be explored, and the pieces in a favorite look, such as a sofa, rug or lamp, are listed with similar products matched to a budget. Live generation needs your own API key; the demo itself runs on a sample room and pre-rendered results."
+    ],
+    "features": [
+      {
+        "title": "Instant restyle",
+        "text": "A photo of an empty or lived-in room is redressed in the chosen style with believable furniture and lighting."
+      },
+      {
+        "title": "12+ design styles",
+        "text": "Scandinavian, Bohemian, Japandi, Modern, Mediterranean and Industrial each come with their own palette, texture and furniture language."
+      },
+      {
+        "title": "Before / after comparison",
+        "text": "Every result sits next to the real room as a before/after pair that can be compared with a single tap."
+      },
+      {
+        "title": "Renovation explorer",
+        "text": "Flooring, wall color and counter variants can be tried beyond furniture, previewing what a renovation would actually look like."
+      },
+      {
+        "title": "Shoppable looks",
+        "text": "The pieces in a favorite look, such as a sofa, rug or lamp, are listed as similar products matched to a budget."
+      },
+      {
+        "title": "Client-ready galleries",
+        "text": "Interior designers can share each project as a before/after gallery and collect client approval without extra meetings."
+      }
+    ],
+    "audience": [
+      "Homeowners deciding on a renovation or a move",
+      "Interior designers who want client-ready before/after galleries",
+      "Real-estate agents staging empty listings virtually",
+      "Renters who want to restyle a space without touching a wall"
+    ],
+    "plans": "Discover: free · Home: 249 TL/month · Studio: 899 TL/month"
+  },
+  "tr": {
+    "lead": "Bir oda fotoğrafını seçilen bir tasarım stilinde inandırıcı bir öncesi/sonrasına dönüştüren bir oda yeniden döşeme aracı.",
+    "about": [
+      "Boş ya da eski bir odaya bakıp 'nasıl olurdu acaba' diye düşünmek genelde Pinterest'te kaybolmak, mobilyayı kafada kurmaya çalışmak ya da haftalarca süren bir iç mimarlık danışmanlığına para ödemek demektir. Oda bunu tek bir fotoğrafa indirir: odanın bir resmini yükleyin, on ikiden fazla stilden birini seçin, saniyeler içinde gerçek odanın yanında inandırıcı bir yeniden döşenmiş hâl ortaya çıksın.",
+      "Odanın yapısı her zaman korunur; pencere, plan ve perspektif değişmez, sadece mobilya, renk ve ışık değişir. Tek bir görünümün ötesinde farklı zemin ve duvar rengi varyantları da denenebilir, beğenilen bir görünümdeki kanepe, halı ya da lamba gibi parçalar bütçeye göre benzer ürünlerle listelenir. Canlı üretim kendi API anahtarınızı gerektirir; demonun kendisi örnek bir oda ve önceden hazırlanmış sonuçlarla çalışır."
+    ],
+    "features": [
+      {
+        "title": "Anında yeniden döşeme",
+        "text": "Boş ya da dolu bir odanın fotoğrafı, seçilen stilde gerçekçi mobilya ve ışıkla yeniden döşenir."
+      },
+      {
+        "title": "12'den fazla tasarım stili",
+        "text": "İskandinav, Bohem, Japandi, Modern, Akdeniz ve Endüstriyel stillerin her biri kendi paleti, dokusu ve mobilya diliyle gelir."
+      },
+      {
+        "title": "Öncesi / sonrası karşılaştırma",
+        "text": "Her sonuç gerçek odanın yanında öncesi/sonrası çift olarak durur, tek dokunuşla karşılaştırılır."
+      },
+      {
+        "title": "Tadilat keşfi",
+        "text": "Mobilyanın ötesinde zemin, duvar rengi ve tezgâh varyantları denenebilir, bir tadilatın gerçekte nasıl görüneceği önceden görülür."
+      },
+      {
+        "title": "Alışverişe dönüşen görünümler",
+        "text": "Beğenilen bir görünümdeki kanepe, halı ya da lamba gibi parçalar bütçeye göre benzer ürünlerle listelenir."
+      },
+      {
+        "title": "Müşteriye hazır galeriler",
+        "text": "İç mimarlar her projeyi bir öncesi/sonrası galerisi olarak paylaşabilir, ekstra toplantı olmadan müşteri onayı toplayabilir."
+      }
+    ],
+    "audience": [
+      "Tadilat ya da taşınma kararı veren ev sahipleri",
+      "Müşteriye hazır öncesi/sonrası galerisi isteyen iç mimarlar",
+      "Boş ilanları sanal olarak döşeyen emlak danışmanları",
+      "Duvara dokunmadan mekanını değiştirmek isteyen kiracılar"
+    ],
+    "plans": "Keşif: ücretsiz · Ev: 249 TL/ay · Stüdyo: 899 TL/ay"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Turn your company's news into a proper press release, a public press room and tracked outreach to journalists.",
+    "about": [
+      "A launch, an export deal or an award deserves more than a social media post. Manşet asks the 5W1H questions (who, what, when, where, why and how), then turns the answers into a press release with an inverted-pyramid structure, a headline choice and a quote pulled straight from what you typed, never invented.",
+      "The release is checked for overlong sentences, passive voice, exaggeration, spelling and missing information before it can go live. Once published, it sits in your own press room, and each journalist gets a personal email draft suited to their beat, tracked by status and due for a follow-up reminder."
+    ],
+    "features": [
+      {
+        "title": "Guided release writer",
+        "text": "Answer the 5W1H questions (who, what, when, where, why, how) and pick a tone and length; three headline options and a draft body come out."
+      },
+      {
+        "title": "Honest-content guard",
+        "text": "No number or quote that wasn't given gets invented. Missing details are marked, not filled in, and quotes need your approval before publishing."
+      },
+      {
+        "title": "Readability and tone check",
+        "text": "Flags long sentences, likely passive voice, exaggerated wording, spelling slips and formatting issues, with a 0-100 score."
+      },
+      {
+        "title": "Public press room",
+        "text": "A page per company with published releases, news coverage, media contact, logo and founders; drafts and embargoed releases stay hidden until ready."
+      },
+      {
+        "title": "Journalist tracking",
+        "text": "A contact list with beat filters, a personal email draft per journalist, status (draft, sent, replied, covered) and a follow-up reminder."
+      },
+      {
+        "title": "Embargo and print view",
+        "text": "Releases can carry an embargo time that hides them until it passes, and each one opens in a printable, single-release page."
+      }
+    ],
+    "audience": [
+      "Startup founders",
+      "Small and mid-size businesses announcing news",
+      "PR and digital agencies managing several brands"
+    ],
+    "plans": "Per release 299 TL or 499 TL/month · Agency 1.490 TL/month"
+  },
+  "tr": {
+    "lead": "Şirket haberinizi gerçek bir basın bültenine, kendi basın odanıza ve takip edilen gazeteci gönderimine dönüştürün.",
+    "about": [
+      "Bir lansman, ihracat anlaşması ya da ödül sosyal medya paylaşımından fazlasını hak eder. Manşet size 5N1K sorularını sorar, cevaplarınızı ters piramit yapısında bir bültene, üç başlık seçeneğine ve yalnızca yazdığınızdan alınan bir alıntıya çevirir; hiçbir şey uydurmaz.",
+      "Bülten yayına çıkmadan önce uzun cümle, olası edilgen yapı, abartı, yazım hatası ve eksik bilgi açısından denetlenir. Yayınlanınca kendi basın odanızda görünür; her gazeteciye alanına göre kişisel bir e-posta taslağı hazırlanır, durumu takip edilir ve zamanı gelince takip hatırlatması gelir."
+    ],
+    "features": [
+      {
+        "title": "Rehberli bülten yazımı",
+        "text": "5N1K'yı cevaplayın, ton ve uzunluk seçin; üç başlık önerisi ve bir taslak gövde hazır olur."
+      },
+      {
+        "title": "Uydurmayan içerik koruması",
+        "text": "Verilmeyen rakam ya da alıntı yazılmaz. Eksik bilgi işaretlenir, doldurulmaz; alıntılar yayından önce onayınızı ister."
+      },
+      {
+        "title": "Okunabilirlik ve ton denetimi",
+        "text": "Uzun cümle, olası edilgen yapı, abartılı ifade, yazım hatası ve biçim sorunlarını 0-100 notla işaretler."
+      },
+      {
+        "title": "Herkese açık basın odası",
+        "text": "Her şirketin yayındaki bültenleri, çıkan haberleri, medya iletişimi, logosu ve kurucularıyla bir sayfası; taslak ve ambargolu bültenler zamanı gelene kadar görünmez."
+      },
+      {
+        "title": "Gazeteci takibi",
+        "text": "Alana göre filtrelenen kişi listesi, her gazeteciye kişisel e-posta taslağı, durum (taslak/gönderildi/yanıt verdi/haber yaptı) ve takip hatırlatması."
+      },
+      {
+        "title": "Ambargo ve yazdırma görünümü",
+        "text": "Bültene ambargo saati konabilir, saat gelene kadar listede görünmez; her bülten ayrıca yazdırılabilir tek sayfa olarak açılır."
+      }
+    ],
+    "audience": [
+      "Girişim kurucuları",
+      "Haber yapacak işi olan KOBİ'ler",
+      "Birden çok markayı yöneten PR ve dijital ajanslar"
+    ],
+    "plans": "Bülten başı 299 TL ya da 499 TL/ay · Ajans 1.490 TL/ay"
+  }
+}

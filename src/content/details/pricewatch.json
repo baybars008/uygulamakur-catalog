@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Track your competitors' prices, see every rival move logged in your price-change feed, and let repricing rules react before you lose a sale.",
+    "about": [
+      "Online sellers often lose a sale simply because a rival's price moved and nobody noticed in time. Pricewatch watches a set of competitor stores, logs every price change as it happens, and shows where your own price sits against theirs on a cheapest / mid / most-expensive scale.",
+      "Repricing rules can react automatically, for example matching the lowest competitor price minus a margin, or never going below cost plus a fixed markup. The dashboard opens with sample products, four competitors and a price-change feed already loaded, so you can explore the whole workflow before connecting a pricing data provider and your own store."
+    ],
+    "features": [
+      {
+        "title": "Competitor price tracking",
+        "text": "Watch a set of rival stores and see every price move logged as it happens."
+      },
+      {
+        "title": "Position at a glance",
+        "text": "A cheapest / mid / most-expensive pill shows where your price sits against tracked competitors for each product."
+      },
+      {
+        "title": "Price-change feed",
+        "text": "See who changed what price and when, across every tracked competitor."
+      },
+      {
+        "title": "Price history",
+        "text": "Open a product to see its full price history against competitors over time."
+      },
+      {
+        "title": "Repricing rules",
+        "text": "Set rules such as matching the lowest competitor price minus a margin, or a floor at cost plus a markup."
+      },
+      {
+        "title": "Store sync, when connected",
+        "text": "Connect Shopify or WooCommerce so your own catalog and prices sync automatically instead of being entered by hand."
+      }
+    ],
+    "audience": [
+      "E-commerce sellers watching rivals",
+      "Marketplace sellers competing on price",
+      "Small retail chains with an online store",
+      "Agencies managing pricing for several stores"
+    ],
+    "plans": "Starter: $49/month · Growth: $149/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Rakip fiyatlarını izleyin, her hareketi fiyat değişikliği akışında görün, repricing kuralları satışı kaybetmeden devreye girsin.",
+    "about": [
+      "Çevrimiçi satıcılar çoğu zaman bir satışı sadece rakibin fiyatı değiştiği için, fark etmeden kaybeder. Pricewatch belirlediğiniz rakip mağazaları izler, her fiyat değişikliğini anında kaydeder ve kendi fiyatınızın en ucuz / orta / en pahalı ölçeğinde nerede durduğunu gösterir.",
+      "Repricing kuralları otomatik tepki verebilir: örneğin en düşük rakip fiyatı belirli bir marj altına eşitlemek ya da maliyetin üzerine sabit bir kâr payı eklemenin altına asla inmemek. Panel örnek ürünler, dört rakip ve hazır bir fiyat değişikliği akışıyla gelir; kendi mağazanızı ve bir fiyat verisi sağlayıcısını bağlamadan önce bütün akışı görebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Rakip fiyat takibi",
+        "text": "Belirlediğiniz rakip mağazaları izleyin, her fiyat hareketini anında kaydedilmiş görün."
+      },
+      {
+        "title": "Konum tek bakışta",
+        "text": "En ucuz / orta / en pahalı etiketi, her ürün için fiyatınızın rakiplere göre nerede durduğunu gösterir."
+      },
+      {
+        "title": "Fiyat değişikliği akışı",
+        "text": "Hangi rakibin hangi fiyatı ne zaman değiştirdiğini tek akışta görün."
+      },
+      {
+        "title": "Fiyat geçmişi",
+        "text": "Bir ürünü açın, rakiplere kıyasla zaman içindeki tüm fiyat geçmişini görün."
+      },
+      {
+        "title": "Repricing kuralları",
+        "text": "En düşük rakip fiyatı belirli bir marj altına eşitlemek ya da maliyet artı kâr payı tabanı gibi kurallar kurun."
+      },
+      {
+        "title": "Bağlandığında mağaza senkronu",
+        "text": "Shopify ya da WooCommerce bağlayın; kendi kataloğunuz ve fiyatlarınız elle girmeden otomatik senkronlansın."
+      }
+    ],
+    "audience": [
+      "Rakiplerini izleyen e-ticaret satıcıları",
+      "Fiyat rekabeti yaşayan pazaryeri satıcıları",
+      "Online mağazası olan küçük perakende zincirleri",
+      "Birden çok mağazanın fiyatını yöneten ajanslar"
+    ],
+    "plans": "Starter: 49 $/ay · Growth: 149 $/ay · Scale: teklif alınır"
+  }
+}

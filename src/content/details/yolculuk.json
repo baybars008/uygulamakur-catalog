@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Turn a travel request into a day-by-day itinerary the client approves from their own phone, with deposits and commission tracked.",
+    "about": [
+      "An independent travel advisor or a small tour agency usually runs on WhatsApp threads, Instagram DMs, a spreadsheet of supplier prices and a Word document that becomes the client's itinerary. A missed option deadline or a forgotten remaining payment is money lost. Yolculuk takes the request from a form or WhatsApp, opens a client file, and builds a day-by-day draft itinerary from your notes.",
+      "Flight, hotel and transfer line items carry their own cost, sale price and option date, and the client gets a polished itinerary page under your own name. Deposits, remaining payments, option deadlines, passport validity and a post-trip follow-up message all sit on one calendar, while profit and supplier commission roll up into a monthly report."
+    ],
+    "features": [
+      {
+        "title": "Request to client file",
+        "text": "Turns a form or WhatsApp request into a client file with notes, instead of a thread you have to scroll back through."
+      },
+      {
+        "title": "Day-by-day itinerary builder",
+        "text": "Builds a draft itinerary from short notes like \"5 nights Rome + Florence, honeymoon,\" covering 28 cities out of the box."
+      },
+      {
+        "title": "Client itinerary page",
+        "text": "Clients see a branded, day-by-day itinerary page with total cost and payment schedule, printable as a clean A4 PDF, with cost and commission never shown."
+      },
+      {
+        "title": "Deposit and payment calendar",
+        "text": "Tracks deposits, remaining balance, option deadlines and passport-validity dates together on one calendar."
+      },
+      {
+        "title": "Profit and commission report",
+        "text": "Line-item profit and supplier commission roll up into a monthly report, with manually entered exchange rates."
+      },
+      {
+        "title": "Works without any key",
+        "text": "Runs fully client-side with a seeded demo office; add an Anthropic key only if you want the AI to draft itinerary text instead of the built-in template engine."
+      }
+    ],
+    "audience": [
+      "Independent travel advisors",
+      "Honeymoon and pilgrimage (umrah/hajj) consultants",
+      "Small tour and travel agencies",
+      "Agencies arranging corporate or trade-fair trips"
+    ],
+    "plans": "Free (10 requests/month) · Advisor 349 TL/month · Agency 899 TL/month (5 users)"
+  },
+  "tr": {
+    "lead": "Talebi gün gün bir programa çevirin, müşteri kendi telefonundan onaylasın; kapora ve komisyon takipte kalsın.",
+    "about": [
+      "Bağımsız bir seyahat danışmanı ya da küçük bir acente genelde WhatsApp yazışmaları, Instagram DM'leri, bir Excel fiyat tablosu ve müşteriye giden programa dönüşen bir Word dosyasıyla çalışır. Kaçırılan bir opsiyon tarihi ya da unutulan bir kalan ödeme kaybedilen paradır. Yolculuk talebi formdan ya da WhatsApp'tan alır, bir müşteri kartı açar, notlarınızdan gün gün taslak bir program çıkarır.",
+      "Uçuş, otel ve transfer kalemleri kendi maliyet, satış fiyatı ve opsiyon tarihini taşır; müşteriye kendi adınızla hazırlanmış bir program sayfası gider. Kapora, kalan ödeme, opsiyon bitiş tarihleri, pasaport geçerliliği ve seyahat sonrası bir nasıldı mesajı tek takvimde durur; kâr ve tedarikçi komisyonu aylık rapora çıkar."
+    ],
+    "features": [
+      {
+        "title": "Talepten müşteri kartına",
+        "text": "Form ya da WhatsApp talebini geri sarmanız gereken bir sohbet yerine notlu bir müşteri kartına çevirir."
+      },
+      {
+        "title": "Gün gün program oluşturucu",
+        "text": "\"5 gece Roma + Floransa, balayı\" gibi kısa bir nottan taslak program çıkarır; 28 şehir için hazır yer listesi içerir."
+      },
+      {
+        "title": "Müşteri program sayfası",
+        "text": "Müşteri kendi adınızla hazırlanmış, gün gün program, toplam tutar ve ödeme takvimi gösteren, A4 olarak yazdırılabilen bir sayfa görür; maliyet ve komisyon hiç görünmez."
+      },
+      {
+        "title": "Kapora ve ödeme takvimi",
+        "text": "Kapora, kalan bakiye, opsiyon bitiş tarihleri ve pasaport geçerlilik tarihlerini tek takvimde birlikte izler."
+      },
+      {
+        "title": "Kâr ve komisyon raporu",
+        "text": "Kalem bazlı kâr ve tedarikçi komisyonu, elle girilen döviz kuruyla aylık bir rapora dönüşür."
+      },
+      {
+        "title": "Anahtarsız tam çalışır",
+        "text": "Tohumlu bir demo ofisle tamamen tarayıcıda çalışır; taslak program metnini yapay zekânın yazmasını isterseniz Anthropic anahtarı eklemeniz yeterli, yoksa şablon motoru yazar."
+      }
+    ],
+    "audience": [
+      "Bağımsız seyahat danışmanları",
+      "Balayı ve umre/hac danışmanları",
+      "Küçük tur ve seyahat acenteleri",
+      "Kurumsal ya da fuar gezisi düzenleyen ofisler"
+    ],
+    "plans": "Ücretsiz (ayda 10 talep) · Danışman 349 TL/ay · Acente 899 TL/ay (5 kullanıcı)"
+  }
+}

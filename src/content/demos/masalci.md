@@ -1,5 +1,5 @@
 ---
-name: "Masalci"
+name: "Masalcı"
 type: "kit"
 category: "SaaS Kit"
 description: "Personalized, narrated bedtime stories and books using your child's name."

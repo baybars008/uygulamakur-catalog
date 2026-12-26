@@ -1,5 +1,5 @@
 ---
-name: "Armagan"
+name: "Armağan"
 type: "kit"
 category: "SaaS Kit"
 description: "Gift registry and contribution pool for weddings, engagements, trousseaus and baby showers."

@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "A single-phone party game where one player is secretly the spy, with Turkish word packs for every occasion.",
+    "about": [
+      "One phone passes around the table. Everyone sees a secret word except the spy, who sees nothing, just a hint, or a close-but-different word, depending on the mode. Players take turns describing the word in one word each, the table discusses, then votes on who the spy is. If the spy is caught but guesses the word correctly, the spy still wins.",
+      "Casus Kim is built around Turkish words and categories from the ground up, 13 ready packs covering cities, 90s nostalgia, school life, food and more, rather than a translated word list. A business mode lets a cafe, agency or school print QR-coded table cards so a whole group can join an organized game night."
+    ],
+    "features": [
+      {
+        "title": "Three ways to play",
+        "text": "Classic (the spy just knows they're the spy), hinted (the spy sees a category and a hint word), and close-word (the spy gets a similar word without knowing they're the spy)."
+      },
+      {
+        "title": "13 Turkish word packs",
+        "text": "Hundreds of hand-written words across categories like cities, 90s nostalgia, school and food, each with its own hint and close-word pair."
+      },
+      {
+        "title": "Secret or quick voting",
+        "text": "Vote secretly as the phone passes around the table, or vote as a group out loud; a tie triggers a single re-vote among the tied players."
+      },
+      {
+        "title": "Full-screen timer with sound",
+        "text": "A seven-segment countdown with a beep and vibration in the last ten seconds, and a wake lock that keeps the screen from dimming mid-game."
+      },
+      {
+        "title": "Shareable and custom packs",
+        "text": "Write your own word pack and share it as a link or QR code, or load one someone else shared with a code."
+      },
+      {
+        "title": "Business mode with printable table cards",
+        "text": "A cafe, company event or school sets the table count and pack, then prints A4 table cards with a QR code that drops players straight into the game."
+      }
+    ],
+    "audience": [
+      "Friend groups and families on game night",
+      "Cafes and board game cafes",
+      "Company team-building events",
+      "Schools running group activities"
+    ],
+    "plans": "Free base game · Premium word packs 49 TL one-time or 99 TL/year"
+  },
+  "tr": {
+    "lead": "Tek telefonla oynanan, gizli casusu bulmaya çalıştığınız parti oyunu; Türkçe kelime paketleriyle.",
+    "about": [
+      "Masada tek telefon dolaşır. Herkes gizli kelimeyi görür, casus görmez; moduna göre yalnızca bir ipucu ya da yakın ama farklı bir kelime görür. Oyuncular sırayla kelimeyi birer kelimeyle anlatır, masa tartışır, sonra casusun kim olduğuna oy verir. Casus yakalansa bile kelimeyi doğru tahmin ederse yine kazanır.",
+      "Casus Kim sıfırdan Türkçe kelime ve kategori üzerine kurulu: şehirler, 90'lar nostaljisi, okul hayatı, yemek gibi 13 hazır paket, çeviri bir kelime listesi değil. Organizatör modu kafelerin, ajansların ve okulların QR'lı masa kartları basıp kalabalık bir grubu düzenli bir oyun gecesine katmasını sağlar."
+    ],
+    "features": [
+      {
+        "title": "Üç oynanış modu",
+        "text": "Klasik (casus yalnızca casus olduğunu bilir), ipuçlu (casus kategori ve bir ipucu kelime görür), çift kelime (casus olduğunu bilmeden yakın bir kelime görür)."
+      },
+      {
+        "title": "13 Türkçe kelime paketi",
+        "text": "Şehirler, 90'lar nostaljisi, okul ve yemek gibi kategorilerde yüzlerce elle yazılmış kelime, her birinin kendi ipucu ve yakın kelime eşiyle."
+      },
+      {
+        "title": "Gizli ya da hızlı oylama",
+        "text": "Telefon masada dolaşırken gizlice oy ver ya da masa sesli karar versin; beraberlikte yalnızca berabere kalanlar arasında bir kez yeniden oylanır."
+      },
+      {
+        "title": "Sesli tam ekran sayaç",
+        "text": "Yedi parçalı geri sayım, son on saniyede bip sesi ve titreşim, oyun boyunca ekranın kararmasını önleyen bir kilit."
+      },
+      {
+        "title": "Paylaşılabilir ve özel paketler",
+        "text": "Kendi kelime paketinizi yazın, bağlantı ya da QR olarak paylaşın; başkasının paylaştığı paketi bir kodla içeri alın."
+      },
+      {
+        "title": "Yazdırılabilir masa kartlı organizatör modu",
+        "text": "Kafe, şirket etkinliği ya da okul masa sayısını ve paketi seçer; oyuncuları doğrudan oyuna düşüren QR'lı A4 masa kartları basılır."
+      }
+    ],
+    "audience": [
+      "Oyun gecesi yapan arkadaş grupları ve aileler",
+      "Kafeler ve kutu oyun kafeleri",
+      "Şirket ekip etkinlikleri",
+      "Grup etkinliği yapan okullar"
+    ],
+    "plans": "Ücretsiz temel oyun · Premium paketler 49 TL tek seferlik ya da 99 TL/yıl"
+  }
+}

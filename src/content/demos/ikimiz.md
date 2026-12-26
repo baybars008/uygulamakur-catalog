@@ -1,5 +1,5 @@
 ---
-name: "Ikimiz"
+name: "İkimiz"
 type: "kit"
 category: "SaaS Kit"
 description: "A shared memory page for couples with yearly story cards."

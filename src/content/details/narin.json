@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Paste a skincare ingredient list and see which ingredients are worth caution during pregnancy or breastfeeding, and why.",
+    "about": [
+      "Pregnant and breastfeeding users paste an ingredient list (INCI) or photograph a label, and Narin marks each ingredient as avoid, caution and ask your doctor, generally fine, or unknown, with a short reason, the type of source behind that reason, and an alternative ingredient type where relevant.",
+      "It is explicit that this is not medical advice: every result carries a note to check with your doctor or pharmacist, and an ingredient it can't classify is never marked as fine. A closet lets you save products and re-check them automatically as your pregnancy week changes."
+    ],
+    "features": [
+      {
+        "title": "Ingredient-list checker",
+        "text": "Paste a comma or line-separated ingredient list and get a per-ingredient verdict with its reasoning."
+      },
+      {
+        "title": "Photo-to-text label reading",
+        "text": "Photograph a label and the text is read on your own device, with a chance to correct it before checking."
+      },
+      {
+        "title": "Separate pregnancy and breastfeeding logic",
+        "text": "The two states are evaluated separately, and the riskiest ingredient found decides the product's overall verdict."
+      },
+      {
+        "title": "A 292-ingredient encyclopedia",
+        "text": "Searchable by INCI name, Turkish name or synonym, filterable by category and by pregnancy or breastfeeding status."
+      },
+      {
+        "title": "Your product closet",
+        "text": "Saved products get re-evaluated automatically when you switch between pregnancy and breastfeeding mode."
+      },
+      {
+        "title": "Doctor-question list",
+        "text": "Builds a list of things to ask your dermatologist from your saved products, tied to your estimated due date and week."
+      }
+    ],
+    "audience": [
+      "Pregnant and breastfeeding users",
+      "Pharmacies and dermocosmetic stores offering it at the counter",
+      "Prenatal educators and childbirth classes",
+      "Obstetrics clinics under their own branding"
+    ],
+    "plans": "79 TL/month or a 399 TL pregnancy package (9 months); white-label pricing for institutions on request"
+  },
+  "tr": {
+    "lead": "Kozmetik içerik listesini yapıştırın, hamilelik ya da emzirmede hangi içeriğe dikkat edilmesi gerektiğini ve nedenini görün.",
+    "about": [
+      "Hamile ya da emziren kullanıcı içerik listesini (INCI) yapıştırır ya da etiketi fotoğraflar; Narin her içeriği kaçınılması önerilir, dikkat/hekime danış, genel olarak uygun ya da bilinmiyor diye işaretler; kısa gerekçesini, kaynak türünü ve varsa alternatif içerik türünü gösterir.",
+      "Tıbbi tavsiye olmadığı açıkça belirtilir: her sonuçta hekimine ya da eczacına danış notu durur, sınıflandıramadığı içerik asla uygun sayılmaz. Dolap özelliği ürünleri kaydeder ve gebelik haftanız değiştikçe otomatik yeniden değerlendirir."
+    ],
+    "features": [
+      {
+        "title": "İçerik listesi kontrolü",
+        "text": "Virgül ya da satırla ayrılmış içerik listesini yapıştırın, her içerik için gerekçeli bir karar alın."
+      },
+      {
+        "title": "Fotoğraftan etiket okuma",
+        "text": "Etiketi fotoğraflayın, metin cihazınızda okunur; kontrol öncesi düzeltme şansınız olur."
+      },
+      {
+        "title": "Ayrı hamilelik ve emzirme mantığı",
+        "text": "İki durum ayrı değerlendirilir; bulunan en riskli içerik ürünün genel kararını belirler."
+      },
+      {
+        "title": "292 içeriklik ansiklopedi",
+        "text": "INCI adı, Türkçe ad ya da eş anlamlısıyla aranır; kategoriye ve hamilelik/emzirme durumuna göre filtrelenir."
+      },
+      {
+        "title": "Ürün dolabınız",
+        "text": "Kaydedilen ürünler, hamilelik ve emzirme modu arasında geçiş yaptığınızda otomatik yeniden değerlendirilir."
+      },
+      {
+        "title": "Hekime soru listesi",
+        "text": "Kaydettiğiniz ürünlerden, tahmini doğum tarihinize ve haftanıza bağlı bir dermatoloğa soru listesi çıkarır."
+      }
+    ],
+    "audience": [
+      "Hamile ve emziren kullanıcılar",
+      "Tezgâhta sunan eczaneler ve dermokozmetik mağazaları",
+      "Gebe okulları ve doğuma hazırlık eğitmenleri",
+      "Kendi markasıyla kullanan kadın doğum klinikleri"
+    ],
+    "plans": "79 TL/ay ya da 399 TL hamilelik paketi (9 ay); kurumlara görüşmeyle beyaz etiket fiyatı"
+  }
+}

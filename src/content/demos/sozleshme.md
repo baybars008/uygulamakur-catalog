@@ -1,5 +1,5 @@
 ---
-name: "Sozlesme"
+name: "Sözleşme"
 type: "kit"
 category: "Business SaaS"
 description: "Ready-made contract templates, no lawyer needed."

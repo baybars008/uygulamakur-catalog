@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Turn your knowledge into an e-book: chapter plan, draft, cover design, PDF and EPUB.",
+    "about": [
+      "Dietitians, coaches and trainers answer the same questions in DMs every day and keep meaning to turn that knowledge into a free lead magnet or a book to sell, but get stuck at a blank page, then at page layout and cover design, then at exporting a real file. Dizgi walks through all of it: topic and notes, a chapter plan, drafts built only from what you actually wrote, a theme and cover, then PDF and EPUB.",
+      "Nothing is invented: drafts come only from your own notes, and anything missing is left as a visible yellow placeholder instead of a made-up statistic or case. Health, finance and legal topics get an automatic 'consult a professional' note. The result also comes with sales page copy, an Instagram bio line and a DM message ready to send."
+    ],
+    "features": [
+      {
+        "title": "Topic to chapter plan",
+        "text": "Describe your topic, audience and notes, and get a chapter plan you can reorder and edit."
+      },
+      {
+        "title": "Draft from your own notes only",
+        "text": "Chapter drafts are built from what you wrote, with a visible placeholder wherever something is missing instead of an invented fact."
+      },
+      {
+        "title": "Six page themes, A5/A4",
+        "text": "Each theme pairs its own fonts and chapter opening style, measured and paginated like a real book."
+      },
+      {
+        "title": "Cover designer",
+        "text": "Eight cover layouts and color options, your title, subtitle, author name and your own image if you have one."
+      },
+      {
+        "title": "PDF and EPUB 3 export",
+        "text": "Download a page-numbered PDF, a real EPUB 3 file, and a cover PNG."
+      },
+      {
+        "title": "Sales copy included",
+        "text": "Get sales page text, an Instagram bio line and a ready-to-send DM message for the finished book."
+      }
+    ],
+    "audience": [
+      "Coaches and dietitians",
+      "Trainers and consultants",
+      "Instagram experts and content creators",
+      "Agencies offering white-label e-books to clients"
+    ],
+    "plans": "249 TL/month · 149 TL per book · agency/white-label custom quote"
+  },
+  "tr": {
+    "lead": "Bilginizi e-kitaba çevirin: bölüm planı, taslak, kapak tasarımı, PDF ve EPUB.",
+    "about": [
+      "Diyetisyen, koç ve eğitmen her gün DM'de aynı soruları yanıtlar ve bu bilgiyi bir gün ücretsiz rehbere ya da satılık kitaba çevirmeyi düşünür; ama boş sayfada, sonra Canva'da sayfa düzeni ve kapakta, sonra gerçek bir dosya çıkarmakta takılır kalır. Dizgi bütün bu adımları birbirine bağlar: konu ve notlar, bölüm planı, yalnızca yazdıklarınızdan kurulan taslaklar, tema ve kapak, ardından PDF ve EPUB.",
+      "Hiçbir şey uydurulmaz: taslaklar yalnızca sizin notlarınızdan kurulur, eksik olan yer sarı bir yer tutucuyla görünür kalır, uydurma istatistik ya da vaka eklenmez. Sağlık, finans ve hukuk konularında otomatik \"uzmanına danış\" notu eklenir. Çıktıyla birlikte satış sayfası metni, Instagram bio cümlesi ve gönderilmeye hazır bir DM mesajı da gelir."
+    ],
+    "features": [
+      {
+        "title": "Konudan bölüm planına",
+        "text": "Konunuzu, hedef okurunuzu ve notlarınızı yazın, sırasını değiştirip düzenleyebileceğiniz bir bölüm planı alın."
+      },
+      {
+        "title": "Yalnızca kendi notlarınızdan taslak",
+        "text": "Bölüm taslakları yazdıklarınızdan kurulur; eksik yerde uydurma bilgi yerine görünür sarı yer tutucu kalır."
+      },
+      {
+        "title": "Altı sayfa teması, A5/A4",
+        "text": "Her temanın kendi font eşleşmesi ve bölüm açılış stili var; gerçek bir kitap gibi ölçülerek sayfalanır."
+      },
+      {
+        "title": "Kapak tasarımcısı",
+        "text": "Sekiz kapak kalıbı ve renk seçeneği; başlığınız, alt başlığınız, yazar adınız ve varsa kendi görseliniz."
+      },
+      {
+        "title": "PDF ve EPUB 3 çıktısı",
+        "text": "Sayfa numaralı PDF, gerçek bir EPUB 3 dosyası ve kapak PNG'si indirin."
+      },
+      {
+        "title": "Hazır satış metni",
+        "text": "Bitmiş kitap için satış sayfası metni, Instagram bio cümlesi ve gönderilmeye hazır bir DM mesajı alın."
+      }
+    ],
+    "audience": [
+      "Koçlar ve diyetisyenler",
+      "Eğitmenler ve danışmanlar",
+      "Instagram uzmanları ve içerik üreticileri",
+      "Müşterilerine beyaz etiket e-kitap sunan ajanslar"
+    ],
+    "plans": "249 TL/ay · kitap başı 149 TL · ajans/beyaz etiket için teklif"
+  }
+}

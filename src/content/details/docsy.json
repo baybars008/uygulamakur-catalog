@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A documentation platform where you write in Markdown, generate an API reference, version your docs and publish them in one click.",
+    "about": [
+      "Developer-facing companies need docs that are easy to keep current. Docsy gives you a content tree of Markdown/MDX pages, a live editor preview and a published-site preview, so writers can see exactly what readers will get before anything goes live.",
+      "The dashboard also tracks what's working: top pages, the terms people search for, and the no-result searches that reveal content gaps. Docs can sync two-way with your GitHub repo, so edits follow the same pull-request flow as your code."
+    ],
+    "features": [
+      {
+        "title": "Markdown/MDX editor",
+        "text": "Write pages in Markdown or MDX and preview them exactly as they'll appear on the published site."
+      },
+      {
+        "title": "Versions widget",
+        "text": "The dashboard lists each live version (current, previous, beta) with its page count, so you see what's published where."
+      },
+      {
+        "title": "Instant search on the published site",
+        "text": "Readers get fast, built-in search on your published docs site; connect Algolia if you want an external index instead."
+      },
+      {
+        "title": "GitHub docs-as-code sync",
+        "text": "Keep your docs in your Git repo and edit them through the same pull-request flow as your code."
+      },
+      {
+        "title": "One-click publishing",
+        "text": "Publish the docs site to a global CDN with your own custom domain and SSL."
+      },
+      {
+        "title": "Content analytics",
+        "text": "See your top pages, what people search for, and which searches return nothing so you know what to write next."
+      }
+    ],
+    "audience": [
+      "SaaS and API companies",
+      "Developer tools teams",
+      "Technical writers",
+      "Product teams documenting internal APIs"
+    ],
+    "plans": "Hobby: free · Pro: $24/month · Team: on request"
+  },
+  "tr": {
+    "lead": "Markdown ile yazdığınız, API referansı üreten, sürümleyen ve tek tıkla yayınlayan bir dokümantasyon platformu.",
+    "about": [
+      "Geliştiricilere hizmet eden şirketlerin dokümantasyonu güncel tutması kolay olmalı. Docsy size Markdown/MDX sayfalarından oluşan bir içerik ağacı, canlı düzenleyici önizlemesi ve yayın önizlemesi sunar; yazarlar yayına almadan önce okuyucunun göreceği hali tam olarak görür.",
+      "Panel ayrıca neyin işe yaradığını takip eder: en çok okunan sayfalar, aranan terimler ve sonuç vermeyen aramalar (içerik boşlukları). Dokümanlar GitHub deponuzla iki yönlü senkronize olabilir; düzenlemeler kodunuzla aynı pull-request akışından geçer."
+    ],
+    "features": [
+      {
+        "title": "Markdown/MDX düzenleyici",
+        "text": "Sayfaları Markdown ya da MDX ile yazın, yayındaki haliyle birebir önizleyin."
+      },
+      {
+        "title": "Sürümler widget'ı",
+        "text": "Panel her canlı sürümü (güncel, önceki, beta) sayfa sayısıyla listeler; neyin nerede yayında olduğunu görürsünüz."
+      },
+      {
+        "title": "Yayındaki sitede anlık arama",
+        "text": "Okuyucu yayındaki doküman sitenizde kutudan çıkmış hızlı arama alır; isterseniz harici bir indeks için Algolia bağlayın."
+      },
+      {
+        "title": "GitHub ile kod-gibi doküman",
+        "text": "Dokümanları Git deponuzda tutun, kodunuzla aynı pull-request akışıyla düzenleyin."
+      },
+      {
+        "title": "Tek tıkla yayın",
+        "text": "Doküman sitesini kendi alan adınız ve SSL ile küresel bir CDN'e yayınlayın."
+      },
+      {
+        "title": "İçerik analitiği",
+        "text": "En çok okunan sayfaları, aranan terimleri ve sonuçsuz aramaları görün, sırada ne yazacağınızı bilin."
+      }
+    ],
+    "audience": [
+      "SaaS ve API şirketleri",
+      "Geliştirici araçları ekipleri",
+      "Teknik yazarlar",
+      "Kendi API'sini belgeleyen ürün ekipleri"
+    ],
+    "plans": "Hobby: ücretsiz · Pro: 24 $/ay · Team: teklif alınır"
+  }
+}

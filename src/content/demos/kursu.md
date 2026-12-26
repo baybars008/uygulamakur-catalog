@@ -1,5 +1,5 @@
 ---
-name: "Kursu"
+name: "Kürsü"
 type: "kit"
 category: "Consumer App"
 description: "Online course and membership platform."

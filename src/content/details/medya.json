@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A living media kit and rate card creators can share as one polished link whenever a brand asks for numbers.",
+    "about": [
+      "Instead of rebuilding a deck every time a brand reaches out, Medya keeps your audience stats, past brand deals and current pricing in one place that updates as you edit it, rather than going stale the week after you send it.",
+      "The shareable media kit page is what brands actually open, while your own view breaks out deal history with results and a rate card with your working terms, so you quote the same numbers every time."
+    ],
+    "features": [
+      {
+        "title": "Overview dashboard",
+        "text": "Your stats, audience breakdown and recent deals and rates at a glance."
+      },
+      {
+        "title": "Shareable media kit page",
+        "text": "A single polished link that brands open instead of a PDF deck you have to rebuild."
+      },
+      {
+        "title": "Brand deal history",
+        "text": "Past collaborations logged with their results, so you can point to proof when proposing a new one."
+      },
+      {
+        "title": "Rate card",
+        "text": "Your pricing by format alongside your working terms, kept in one editable place."
+      },
+      {
+        "title": "Audience stats",
+        "text": "A summary of who follows you, shown next to your rates so brands see reach and price together."
+      },
+      {
+        "title": "Settings for your profile",
+        "text": "Keep your brand details and account settings separate from the kit brands actually see."
+      }
+    ],
+    "audience": [
+      "Influencers and content creators",
+      "Creators who reach out to brands directly"
+    ],
+    "plans": "Starter: free · Creator: $19/month · Studio: $49/month"
+  },
+  "tr": {
+    "lead": "Markalar rakam istediğinde tek bir düzenli bağlantıyla paylaşacağınız, güncel kalan medya kiti ve rate card.",
+    "about": [
+      "Her marka yazdığında sunumu yeniden hazırlamak yerine, Medya kitle istatistiklerinizi, geçmiş marka işbirliklerinizi ve güncel fiyatlarınızı tek yerde tutar; siz düzenledikçe güncellenir, gönderdikten bir hafta sonra eskimez.",
+      "Markaların açtığı paylaşılabilir medya kiti sayfası ayrı durur; kendi görünümünüzde ise geçmiş işbirlikleri sonuçlarıyla, rate card ise çalışma koşullarınızla listelenir; her teklifte aynı rakamları verirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Genel bakış paneli",
+        "text": "İstatistikleriniz, kitle dağılımınız, son işbirlikleri ve fiyatlarınız tek bakışta."
+      },
+      {
+        "title": "Paylaşılabilir medya kiti sayfası",
+        "text": "Her seferinde yeniden hazırlamanız gereken bir sunum yerine, markaların açtığı tek bir düzenli bağlantı."
+      },
+      {
+        "title": "Marka işbirliği geçmişi",
+        "text": "Geçmiş işbirlikleri sonuçlarıyla kaydedilir; yeni bir teklifte kanıt olarak gösterilir."
+      },
+      {
+        "title": "Rate card",
+        "text": "Formata göre fiyatlarınız, çalışma koşullarınızla birlikte tek düzenlenebilir yerde."
+      },
+      {
+        "title": "Kitle istatistikleri",
+        "text": "Sizi takip edenlerin özeti, fiyatlarınızın yanında gösterilir; marka erişim ve fiyatı birlikte görür."
+      },
+      {
+        "title": "Profil ayarları",
+        "text": "Marka bilgileriniz ve hesap ayarlarınız, markaların gördüğü kitten ayrı tutulur."
+      }
+    ],
+    "audience": [
+      "Influencer'lar ve içerik üreticileri",
+      "Marka işbirliğini kendisi teklif eden yaratıcılar"
+    ],
+    "plans": "Starter: ücretsiz · Creator: 19 $/ay · Studio: 49 $/ay"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Register runners, hand out bib numbers, time the finish line and publish results, all from one link.",
+    "about": [
+      "Running a race, trail event or club training session usually means a tangled mix of registration forms, bank transfer screenshots, a WhatsApp group and a stopwatch. Parkur sets the whole thing up as one event: distances, age groups, capacity, early pricing, t-shirt sizes and a liability waiver, shared through a single registration link.",
+      "Participants register from their phone and get a QR card with their bib number right away. On race day, the kit table looks them up by number or name, and at the finish line a staff member types the bib and hits enter; results sort themselves by category, gender and age group, and each finisher can download a certificate."
+    ],
+    "features": [
+      {
+        "title": "Event setup with waivers",
+        "text": "Distances, age groups, capacity, early pricing, t-shirt sizes and a health/liability waiver, all in one event form."
+      },
+      {
+        "title": "Self-serve registration",
+        "text": "Participants register from their phone and get a QR participant card with their bib number instantly."
+      },
+      {
+        "title": "Kit pickup and bib assignment",
+        "text": "Bibs are auto-assigned by distance range; kit pickup looks participants up by number or name."
+      },
+      {
+        "title": "Live finish-line timing",
+        "text": "A large-button finish screen where a tap and enter logs a finish time, with warnings for duplicate or unregistered bibs."
+      },
+      {
+        "title": "Automatic results sorting",
+        "text": "Results sort by overall, gender and age-group placement with pace, the moment a finish is logged."
+      },
+      {
+        "title": "Downloadable certificates and bib cards",
+        "text": "Each finisher gets a shareable result certificate and a QR bib card as an image."
+      }
+    ],
+    "audience": [
+      "Running clubs",
+      "Trail and cycling event organizers",
+      "Municipal and school sports events",
+      "Padel tournaments and corporate sports days"
+    ],
+    "plans": "Club free (up to 100 participants) · Organizer 15 TL per registration or 1.490 TL per event · custom corporate pricing"
+  },
+  "tr": {
+    "lead": "Koşucuyu kaydedin, göğüs numarası verin, bitiş çizgisini zamanlayın ve sonuçları yayınlayın, hepsi tek bağlantıdan.",
+    "about": [
+      "Bir koşu, trail ya da kulüp antrenmanı genelde dağınık bir kayıt formu, dekont ekran görüntüsü, WhatsApp grubu ve kronometre karmaşasıyla yürür. Parkur etkinliğin tamamını tek yerde kurar: mesafeler, yaş grupları, kontenjan, erken kayıt fiyatı, tişört bedeni ve sağlık beyanı, tek bir kayıt bağlantısıyla paylaşılır.",
+      "Katılımcı telefonundan kaydolur ve anında göğüs numaralı QR kartını alır. Yarış günü kit masası numara ya da isimle bulur; bitiş çizgisinde görevli numarayı yazıp Enter'a basar, sonuçlar kategori, cinsiyet ve yaş grubuna göre kendiliğinden sıralanır, her bitiren sertifikasını indirir."
+    ],
+    "features": [
+      {
+        "title": "Beyanlı etkinlik kurulumu",
+        "text": "Mesafeler, yaş grupları, kontenjan, erken kayıt fiyatı, tişört bedeni ve sağlık/feragat beyanı tek etkinlik formunda."
+      },
+      {
+        "title": "Kendi kendine kayıt",
+        "text": "Katılımcı telefonundan kaydolur, göğüs numaralı QR katılımcı kartını anında alır."
+      },
+      {
+        "title": "Kit teslim ve numara ataması",
+        "text": "Göğüs numaraları mesafe aralığına göre otomatik atanır; kit masası numara ya da isimle arar."
+      },
+      {
+        "title": "Canlı bitiş çizgisi zamanlaması",
+        "text": "Büyük tuşlu bitiş ekranında bir dokunuş ve Enter süreyi kaydeder; tekrar ya da kayıtsız numara uyarılır."
+      },
+      {
+        "title": "Otomatik sonuç sıralaması",
+        "text": "Bitiş kaydedilir kaydedilmez sonuçlar genel, cinsiyet ve yaş grubuna göre tempoyla sıralanır."
+      },
+      {
+        "title": "İndirilebilir sertifika ve göğüs no kartı",
+        "text": "Her bitiren paylaşılabilir bir sonuç sertifikası ve QR'lı göğüs numarası görseli alır."
+      }
+    ],
+    "audience": [
+      "Koşu kulüpleri",
+      "Trail ve bisiklet organizatörleri",
+      "Belediye ve okul spor etkinlikleri",
+      "Padel turnuvaları ve kurumsal spor günleri"
+    ],
+    "plans": "Kulüp ücretsiz (100 katılımcıya kadar) · Organizatör 15 TL/kayıt ya da 1.490 TL/etkinlik · kurumsal teklif"
+  }
+}

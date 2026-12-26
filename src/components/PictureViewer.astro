@@ -1,0 +1,58 @@
+---
+import { ui, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const t = ui[Astro.props.lang];
+---
+
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-caption">
+  <img id="viewer-image" src="data:," alt="" />
+  <div class="viewer-bar">
+    <button type="button" data-step="-1" aria-label={t.picture_previous}>&lsaquo;</button>
+    <p id="viewer-caption" aria-live="polite"></p>
+    <button type="button" data-step="1" aria-label={t.picture_next}>&rsaquo;</button>
+    <button type="button" data-close aria-label={t.picture_close}>&times;</button>
+  </div>
+</dialog>
+
+<script>
+  const viewer = document.getElementById('viewer') as HTMLDialogElement;
+  const image = document.getElementById('viewer-image') as HTMLImageElement;
+  const caption = document.getElementById('viewer-caption') as HTMLParagraphElement;
+  // A picture that the page hides at this width is left out here too.
+  const visible = () =>
+    [...document.querySelectorAll<HTMLAnchorElement>('[data-picture]')].filter((link) => link.offsetParent);
+  let links: HTMLAnchorElement[] = [];
+  let current = 0;
+
+  function show(index: number) {
+    current = (index + links.length) % links.length;
+    const link = links[current];
+    image.src = link.href;
+    image.alt = link.dataset.caption ?? '';
+    caption.textContent = `${link.dataset.caption} (${current + 1}/${links.length})`;
+  }
+
+  document.addEventListener('click', (event) => {
+    const link = (event.target as Element).closest<HTMLAnchorElement>('[data-picture]');
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return;
+    event.preventDefault();
+    links = visible();
+    show(links.indexOf(link));
+    viewer.showModal();
+  });
+
+  viewer.addEventListener('click', (event) => {
+    const button = (event.target as Element).closest('button');
+    if (button?.dataset.step) show(current + Number(button.dataset.step));
+    else if (button || event.target === viewer) viewer.close();
+  });
+
+  viewer.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft') show(current - 1);
+    if (event.key === 'ArrowRight') show(current + 1);
+  });
+</script>

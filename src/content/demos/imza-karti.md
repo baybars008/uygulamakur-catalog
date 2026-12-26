@@ -1,5 +1,5 @@
 ---
-name: "Imza Karti"
+name: "İmza Kartı"
 type: "kit"
 category: "Business SaaS"
 description: "Professional email signature generator for Gmail and Outlook."

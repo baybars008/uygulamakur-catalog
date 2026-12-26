@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A cold email tool that connects unlimited mailboxes, warms them up automatically, and tracks replies in one unified inbox.",
+    "about": [
+      "Cold email mostly fails on deliverability: a new mailbox with no warmup lands in spam before it ever reaches an inbox. Reachly connects as many sender mailboxes as needed, warms each one with real-looking conversations, and rotates sending volume across them automatically.",
+      "Multi-step sequences with wait and condition steps stop the moment a lead replies, and every reply from every mailbox lands in one unified inbox, tagged by sentiment. SPF, DKIM and DMARC checks, a spam score and a mailbox health gauge keep deliverability visible at every step."
+    ],
+    "features": [
+      {
+        "title": "Unlimited mailboxes",
+        "text": "As many sender accounts as needed can be connected, with sending volume rotated and risk spread across them automatically."
+      },
+      {
+        "title": "Built-in warmup",
+        "text": "Each mailbox warms up through real-looking conversations, climbing reputation and staying out of spam before outreach begins."
+      },
+      {
+        "title": "Multi-step sequences",
+        "text": "Email, wait, condition and branch steps are built by drag-and-drop, and stop automatically the moment a reply lands."
+      },
+      {
+        "title": "Unified inbox",
+        "text": "Replies from every connected mailbox land in one stream, automatically tagged by sentiment."
+      },
+      {
+        "title": "A/B testing",
+        "text": "Subject line and body variants can be tested in parallel to prove the winner instead of guessing."
+      },
+      {
+        "title": "Deliverability dashboard",
+        "text": "SPF, DKIM and DMARC checks, a spam score and a mailbox health gauge are all visible at a glance."
+      }
+    ],
+    "audience": [
+      "Founders reaching their first customers without a sales team",
+      "Agencies running a separate mailbox set and report per client",
+      "Sales teams systematizing outbound with sequences and A/B tests",
+      "Local businesses sending personalized outreach for demos or partnerships"
+    ],
+    "plans": "Starter: free · Growth: $37/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Sınırsız posta kutusu bağlayan, bunları otomatik ısıtan ve tüm cevapları tek bir birleşik gelen kutusunda toplayan bir soğuk e-posta aracı.",
+    "about": [
+      "Soğuk e-posta çoğunlukla teslimatta başarısız olur: ısıtılmamış yeni bir posta kutusu, gelen kutusuna hiç ulaşmadan spam'e düşer. Reachly ihtiyaç kadar gönderen posta kutusu bağlar, her birini gerçek görünen konuşmalarla ısıtır ve gönderim hacmini aralarında otomatik döndürür.",
+      "Bekleme ve koşul adımlı çok adımlı diziler, bir lead cevap verdiği an otomatik durur; bağlı her posta kutusundan gelen cevaplar tek bir akışta, duyguya göre etiketlenmiş halde toplanır. SPF, DKIM ve DMARC denetimleri, bir spam skoru ve posta kutusu sağlık göstergesi her adımda teslimatı görünür tutar."
+    ],
+    "features": [
+      {
+        "title": "Sınırsız posta kutusu",
+        "text": "İhtiyaç kadar gönderen hesabı bağlanabilir, gönderim hacmi ve risk aralarında otomatik dağıtılır."
+      },
+      {
+        "title": "Yerleşik ısıtma",
+        "text": "Her posta kutusu gerçek görünen konuşmalarla ısınır, erişim başlamadan önce itibarı yükselir ve spam'den uzak durur."
+      },
+      {
+        "title": "Çok adımlı diziler",
+        "text": "E-posta, bekleme, koşul ve dallanma adımları sürükle-bırakla kurulur, bir cevap geldiği an otomatik durur."
+      },
+      {
+        "title": "Birleşik gelen kutusu",
+        "text": "Bağlı her posta kutusundan gelen cevaplar tek bir akışta, duyguya göre otomatik etiketlenmiş halde toplanır."
+      },
+      {
+        "title": "A/B testi",
+        "text": "Konu satırı ve gövde varyantları paralel test edilip tahmin yerine veriyle kazanan belirlenebilir."
+      },
+      {
+        "title": "Teslimat paneli",
+        "text": "SPF, DKIM ve DMARC denetimleri, bir spam skoru ve posta kutusu sağlık göstergesi tek bakışta görülür."
+      }
+    ],
+    "audience": [
+      "Satış ekibi olmadan ilk müşterilerine ulaşan kurucular",
+      "Her müşteriye ayrı posta kutusu seti ve rapor yürüten ajanslar",
+      "Soğuk e-posta gönderimini diziler ve A/B testleriyle düzene sokan satış ekipleri",
+      "Demo ya da iş birliği için kişiselleştirilmiş erişim gönderen yerel işletmeler"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 37 $/ay · Scale: teklif alınır"
+  }
+}

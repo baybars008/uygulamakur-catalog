@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Write a topic or paste existing text and get an Instagram or LinkedIn carousel, laid out in your own brand colors and fonts.",
+    "about": [
+      "Designing a carousel from scratch in a generic tool means picking the same colors and fonts over and over, splitting text into slides by hand, and starting over for every client if you run an agency. Kaydır writes the slide structure from a topic or a pasted piece of text (a blog post, a note, a video transcript) and lays it out using one of several templates in your saved brand kit.",
+      "Everything happens in a real drag-and-drop editor: move elements, resize text by dragging a corner, double-click to edit copy in place, and use alignment guides to keep slides consistent. When it's ready, export each slide as a PNG, the whole set as a ZIP, or a single PDF sized for LinkedIn documents."
+    ],
+    "features": [
+      {
+        "title": "Topic or text to slide structure",
+        "text": "Give it a topic or paste existing text and it splits the content into a cover, body slides with one idea each, and a closing call to action."
+      },
+      {
+        "title": "13 ready layouts",
+        "text": "Each template pairs a different font combination and layout style, from left-aligned minimal to magazine, notebook, or terminal-style slides."
+      },
+      {
+        "title": "Real drag-and-drop editor",
+        "text": "Move and resize elements, double-click to edit text in place, use alignment guides, and undo or redo freely while designing."
+      },
+      {
+        "title": "Multiple brand kits",
+        "text": "Save logo, colors, fonts, and handle per brand, useful for an agency managing several clients' carousels at once."
+      },
+      {
+        "title": "PNG, ZIP, or LinkedIn-ready PDF export",
+        "text": "Download each slide as PNG, the whole carousel as a ZIP, or a single PDF sized for posting as a LinkedIn document."
+      },
+      {
+        "title": "Optional AI slide writing, your own key",
+        "text": "With your own Anthropic API key, slide text is generated and structured by topic and tone; without one, a rule-based splitter breaks pasted text into slides so nothing is fabricated."
+      }
+    ],
+    "audience": [
+      "Content creators and coaches",
+      "Small businesses active on Instagram",
+      "Social media agencies managing multiple brands"
+    ],
+    "plans": "Creator 199 TL/month · Agency 690 TL/month"
+  },
+  "tr": {
+    "lead": "Konunuzu yazın ya da elinizdeki metni yapıştırın; markanızın renk ve fontlarıyla dizilmiş bir Instagram ya da LinkedIn karuseli çıksın.",
+    "about": [
+      "Genel bir araçta sıfırdan karusel tasarlamak her seferinde aynı renk ve fontu yeniden seçmek, metni elle slaytlara bölmek demektir; bir ajansta bu iş her müşteri için baştan tekrarlanır. Kaydır, bir konudan ya da yapıştırılmış bir metinden (blog yazısı, not, video dökümü) slayt yapısını yazar ve kayıtlı marka kitinizdeki şablonlardan biriyle diziler.",
+      "Her şey gerçek bir sürükle-bırak düzenleyicide biter: öğeleri taşıyın, köşeden tutup yazıyı büyütün, çift tıklayıp metni yerinde düzenleyin, hizalama kılavuzlarıyla slaytları tutarlı tutun. Hazır olduğunda her slaytı PNG, hepsini ZIP ya da LinkedIn belgesi boyutunda tek bir PDF olarak indirin."
+    ],
+    "features": [
+      {
+        "title": "Konudan ya da metinden slayt yapısı",
+        "text": "Bir konu verin ya da metin yapıştırın; içerik kapak, her biri tek fikir taşıyan içerik slaytları ve kapanış çağrısına bölünür."
+      },
+      {
+        "title": "13 hazır yerleşim",
+        "text": "Her şablon farklı bir font eşleşmesi ve düzen taşır; sola dayalı sade olandan dergi, defter ya da terminal tarzı slaytlara kadar."
+      },
+      {
+        "title": "Gerçek sürükle-bırak düzenleyici",
+        "text": "Öğeleri taşıyın, köşeden büyütün, çift tıklayıp yerinde yazın, hizalama kılavuzlarını kullanın, geri al ve yinele ile serbestçe düzenleyin."
+      },
+      {
+        "title": "Birden çok marka kiti",
+        "text": "Logo, renk, font ve kullanıcı adını marka başına kaydedin; birden çok müşterinin karuselini yöneten bir ajans için kullanışlıdır."
+      },
+      {
+        "title": "PNG, ZIP ya da LinkedIn'e hazır PDF",
+        "text": "Her slaytı PNG, tüm karuseli ZIP ya da LinkedIn belgesi olarak paylaşmak için tek bir PDF indirin."
+      },
+      {
+        "title": "Kendi anahtarınızla isteğe bağlı yapay zeka metni",
+        "text": "Kendi Anthropic API anahtarınızla slayt metni konuya ve tona göre yazılır; anahtar yoksa kural tabanlı bölücü yapıştırılan metni slaytlara ayırır, hiçbir bilgi uydurulmaz."
+      }
+    ],
+    "audience": [
+      "İçerik üreticileri ve koçlar",
+      "Instagram'da aktif KOBİ'ler",
+      "Birden çok markayı yöneten sosyal medya ajansları"
+    ],
+    "plans": "Üretici 199 TL/ay · Ajans 690 TL/ay"
+  }
+}

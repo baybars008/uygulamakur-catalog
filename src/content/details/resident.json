@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "An apartment and HOA management platform that collects dues, tracks maintenance requests and reaches every resident from one dashboard.",
+    "about": [
+      "Running a building usually means a scattered mix of a group chat, a spreadsheet and a lot of phone calls. Resident bills monthly dues per unit, lets residents pay by card, tracks partial payments and sends automatic reminders to overdue units, with every payment and balance change kept on an auditable record.",
+      "Maintenance requests move from open to in progress to resolved on one board, assigned to staff or an outside contractor, and a single announcement goes out by SMS, email and push at once, from a water outage to the annual general meeting, with a count of exactly how many residents it reached. Every unit's balance, payment history and amenity bookings are visible from one manager dashboard, in Turkish or English."
+    ],
+    "features": [
+      {
+        "title": "Dues collection",
+        "text": "Monthly dues are billed per unit, paid by card, and overdue units get an automatic reminder without any manual chasing."
+      },
+      {
+        "title": "Maintenance requests",
+        "text": "Residents file an issue in one tap, and it moves from open to assigned to resolved with every step on record."
+      },
+      {
+        "title": "Multi-channel announcements",
+        "text": "One message goes out by SMS, email and push at once, with a count of how many residents it actually reached."
+      },
+      {
+        "title": "Amenity booking",
+        "text": "Residents book their own slot for the gym, pool or party hall, with no risk of a double booking."
+      },
+      {
+        "title": "Document archive",
+        "text": "Bylaws, meeting minutes and the annual budget live in one archive that every resident can reach."
+      },
+      {
+        "title": "Per-unit payment & request history",
+        "text": "Open any unit to see its balance, payment history and payment trend, along with every maintenance request tied to that address."
+      }
+    ],
+    "audience": [
+      "Volunteer managers running a small apartment building",
+      "Property managers overseeing several buildings from one account",
+      "HOA boards that need an auditable record for the annual meeting",
+      "Gated communities with shared amenities across multiple blocks"
+    ],
+    "plans": "Starter: free · Building: $49/month · Portfolio: on request"
+  },
+  "tr": {
+    "lead": "Aidat toplayan, arıza taleplerini takip eden ve her sakine tek bir panelden ulaşan bir apartman ve site yönetim platformu.",
+    "about": [
+      "Bir binayı yönetmek genelde dağınık bir grup sohbeti, bir Excel tablosu ve bol miktarda telefon görüşmesi demektir. Resident her daire için aylık aidatı tahakkuk ettirir, sakinlerin karttan ödemesini sağlar, kısmi ödemeleri takip eder ve gecikmiş dairelere otomatik hatırlatma gönderir; her ödeme ve bakiye değişimi izlenebilir bir kayıtta tutulur.",
+      "Arıza talepleri tek bir panoda açıktan işlemdeye, oradan çözüldüye geçer, ekibe ya da dış bir servise atanır; su kesintisinden genel kurula kadar tek bir duyuru SMS, e-posta ve push ile aynı anda gider ve tam olarak kaç sakine ulaştığı görülür. Her dairenin bakiyesi, ödeme geçmişi ve ortak alan rezervasyonu Türkçe ya da İngilizce tek bir yönetim panelinden görülür."
+    ],
+    "features": [
+      {
+        "title": "Aidat tahsilatı",
+        "text": "Aylık aidat daire başına tahakkuk ettirilir, karttan ödenir, gecikmiş daireler elle peşine düşülmeden otomatik hatırlatma alır."
+      },
+      {
+        "title": "Arıza talepleri",
+        "text": "Sakin tek dokunuşla arızayı bildirir, talep açıktan atanmışa, oradan çözüldüye kadar her adımı kayıtlı şekilde ilerler."
+      },
+      {
+        "title": "Çok kanallı duyurular",
+        "text": "Tek bir mesaj SMS, e-posta ve push ile aynı anda gider, kaç sakine gerçekten ulaştığı sayılır."
+      },
+      {
+        "title": "Ortak alan rezervasyonu",
+        "text": "Sakinler spor salonu, havuz ya da toplantı salonu için kendi rezervasyonunu yapar, çakışma riski kalmaz."
+      },
+      {
+        "title": "Belge arşivi",
+        "text": "Yönetim planı, toplantı tutanakları ve yıllık bütçe her sakinin erişebildiği tek bir arşivde durur."
+      },
+      {
+        "title": "Daire bazlı ödeme ve talep geçmişi",
+        "text": "Herhangi bir daireyi açın; bakiyesini, ödeme geçmişini ve ödeme eğilimini, o adrese bağlı her arıza talebiyle birlikte görün."
+      }
+    ],
+    "audience": [
+      "Küçük bir apartmanı yöneten gönüllü yöneticiler",
+      "Birden çok binayı tek hesaptan yöneten mülk yöneticileri",
+      "Genel kurul için izlenebilir kayıt isteyen site yönetim kurulları",
+      "Birden çok blokta ortak alan paylaşan kapalı siteler"
+    ],
+    "plans": "Starter: ücretsiz · Building: 49 $/ay · Portfolio: teklif alınır"
+  }
+}

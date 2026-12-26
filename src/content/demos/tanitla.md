@@ -1,5 +1,5 @@
 ---
-name: "Tanitla"
+name: "Tanıtla"
 type: "kit"
 category: "SaaS Kit"
 description: "Turns screenshots into a promo video in seconds."

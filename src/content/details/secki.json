@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Turn your audience into a niche directory: businesses submit a listing, you approve it, and paid featured spots bring in recurring revenue.",
+    "about": [
+      "Seçki is a directory-site template for any niche, a city's coffee shops, a profession's freelancers, a category of software. A visitor browses by category and tag, searches, and sorts; anyone can submit a free listing or pay for faster approval or a featured spot. You approve, reject or ask for a correction on every submission from one panel, and manage which featured spots are sold, open or expiring.",
+      "It opens with a full fictional directory already loaded, sample categories and listings all clearly marked as examples, pending submissions and newsletter signups, so the whole flow is visible before you touch anything. Payment is not collected automatically in this version; a payment link is added at setup and collection is marked manually in the panel, and publishing an approved listing to the public site currently requires a redeploy."
+    ],
+    "features": [
+      {
+        "title": "Browse, search, filter",
+        "text": "Visitors filter by category and tag, search, and switch between list and grid view."
+      },
+      {
+        "title": "Moderated submissions",
+        "text": "A listing only goes live after you approve it; the queue flags banned words and duplicate addresses automatically."
+      },
+      {
+        "title": "Paid featured spots",
+        "text": "Sell a limited number of featured spots with a set duration, managed and reordered from the panel."
+      },
+      {
+        "title": "Submission form with tiers",
+        "text": "A submitter picks free, fast-track approval or a featured package, with a live preview before sending."
+      },
+      {
+        "title": "Click tracking per listing",
+        "text": "Every \"visit site\" click is counted and shown on a 30-day chart for that listing."
+      },
+      {
+        "title": "Newsletter and SEO basics",
+        "text": "A newsletter signup, a sitemap, and a title/description/canonical on every category and listing page, with no backlink or ranking promise made."
+      }
+    ],
+    "audience": [
+      "Creators with an existing audience",
+      "Community and local-guide accounts",
+      "Niche newsletter owners",
+      "Professional associations and trade groups"
+    ],
+    "plans": "Free listing · Fast-track approval 299 TL · 30-day featured spot 999 TL"
+  },
+  "tr": {
+    "lead": "Kitlenizi niş bir dizine çevirin: işletmeler kayıt gönderir, siz onaylarsınız, ücretli öne çıkarma düzenli gelire döner.",
+    "about": [
+      "Seçki, herhangi bir niş için bir dizin sitesi şablonudur: bir şehrin kahve dükkânları, bir mesleğin serbest çalışanları, bir kategorinin yazılımları. Ziyaretçi kategoriye ve etikete göre süzer, arar, sıralar; herkes ücretsiz bir kayıt gönderebilir ya da hızlı onay veya öne çıkarma paketi için ödeme yapabilir. Her gönderimi tek panelden onaylar, reddeder ya da düzeltme istersiniz; hangi öne çıkan alanların satıldığını, boş olduğunu ya da süresinin dolduğunu yönetirsiniz.",
+      "İlk açılışta kurgusal, tamamen \"örnek\" etiketli kategoriler ve kayıtlarla dolu bir dizin, bekleyen gönderimler ve bülten aboneleriyle gelir; bir şeye dokunmadan önce tüm akışı görürsünüz. Bu sürümde ödeme otomatik alınmaz; kurulumda bir ödeme bağlantısı eklenir ve tahsilat panelden elle işaretlenir, onaylanan bir kaydın herkese açılması şu an için yeniden yayına almayı gerektirir."
+    ],
+    "features": [
+      {
+        "title": "Gözat, ara, filtrele",
+        "text": "Ziyaretçi kategoriye ve etikete göre filtreler, arar, liste ve ızgara görünümü arasında geçer."
+      },
+      {
+        "title": "Moderasyonlu gönderim",
+        "text": "Bir kayıt ancak siz onayladıktan sonra yayına girer; kuyruk yasaklı kelimeleri ve mükerrer adresi otomatik işaretler."
+      },
+      {
+        "title": "Ücretli öne çıkarma",
+        "text": "Sınırlı sayıda öne çıkan alanı belirli bir süreyle satın, panelden sırala ve yönetin."
+      },
+      {
+        "title": "Katmanlı gönderim formu",
+        "text": "Gönderen ücretsiz, hızlı onay ya da öne çıkarma paketinden birini seçer, göndermeden önce canlı önizleme görür."
+      },
+      {
+        "title": "Kayıt başına tıklama takibi",
+        "text": "Her \"siteye git\" tıklaması sayılır, o kaydın 30 günlük grafiğinde gösterilir."
+      },
+      {
+        "title": "Bülten ve temel SEO",
+        "text": "Bülten kaydı, sitemap ve her kategori/kayıt sayfasında başlık/açıklama/canonical; backlink ya da sıralama vaadi verilmez."
+      }
+    ],
+    "audience": [
+      "Zaten kitlesi olan içerik üreticileri",
+      "Topluluk ve yerel rehber hesapları",
+      "Niş bülten sahipleri",
+      "Meslek birlikleri ve dernekler"
+    ],
+    "plans": "Ücretsiz listeleme · Hızlı onay 299 TL · 30 gün öne çıkarma 999 TL"
+  }
+}

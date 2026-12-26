@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Write the script, cast an AI actor, and get a vertical UGC-style ad video ready to publish.",
+    "about": [
+      "Sahne is built for DTC brands that need a steady stream of UGC-style ads without booking a camera, a set or an influencer. Describe the product, get a script with a hook, body and CTA, cast one of several AI actors to deliver it, and get back a vertical video with captions and cuts added automatically.",
+      "The workspace opens with sample actors, scripts and already-generated videos, so you can see a finished ad before producing your own. Producing and voicing a real video needs your own Kie.ai and ElevenLabs keys connected; the actors themselves are fictional AI presenters, not real people."
+    ],
+    "features": [
+      {
+        "title": "Script engine",
+        "text": "Describe your product and get a script with a hook, body and CTA, ready to perform."
+      },
+      {
+        "title": "AI actor cast",
+        "text": "Pick an actor that fits your brand's voice and energy from a roster of fictional AI presenters."
+      },
+      {
+        "title": "Lifelike voiceover",
+        "text": "The script is delivered in a natural, emotive voice once your voice provider is connected."
+      },
+      {
+        "title": "Automatic captions and cuts",
+        "text": "Punchy captions and jump cuts are added automatically so the video lands on a short-form rhythm."
+      },
+      {
+        "title": "Hook variants",
+        "text": "Generate several hook variants from the same script and see which one scores best before publishing."
+      },
+      {
+        "title": "Platform-ready export",
+        "text": "Export at the right ratio for TikTok, Reels, Shorts or Meta Ads from one panel."
+      }
+    ],
+    "audience": [
+      "DTC brands testing ad creative constantly",
+      "E-commerce sellers without a video budget",
+      "Performance marketing agencies",
+      "Creators producing ads for several clients"
+    ],
+    "plans": "Starter: free · Creator: $49/month · Brand: $199/month"
+  },
+  "tr": {
+    "lead": "Senaryoyu yazın, bir AI aktör seçin, yayına hazır dikey bir UGC reklam videosu alın.",
+    "about": [
+      "Sahne, kamera, set ya da influencer ayarlamadan sürekli UGC tarzı reklam videosuna ihtiyaç duyan DTC markaları için kuruldu. Ürünü anlatın, kanca, gövde ve CTA'sı olan bir senaryo alın, bunu birkaç AI aktörden birine okutun, altyazısı ve kurgusu otomatik eklenmiş dikey bir video geri alın.",
+      "Çalışma alanı örnek aktörler, senaryolar ve önceden üretilmiş videolarla hazır gelir; kendi videonuzu üretmeden önce bitmiş bir reklamı görebilirsiniz. Gerçek bir video üretmek ve seslendirmek kendi Kie.ai ve ElevenLabs anahtarlarınızı bağlamanızı gerektirir; aktörlerin kendisi gerçek bir kişiyi değil, kurgusal AI sunucuları temsil eder."
+    ],
+    "features": [
+      {
+        "title": "Senaryo motoru",
+        "text": "Ürününüzü anlatın, kanca, gövde ve CTA'sı olan, hemen okunabilecek bir senaryo alın."
+      },
+      {
+        "title": "AI aktör kadrosu",
+        "text": "Markanızın tonuna ve enerjisine uyan bir aktörü kurgusal AI sunucular arasından seçin."
+      },
+      {
+        "title": "Gerçekçi seslendirme",
+        "text": "Ses sağlayıcınız bağlandığında senaryo doğal, duygulu bir seslendirmeyle okunur."
+      },
+      {
+        "title": "Otomatik altyazı ve kurgu",
+        "text": "Vurgulu altyazılar ve zıplayan kesimler otomatik eklenir, video kısa-format ritmine oturur."
+      },
+      {
+        "title": "Hook varyantları",
+        "text": "Aynı senaryodan birkaç farklı kanca üretin, yayınlamadan önce hangisinin daha iyi puanladığını görün."
+      },
+      {
+        "title": "Platforma hazır dışa aktarım",
+        "text": "TikTok, Reels, Shorts ya da Meta Ads için doğru oranda, tek panelden dışa aktarın."
+      }
+    ],
+    "audience": [
+      "Reklam kreatifini sürekli test eden DTC markaları",
+      "Video bütçesi olmayan e-ticaret satıcıları",
+      "Performans pazarlama ajansları",
+      "Birden çok müşteriye reklam üreten içerik üreticileri"
+    ],
+    "plans": "Starter: ücretsiz · Creator: 49 $/ay · Brand: 199 $/ay"
+  }
+}

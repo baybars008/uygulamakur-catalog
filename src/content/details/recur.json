@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A subscription billing engine that runs plans, proration, invoicing, usage billing and dunning behind one API.",
+    "about": [
+      "Billing logic tends to sprawl across a dozen edge cases: upgrades mid-cycle, a failed card, a customer who wants to pay by usage instead of a flat fee. Recur models flat, tiered, per-seat and usage-based plans as one plan object, and prorates every upgrade, downgrade or seat change to the cent automatically.",
+      "When a charge fails, a smart retry schedule nudges the card over several days, pairs retries with email and SMS reminders, and tracks the reason behind every decline. Every subscription, invoice and payment event fires through a signed, idempotent webhook stream, and branded PDF invoices with automatic tax come out of the box. The console boots in demo mode without a card or key, and connects to your own payment gateway when you are ready to take real payments."
+    ],
+    "features": [
+      {
+        "title": "Flexible plan types",
+        "text": "Flat, tiered, per-seat or usage-based pricing all live on one plan object, with monthly, annual or custom billing cycles."
+      },
+      {
+        "title": "Automatic proration",
+        "text": "Upgrades, downgrades and mid-cycle seat changes are prorated to the cent without any manual calculation."
+      },
+      {
+        "title": "Smart dunning",
+        "text": "Failed payments retry on a scheduled cadence with email and SMS nudges, each tied to the decline reason."
+      },
+      {
+        "title": "Usage-based billing",
+        "text": "Metered usage events are sent in, aggregated automatically, and billed at the end of the cycle."
+      },
+      {
+        "title": "Invoicing & tax",
+        "text": "Branded PDF invoices, automatic tax calculation and multi-currency support are generated without extra setup."
+      },
+      {
+        "title": "Signed webhooks & API",
+        "text": "A REST API and signed, idempotent webhooks cover every subscription, invoice and payment event in real time."
+      }
+    ],
+    "audience": [
+      "SaaS teams replacing custom billing glue code with one API",
+      "Finance teams who need dunning and revenue recovery built in",
+      "Platforms billing by metered usage instead of a flat subscription",
+      "Developers who want webhooks and an SDK instead of a billing dashboard"
+    ],
+    "plans": "Launch: free · Scale: $299/month · Enterprise: on request"
+  },
+  "tr": {
+    "lead": "Plan, orantılama, faturalama, kullanım bazlı faturalama ve tahsilat takibini tek bir API arkasında yürüten bir abonelik faturalama motoru.",
+    "about": [
+      "Faturalama mantığı genelde bir düzine uç durumda dağılır: döngü ortası yükseltme, başarısız bir kart, sabit ücret yerine kullanım bazlı ödemek isteyen bir müşteri. Recur sabit, kademeli, koltuk bazlı ve kullanım bazlı planları tek bir plan nesnesi olarak modeller; her yükseltme, düşürme ya da koltuk değişimini kuruşuna kadar otomatik orantılar.",
+      "Bir tahsilat başarısız olduğunda akıllı bir yeniden deneme programı kartı birkaç gün boyunca dürter, denemeleri e-posta ve SMS hatırlatmalarıyla eşleştirir ve her ret kararının arkasındaki nedeni kaydeder. Her abonelik, fatura ve ödeme olayı imzalı, idempotent bir webhook akışından geçer; markalı PDF faturalar ve otomatik vergi kutudan çıkar. Konsol kart ya da anahtar gerekmeden demo modda açılır, gerçek ödeme almaya hazır olduğunuzda kendi ödeme sağlayıcınıza bağlanır."
+    ],
+    "features": [
+      {
+        "title": "Esnek plan türleri",
+        "text": "Sabit, kademeli, koltuk bazlı ya da kullanım bazlı fiyatlandırma tek bir plan nesnesinde, aylık, yıllık ya da özel döngülerle yaşar."
+      },
+      {
+        "title": "Otomatik orantılama",
+        "text": "Yükseltmeler, düşürmeler ve döngü ortası koltuk değişimleri elle hesap yapılmadan kuruşuna kadar orantılanır."
+      },
+      {
+        "title": "Akıllı tahsilat takibi",
+        "text": "Başarısız ödemeler planlı bir sıklıkla yeniden denenir, her deneme e-posta ve SMS hatırlatmasıyla ve ret nedeniyle eşleşir."
+      },
+      {
+        "title": "Kullanım bazlı faturalama",
+        "text": "Ölçülen kullanım olayları gönderilir, otomatik toplanır ve döngü sonunda faturaya yazılır."
+      },
+      {
+        "title": "Faturalama ve vergi",
+        "text": "Markalı PDF faturalar, otomatik vergi hesaplaması ve çoklu para birimi desteği ek kurulum gerekmeden üretilir."
+      },
+      {
+        "title": "İmzalı webhook'lar ve API",
+        "text": "Bir REST API ve imzalı, idempotent webhook'lar her abonelik, fatura ve ödeme olayını gerçek zamanlı kapsar."
+      }
+    ],
+    "audience": [
+      "Özel faturalama kodunu tek API ile değiştiren SaaS ekipleri",
+      "Tahsilat takibi ve gelir kurtarmanın yerleşik olmasını isteyen finans ekipleri",
+      "Sabit abonelik yerine ölçülen kullanıma göre faturalayan platformlar",
+      "Faturalama paneli yerine webhook ve SDK isteyen geliştiriciler"
+    ],
+    "plans": "Launch: ücretsiz · Scale: 299 $/ay · Enterprise: teklif alınır"
+  }
+}

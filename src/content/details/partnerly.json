@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Affiliate and referral program infrastructure that tracks clicks, signups and conversions, calculates commissions automatically, and pays affiliates out.",
+    "about": [
+      "Running an affiliate program by hand means a spreadsheet of referral codes, manual commission math, and chasing down who actually converted. Partnerly connects to Stripe, gives each affiliate a unique referral link, and attributes every click, signup and sale back to the right person automatically.",
+      "Commissions calculate themselves and queue up for payout via PayPal, Wise or Stripe with one click; self-referrals, duplicate IPs and other suspicious patterns get flagged before anything is paid. Each affiliate gets their own profile with real-time earnings, conversion history and a one-click referral link, grouped into programs like Standard, Creator or a double-sided referral track, and a REST API with signed webhooks is available for wiring it into an existing Stripe setup."
+    ],
+    "features": [
+      {
+        "title": "Affiliate tracking",
+        "text": "Each affiliate gets a unique referral link, with clicks, signups and conversions tracked all the way through to the sale."
+      },
+      {
+        "title": "Automated payouts",
+        "text": "Commissions are calculated automatically and paid out in bulk via PayPal, Wise or Stripe without spreadsheets or manual math."
+      },
+      {
+        "title": "Double-sided referrals",
+        "text": "Both the referrer and the referred can be rewarded, turning an existing customer base into a growth loop."
+      },
+      {
+        "title": "Fraud detection",
+        "text": "Self-referrals, duplicate IPs and abnormal conversion patterns are flagged automatically before any commission is paid."
+      },
+      {
+        "title": "Stripe-native reconciliation",
+        "text": "Stripe subscriptions and one-time charges are tracked directly, with coupons and refunds reconciled automatically."
+      },
+      {
+        "title": "Multiple commission programs",
+        "text": "Group affiliates into programs such as Standard, Creator or a launch tier, each with its own commission rate and cookie window, plus a dedicated double-sided referral track."
+      }
+    ],
+    "audience": [
+      "SaaS teams rewarding affiliates on recurring revenue",
+      "Marketplaces running multiple seller programs and tiers",
+      "Launch teams driving first customers through referrals",
+      "Creators and influencers who want real-time earnings and a one-click referral link"
+    ],
+    "plans": "Starter: free · Growth: $49/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Her tıklamayı, kaydı ve dönüşümü takip eden, komisyonu otomatik hesaplayan ve affiliate'leri ödeyen bir affiliate ve referans programı altyapısı.",
+    "about": [
+      "Bir affiliate programını elle yürütmek demek referans kodlarının olduğu bir tablo, elle yapılan komisyon hesabı ve kimin gerçekten dönüşüm sağladığını kovalamak demektir. Partnerly Stripe'a bağlanır, her affiliate'e benzersiz bir referans bağlantısı verir ve her tıklamayı, kaydı ve satışı otomatik olarak doğru kişiye bağlar.",
+      "Komisyonlar otomatik olarak hesaplanır ve PayPal, Wise ya da Stripe ile tek tıkla ödenmek üzere kuyruğa girer; aynı kişinin kendini yönlendirmesi, yinelenen IP ve diğer şüpheli desenler ödeme yapılmadan önce işaretlenir. Her affiliate'in gerçek-zamanlı kazancını, dönüşüm geçmişini ve tek-tık referans bağlantısını gösteren kendi profili vardır; Standart, Creator ya da çift taraflı referans gibi programlara ayrılabilirler ve mevcut bir Stripe kurulumuna bağlamak için imzalı webhook'lu bir REST API de mevcuttur."
+    ],
+    "features": [
+      {
+        "title": "Affiliate takibi",
+        "text": "Her affiliate benzersiz bir referans bağlantısı alır, tıklamalar, kayıtlar ve dönüşümler satışa kadar takip edilir."
+      },
+      {
+        "title": "Otomatik ödemeler",
+        "text": "Komisyonlar otomatik hesaplanır ve PayPal, Wise ya da Stripe ile tablo ya da elle hesap yapmadan toplu ödenir."
+      },
+      {
+        "title": "Çift taraflı referans",
+        "text": "Hem öneren hem önerilen ödüllendirilebilir, mevcut müşteri tabanı bir büyüme döngüsüne dönüşür."
+      },
+      {
+        "title": "Sahtekârlık tespiti",
+        "text": "Kendi-kendine yönlendirme, yinelenen IP ve anormal dönüşüm desenleri herhangi bir komisyon ödenmeden önce otomatik işaretlenir."
+      },
+      {
+        "title": "Stripe-native mutabakat",
+        "text": "Stripe abonelikleri ve tek seferlik ödemeler doğrudan takip edilir, kupon ve geri ödemeler otomatik mutabık tutulur."
+      },
+      {
+        "title": "Çoklu komisyon programları",
+        "text": "Affiliate'lerini Standart, Creator ya da lansman gibi farklı programlara ayır; her programın kendi komisyon oranı ve çerez süresi, ayrıca çift taraflı referans için ayrı bir hat olsun."
+      }
+    ],
+    "audience": [
+      "Affiliate'leri yinelenen gelir üzerinden ödüllendiren SaaS ekipleri",
+      "Birden fazla satıcı programı ve katman yürüten pazaryerleri",
+      "İlk müşterilerini referansla getiren lansman ekipleri",
+      "Gerçek-zamanlı kazanç ve tek-tık referans bağlantısı isteyen creator ve influencer'lar"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 49 $/ay · Scale: teklif alınır"
+  }
+}

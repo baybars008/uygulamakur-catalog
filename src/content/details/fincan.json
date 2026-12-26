@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Turns a photo of your coffee cup grounds into a playful fortune reading, for love, career and money.",
+    "about": [
+      "Take a picture of the grounds left in your cup; with your own API key, AI vision reads the shapes and writes a fortune-teller's take on love, career, money and your overall mood for the day. Without a key, a ready-made demo reading is shown instead.",
+      "It's a fun ritual to share with friends, not a prediction: every reading carries a 'for entertainment purposes only' note, and nothing here is medical, legal or financial advice."
+    ],
+    "features": [
+      {
+        "title": "Photo-based reading",
+        "text": "Snap a photo of your cup's grounds to start a reading."
+      },
+      {
+        "title": "AI shape reading",
+        "text": "With your own API key, AI vision reads the shapes in the grounds and interprets them."
+      },
+      {
+        "title": "Love, career and money sections",
+        "text": "Each reading is broken into the three classic fortune-telling themes."
+      },
+      {
+        "title": "Demo readings without a key",
+        "text": "No API key needed to try it; a ready-made sample reading is shown instead."
+      },
+      {
+        "title": "Shareable results",
+        "text": "Readings are made to be shared with friends, the way the ritual is normally done."
+      },
+      {
+        "title": "Entertainment-only framing",
+        "text": "Every reading carries a clear 'for entertainment purposes only' note."
+      }
+    ],
+    "audience": [
+      "Fortune-telling enthusiasts",
+      "People looking for a fun gift idea",
+      "Coffee-ritual communities"
+    ],
+    "plans": "Free trial (1 reading/day) · Telve 59 TL/month"
+  },
+  "tr": {
+    "lead": "Fincanınızdaki telvenin fotoğrafını aşk, kariyer ve para yorumuyla eğlenceli bir fala dönüştürür.",
+    "about": [
+      "Fincanınızda kalan telvenin fotoğrafını çekin; kendi anahtarınızla yapay zeka görsel okuması şekilleri yorumlar, falcı üslubuyla aşk, kariyer, para ve günün genel havasını yazar. Anahtar yoksa hazır bir örnek yorum gösterilir.",
+      "Bu arkadaşlarla paylaşılan eğlenceli bir ritüeldir, kehanet değildir: her yorumda 'eğlence amaçlıdır' notu bulunur; hiçbir yorum tıbbi, hukuki ya da mali tavsiye niteliği taşımaz."
+    ],
+    "features": [
+      {
+        "title": "Fotoğraftan fal",
+        "text": "Fincanınızdaki telvenin fotoğrafını çekerek falı başlatın."
+      },
+      {
+        "title": "Yapay zeka şekil okuması",
+        "text": "Kendi anahtarınızla yapay zeka görsel okuması telvedeki şekilleri yorumlar."
+      },
+      {
+        "title": "Aşk, kariyer ve para bölümleri",
+        "text": "Her yorum fal geleneğindeki üç klasik başlığa ayrılır."
+      },
+      {
+        "title": "Anahtarsız demo yorum",
+        "text": "Denemek için anahtar gerekmez; hazır bir örnek yorum gösterilir."
+      },
+      {
+        "title": "Paylaşılabilir sonuç",
+        "text": "Yorumlar, ritüelin normalde yapıldığı gibi arkadaşlarla paylaşılmaya uygundur."
+      },
+      {
+        "title": "Eğlence amaçlı çerçeve",
+        "text": "Her yorumda açıkça 'eğlence amaçlıdır' notu bulunur."
+      }
+    ],
+    "audience": [
+      "Fal meraklıları",
+      "Eğlenceli hediye arayanlar",
+      "Kahve ritüeli toplulukları"
+    ],
+    "plans": "Deneme ücretsiz (günde 1 fal) · Telve 59 TL/ay"
+  }
+}

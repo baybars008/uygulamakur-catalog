@@ -1,0 +1,81 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Turns your line items into a clean, professional A4 invoice in about 30 seconds, ready to download or send on WhatsApp.",
+    "about": [
+      "Enter the seller and buyer details and your line items (quantity, price, VAT per item), and watch a live A4 preview build as you type. When it looks right, download it as a PDF or send the link straight through WhatsApp. No accounting software, and nothing charged per invoice.",
+      "Saved invoices stay in a simple ledger in your browser, so you can find past ones without digging through folders. This produces a professional invoice/receipt document, not an official Turkish e-invoice submission through the tax authority's system; that still requires an accountant or a formal e-invoice integration."
+    ],
+    "features": [
+      {
+        "title": "Line-item builder",
+        "text": "Add items with quantity, price and VAT rate per line; totals update live."
+      },
+      {
+        "title": "Live A4 preview",
+        "text": "Watch the finished invoice take shape as you fill in the form."
+      },
+      {
+        "title": "PDF download",
+        "text": "Export the invoice as a clean, print-ready PDF."
+      },
+      {
+        "title": "Send on WhatsApp",
+        "text": "Share the invoice link directly through a WhatsApp message."
+      },
+      {
+        "title": "Built-in ledger",
+        "text": "Past invoices are saved in your browser so you can find them again."
+      },
+      {
+        "title": "Optional note suggestions",
+        "text": "With your own API key, get suggested payment terms and notes; without one, a ready-made sample note is shown."
+      }
+    ],
+    "audience": [
+      "Freelancers",
+      "Small shop owners and tradespeople",
+      "Small businesses without accounting software"
+    ],
+    "plans": "Free trial · Pro 169 TL/month"
+  },
+  "tr": {
+    "lead": "Kalemlerinizi yaklaşık 30 saniyede temiz, profesyonel bir A4 faturaya dönüştürür; indirmeye ya da WhatsApp'tan göndermeye hazır.",
+    "about": [
+      "Satıcı ve alıcı bilgilerini, kalemlerinizi (adet, fiyat, kalem başına KDV) girin; yazdıkça canlı bir A4 önizleme oluşsun. Doğru göründüğünde PDF olarak indirin ya da bağlantıyı doğrudan WhatsApp'tan gönderin. Muhasebe programı gerekmez, fatura başına ücret alınmaz.",
+      "Kaydedilen faturalar tarayıcınızda basit bir defterde tutulur, eski faturaları klasörlerde aramadan bulursunuz. Bu araç profesyonel bir fatura/makbuz belgesi üretir; resmi Türk e-Fatura (GİB) gönderimi DEĞİLDİR, bunun için hâlâ bir mali müşavir ya da GİB entegrasyonu gerekir."
+    ],
+    "features": [
+      {
+        "title": "Kalem bazlı oluşturucu",
+        "text": "Her kaleme adet, fiyat ve KDV oranı girin; toplamlar anında güncellensin."
+      },
+      {
+        "title": "Canlı A4 önizleme",
+        "text": "Formu doldururken faturanın son hâlinin nasıl göründüğünü anında görün."
+      },
+      {
+        "title": "PDF indirme",
+        "text": "Faturayı temiz, yazdırmaya hazır bir PDF olarak dışa aktarın."
+      },
+      {
+        "title": "WhatsApp'tan gönderim",
+        "text": "Fatura bağlantısını doğrudan bir WhatsApp mesajıyla paylaşın."
+      },
+      {
+        "title": "Yerleşik defter",
+        "text": "Geçmiş faturalar tarayıcınızda saklanır, tekrar bulmak kolaylaşır."
+      },
+      {
+        "title": "İsteğe bağlı not önerisi",
+        "text": "Kendi anahtarınızla ödeme koşulu ve not önerisi alın; anahtar yoksa hazır bir örnek not gösterilir."
+      }
+    ],
+    "audience": [
+      "Freelancer'lar",
+      "Esnaf ve küçük atölyeler",
+      "Muhasebe programı olmayan küçük işletmeler"
+    ],
+    "plans": "Deneme ücretsiz · Pro 169 TL/ay"
+  }
+}

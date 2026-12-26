@@ -1,0 +1,83 @@
+{
+  "setup": "browser-ai",
+  "en": {
+    "lead": "Paste a customer's Instagram or WhatsApp DM and get a priced, ready-to-send reply straight from your catalog.",
+    "about": [
+      "Sepet is built for small businesses selling through Instagram and WhatsApp, boutiques, cosmetics, home textiles, bakeries, handmade goods and hair salons. Paste in a customer's message, and it works out what's being asked (price, stock or size, shipping time, payment, a discount request, a complaint or an order), then drafts a reply in your own tone using the real price, stock and shipping info from your catalog. You copy the reply and send it yourself; a matching order card is created from the same conversation.",
+      "It opens with a sample linen boutique already loaded, a full catalog, customers, past DM conversations and orders in different states, so you can see the whole flow before adding your own data. A built-in number check cross-references every price mentioned in a reply against your catalog and settings, so it never invents a figure; it does not connect to Instagram or WhatsApp itself, so sending still happens by copy and paste."
+    ],
+    "features": [
+      {
+        "title": "Message understanding",
+        "text": "Paste a DM and it identifies the customer's intent, product, size, color, quantity and city automatically."
+      },
+      {
+        "title": "Catalog-grounded replies",
+        "text": "Every price and stock figure in the drafted reply comes from your catalog and settings, never invented."
+      },
+      {
+        "title": "Order cards",
+        "text": "A conversation that ends in a sale turns into an order card automatically, deducting from stock."
+      },
+      {
+        "title": "Follow-up tracking",
+        "text": "See customers who went quiet after a reply, or a bank-transfer order still waiting on payment, with a ready reminder message."
+      },
+      {
+        "title": "Order status tracking",
+        "text": "Move an order through waiting, paid, shipped and delivered, each with its own customer-facing message."
+      },
+      {
+        "title": "Daily sales summary",
+        "text": "See the day's DMs, replies, orders and revenue, and which kind of reply actually turned into a sale."
+      }
+    ],
+    "audience": [
+      "Boutiques selling through Instagram",
+      "Cosmetics and home-textile sellers",
+      "Home bakeries and handmade-goods sellers",
+      "Hair and beauty salons taking bookings by DM"
+    ],
+    "plans": "Free (50 replies/month) · Esnaf 199 TL/month · Multi-store 499 TL/month"
+  },
+  "tr": {
+    "lead": "Müşterinin Instagram ya da WhatsApp mesajını yapıştırın, kataloğunuzdan fiyatlı, gönderime hazır cevabı alın.",
+    "about": [
+      "Sepet, Instagram ve WhatsApp'tan satış yapan küçük işletmeler için kuruldu: butik, kozmetik, ev tekstili, pastane, el yapımı ürün ve kuaför. Gelen mesajı yapıştırırsınız, Sepet ne sorulduğunu anlar (fiyat, stok/beden, kargo süresi, ödeme, pazarlık, şikayet ya da sipariş) ve kataloğunuzdaki gerçek fiyat, stok ve kargo bilgisiyle, kendi üslubunuzda bir cevap yazar. Cevabı kopyalayıp kendiniz gönderirsiniz; aynı konuşmadan bir sipariş kartı oluşur.",
+      "İlk açılışta örnek bir keten butiği yüklenir: dolu bir katalog, müşteriler, geçmiş DM konuşmaları ve farklı durumlarda siparişler; kendi verinizi eklemeden önce tüm akışı görürsünüz. Cevaptaki her rakam katalog ve ayarlarla karşılaştırılır, uydurma rakam yazılmaz; Instagram ya da WhatsApp'a doğrudan bağlanmaz, gönderim hâlâ kopyala-yapıştırla yapılır."
+    ],
+    "features": [
+      {
+        "title": "Mesajı anlama",
+        "text": "Bir DM'yi yapıştırın; Sepet müşterinin niyetini, ürününü, bedenini, rengini, adedini ve şehrini otomatik çıkarır."
+      },
+      {
+        "title": "Kataloga dayalı cevap",
+        "text": "Hazırlanan cevaptaki her fiyat ve stok bilgisi katalog ve ayarlardan gelir, asla uydurulmaz."
+      },
+      {
+        "title": "Sipariş kartları",
+        "text": "Satışla biten bir konuşma otomatik olarak bir sipariş kartına dönüşür, stoktan düşer."
+      },
+      {
+        "title": "Takip listesi",
+        "text": "Cevaptan sonra sessiz kalan müşterileri ya da ödemesi gelmeyen havale siparişini, hazır bir hatırlatma mesajıyla görün."
+      },
+      {
+        "title": "Sipariş durumu takibi",
+        "text": "Bir siparişi bekliyor, ödendi, kargoda ve teslim arasında ilerletin, her durumun kendi müşteri mesajı vardır."
+      },
+      {
+        "title": "Günlük satış özeti",
+        "text": "Günün DM, cevap, sipariş ve cirosunu, hangi tür cevabın satışa döndüğünü görün."
+      }
+    ],
+    "audience": [
+      "Instagram'dan satış yapan butikler",
+      "Kozmetik ve ev tekstili satıcıları",
+      "Ev pastanesi ve el yapımı ürün satıcıları",
+      "DM'den randevu alan kuaför ve güzellik salonları"
+    ],
+    "plans": "Ücretsiz (ayda 50 cevap) · Esnaf 199 TL/ay · Çok mağaza 499 TL/ay"
+  }
+}

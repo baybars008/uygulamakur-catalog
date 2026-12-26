@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Turn long links into branded short links on your own domain and watch clicks, countries and devices roll in live.",
+    "about": [
+      "A generic short link hides where it's actually going and tells you nothing about who clicked it. Without that picture, you can't tell which channel, post or print piece actually drove traffic, and a promising campaign ends with no real answer about what worked.",
+      "Trim shortens any long URL into a link on your own domain, with an automatic QR code and a consistent UTM tag attached. Clicks land on your dashboard within seconds, broken down by country, city, device, browser and referrer, so you can tell exactly which channel is converting, mask or password-protect a sensitive link, and watch clicks roll in live the moment it's shared."
+    ],
+    "features": [
+      {
+        "title": "Your own branded domain",
+        "text": "Serve short links from your own domain instead of a generic one; add the DNS record, verify it, and a certificate is issued automatically."
+      },
+      {
+        "title": "Real-time click analytics",
+        "text": "Watch clicks arrive within seconds, broken down by country, city, device, browser and referrer."
+      },
+      {
+        "title": "Automatic QR codes",
+        "text": "Every short link comes with a ready QR code you can download in high resolution and hand out on posters or packaging."
+      },
+      {
+        "title": "One-form UTM builder",
+        "text": "Fill in source, medium and campaign once and get the same consistent tracking parameters attached every time."
+      },
+      {
+        "title": "Link controls",
+        "text": "Mask the real destination, password-protect a link, or set an expiry date and a click limit on links you want to control tightly."
+      },
+      {
+        "title": "Live click feed",
+        "text": "A real-time feed shows each click as it lands, with its country, device and referrer, right next to your top-performing links."
+      }
+    ],
+    "audience": [
+      "Marketing teams measuring which channel converts",
+      "Creators sharing bio links, videos and posts",
+      "Developers automating link creation and tracking",
+      "Online shops tracking product and promo links"
+    ],
+    "plans": "Free · Pro: $24/month · Business: $79/month"
+  },
+  "tr": {
+    "lead": "Uzun bağlantıları kendi alan adınızda markalı kısa bağlantılara dönüştürün, tıklamaları ülke ve cihaz bazında canlı izleyin.",
+    "about": [
+      "Sıradan bir kısa bağlantı, aslında nereye gittiğini gizler ve kimin tıkladığı hakkında hiçbir şey söylemez. Bu tablo elinizde olmadan hangi kanalın, paylaşımın ya da basılı materyalin gerçekten trafik getirdiğini anlayamazsınız ve umut vadeden bir kampanya, neyin işe yaradığına dair gerçek bir cevap olmadan biter.",
+      "Trim, herhangi bir uzun bağlantıyı kendi alan adınızda bir kısa bağlantıya çevirir; buna otomatik bir QR kod ve tutarlı bir UTM etiketi eklenir. Tıklamalar saniyeler içinde panonuza ülke, şehir, cihaz, tarayıcı ve yönlendiren kaynak bazında ayrılmış biçimde düşer; böylece hangi kanalın gerçekten dönüşüm sağladığını görür, hassas bir bağlantıyı gizleyebilir ya da parolayla koruyabilir, paylaştığınız andan itibaren tıklamaları canlı izleyebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Kendi markalı alan adınız",
+        "text": "Kısa bağlantıları sıradan bir alan adı yerine kendi alan adınızdan sunun; DNS kaydını ekleyip doğrulayın, sertifika otomatik olarak verilsin."
+      },
+      {
+        "title": "Gerçek zamanlı tıklama analizi",
+        "text": "Tıklamaların saniyeler içinde ülke, şehir, cihaz, tarayıcı ve yönlendiren kaynak bazında panonuza düştüğünü izleyin."
+      },
+      {
+        "title": "Otomatik QR kodlar",
+        "text": "Her kısa bağlantı, yüksek çözünürlükte indirebileceğiniz ve afiş ya da ambalaj üzerinde dağıtabileceğiniz hazır bir QR kodla birlikte gelir."
+      },
+      {
+        "title": "Tek formluk UTM oluşturucu",
+        "text": "Kaynak, mecra ve kampanya bilgisini bir kez girin, her seferinde aynı tutarlı takip parametreleri otomatik olarak eklensin."
+      },
+      {
+        "title": "Bağlantı kontrolleri",
+        "text": "Sıkı kontrol etmek istediğiniz bağlantılarda gerçek hedefi gizleyin, parolayla koruyun ya da son kullanma tarihi ve tıklama sınırı belirleyin."
+      },
+      {
+        "title": "Canlı tıklama akışı",
+        "text": "Her tıklama geldiği anda ülke, cihaz ve yönlendiren kaynağıyla birlikte canlı bir akışta görünür; en çok tıklanan bağlantıların hemen yanında."
+      }
+    ],
+    "audience": [
+      "Hangi kanalın dönüşüm sağladığını ölçen pazarlama ekipleri",
+      "Biyografi bağlantısı, video ve paylaşımlarını kısaltan içerik üreticileri",
+      "Bağlantı oluşturmayı ve takibi otomatikleştiren geliştiriciler",
+      "Ürün ve promosyon bağlantılarını takip eden online mağazalar"
+    ],
+    "plans": "Free · Pro: 24 $/ay · Business: 79 $/ay"
+  }
+}

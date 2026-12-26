@@ -1,5 +1,5 @@
 ---
-name: "Buro"
+name: "Büro"
 type: "kit"
 category: "Business SaaS"
 description: "File, hearing, deadline and collection tracking for law firms."

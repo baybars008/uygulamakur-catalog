@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Design newsletters and campaigns with drag-and-drop blocks, send them to the right segment, and watch opens, clicks and revenue update in one panel.",
+    "about": [
+      "Sendly gives creators and online stores a block-based email builder, audience segments and ready-made automation flows for welcome series, abandoned carts and win-back messages. The demo opens in an interactive dashboard with sample campaigns, subscribers and automations already running, so you can explore the whole flow before wiring anything up.",
+      "Every campaign is tracked down to opens, clicks and the revenue it drove, with link heatmaps and a conversion funnel for the details. A deliverability panel checks your domain setup so your messages land in the inbox instead of spam."
+    ],
+    "features": [
+      {
+        "title": "Drag-and-drop builder",
+        "text": "Build on-brand emails in minutes with a block-based editor for headlines, images, product grids and buttons, pixel-perfect on every screen."
+      },
+      {
+        "title": "Automations",
+        "text": "Set up welcome series, abandoned cart reminders and win-back flows once with a visual flow builder, and let them keep sending on their own."
+      },
+      {
+        "title": "Segmentation",
+        "text": "Dynamic segments group subscribers by behavior, purchases and engagement, and update themselves as the data changes, with no manual list work."
+      },
+      {
+        "title": "A/B testing",
+        "text": "Test subject lines, content and send time against each other, and the platform sends the winning version automatically."
+      },
+      {
+        "title": "Subscriber lifetime value",
+        "text": "Every subscriber carries an open count and a lifetime value, so you can see which list and segment is actually worth the most."
+      },
+      {
+        "title": "Analytics & revenue",
+        "text": "See the revenue each campaign and automation drives, plus link heatmaps and a conversion funnel, instead of just opens and clicks."
+      }
+    ],
+    "audience": [
+      "E-commerce brands running cart and re-order flows",
+      "Creators and newsletter writers",
+      "Local businesses collecting QR and form signups",
+      "Agencies managing several client lists"
+    ],
+    "plans": "Free · Growth: $29/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Bülten ve kampanyalarınızı sürükle-bırak bloklarla tasarlayın, doğru segmente gönderin; açılma, tıklama ve gelir tek panelde güncellensin.",
+    "about": [
+      "Sendly, yaratıcılara ve online mağazalara blok tabanlı bir e-posta tasarımcısı, kitle segmentleri ve hoş geldin serisi, terk edilen sepet ile geri kazanım mesajları için hazır otomasyon akışları sunar. Demo, örnek kampanyalar, aboneler ve çalışan otomasyonlarla dolu etkileşimli bir panelle açılır; böylece hiçbir şey bağlamadan tüm akışı keşfedebilirsiniz.",
+      "Her kampanyanın açılma, tıklama ve getirdiği gelir tek tek izlenir; bağlantı ısı haritaları ve dönüşüm hunisi detayları tamamlar. Bir teslim edilebilirlik paneli alan adı ayarlarınızı kontrol eder, böylece e-postalarınız spam yerine gelen kutusuna düşer."
+    ],
+    "features": [
+      {
+        "title": "Sürükle-bırak tasarımcı",
+        "text": "Başlık, görsel, ürün ızgarası ve buton içeren blok tabanlı bir editörle dakikalar içinde, her ekranda kusursuz görünen marka uyumlu e-postalar kurarsınız."
+      },
+      {
+        "title": "Otomasyonlar",
+        "text": "Hoş geldin serisini, terk edilen sepet hatırlatmasını ve geri kazanım akışını görsel bir akış kurucuyla bir kez kurar, kendi kendilerine göndermeye devam ederler."
+      },
+      {
+        "title": "Segmentasyon",
+        "text": "Dinamik segmentler aboneleri davranışa, satın almaya ve etkileşime göre gruplar ve veri değiştikçe kendini günceller, elle liste düzenlemeye gerek kalmaz."
+      },
+      {
+        "title": "A/B testi",
+        "text": "Konu satırlarını, içeriği ve gönderim saatini birbirine karşı test edersiniz, kazanan sürüm otomatik olarak gönderilir."
+      },
+      {
+        "title": "Abone yaşam boyu değeri",
+        "text": "Her abonenin açılma sayısı ve yaşam boyu değeri görünür; hangi liste ve segmentin gerçekten en değerli olduğunu görürsünüz."
+      },
+      {
+        "title": "Analitik & gelir",
+        "text": "Sadece açılma ve tıklamayı değil, her kampanyanın ve otomasyonun getirdiği geliri, bağlantı ısı haritalarıyla ve dönüşüm hunisiyle birlikte görürsünüz."
+      }
+    ],
+    "audience": [
+      "Sepet ve yeniden sipariş akışı yürüten e-ticaret markaları",
+      "İçerik üreticileri ve bülten yazarları",
+      "QR ve form kaydı toplayan yerel işletmeler",
+      "Birden çok müşteri listesini yöneten ajanslar"
+    ],
+    "plans": "Free · Growth: 29 $/ay · Scale: teklif alınır"
+  }
+}

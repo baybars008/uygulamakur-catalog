@@ -1,0 +1,81 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "File, hearing, deadline and collection tracking for independent lawyers and small law firms, in one calm screen.",
+    "about": [
+      "An independent lawyer or small firm keeps three things in three different places: hearings in a paper diary or phone calendar, legal deadlines in their head or on a sticky note, and client fees and expense advances in a spreadsheet or nowhere at all. Work handed to an intern over WhatsApp gets lost, a client calls asking what's happening with their file, and a missed statutory deadline can't be undone.",
+      "Büro keeps a case, whether litigation, enforcement or consulting, in one card: parties, court and case number, hearings, deadlines, documents, fees, installments, advances, expenses and time logged all live together. Deadlines are plain date arithmetic that the lawyer still verifies, with warnings for weekends, public holidays and judicial recess, and a client update message is ready to send over WhatsApp."
+    ],
+    "features": [
+      {
+        "title": "One card per case",
+        "text": "Parties, court and case number, hearings, deadlines, documents, fees and time logged for litigation, enforcement or consulting files."
+      },
+      {
+        "title": "Deadline countdown with holiday warnings",
+        "text": "The lawyer enters the day count from notice; the app only does date arithmetic and flags weekends, public holidays and judicial recess."
+      },
+      {
+        "title": "Fee, advance and expense tracking",
+        "text": "Overdue installments are flagged, an advance going negative triggers a warning, and a printable expense statement is ready for the client."
+      },
+      {
+        "title": "Calendar with legal dates built in",
+        "text": "Month, week and agenda views mark hearings alongside public holidays and deadline due-dates."
+      },
+      {
+        "title": "Task and time tracking",
+        "text": "To-do, in-progress and done tasks per person, plus a 7-day time log for associates and interns."
+      },
+      {
+        "title": "Ready client messages",
+        "text": "Pre-written WhatsApp messages for case status, hearing reminders and expense updates, sent from the lawyer's own number."
+      }
+    ],
+    "audience": [
+      "Independent lawyers",
+      "Small and mid-size law firms",
+      "Firms with interns to assign work to"
+    ],
+    "plans": "Free trial (10 files) · Independent lawyer 299 TL/month · Firm 799 TL/month (5 users)"
+  },
+  "tr": {
+    "lead": "Avukatlar ve küçük hukuk büroları için dosya, duruşma, süre ve tahsilat takibi tek ekranda.",
+    "about": [
+      "Serbest avukat ya da küçük büro işini üç ayrı yerde yürütür: duruşmalar kağıt ajandada ya da telefon takviminde, süreler aklında ya da post-it'te, müvekkil ücreti ve masraf avansı Excel'de ya da hiçbir yerde. Stajyere WhatsApp'tan verilen iş kaybolur, müvekkil 'dosyam ne oldu' diye arar, kaçan bir kesin süre ise geri dönülmez bir hatadır.",
+      "Büro, dava, icra ya da danışmanlık fark etmeksizin her dosyayı tek kartta tutar: taraflar, mahkeme ve esas no, duruşmalar, süreler, belgeler, ücret, taksit, avans, masraf ve zaman kaydı aynı yerde. Süre takibi avukatın gün sayısını girdiği, uygulamanın yalnız tarih hesapladığı ve hafta sonu, resmi tatil, adli tatil için uyardığı dürüst bir sistemdir; müvekkile bilgi için hazır WhatsApp metni çıkar."
+    ],
+    "features": [
+      {
+        "title": "Dosya başına tek kart",
+        "text": "Dava, icra ya da danışmanlık dosyasında taraflar, mahkeme ve esas no, duruşmalar, süreler, belgeler, ücret ve zaman kaydı bir arada."
+      },
+      {
+        "title": "Tatil uyarılı süre geri sayımı",
+        "text": "Avukat tebliğden gün sayısını girer; uygulama yalnız tarih aritmetiği yapar, hafta sonu, resmi tatil ve adli tatil için uyarır."
+      },
+      {
+        "title": "Ücret, avans ve masraf takibi",
+        "text": "Vadesi geçen taksit işaretlenir, avans eksiye düşünce uyarı çıkar, müvekkile yazdırılabilir masraf dökümü hazırdır."
+      },
+      {
+        "title": "Hukuki tarihleri içeren takvim",
+        "text": "Ay, hafta ve ajanda görünümü duruşmaları resmi tatiller ve süre son günleriyle birlikte işaretler."
+      },
+      {
+        "title": "Görev ve zaman takibi",
+        "text": "Kişi bazında yapılacak/sürüyor/bitti görevleri ve stajyer ile avukat için 7 günlük zaman kaydı."
+      },
+      {
+        "title": "Hazır müvekkil mesajları",
+        "text": "Dosya durumu, duruşma hatırlatması ve masraf güncellemesi için hazır WhatsApp metinleri, avukatın kendi numarasından gönderilir."
+      }
+    ],
+    "audience": [
+      "Serbest avukatlar",
+      "Küçük ve orta ölçekli hukuk büroları",
+      "Stajyere iş veren bürolar"
+    ],
+    "plans": "Deneme ücretsiz (10 dosya) · Serbest Avukat 299 TL/ay · Büro 799 TL/ay (5 kullanıcı)"
+  }
+}

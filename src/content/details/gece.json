@@ -1,0 +1,85 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Table bookings, a guest list and a promoter panel for nightlife venues, replacing DMs and paper lists with one screen.",
+    "about": [
+      "Guests pick a night from the venue's public page, choose a table from the floor map, and send a request; the venue confirms or declines it, with a built-in check against double-booking the same table. Deposits are tracked manually by bank transfer, and a ready WhatsApp message goes out for confirmations.",
+      "A guest list, a big-button door screen for check-in, promoter codes with automatic commission calculation, and an end-of-night report round out the panel. Gece does not sell tickets or take payment itself; it's built for the table, guest-list and promoter side of a venue's night, not ticketing."
+    ],
+    "features": [
+      {
+        "title": "Public venue booking page",
+        "text": "Guests pick a night, choose a table from the floor map, and send a request."
+      },
+      {
+        "title": "Table map with conflict check",
+        "text": "A per-night floor map that blocks double-booking the same table."
+      },
+      {
+        "title": "Guest list",
+        "text": "Add, search and export your guest list, filterable by promoter."
+      },
+      {
+        "title": "Door check-in screen",
+        "text": "A big-button screen for marking guests and tables as arrived."
+      },
+      {
+        "title": "Promoter codes and commission",
+        "text": "Each promoter gets a code and link; commission is calculated automatically from actual check-ins."
+      },
+      {
+        "title": "End-of-night reports",
+        "text": "A printable report after every night, plus a 6-night history."
+      }
+    ],
+    "audience": [
+      "Nightclubs",
+      "Rooftop bars",
+      "Beach clubs",
+      "Live music and concert venues",
+      "Multi-venue hospitality groups"
+    ],
+    "plans": "Free (2 events/month) · Venue 990 TL/month · Group, 3 venues, 2,490 TL/month"
+  },
+  "tr": {
+    "lead": "Gece mekânları için masa rezervasyonu, misafir listesi ve promoter paneli; DM ve kâğıt liste yerine tek ekran.",
+    "about": [
+      "Misafir, mekânın herkese açık sayfasından bir gece seçer, masa haritasından bir masa seçer ve talep gönderir; mekân onaylar ya da reddeder, aynı masa iki kez onaylanamaz. Kapora elle havale ile takip edilir, onay için hazır bir WhatsApp mesajı çıkar.",
+      "Misafir listesi, kapı girişi için büyük tuşlu bir ekran, otomatik komisyon hesaplayan promoter kodları ve gece sonu raporu paneli tamamlar. Gece bilet satmaz, ödeme almaz; mekânın gecesinin masa, misafir listesi ve promoter tarafı için kurulmuştur, biletleme için değil."
+    ],
+    "features": [
+      {
+        "title": "Herkese açık mekân sayfası",
+        "text": "Misafir bir gece seçer, masa haritasından masa seçer, talep gönderir."
+      },
+      {
+        "title": "Çakışma kontrollü masa haritası",
+        "text": "Gece başına masa haritası, aynı masanın iki kez onaylanmasını engeller."
+      },
+      {
+        "title": "Misafir listesi",
+        "text": "Misafir listenizi ekleyin, arayın, promoter'a göre filtreleyip dışa aktarın."
+      },
+      {
+        "title": "Kapı giriş ekranı",
+        "text": "Misafir ve masaları geldi olarak işaretlemek için büyük tuşlu ekran."
+      },
+      {
+        "title": "Promoter kodu ve komisyon",
+        "text": "Her promoter kendi kod ve bağlantısını alır; komisyon gerçek girişlerden otomatik hesaplanır."
+      },
+      {
+        "title": "Gece sonu raporu",
+        "text": "Her gece sonrası yazdırılabilir rapor, artı son 6 gecenin geçmişi."
+      }
+    ],
+    "audience": [
+      "Gece kulüpleri",
+      "Rooftop barlar",
+      "Beach club'lar",
+      "Canlı müzik ve konser mekânları",
+      "Çok mekânlı işletme grupları"
+    ],
+    "plans": "Ücretsiz (ayda 2 etkinlik) · Mekân 990 TL/ay · Grup (3 mekân) 2.490 TL/ay"
+  }
+}

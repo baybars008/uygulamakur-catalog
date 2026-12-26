@@ -1,5 +1,5 @@
 ---
-name: "Siraya"
+name: "Sıraya"
 type: "kit"
 category: "Business SaaS"
 description: "Multi-platform social scheduling at the best posting time."

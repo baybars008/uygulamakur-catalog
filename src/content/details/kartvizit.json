@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Build a digital business card with a QR code that saves your contact details straight to someone's phone.",
+    "about": [
+      "Paper business cards run out, get thrown away, and go stale the moment a phone number or title changes. Kartvizit replaces the printed card with a digital one: enter your details and photo, pick a theme and color, and get a polished card with a QR code that encodes your contact info as a vCard.",
+      "Whoever scans the code saves your details directly to their phone's contacts, no internet connection needed on their end at that moment. Everything, card, QR code, and vCard, is generated right in the browser, so no personal data is sent to a server."
+    ],
+    "features": [
+      {
+        "title": "Card builder with live preview",
+        "text": "Enter your name, title, company, and contact details, add a photo, and watch the card update live as you type."
+      },
+      {
+        "title": "Theme and color choice",
+        "text": "Pick from several ready-made themes and accent colors so the card matches your personal or company branding."
+      },
+      {
+        "title": "QR code encodes a vCard",
+        "text": "The QR code carries a full vCard, so scanning it saves your contact directly to the other person's phone without typing anything."
+      },
+      {
+        "title": ".vcf download",
+        "text": "Download your contact card as a .vcf file to share by any channel, not just by QR scan."
+      },
+      {
+        "title": "Nothing sent to a server",
+        "text": "Card creation, QR generation, and vCard encoding all happen in the browser; your details aren't uploaded anywhere."
+      },
+      {
+        "title": "No per-card or per-scan fee",
+        "text": "Create and update as many cards as you need without being charged per card or per scan."
+      }
+    ],
+    "audience": [
+      "Sales representatives",
+      "Real estate agents",
+      "Insurance agents",
+      "Corporate teams and event attendees"
+    ],
+    "plans": "Individual free · Pro 119 TL/month · Team 89 TL/month per seat"
+  },
+  "tr": {
+    "lead": "QR kodlu bir dijital kartvizit oluşturun; karşı taraf okutsun, iletişim bilgileriniz doğrudan telefonuna kaydolsun.",
+    "about": [
+      "Kağıt kartvizit tükenir, atılır ve numara ya da unvan değişince anında eskir. Kartvizit, basılı kartın yerine dijital olanı koyar: bilgilerinizi ve fotoğrafınızı girin, bir tema ve renk seçin; iletişim bilgilerinizi vCard olarak kodlayan şık bir kart ve QR kodu elinize geçsin.",
+      "Kodu okutan kişi bilgilerinizi doğrudan telefonundaki kişilere kaydeder, o an için internet bağlantısına bile gerek kalmaz. Kart, QR kod ve vCard'ın hepsi tarayıcıda üretilir; hiçbir kişisel veri bir sunucuya gönderilmez."
+    ],
+    "features": [
+      {
+        "title": "Canlı önizlemeli kart oluşturucu",
+        "text": "Adınızı, unvanınızı, şirketinizi ve iletişim bilgilerinizi girin, fotoğraf ekleyin; yazarken kartın canlı güncellendiğini görün."
+      },
+      {
+        "title": "Tema ve renk seçimi",
+        "text": "Hazır temalardan ve aksan renklerinden birini seçin; kart kişisel ya da kurumsal markanıza uysun."
+      },
+      {
+        "title": "QR kod bir vCard taşır",
+        "text": "QR kod tam bir vCard taşır; okutan kişi hiçbir şey yazmadan bilgilerinizi doğrudan telefonuna kaydeder."
+      },
+      {
+        "title": ".vcf indirme",
+        "text": "Kartvizitinizi .vcf dosyası olarak indirin, yalnız QR okutarak değil istediğiniz kanaldan da paylaşın."
+      },
+      {
+        "title": "Hiçbir veri sunucuya gitmez",
+        "text": "Kart oluşturma, QR üretimi ve vCard kodlama tarayıcıda yapılır; bilgileriniz hiçbir yere yüklenmez."
+      },
+      {
+        "title": "Kart ya da okutma başına ücret yok",
+        "text": "İstediğiniz kadar kart oluşturun ve güncelleyin, kart ya da okutma başına ücretlendirilmeden."
+      }
+    ],
+    "audience": [
+      "Satış temsilcileri",
+      "Emlakçılar",
+      "Sigortacılar",
+      "Kurumsal ekipler ve etkinlik/fuar katılımcıları"
+    ],
+    "plans": "Bireysel ücretsiz · Pro 119 TL/ay · Ekip kişi başı 89 TL/ay"
+  }
+}

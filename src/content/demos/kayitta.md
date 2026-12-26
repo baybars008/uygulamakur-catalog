@@ -1,5 +1,5 @@
 ---
-name: "Kayitta"
+name: "Kayıtta"
 type: "kit"
 category: "SaaS Kit"
 description: "Turns a WhatsApp conversation into a dated record and PDF report."

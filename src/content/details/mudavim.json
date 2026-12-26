@@ -1,0 +1,83 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Replace the paper stamp card with a digital one: customers sign up by phone, you stamp at the till with the last four digits.",
+    "about": [
+      "Cafés, barbers, bakeries and other neighborhood shops still hand out paper loyalty cards that get lost or forgotten at home. Müdavim moves the stamp card online: the shop designs its card, prints a QR poster by the till, and customers register with just their name and phone number.",
+      "At the register, staff find the customer by the last four digits of their phone and add a stamp with one tap; when the card fills, the reward is ready automatically. The dashboard flags customers who haven't come back in a while and birthdays coming up, and prepares a WhatsApp message the shop sends by hand."
+    ],
+    "features": [
+      {
+        "title": "QR sign-up, no app",
+        "text": "Customers register with name and phone from their own browser after scanning a printed poster."
+      },
+      {
+        "title": "Till screen with staff PIN",
+        "text": "A keypad view where staff search by last-four-digits, card code or name to add or undo a stamp."
+      },
+      {
+        "title": "Automatic reward on a full card",
+        "text": "The reward is marked ready as soon as the required stamp count is reached, and can be redeemed at the till."
+      },
+      {
+        "title": "Win-back and birthday lists",
+        "text": "Filters surface customers who haven't returned past a set threshold and birthdays coming up this month."
+      },
+      {
+        "title": "Stamp-multiplier campaigns",
+        "text": "Run a double or triple-stamp day on chosen weekdays or date ranges and see the campaign's results afterward."
+      },
+      {
+        "title": "Printable card design and QR poster",
+        "text": "Pick a card color, icon and reward text with a live phone preview, then print an A5 sign-up poster."
+      }
+    ],
+    "audience": [
+      "Neighborhood cafés and coffee shops",
+      "Barbers and hairdressers",
+      "Bakeries, pastry shops and kiosks",
+      "Dry cleaners and car washes"
+    ],
+    "plans": "Free up to 50 customers · Business 249 TL/month · Multi-branch 699 TL/month"
+  },
+  "tr": {
+    "lead": "Kağıt damga kartını dijitale taşıyın: müşteri telefonuyla kaydolur, kasada son dört haneyle damgalarsınız.",
+    "about": [
+      "Kafe, berber, fırın gibi mahalle esnafı hâlâ kaybolan ya da evde unutulan kağıt sadakat kartı dağıtıyor. Müdavim damga kartını internete taşır: esnaf kartını tasarlar, kasanın yanına QR afiş asar, müşteri sadece adı ve telefonuyla kaydolur.",
+      "Kasada personel telefonun son dört hanesiyle müşteriyi bulur ve tek dokunuşla damga ekler; kart dolunca ödül kendiliğinden hazır olur. Panel bir süredir gelmeyenleri ve yaklaşan doğum günlerini listeler; WhatsApp mesajını hazırlar, gönderimi esnaf kendisi yapar."
+    ],
+    "features": [
+      {
+        "title": "Uygulamasız QR kayıt",
+        "text": "Müşteri basılı afişi okutup kendi tarayıcısından ad ve telefonuyla kaydolur."
+      },
+      {
+        "title": "Personel PIN'li kasa ekranı",
+        "text": "Personelin son dört hane, kart kodu ya da adla arayıp damga ekleyip geri alabildiği tuş takımı ekranı."
+      },
+      {
+        "title": "Kart dolunca otomatik ödül",
+        "text": "Gereken damga sayısına ulaşılınca ödül kendiliğinden hazır işaretlenir ve kasada kullanılır."
+      },
+      {
+        "title": "Geri çağırma ve doğum günü listesi",
+        "text": "Belirlenen süredir gelmeyen müşterileri ve bu ayki doğum günlerini filtreler."
+      },
+      {
+        "title": "Çarpanlı damga kampanyası",
+        "text": "Seçili günlerde ya da tarih aralığında çift/üç kat damga günü açar, sonra sonucunu görürsünüz."
+      },
+      {
+        "title": "Basılabilir kart tasarımı ve QR afiş",
+        "text": "Kart rengini, simgesini ve ödül metnini canlı telefon önizlemesiyle seçip A5 kayıt afişini bastırırsınız."
+      }
+    ],
+    "audience": [
+      "Mahalle kafeleri ve kahveciler",
+      "Berber ve kuaförler",
+      "Fırın, pastane ve büfeler",
+      "Kuru temizlemeciler ve oto yıkamacılar"
+    ],
+    "plans": "Ücretsiz (50 müşteriye kadar) · İşletme 249 TL/ay · Çok şube 699 TL/ay"
+  }
+}

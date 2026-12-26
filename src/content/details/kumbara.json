@@ -1,0 +1,85 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A personal budgeting app that auto-categorizes spending, fills envelope budgets live, and grows savings goals in plain sight.",
+    "about": [
+      "Money leaks quietly: forgotten subscriptions, auto-charges spread across different cards, and no single picture of where it all went by the end of the month. Kumbara brings every transaction into one calm panel instead of scolding you for spending it.",
+      "Each expense is sorted into a category automatically and fills a monthly envelope set in advance; a gentle warning appears before it overflows. A subscription radar flags recurring charges that may have been forgotten, and whatever is left over at month end flows into a savings goal."
+    ],
+    "features": [
+      {
+        "title": "Automatic categorization",
+        "text": "Every transaction is sorted into the right category, groceries, transport, subscriptions, without manual sorting."
+      },
+      {
+        "title": "Envelope budgets",
+        "text": "Each category gets a monthly envelope that fills as you spend, with a warning before it overflows."
+      },
+      {
+        "title": "Savings goals",
+        "text": "Savings goals such as a trip or an emergency fund grow automatically as leftover money is added."
+      },
+      {
+        "title": "Receipt scanning",
+        "text": "A photo of a receipt is enough; line items and the total are extracted and categorized automatically."
+      },
+      {
+        "title": "Subscription radar",
+        "text": "Recurring charges are scanned and flagged before they renew, surfacing subscriptions that may have been forgotten."
+      },
+      {
+        "title": "Calm, non-judgmental insights",
+        "text": "A few gentle, numeric notes appear each month, such as a category rising or falling, with no scolding tone."
+      }
+    ],
+    "audience": [
+      "People juggling subscriptions across several cards",
+      "Freelancers who need to set tax money aside automatically",
+      "Couples sharing some expenses while keeping others private",
+      "Families tracking shared groceries, bills and savings",
+      "Students balancing scholarship, part-time income and allowance"
+    ],
+    "plans": "Free 0 TL/mo · Plus 49 TL/mo · Family 89 TL/mo"
+  },
+  "tr": {
+    "lead": "Harcamaları otomatik kategorilere ayıran, zarf bütçeleri ve tasarruf hedefleriyle parayı sakin biçimde gösteren bir kişisel bütçe uygulaması.",
+    "about": [
+      "Para sessizce sızar: unutulmuş abonelikler, farklı kartlara yayılmış otomatik ödemeler ve ay sonunda nereye gittiğine dair tek bir resim olmaması. Kumbara her hareketi azarlamadan tek, sakin bir panelde toplar.",
+      "Her harcama otomatik olarak doğru kategoriye düşer ve önceden belirlenen aylık zarfı doldurur; zarf taşmadan önce nazik bir uyarı gelir. Abonelik radarı unutulmuş olabilecek tekrarlayan ödemeleri işaretler, ay sonunda artan miktar ise otomatik olarak bir tasarruf hedefine akar."
+    ],
+    "features": [
+      {
+        "title": "Otomatik kategorilere ayırma",
+        "text": "Her harcama market, ulaşım, abonelik gibi doğru kategoriye otomatik düşer, elle sıralama gerekmez."
+      },
+      {
+        "title": "Zarf bütçeler",
+        "text": "Her kategoriye aylık bir zarf ayrılır, harcadıkça dolar ve taşmadan önce uyarı verir."
+      },
+      {
+        "title": "Tasarruf hedefleri",
+        "text": "Tatil ya da acil fon gibi hedefler, ay sonunda artan miktar eklendikçe otomatik büyür."
+      },
+      {
+        "title": "Fiş tarama",
+        "text": "Bir fiş fotoğrafı yeterlidir; kalemler ve toplam tutar otomatik çıkarılıp kategorilenir."
+      },
+      {
+        "title": "Abonelik radarı",
+        "text": "Tekrarlayan ödemeler taranır ve yenilemeden önce unutulmuş olabilecek abonelikler işaretlenir."
+      },
+      {
+        "title": "Sakin, suçluluk üretmeyen içgörüler",
+        "text": "Her ay birkaç nazik, sayısal not görünür; bir kategorinin artması ya da azalması gibi, azarlayan bir ton olmadan."
+      }
+    ],
+    "audience": [
+      "Birden fazla kartta abonelik takip eden kişiler",
+      "Vergi payını otomatik kenara ayırması gereken freelancer'lar",
+      "Bazı harcamaları paylaşıp bazılarını özel tutan çiftler",
+      "Ortak market, fatura ve tasarrufu takip eden aileler",
+      "Burs, yarı zamanlı iş ve harçlığı dengeleyen öğrenciler"
+    ],
+    "plans": "Free 0 TL/ay · Plus 49 TL/ay · Aile 89 TL/ay"
+  }
+}

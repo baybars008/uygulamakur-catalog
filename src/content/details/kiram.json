@@ -1,0 +1,81 @@
+{
+  "setup": "browser",
+  "en": {
+    "lead": "Track rent across several properties, calculate the legal increase, print receipts, and close the year with one summary.",
+    "about": [
+      "An owner of a handful of properties usually ends up tracking rent through bank statements, a notebook, and scattered WhatsApp messages, re-asking the same 'who paid this month and who's short' question every cycle. Kiram works out each contract's expected monthly rent on its own; you mark who paid, who paid partially, and who's late, and the dashboard tracks it from there.",
+      "At each contract's anniversary, Kiram calculates the increase, either the 12-month average CPI cap for residential leases or the contract clause for commercial ones, and prepares a notice you send over WhatsApp. At year-end, it produces a per-property net income table and a summary suited for declaring rental income, with the residential/commercial split kept separate."
+    ],
+    "features": [
+      {
+        "title": "Monthly rent ledger per property",
+        "text": "Each contract's expected rent, paid amount, and remaining balance are tracked automatically, with late and partial payments kept visibly separate."
+      },
+      {
+        "title": "Legal rent-increase calculator",
+        "text": "Residential increases use the 12-month CPI average cap you enter and commercial increases follow the contract clause, so nothing is guessed on your behalf."
+      },
+      {
+        "title": "Printable receipts and WhatsApp messages",
+        "text": "Generate a receipt with the amount spelled out in words, and open ready-made WhatsApp text for payment reminders, late notices, increase notices, and lease renewals."
+      },
+      {
+        "title": "Expense tracking per property",
+        "text": "Log dues, property tax, mandatory earthquake insurance, and maintenance costs against each property to see real net income, not just rent collected."
+      },
+      {
+        "title": "Year-end summary for tax declaration",
+        "text": "A year-end table shows rent, expenses, and net income per property, with a residential/commercial breakdown suited for rental income declaration."
+      },
+      {
+        "title": "5 and 10-year lease reminders",
+        "text": "General reminders flag the 5 and 10-year marks that matter for lease renewal and rent reassessment under Turkish tenancy rules."
+      }
+    ],
+    "audience": [
+      "Owners of 2-10 rental properties",
+      "Owners living abroad renting out property in Turkey",
+      "Small property management offices"
+    ],
+    "plans": "Free (2 properties) · Landlord 149 TL/month (10 properties) · Office 699 TL/month (unlimited, 3 users)"
+  },
+  "tr": {
+    "lead": "Birden çok mülkün kirasını takip edin, artışı doğru hesaplayın, makbuz yazdırın, yılı tek bir özetle kapatın.",
+    "about": [
+      "Birkaç mülkü olan bir ev sahibi kirayı genelde banka ekstresinden, not defterinden ve dağınık WhatsApp yazışmalarından takip eder; her ay aynı 'kim ödedi, kim eksik' sorusunu yeniden sorar. Kiram her sözleşmenin o ayki beklenen kirasını kendi çıkarır; ödeyeni, kısmi ödeyeni ve geciktireni siz işaretlersiniz, panel gerisini takip eder.",
+      "Her sözleşmenin yıl dönümünde Kiram artışı hesaplar; konutta girdiğiniz 12 aylık TÜFE ortalaması üst sınırını, işyerinde sözleşme maddesini kullanır ve WhatsApp'tan göndereceğiniz bir bildirim hazırlar. Yıl sonunda ise mülk başına net gelir tablosu ve kira geliri beyanına uygun, konut/işyeri ayrımı yapılmış bir özet çıkarır."
+    ],
+    "features": [
+      {
+        "title": "Mülk başına aylık kira defteri",
+        "text": "Her sözleşmenin beklenen kirası, ödenen tutarı ve kalanı otomatik takip edilir; geciken ve kısmi ödemeler ayrı görünür."
+      },
+      {
+        "title": "Yasal kira artışı hesaplayıcı",
+        "text": "Konutta girdiğiniz 12 aylık TÜFE ortalaması üst sınırı, işyerinde sözleşme maddesi kullanılır; artış oranı sizin adınıza uydurulmaz."
+      },
+      {
+        "title": "Yazdırılabilir makbuz ve WhatsApp metinleri",
+        "text": "Tutarı yazıyla da gösteren makbuz oluşturun; ödeme hatırlatma, gecikme, artış bildirimi ve yenileme için hazır WhatsApp metinlerini açın."
+      },
+      {
+        "title": "Mülk başına gider takibi",
+        "text": "Aidat, emlak vergisi, zorunlu deprem sigortası ve bakım giderlerini mülk başına kaydedin; yalnız tahsil edilen kirayı değil gerçek net geliri görün."
+      },
+      {
+        "title": "Beyan için yıl sonu özeti",
+        "text": "Yıl sonu tablosu mülk başına kira, gider ve net geliri gösterir; kira geliri beyanına uygun konut/işyeri ayrımı içerir."
+      },
+      {
+        "title": "5 ve 10 yıl uyarıları",
+        "text": "Türkiye'deki kira hukukunda sözleşme yenileme ve kira tespiti açısından önemli olan 5 ve 10 yıllık süreler için genel hatırlatmalar verir."
+      }
+    ],
+    "audience": [
+      "2-10 mülkü olan ev sahipleri",
+      "Türkiye'de kiraya veren, yurt dışında yaşayan mülk sahipleri",
+      "Küçük mülk yönetim ofisleri"
+    ],
+    "plans": "Ücretsiz (2 mülk) · Ev sahibi 149 TL/ay (10 mülk) · Ofis 699 TL/ay (sınırsız, 3 kullanıcı)"
+  }
+}

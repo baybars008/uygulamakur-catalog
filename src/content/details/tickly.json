@@ -1,0 +1,83 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "A support ticketing cockpit with queues, SLAs and macros so nothing slips past a deadline.",
+    "about": [
+      "Support teams lose track of requests the moment they stop fitting in one inbox: a ticket sits unanswered, an SLA clock runs out quietly, and the same answer gets typed from scratch for the tenth time. Tickly turns incoming requests into tickets with a queue, an SLA timer and a status, so an agent opens the dashboard and knows exactly what is overdue right now.",
+      "Agents work from a shared queue with saved macros for the answers they give every day, and a lead can see workload and CSAT per agent at a glance. It runs on realistic demo tickets and conversations out of the box, so a team can see their own workflow in it before wiring up a real inbox."
+    ],
+    "features": [
+      {
+        "title": "Ticket queue with SLA timers",
+        "text": "Every incoming request becomes a ticket with a visible SLA countdown, so overdue conversations are impossible to miss."
+      },
+      {
+        "title": "Macros for repeat answers",
+        "text": "Save the replies agents type over and over and insert them in one click instead of retyping."
+      },
+      {
+        "title": "Agent workload view",
+        "text": "See how many open tickets each agent is carrying and their CSAT score, side by side."
+      },
+      {
+        "title": "Full conversation drawer",
+        "text": "Open a ticket to see the whole back-and-forth with the customer in one thread, not scattered across tabs."
+      },
+      {
+        "title": "Dashboard with live charts",
+        "text": "Ticket volume, SLA breaches and resolution time shown as simple inline charts on the main dashboard."
+      },
+      {
+        "title": "Email-to-ticket setup",
+        "text": "Connect your own mailbox so incoming support emails become tickets automatically; the app works fully without it too, on demo data."
+      }
+    ],
+    "audience": [
+      "Customer support teams",
+      "SaaS companies running their own helpdesk",
+      "Small agencies handling client support requests",
+      "Online stores answering order questions"
+    ],
+    "plans": "Starter: free · Growth: $29/agent/month · Scale: on request"
+  },
+  "tr": {
+    "lead": "Kuyruk, SLA süresi ve hazır yanıtlarla hiçbir talebin gözden kaçmadığı bir destek paneli.",
+    "about": [
+      "Destek talepleri tek bir kutuya sığmaz hale geldiği an kaybolmaya başlar: bir talep cevapsız kalır, SLA süresi sessizce dolar, aynı cevap onuncu kez sıfırdan yazılır. Tickly gelen her talebi kuyruk, SLA sayacı ve durumu olan bir bilete çevirir; destek ekibi panele girdiğinde o an neyin süresinin dolmak üzere olduğunu hemen görür.",
+      "Ekip ortak bir kuyruktan çalışır, her gün yazılan cevaplar için hazır makrolar kullanılır, yönetici ise kimde kaç açık bilet olduğunu ve müşteri memnuniyet puanını tek bakışta görür. Kurgusal örnek biletler ve yazışmalarla gelir; gerçek e-posta kutusu bağlanmadan önce bu akış panelde görülebilir."
+    ],
+    "features": [
+      {
+        "title": "SLA sayaçlı bilet kuyruğu",
+        "text": "Her gelen talep görünür SLA geri sayımı olan bir bilete dönüşür, süresi dolan yazışma gözden kaçmaz."
+      },
+      {
+        "title": "Tekrar eden cevaplar için makro",
+        "text": "Her gün yazılan aynı cevapları kaydedin, tek tıkla yapıştırın, yeniden yazmayın."
+      },
+      {
+        "title": "Ekip iş yükü görünümü",
+        "text": "Her temsilcinin kaç açık bileti olduğunu ve memnuniyet puanını yan yana görün."
+      },
+      {
+        "title": "Tam yazışma paneli",
+        "text": "Bir bileti açtığınızda müşteriyle tüm yazışma tek bir akışta görünür, sekmelere dağılmaz."
+      },
+      {
+        "title": "Canlı grafikli kontrol paneli",
+        "text": "Bilet sayısı, süresi dolan SLA'lar ve çözüm süresi ana panelde sade çizgi grafiklerle gösterilir."
+      },
+      {
+        "title": "E-postadan bilete bağlantı",
+        "text": "Kendi mail kutunuzu bağlayınca gelen destek e-postaları otomatik bilete döner; bağlamadan da demo veriyle tam çalışır."
+      }
+    ],
+    "audience": [
+      "Müşteri destek ekipleri",
+      "Kendi yardım masasını işleten SaaS firmaları",
+      "Müşteri desteği veren küçük ajanslar",
+      "Sipariş sorularını cevaplayan e-ticaret siteleri"
+    ],
+    "plans": "Starter: ücretsiz · Growth: 29 $/ajan/ay · Scale: teklif alınır"
+  }
+}

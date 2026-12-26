@@ -1,5 +1,5 @@
 ---
-name: "Pastacim"
+name: "Pastacım"
 type: "kit"
 category: "Business SaaS"
 description: "Order showcase, deposits and capacity planning for bakeries."

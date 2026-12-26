@@ -1,0 +1,79 @@
+{
+  "setup": "sample",
+  "en": {
+    "lead": "Patient and appointment management for small clinics and private practices, from scheduling to billing in one panel.",
+    "about": [
+      "A small clinic or private practice juggles a paper appointment book, patient charts in a drawer, and billing that gets reconciled by hand at the end of the day, which makes a double-booked slot or a missing chart note an everyday risk rather than a rare mistake.",
+      "Clinica brings scheduling, patient charts, e-prescriptions, billing and appointment reminders into one calm panel: a day's schedule and queue, a patient roster with a chart drawer per patient, and a billing view tied to each visit. It runs on realistic demo data out of the box, with SMS reminders, card payments and telehealth available once connected."
+    ],
+    "features": [
+      {
+        "title": "Clinic cockpit",
+        "text": "A dashboard shows today's schedule, the waiting queue, charts, revenue and prescriptions in one view."
+      },
+      {
+        "title": "Patient roster and chart drawer",
+        "text": "Each patient has a chart drawer with history, notes and prescriptions, opened straight from the roster."
+      },
+      {
+        "title": "Week and day appointment calendar",
+        "text": "A full calendar grid for scheduling across the week or focusing on a single day."
+      },
+      {
+        "title": "E-prescriptions",
+        "text": "Prescriptions are written and tracked per patient, connected to the visit they were issued in."
+      },
+      {
+        "title": "Visit billing",
+        "text": "Billing is tied to each appointment, with card payments available once a payment provider is connected."
+      },
+      {
+        "title": "SMS reminders and telehealth",
+        "text": "Optional SMS appointment reminders to cut no-shows, and one-click video visits once a telehealth provider is connected."
+      }
+    ],
+    "audience": [
+      "Small private clinics",
+      "Independent doctors and practitioners"
+    ],
+    "plans": "Solo: $49/provider/month · Practice: $89/provider/month · Group: on request"
+  },
+  "tr": {
+    "lead": "Küçük klinikler ve özel muayenehaneler için hasta ve randevu yönetimi; randevudan faturaya tek panelde.",
+    "about": [
+      "Küçük bir klinik ya da özel muayenehane kağıt randevu defteri, çekmecedeki hasta dosyaları ve gün sonunda elle mutabakatı yapılan faturalarla uğraşır; bu da çift randevu ya da eksik dosya notunu nadir bir hata değil, günlük bir riske çevirir.",
+      "Clinica randevu, hasta dosyası, e-reçete, faturalama ve randevu hatırlatmasını tek sakin panelde toplar: günün ajandası ve bekleme sırası, hasta kartı başına açılan dosya çekmecesi ve her ziyarete bağlı faturalama görünümü. Kutudan çıkar çıkmaz gerçekçi demo veriyle çalışır; bağlandığında SMS hatırlatma, kart ödemesi ve uzaktan muayene eklenir."
+    ],
+    "features": [
+      {
+        "title": "Klinik panosu",
+        "text": "Bir pano bugünün ajandasını, bekleme sırasını, hasta dosyalarını, geliri ve reçeteleri tek görünümde gösterir."
+      },
+      {
+        "title": "Hasta listesi ve dosya çekmecesi",
+        "text": "Her hastanın geçmişini, notlarını ve reçetelerini gösteren bir dosya çekmecesi, listeden doğrudan açılır."
+      },
+      {
+        "title": "Haftalık ve günlük randevu takvimi",
+        "text": "Hafta boyunca planlama ya da tek bir güne odaklanma için tam bir takvim ızgarası."
+      },
+      {
+        "title": "E-reçete",
+        "text": "Reçeteler hasta başına yazılır ve takip edilir, verildiği ziyarete bağlı kalır."
+      },
+      {
+        "title": "Ziyaret faturalaması",
+        "text": "Faturalama her randevuya bağlıdır; bir ödeme sağlayıcısı bağlandığında kart ödemesi eklenir."
+      },
+      {
+        "title": "SMS hatırlatma ve uzaktan muayene",
+        "text": "Gelmeme oranını azaltmak için isteğe bağlı SMS randevu hatırlatması, bir uzaktan muayene sağlayıcısı bağlandığında tek tıkla görüntülü ziyaret."
+      }
+    ],
+    "audience": [
+      "Küçük özel klinikler",
+      "Bağımsız çalışan doktorlar"
+    ],
+    "plans": "Solo: 49 $/sağlayıcı/ay · Practice: 89 $/sağlayıcı/ay · Group: teklif alınır"
+  }
+}
