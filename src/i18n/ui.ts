@@ -50,9 +50,8 @@ export const ui: Record<Lang, Record<string, string>> = {
     detail_category_label: 'Category',
     detail_type_label: 'Type',
     detail_not_found: 'Demo not found.',
-    // Country code + number, digits only. The same numbers go into the gatekeeper's wrangler.toml.
-    // TODO: fill in once the user provides the TR and EN contact numbers.
-    whatsapp_number: '',
+    // Country code + number, digits only. The gatekeeper's wrangler.toml holds the same numbers.
+    whatsapp_number: '447447494264',
     after_title: 'Did you like {name}?',
     after_lead: 'If you want it for your business, message us and we will set it up for you.',
     after_message: 'I reviewed the {name} demo and would like to buy it.',
@@ -109,7 +108,7 @@ export const ui: Record<Lang, Record<string, string>> = {
     detail_category_label: 'Kategori',
     detail_type_label: 'Tür',
     detail_not_found: 'Demo bulunamadı.',
-    whatsapp_number: '',
+    whatsapp_number: '905546263442',
     after_title: '{name} hoşunuza gitti mi?',
     after_lead: 'İşletmeniz için almak isterseniz yazın, sizin için kuralım.',
     after_message: '{name} demosunu inceledim, almak istiyorum.',
