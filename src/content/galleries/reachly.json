@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-73906f34",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-97ba7ee3",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-1c8a807a",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-c1a371fd",
+      "kind": "desktop",
+      "caption": "Inbox"
+    },
+    {
+      "file": "en-3-page-26e067a0",
+      "kind": "desktop",
+      "caption": "Leads"
+    },
+    {
+      "file": "en-p0-landing-3114cd1e",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-7bda7906",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-5fe30b45",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-ffdc68df",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-a385cdcf",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-54acd90e",
+      "kind": "desktop",
+      "caption": "Gelen kutusu"
+    },
+    {
+      "file": "tr-3-page-cc3b6e3d",
+      "kind": "desktop",
+      "caption": "Lead'ler"
+    },
+    {
+      "file": "tr-p0-landing-0adf076c",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-7e481b7b",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

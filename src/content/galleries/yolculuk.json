@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-f52a70b5",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-b259bb25",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-4-tab-14c82a15",
+      "kind": "desktop",
+      "caption": "Requests"
+    },
+    {
+      "file": "en-5-tab-02f41263",
+      "kind": "desktop",
+      "caption": "Itineraries"
+    },
+    {
+      "file": "en-2-record-67e6cdc8",
+      "kind": "desktop",
+      "caption": "Roma and Floransa Honeymoon"
+    },
+    {
+      "file": "en-3-record-f3084e28",
+      "kind": "desktop",
+      "caption": "The request form that travellers fill in"
+    },
+    {
+      "file": "en-p0-landing-de0ecdc1",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-5a3dd218",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-e419f709",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-89fe21d4",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-4-tab-7fe3e684",
+      "kind": "desktop",
+      "caption": "Talepler"
+    },
+    {
+      "file": "tr-5-tab-b60842f6",
+      "kind": "desktop",
+      "caption": "Programlar"
+    },
+    {
+      "file": "tr-2-record-267ed2ef",
+      "kind": "desktop",
+      "caption": "Roma ve Floransa Balayı"
+    },
+    {
+      "file": "tr-3-record-784eae21",
+      "kind": "desktop",
+      "caption": "Müşterinin doldurduğu talep formu"
+    },
+    {
+      "file": "tr-p0-landing-aee53778",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-37d8d85b",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

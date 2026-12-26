@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-ab1ef90f",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-364a7498",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-6-tab-4725c391",
+      "kind": "desktop",
+      "caption": "Fees & charges"
+    },
+    {
+      "file": "en-7-tab-3ee9d1e5",
+      "kind": "desktop",
+      "caption": "Statistics"
+    },
+    {
+      "file": "en-9-tab-4dd52897",
+      "kind": "desktop",
+      "caption": "New case"
+    },
+    {
+      "file": "en-2-record-eb003aa1",
+      "kind": "desktop",
+      "caption": "Visa pre-application"
+    },
+    {
+      "file": "en-p0-landing-32a6762b",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-8e21c497",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-15e11593",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-20a2599d",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-6-tab-156d396f",
+      "kind": "desktop",
+      "caption": "Ücret ve harç"
+    },
+    {
+      "file": "tr-7-tab-cb2e8411",
+      "kind": "desktop",
+      "caption": "İstatistik"
+    },
+    {
+      "file": "tr-9-tab-560a6065",
+      "kind": "desktop",
+      "caption": "Yeni dosya"
+    },
+    {
+      "file": "tr-2-record-4c1129a2",
+      "kind": "desktop",
+      "caption": "Vize ön başvurusu"
+    },
+    {
+      "file": "tr-p0-landing-4279569f",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-6ec1c463",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

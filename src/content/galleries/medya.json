@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-f8f4cca4",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-fc214dce",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-eff0ddcc",
+      "kind": "desktop",
+      "caption": "Brands"
+    },
+    {
+      "file": "en-3-page-15865744",
+      "kind": "desktop",
+      "caption": "Media kit"
+    },
+    {
+      "file": "en-4-page-bd2306e1",
+      "kind": "desktop",
+      "caption": "Rates"
+    },
+    {
+      "file": "en-p0-landing-07b1a61a",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-1f50e269",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-31d4f324",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-4a11af64",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-f053cb42",
+      "kind": "desktop",
+      "caption": "Markalar"
+    },
+    {
+      "file": "tr-3-page-6dc35c87",
+      "kind": "desktop",
+      "caption": "Medya Kiti"
+    },
+    {
+      "file": "tr-4-page-f2e88a0a",
+      "kind": "desktop",
+      "caption": "Fiyatlar"
+    },
+    {
+      "file": "tr-p0-landing-eb271831",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-2098dac2",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

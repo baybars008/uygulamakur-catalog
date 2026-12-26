@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-eb4c079f",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-5e99bd7d",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-dc4172d1",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-a495edac",
+      "kind": "desktop",
+      "caption": "Policies"
+    },
+    {
+      "file": "en-3-page-5a08745d",
+      "kind": "desktop",
+      "caption": "Renewals"
+    },
+    {
+      "file": "en-p0-landing-fe50fa24",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-f4a47693",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-43e3ab76",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-10cc66e4",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-3babdc6c",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-5d7ff497",
+      "kind": "desktop",
+      "caption": "Poliçeler"
+    },
+    {
+      "file": "tr-3-page-7b98c7e9",
+      "kind": "desktop",
+      "caption": "Yenilemeler"
+    },
+    {
+      "file": "tr-p0-landing-33eb61a4",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-22937990",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-b20478b0",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-65d9d626",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-ee7121bd",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-e287cba6",
+      "kind": "desktop",
+      "caption": "Audit"
+    },
+    {
+      "file": "en-3-page-509320e8",
+      "kind": "desktop",
+      "caption": "Keywords"
+    },
+    {
+      "file": "en-p0-landing-b9ce9d7e",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-0a4a6f1a",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-ca5a31e3",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-fd86f168",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-4f03b804",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-440c88ff",
+      "kind": "desktop",
+      "caption": "Denetim"
+    },
+    {
+      "file": "tr-3-page-88537fc2",
+      "kind": "desktop",
+      "caption": "Kelimeler"
+    },
+    {
+      "file": "tr-p0-landing-8619a651",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-172aa5d8",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

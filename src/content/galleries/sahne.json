@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-82d03793",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-c511a85a",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-cbb54ee5",
+      "kind": "desktop",
+      "caption": "Actors"
+    },
+    {
+      "file": "en-3-page-b805a766",
+      "kind": "desktop",
+      "caption": "Scripts"
+    },
+    {
+      "file": "en-4-page-70b79f60",
+      "kind": "desktop",
+      "caption": "Videos"
+    },
+    {
+      "file": "en-p0-landing-e7fc29b5",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-b7bbba1c",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-c9ccb3c3",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-bfbb7b8f",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-8df9a932",
+      "kind": "desktop",
+      "caption": "Aktörler"
+    },
+    {
+      "file": "tr-3-page-9a1b647a",
+      "kind": "desktop",
+      "caption": "Senaryolar"
+    },
+    {
+      "file": "tr-4-page-5339b9b9",
+      "kind": "desktop",
+      "caption": "Videolar"
+    },
+    {
+      "file": "tr-p0-landing-f6103f4f",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-8283123b",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

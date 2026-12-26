@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-509500c6",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-b05b4604",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-8-tab-c64dcb80",
+      "kind": "desktop",
+      "caption": "Moderation"
+    },
+    {
+      "file": "en-2-page-d3bca42c",
+      "kind": "desktop",
+      "caption": "Listing status"
+    },
+    {
+      "file": "en-4-page-b10d875d",
+      "kind": "desktop",
+      "caption": "Companies"
+    },
+    {
+      "file": "en-5-record-46c76f85",
+      "kind": "desktop",
+      "caption": "Job ad page"
+    },
+    {
+      "file": "en-p0-landing-de1b9b4f",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-4f022cab",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-3ec1e7f8",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-bca5acc1",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-8-tab-0e1187c8",
+      "kind": "desktop",
+      "caption": "Moderasyon"
+    },
+    {
+      "file": "tr-2-page-745615ee",
+      "kind": "desktop",
+      "caption": "İlan durumu"
+    },
+    {
+      "file": "tr-4-page-bc4221db",
+      "kind": "desktop",
+      "caption": "Şirketler"
+    },
+    {
+      "file": "tr-5-record-fb582fc1",
+      "kind": "desktop",
+      "caption": "İlan sayfası"
+    },
+    {
+      "file": "tr-p0-landing-46b06628",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-8b84fc74",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

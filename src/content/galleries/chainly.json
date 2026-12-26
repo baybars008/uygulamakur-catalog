@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-6ead0a6b",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-e6947ce2",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-ceed1604",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-c1b929d3",
+      "kind": "desktop",
+      "caption": "Audits"
+    },
+    {
+      "file": "en-3-page-3c986c6e",
+      "kind": "desktop",
+      "caption": "Locations"
+    },
+    {
+      "file": "en-p0-landing-bd1c120a",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-a51a54f4",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-05736593",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-7db6bfbc",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-2eb187ae",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-a3c76bd4",
+      "kind": "desktop",
+      "caption": "Denetimler"
+    },
+    {
+      "file": "tr-3-page-88ef8e1a",
+      "kind": "desktop",
+      "caption": "Lokasyonlar"
+    },
+    {
+      "file": "tr-p0-landing-778d909f",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-7c1a55ae",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

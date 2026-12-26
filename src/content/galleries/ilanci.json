@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-9d5b0d53",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-2015aca0",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-tab-0276b716",
+      "kind": "desktop",
+      "caption": "Items and stock"
+    },
+    {
+      "file": "en-3-tab-95312fd4",
+      "kind": "desktop",
+      "caption": "New listing"
+    },
+    {
+      "file": "en-4-tab-f1055c16",
+      "kind": "desktop",
+      "caption": "Offers and messages"
+    },
+    {
+      "file": "en-6-tab-0f09d78e",
+      "kind": "desktop",
+      "caption": "Change plan"
+    },
+    {
+      "file": "en-p0-landing-38e1337c",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-62ecd56b",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-9b97cd09",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-55c47537",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-tab-167d3523",
+      "kind": "desktop",
+      "caption": "Ürünler ve stok"
+    },
+    {
+      "file": "tr-3-tab-ecf6fd53",
+      "kind": "desktop",
+      "caption": "Yeni ilan"
+    },
+    {
+      "file": "tr-4-tab-cbfb512d",
+      "kind": "desktop",
+      "caption": "Teklif ve mesaj"
+    },
+    {
+      "file": "tr-6-tab-8b6713df",
+      "kind": "desktop",
+      "caption": "Planı değiştir"
+    },
+    {
+      "file": "tr-p0-landing-a617724d",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-4dd140ba",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

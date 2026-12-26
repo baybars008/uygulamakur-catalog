@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-d0b61a05",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-014b7c8e",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-f5d6e684",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-d4ba1a12",
+      "kind": "desktop",
+      "caption": "Renewals"
+    },
+    {
+      "file": "en-3-page-821d7ab0",
+      "kind": "desktop",
+      "caption": "Subscriptions"
+    },
+    {
+      "file": "en-p0-landing-87667d81",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-70b456ab",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-52c3c566",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-a3854fb2",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-0708bbe9",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-9d52224c",
+      "kind": "desktop",
+      "caption": "Yenilemeler"
+    },
+    {
+      "file": "tr-3-page-354b8a67",
+      "kind": "desktop",
+      "caption": "Abonelikler"
+    },
+    {
+      "file": "tr-p0-landing-9f3fcdab",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-c6174356",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

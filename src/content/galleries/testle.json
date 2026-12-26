@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-0d136b9b",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing2-d13f5deb",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-m-landing3-78705d92",
+      "kind": "desktop",
+      "caption": "Landing page, part 3"
+    },
+    {
+      "file": "en-1-panel-8aae6be7",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-tab-045259f2",
+      "kind": "desktop",
+      "caption": "New test"
+    },
+    {
+      "file": "en-p0-landing-38ca11ae",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-5a64bb42",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-8e01c9c1",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing2-524df121",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-m-landing3-3f5ff4ef",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 3. bölüm"
+    },
+    {
+      "file": "tr-1-panel-f2d16f22",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-tab-850eeec1",
+      "kind": "desktop",
+      "caption": "Yeni test"
+    },
+    {
+      "file": "tr-p0-landing-71a10476",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-3794be7b",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

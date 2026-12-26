@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-4eb9defe",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-54f1b5a7",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-41e24b6b",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-407bc65c",
+      "kind": "desktop",
+      "caption": "Returns portal"
+    },
+    {
+      "file": "en-3-page-a5e64645",
+      "kind": "desktop",
+      "caption": "Returns"
+    },
+    {
+      "file": "en-p0-landing-40d0e82e",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-5d5f1481",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-faa0b254",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-3303423c",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-b1305e10",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-e9cb81ef",
+      "kind": "desktop",
+      "caption": "İade portalı"
+    },
+    {
+      "file": "tr-3-page-fe972acc",
+      "kind": "desktop",
+      "caption": "İadeler"
+    },
+    {
+      "file": "tr-p0-landing-6cf6aeb2",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-ff28c2de",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

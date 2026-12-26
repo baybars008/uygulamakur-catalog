@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-29952dd1",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-c37ddcb4",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-3d03e532",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-83c0a052",
+      "kind": "desktop",
+      "caption": "Experiments"
+    },
+    {
+      "file": "en-3-page-b67887e9",
+      "kind": "desktop",
+      "caption": "Flags"
+    },
+    {
+      "file": "en-p0-landing-e95faf4d",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-b4509885",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-77fcbec7",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-35f824e1",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-9b4e1ef8",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-fcb77dd4",
+      "kind": "desktop",
+      "caption": "Deneyler"
+    },
+    {
+      "file": "tr-3-page-6e67c5a3",
+      "kind": "desktop",
+      "caption": "Bayraklar"
+    },
+    {
+      "file": "tr-p0-landing-26275737",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-0cf0dd00",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

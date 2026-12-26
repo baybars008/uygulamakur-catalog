@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-e70fca33",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-df9bcbb8",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-ec45a449",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-b6885e68",
+      "kind": "desktop",
+      "caption": "Leave"
+    },
+    {
+      "file": "en-3-page-3d571905",
+      "kind": "desktop",
+      "caption": "Team"
+    },
+    {
+      "file": "en-p0-landing-e4910097",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-c3b0301f",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-aef35522",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-2d09fdef",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-9244308f",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-bd381ebb",
+      "kind": "desktop",
+      "caption": "İzinler"
+    },
+    {
+      "file": "tr-3-page-1b32aac0",
+      "kind": "desktop",
+      "caption": "Ekip"
+    },
+    {
+      "file": "tr-p0-landing-a25d2bd2",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-8892dd9c",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

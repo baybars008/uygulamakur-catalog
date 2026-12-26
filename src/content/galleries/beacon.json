@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-d2d86222",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-9ab421d5",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-4943c8d8",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-b080375d",
+      "kind": "desktop",
+      "caption": "Incidents"
+    },
+    {
+      "file": "en-3-page-b6d06adb",
+      "kind": "desktop",
+      "caption": "Status page"
+    },
+    {
+      "file": "en-p0-landing-284fa681",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-01850bd8",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-9d81209c",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-ee962151",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-b33d5868",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-a443ecbb",
+      "kind": "desktop",
+      "caption": "Olaylar"
+    },
+    {
+      "file": "tr-3-page-ae97cf86",
+      "kind": "desktop",
+      "caption": "Durum sayfası"
+    },
+    {
+      "file": "tr-p0-landing-2264d862",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-06e76297",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

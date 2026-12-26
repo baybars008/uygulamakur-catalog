@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-f8d94cc5",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-188772f9",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-18ad7653",
+      "kind": "desktop",
+      "caption": "Analytics"
+    },
+    {
+      "file": "en-3-page-abf36dec",
+      "kind": "desktop",
+      "caption": "Channels"
+    },
+    {
+      "file": "en-4-page-6cbba4a9",
+      "kind": "desktop",
+      "caption": "Queue"
+    },
+    {
+      "file": "en-p0-landing-8a4e4318",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-3ae71fdd",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-a8cd159a",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-3feaded6",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-bfceaa15",
+      "kind": "desktop",
+      "caption": "Analitik"
+    },
+    {
+      "file": "tr-3-page-be78a58a",
+      "kind": "desktop",
+      "caption": "Kanallar"
+    },
+    {
+      "file": "tr-4-page-a20662bb",
+      "kind": "desktop",
+      "caption": "Kuyruk"
+    },
+    {
+      "file": "tr-p0-landing-4899a8cb",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-b640ace9",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

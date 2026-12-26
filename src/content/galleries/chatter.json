@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-0606ae9c",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-b3a8a359",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-d1052243",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-9cf9d41e",
+      "kind": "desktop",
+      "caption": "Canned replies"
+    },
+    {
+      "file": "en-3-page-fd5ee18c",
+      "kind": "desktop",
+      "caption": "Conversations"
+    },
+    {
+      "file": "en-p0-landing-3be5ccd3",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-caf36ea7",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-cc33b878",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-1163566e",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-5ae0a0f8",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-576a7a59",
+      "kind": "desktop",
+      "caption": "Hazır yanıtlar"
+    },
+    {
+      "file": "tr-3-page-d70d0b14",
+      "kind": "desktop",
+      "caption": "Konuşmalar"
+    },
+    {
+      "file": "tr-p0-landing-3de2e9d2",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-5895edf9",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

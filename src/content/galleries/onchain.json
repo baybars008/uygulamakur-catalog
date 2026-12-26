@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-99378e72",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-f06bb9d8",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-5fe512b7",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-99cfe621",
+      "kind": "desktop",
+      "caption": "Portfolio"
+    },
+    {
+      "file": "en-3-page-95f1693e",
+      "kind": "desktop",
+      "caption": "Wallet tracker"
+    },
+    {
+      "file": "en-p0-landing-e3147591",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-bb16c6eb",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-931efb85",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-d95f49fc",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-d383874b",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-92dab1e9",
+      "kind": "desktop",
+      "caption": "Portföy"
+    },
+    {
+      "file": "tr-3-page-92e25939",
+      "kind": "desktop",
+      "caption": "Cüzdan takibi"
+    },
+    {
+      "file": "tr-p0-landing-5228ed44",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-214717f1",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

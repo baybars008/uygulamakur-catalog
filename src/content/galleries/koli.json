@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-7d7056f8",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-528d96e9",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-4-tab-17a47337",
+      "kind": "desktop",
+      "caption": "New job"
+    },
+    {
+      "file": "en-8-tab-a6095623",
+      "kind": "desktop",
+      "caption": "Payments"
+    },
+    {
+      "file": "en-10-tab-a83edb65",
+      "kind": "desktop",
+      "caption": "Pricing assumptions"
+    },
+    {
+      "file": "en-2-record-7be350ae",
+      "kind": "desktop",
+      "caption": "Quote page"
+    },
+    {
+      "file": "en-p0-landing-e04d7c5d",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-487e503f",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-a9654111",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-aec9c2db",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-4-tab-d8d53426",
+      "kind": "desktop",
+      "caption": "Yeni iş"
+    },
+    {
+      "file": "tr-8-tab-3c5305ab",
+      "kind": "desktop",
+      "caption": "Tahsilat"
+    },
+    {
+      "file": "tr-10-tab-a20f6b60",
+      "kind": "desktop",
+      "caption": "Fiyat varsayımları"
+    },
+    {
+      "file": "tr-2-record-52230e02",
+      "kind": "desktop",
+      "caption": "Teklif sayfası"
+    },
+    {
+      "file": "tr-p0-landing-6d82ab39",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-11ed7b36",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

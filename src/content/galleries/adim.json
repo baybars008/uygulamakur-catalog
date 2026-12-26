@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-f2f9efc1",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-2a750bf8",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-5-tab-9301d5c1",
+      "kind": "desktop",
+      "caption": "Brand & plan"
+    },
+    {
+      "file": "en-2-page-954f2e3c",
+      "kind": "desktop",
+      "caption": "How can we help?"
+    },
+    {
+      "file": "en-3-record-2600e25a",
+      "kind": "desktop",
+      "caption": "Editing a guide"
+    },
+    {
+      "file": "en-4-record-3e286dbb",
+      "kind": "desktop",
+      "caption": "How to approve a return request in the panel"
+    },
+    {
+      "file": "en-p0-landing-d70dde32",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-ab627c6d",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-4f8b40cc",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-9167cf12",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-5-tab-80578439",
+      "kind": "desktop",
+      "caption": "Marka ve plan"
+    },
+    {
+      "file": "tr-2-page-2c7fa1b8",
+      "kind": "desktop",
+      "caption": "Nasıl yardımcı olabiliriz?"
+    },
+    {
+      "file": "tr-3-record-da7d986a",
+      "kind": "desktop",
+      "caption": "Rehber düzenleme"
+    },
+    {
+      "file": "tr-4-record-76a25acb",
+      "kind": "desktop",
+      "caption": "Panelde iade talebi nasıl onaylanır?"
+    },
+    {
+      "file": "tr-p0-landing-c3c188c7",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-6e502cc3",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

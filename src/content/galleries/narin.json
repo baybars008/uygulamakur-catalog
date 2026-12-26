@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-7c124260",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-9eb857d2",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-7c959878",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-tab-4031e584",
+      "kind": "desktop",
+      "caption": "My cabinet"
+    },
+    {
+      "file": "en-3-tab-4cb60634",
+      "kind": "desktop",
+      "caption": "Guide"
+    },
+    {
+      "file": "en-p0-landing-14f82b99",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-196c0c25",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-c66382ab",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-ab5030c7",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-f918b329",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-tab-968da38d",
+      "kind": "desktop",
+      "caption": "Dolabım"
+    },
+    {
+      "file": "tr-3-tab-26aa813b",
+      "kind": "desktop",
+      "caption": "Rehber"
+    },
+    {
+      "file": "tr-p0-landing-646139b8",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-c4922e5a",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-b88225d3",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-0b177763",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-3-tab-bd37bf94",
+      "kind": "desktop",
+      "caption": "Case files"
+    },
+    {
+      "file": "en-6-tab-3f60170e",
+      "kind": "desktop",
+      "caption": "Clients"
+    },
+    {
+      "file": "en-7-tab-c6302791",
+      "kind": "desktop",
+      "caption": "Accounting"
+    },
+    {
+      "file": "en-8-tab-78880d6f",
+      "kind": "desktop",
+      "caption": "Tasks"
+    },
+    {
+      "file": "en-p0-landing-ab32d73d",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-c349a5a6",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-e02b5f8c",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-d133cee2",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-3-tab-4eea8171",
+      "kind": "desktop",
+      "caption": "Dosyalar"
+    },
+    {
+      "file": "tr-6-tab-f2166ea9",
+      "kind": "desktop",
+      "caption": "Müvekkiller"
+    },
+    {
+      "file": "tr-7-tab-96486526",
+      "kind": "desktop",
+      "caption": "Muhasebe"
+    },
+    {
+      "file": "tr-8-tab-f7526c5c",
+      "kind": "desktop",
+      "caption": "Görevler"
+    },
+    {
+      "file": "tr-p0-landing-dd92b287",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-c1d6f8e1",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

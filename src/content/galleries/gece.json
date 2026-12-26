@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-b688c5c7",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-018fc2bf",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-6-tab-3c60c07a",
+      "kind": "desktop",
+      "caption": "Promoters"
+    },
+    {
+      "file": "en-7-tab-019d7112",
+      "kind": "desktop",
+      "caption": "Reports"
+    },
+    {
+      "file": "en-2-page-973df426",
+      "kind": "desktop",
+      "caption": "Door screen"
+    },
+    {
+      "file": "en-3-record-03fe6cdf",
+      "kind": "desktop",
+      "caption": "Agenda & table reservations"
+    },
+    {
+      "file": "en-p0-landing-0b1c235a",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-1fb0c41e",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-2a686e80",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-2c53375b",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-6-tab-d98ce06d",
+      "kind": "desktop",
+      "caption": "Promoterlar"
+    },
+    {
+      "file": "tr-7-tab-f503efa8",
+      "kind": "desktop",
+      "caption": "Raporlar"
+    },
+    {
+      "file": "tr-2-page-9cc94ed5",
+      "kind": "desktop",
+      "caption": "Kapı ekranı"
+    },
+    {
+      "file": "tr-3-record-22f17330",
+      "kind": "desktop",
+      "caption": "Ajanda ve masa rezervasyonu"
+    },
+    {
+      "file": "tr-p0-landing-ccfdbb74",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-fda772c5",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-9b16fca5",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-1cc6ab3a",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-00d781f0",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-4448605a",
+      "kind": "desktop",
+      "caption": "Cards"
+    },
+    {
+      "file": "en-3-page-1aa41691",
+      "kind": "desktop",
+      "caption": "Expenses"
+    },
+    {
+      "file": "en-p0-landing-bf8f2aa4",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-c7e44100",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-21677dd0",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-1c4fe4c7",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-d39ef42b",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-e43dff56",
+      "kind": "desktop",
+      "caption": "Kartlar"
+    },
+    {
+      "file": "tr-3-page-d79e8199",
+      "kind": "desktop",
+      "caption": "Masraflar"
+    },
+    {
+      "file": "tr-p0-landing-0fec8fd6",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-e49cbb1f",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

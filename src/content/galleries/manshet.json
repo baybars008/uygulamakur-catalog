@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-5c381bbb",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-7f5c6aeb",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-4-tab-d4014e00",
+      "kind": "desktop",
+      "caption": "New release"
+    },
+    {
+      "file": "en-5-tab-819e7ed1",
+      "kind": "desktop",
+      "caption": "Editor"
+    },
+    {
+      "file": "en-2-record-507e6d43",
+      "kind": "desktop",
+      "caption": "Tarlam press room"
+    },
+    {
+      "file": "en-3-record-9a7d949c",
+      "kind": "desktop",
+      "caption": "Press release page"
+    },
+    {
+      "file": "en-p0-landing-ffeb44a7",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-a85334a1",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-4fb22b74",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-ac2b06de",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-4-tab-ca05f536",
+      "kind": "desktop",
+      "caption": "Yeni bülten"
+    },
+    {
+      "file": "tr-5-tab-9c407f94",
+      "kind": "desktop",
+      "caption": "Düzenleyici"
+    },
+    {
+      "file": "tr-2-record-e91e3bfe",
+      "kind": "desktop",
+      "caption": "Tarlam basın odası"
+    },
+    {
+      "file": "tr-3-record-0e324c61",
+      "kind": "desktop",
+      "caption": "Basın bülteni sayfası"
+    },
+    {
+      "file": "tr-p0-landing-3fa40608",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-9d075061",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

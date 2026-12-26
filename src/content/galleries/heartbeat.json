@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-9c2e2827",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-63a2aac1",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-fb268f78",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-9d482405",
+      "kind": "desktop",
+      "caption": "Events"
+    },
+    {
+      "file": "en-3-page-bb74859b",
+      "kind": "desktop",
+      "caption": "Integrations"
+    },
+    {
+      "file": "en-p0-landing-11527369",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-fb1f9af9",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-c60244b0",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-9745ee29",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-79040dfc",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-eafb95b0",
+      "kind": "desktop",
+      "caption": "Olaylar"
+    },
+    {
+      "file": "tr-3-page-6fa8d93d",
+      "kind": "desktop",
+      "caption": "Entegrasyonlar"
+    },
+    {
+      "file": "tr-p0-landing-9388101c",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-91426d47",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

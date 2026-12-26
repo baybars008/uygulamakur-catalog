@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-d1bdf336",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-8dfbb14a",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-304bf235",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-7b0d279f",
+      "kind": "desktop",
+      "caption": "Campaigns"
+    },
+    {
+      "file": "en-3-page-9ef6322e",
+      "kind": "desktop",
+      "caption": "Creators"
+    },
+    {
+      "file": "en-p0-landing-891616c0",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-e5903b01",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-e9833983",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-030f96a6",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-a244b6de",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-bbd09d4a",
+      "kind": "desktop",
+      "caption": "Kampanyalar"
+    },
+    {
+      "file": "tr-3-page-d16d1b60",
+      "kind": "desktop",
+      "caption": "Kreatörler"
+    },
+    {
+      "file": "tr-p0-landing-9e7ad273",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-7dcab743",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

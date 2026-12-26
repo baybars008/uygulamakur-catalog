@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-d3cc36c4",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-c02bac2c",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-4-tab-93830137",
+      "kind": "desktop",
+      "caption": "Stats"
+    },
+    {
+      "file": "en-5-tab-f5227804",
+      "kind": "desktop",
+      "caption": "Script"
+    },
+    {
+      "file": "en-6-tab-d52c6857",
+      "kind": "desktop",
+      "caption": "Team"
+    },
+    {
+      "file": "en-9-tab-a6370e23",
+      "kind": "desktop",
+      "caption": "No answer"
+    },
+    {
+      "file": "en-p0-landing-41837a50",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-f7d16c6b",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-19bdb5e7",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-3a5f3133",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-4-tab-9f7e4e84",
+      "kind": "desktop",
+      "caption": "İstatistik"
+    },
+    {
+      "file": "tr-5-tab-5fd6184c",
+      "kind": "desktop",
+      "caption": "Script"
+    },
+    {
+      "file": "tr-6-tab-936be656",
+      "kind": "desktop",
+      "caption": "Ekip"
+    },
+    {
+      "file": "tr-9-tab-0b5bb078",
+      "kind": "desktop",
+      "caption": "Ulaşılamadı"
+    },
+    {
+      "file": "tr-p0-landing-0a83f0c8",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-8be90988",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

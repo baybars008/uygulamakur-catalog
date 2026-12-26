@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-0a4a815e",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-b508f158",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-tab-a0f029a3",
+      "kind": "desktop",
+      "caption": "Question bank"
+    },
+    {
+      "file": "en-3-tab-c2af3918",
+      "kind": "desktop",
+      "caption": "Practice"
+    },
+    {
+      "file": "en-4-tab-76ddde84",
+      "kind": "desktop",
+      "caption": "Simulation"
+    },
+    {
+      "file": "en-6-tab-a40b0ea2",
+      "kind": "desktop",
+      "caption": "New interview"
+    },
+    {
+      "file": "en-p0-landing-88800aa3",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-d8f130f3",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-8d3f40fe",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-fddcc74e",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-tab-ab5fca16",
+      "kind": "desktop",
+      "caption": "Soru bankası"
+    },
+    {
+      "file": "tr-3-tab-1aa30720",
+      "kind": "desktop",
+      "caption": "Pratik"
+    },
+    {
+      "file": "tr-4-tab-53869ebe",
+      "kind": "desktop",
+      "caption": "Simülasyon"
+    },
+    {
+      "file": "tr-6-tab-aaa893e9",
+      "kind": "desktop",
+      "caption": "Yeni mülakat"
+    },
+    {
+      "file": "tr-p0-landing-69020cd4",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-ad9e4e0b",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

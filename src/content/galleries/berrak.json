@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-276d937b",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-f2454217",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-4-tab-012a461d",
+      "kind": "desktop",
+      "caption": "Customers"
+    },
+    {
+      "file": "en-7-tab-e9a0a202",
+      "kind": "desktop",
+      "caption": "Billing"
+    },
+    {
+      "file": "en-2-page-6ff90082",
+      "kind": "desktop",
+      "caption": "The crew's day"
+    },
+    {
+      "file": "en-3-record-ac3fcec2",
+      "kind": "desktop",
+      "caption": "Job screen for the crew"
+    },
+    {
+      "file": "en-p0-landing-2d1a42c1",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-05789d32",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-d111cff0",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-7d68d8de",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-4-tab-6174b6ec",
+      "kind": "desktop",
+      "caption": "Müşteriler"
+    },
+    {
+      "file": "tr-7-tab-fb24e340",
+      "kind": "desktop",
+      "caption": "Hakediş"
+    },
+    {
+      "file": "tr-2-page-5a4d2e5b",
+      "kind": "desktop",
+      "caption": "Ekibin günlük işleri"
+    },
+    {
+      "file": "tr-3-record-1d977bd6",
+      "kind": "desktop",
+      "caption": "Sahada iş ekranı"
+    },
+    {
+      "file": "tr-p0-landing-dd858703",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-3f9dba6a",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

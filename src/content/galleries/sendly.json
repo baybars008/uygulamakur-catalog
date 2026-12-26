@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-216f9267",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-872854d1",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-6b39b1dd",
+      "kind": "desktop",
+      "caption": "Audience"
+    },
+    {
+      "file": "en-3-page-669d0f96",
+      "kind": "desktop",
+      "caption": "Automations"
+    },
+    {
+      "file": "en-4-page-a3ed97b5",
+      "kind": "desktop",
+      "caption": "Campaigns"
+    },
+    {
+      "file": "en-p0-landing-7d3c3389",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-5b63bddf",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-bef8c804",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-1d449351",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-ef75731e",
+      "kind": "desktop",
+      "caption": "Kitle"
+    },
+    {
+      "file": "tr-3-page-49df1188",
+      "kind": "desktop",
+      "caption": "Otomasyonlar"
+    },
+    {
+      "file": "tr-4-page-042a7e75",
+      "kind": "desktop",
+      "caption": "Kampanyalar"
+    },
+    {
+      "file": "tr-p0-landing-67446682",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-9ed5695b",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

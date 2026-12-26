@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-ca9e9523",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-a781d73a",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-tab-cd9adb97",
+      "kind": "desktop",
+      "caption": "New application"
+    },
+    {
+      "file": "en-3-tab-afe86aca",
+      "kind": "desktop",
+      "caption": "Application pipeline"
+    },
+    {
+      "file": "en-4-tab-02b31750",
+      "kind": "desktop",
+      "caption": "Profile vault"
+    },
+    {
+      "file": "en-5-tab-556c245a",
+      "kind": "desktop",
+      "caption": "Templates"
+    },
+    {
+      "file": "en-p0-landing-fd18f458",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-9dd9958f",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-c873a022",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-643940d5",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-tab-df80990e",
+      "kind": "desktop",
+      "caption": "Yeni başvuru"
+    },
+    {
+      "file": "tr-3-tab-ab004387",
+      "kind": "desktop",
+      "caption": "Başvuru hattı"
+    },
+    {
+      "file": "tr-4-tab-bf5ac8b4",
+      "kind": "desktop",
+      "caption": "Profil kasası"
+    },
+    {
+      "file": "tr-5-tab-13757680",
+      "kind": "desktop",
+      "caption": "Şablonlar"
+    },
+    {
+      "file": "tr-p0-landing-65150d38",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-f834a146",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

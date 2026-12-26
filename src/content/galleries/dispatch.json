@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-b487720a",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-98c31554",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-c81b3ea9",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-8fe62bef",
+      "kind": "desktop",
+      "caption": "Jobs"
+    },
+    {
+      "file": "en-3-page-5e99727a",
+      "kind": "desktop",
+      "caption": "Technicians"
+    },
+    {
+      "file": "en-p0-landing-2541caf8",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-a5b93e26",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-2aaaaf91",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-07b209ef",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-00d234fc",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-9b0b9768",
+      "kind": "desktop",
+      "caption": "İşler"
+    },
+    {
+      "file": "tr-3-page-7325188a",
+      "kind": "desktop",
+      "caption": "Teknisyenler"
+    },
+    {
+      "file": "tr-p0-landing-dba80cc8",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-d05926a3",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

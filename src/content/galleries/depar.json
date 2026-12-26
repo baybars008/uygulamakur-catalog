@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-fa59e870",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-fc66f47a",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-tab-eebd8145",
+      "kind": "desktop",
+      "caption": "Program"
+    },
+    {
+      "file": "en-3-tab-35f8a400",
+      "kind": "desktop",
+      "caption": "Progress"
+    },
+    {
+      "file": "en-4-tab-6f514402",
+      "kind": "desktop",
+      "caption": "Profile"
+    },
+    {
+      "file": "en-5-tab-81ae5073",
+      "kind": "desktop",
+      "caption": "Set up your own program"
+    },
+    {
+      "file": "en-p0-landing-053cbc07",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-fabe860e",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-e13d57ca",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-bff61a3d",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-tab-9077aa57",
+      "kind": "desktop",
+      "caption": "Program"
+    },
+    {
+      "file": "tr-3-tab-e2de48f5",
+      "kind": "desktop",
+      "caption": "İlerleme"
+    },
+    {
+      "file": "tr-4-tab-f86b495e",
+      "kind": "desktop",
+      "caption": "Profil"
+    },
+    {
+      "file": "tr-5-tab-4fbb93f9",
+      "kind": "desktop",
+      "caption": "Kendi programını kur"
+    },
+    {
+      "file": "tr-p0-landing-59a5e636",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-19586e7e",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-079b8784",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing2-ac721f4c",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-968801a6",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-b5606168",
+      "kind": "desktop",
+      "caption": "Distribution"
+    },
+    {
+      "file": "en-3-page-079b1bb8",
+      "kind": "desktop",
+      "caption": "Episodes"
+    },
+    {
+      "file": "en-p0-landing-e0c111d9",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-7de9b20e",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-2ccea1df",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing2-6e9973e6",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-06af4bdd",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-d6f342aa",
+      "kind": "desktop",
+      "caption": "Dağıtım"
+    },
+    {
+      "file": "tr-3-page-a43a31ad",
+      "kind": "desktop",
+      "caption": "Bölümler"
+    },
+    {
+      "file": "tr-p0-landing-5e5ad98e",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-032b0d09",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

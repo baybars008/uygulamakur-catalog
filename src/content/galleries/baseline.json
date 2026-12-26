@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-f3f64335",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing2-2c5584b0",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-adfd822b",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-9b0f43fe",
+      "kind": "desktop",
+      "caption": "Churn & recovery"
+    },
+    {
+      "file": "en-3-page-c4753537",
+      "kind": "desktop",
+      "caption": "Customers"
+    },
+    {
+      "file": "en-p0-landing-123dbffb",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-06e7f423",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-3c5c2453",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing2-45ab14a2",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-07be029f",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-c06ac675",
+      "kind": "desktop",
+      "caption": "Churn & kurtarma"
+    },
+    {
+      "file": "tr-3-page-9482ccf1",
+      "kind": "desktop",
+      "caption": "Müşteriler"
+    },
+    {
+      "file": "tr-p0-landing-66e9072e",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-725964a3",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

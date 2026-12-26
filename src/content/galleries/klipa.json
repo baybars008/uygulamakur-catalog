@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-60c0e232",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-4f900c25",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-daa6808a",
+      "kind": "desktop",
+      "caption": "Captions"
+    },
+    {
+      "file": "en-3-page-acceb936",
+      "kind": "desktop",
+      "caption": "Clips"
+    },
+    {
+      "file": "en-4-page-25a19df5",
+      "kind": "desktop",
+      "caption": "Videos"
+    },
+    {
+      "file": "en-p0-landing-2af27340",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-84b22a29",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-35d9df88",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-aebbc45e",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-dbc6f4e8",
+      "kind": "desktop",
+      "caption": "Altyazı"
+    },
+    {
+      "file": "tr-3-page-d00479f9",
+      "kind": "desktop",
+      "caption": "Klipler"
+    },
+    {
+      "file": "tr-4-page-1ddbd020",
+      "kind": "desktop",
+      "caption": "Videolar"
+    },
+    {
+      "file": "tr-p0-landing-38e7fcb8",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-e621d07d",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

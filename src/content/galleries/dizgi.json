@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-a9d82144",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-a83c76d7",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-61f5fff5",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-3-tab-477e90a5",
+      "kind": "desktop",
+      "caption": "New book"
+    },
+    {
+      "file": "en-2-page-18d03a3c",
+      "kind": "desktop",
+      "caption": "Your First 100 Customers from Instagram"
+    },
+    {
+      "file": "en-p0-landing-bf8cd210",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-aef038b1",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-20953c96",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-e42bab4e",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-9473f6f5",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-3-tab-f79f88e0",
+      "kind": "desktop",
+      "caption": "Yeni kitap"
+    },
+    {
+      "file": "tr-2-page-0074ae48",
+      "kind": "desktop",
+      "caption": "Instagram'dan İlk 100 Müşteri"
+    },
+    {
+      "file": "tr-p0-landing-79bfeef8",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-fa7ba4b5",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

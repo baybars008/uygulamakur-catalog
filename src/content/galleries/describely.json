@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-be485f3b",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-f67ea907",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-0d5deb9a",
+      "kind": "desktop",
+      "caption": "Generator"
+    },
+    {
+      "file": "en-3-page-8f85dfdb",
+      "kind": "desktop",
+      "caption": "Keywords"
+    },
+    {
+      "file": "en-4-page-4870c22e",
+      "kind": "desktop",
+      "caption": "Products"
+    },
+    {
+      "file": "en-p0-landing-5d5bdaad",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-01b5cab8",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-ece1e9da",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-7b878358",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-d9503404",
+      "kind": "desktop",
+      "caption": "Üretici"
+    },
+    {
+      "file": "tr-3-page-c071ee18",
+      "kind": "desktop",
+      "caption": "Anahtar Kelimeler"
+    },
+    {
+      "file": "tr-4-page-4ff515b2",
+      "kind": "desktop",
+      "caption": "Ürünler"
+    },
+    {
+      "file": "tr-p0-landing-7f9fae42",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-2fcdc62d",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

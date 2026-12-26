@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-431392ca",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-105fab7a",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-1a70947b",
+      "kind": "desktop",
+      "caption": "Brands"
+    },
+    {
+      "file": "en-3-page-c3c2d9cf",
+      "kind": "desktop",
+      "caption": "Logos"
+    },
+    {
+      "file": "en-4-page-5f387d56",
+      "kind": "desktop",
+      "caption": "Templates"
+    },
+    {
+      "file": "en-p0-landing-0ac005b7",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-c243b755",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-1909bc66",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-a322021d",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-5963b161",
+      "kind": "desktop",
+      "caption": "Markalar"
+    },
+    {
+      "file": "tr-3-page-b6a5ce35",
+      "kind": "desktop",
+      "caption": "Logolar"
+    },
+    {
+      "file": "tr-4-page-1eb51780",
+      "kind": "desktop",
+      "caption": "Şablonlar"
+    },
+    {
+      "file": "tr-p0-landing-999b4fc7",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-66957b8a",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

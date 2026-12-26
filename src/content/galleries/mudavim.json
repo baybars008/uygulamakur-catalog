@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-61bf553f",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-02aacff3",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-5-tab-aefef07f",
+      "kind": "desktop",
+      "caption": "Customers"
+    },
+    {
+      "file": "en-7-tab-0ec2aae2",
+      "kind": "desktop",
+      "caption": "Card design"
+    },
+    {
+      "file": "en-8-tab-2c06438a",
+      "kind": "desktop",
+      "caption": "QR poster"
+    },
+    {
+      "file": "en-2-page-6db82079",
+      "kind": "desktop",
+      "caption": "Poster ready to print"
+    },
+    {
+      "file": "en-p0-landing-e741ee0c",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-7d9ef115",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-c4350e1b",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-f3875654",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-5-tab-692e4295",
+      "kind": "desktop",
+      "caption": "Müşteriler"
+    },
+    {
+      "file": "tr-7-tab-4bf6421d",
+      "kind": "desktop",
+      "caption": "Kart tasarımı"
+    },
+    {
+      "file": "tr-8-tab-b1e55e2d",
+      "kind": "desktop",
+      "caption": "QR afiş"
+    },
+    {
+      "file": "tr-2-page-29b24628",
+      "kind": "desktop",
+      "caption": "Baskıya hazır afiş"
+    },
+    {
+      "file": "tr-p0-landing-cc7318ea",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-28f4275a",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

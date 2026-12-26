@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-a41791d2",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-0cf7c94f",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-7f071bea",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-a426c82e",
+      "kind": "desktop",
+      "caption": "Questions"
+    },
+    {
+      "file": "en-3-page-c0fa6c87",
+      "kind": "desktop",
+      "caption": "Sources"
+    },
+    {
+      "file": "en-p0-landing-8d1e6697",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-f9f88984",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-aaf10104",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-2d288c8d",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-eb265b61",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-75a5f3c2",
+      "kind": "desktop",
+      "caption": "Sorular"
+    },
+    {
+      "file": "tr-3-page-c8434805",
+      "kind": "desktop",
+      "caption": "Kaynaklar"
+    },
+    {
+      "file": "tr-p0-landing-889666cb",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-a716e1f5",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-67697ba3",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing2-8b3d381f",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-d975afde",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-d9d34797",
+      "kind": "desktop",
+      "caption": "What are you celebrating?"
+    },
+    {
+      "file": "en-3-record-7cc80af6",
+      "kind": "desktop",
+      "caption": "Gift list page"
+    },
+    {
+      "file": "en-p0-landing-a028e712",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-50b37a1d",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-4b07e047",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing2-615e3449",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-02bdc46f",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-7b82e9c0",
+      "kind": "desktop",
+      "caption": "Ne kutluyorsunuz?"
+    },
+    {
+      "file": "tr-3-record-544ef7dc",
+      "kind": "desktop",
+      "caption": "Hediye listesi sayfası"
+    },
+    {
+      "file": "tr-p0-landing-67b7a868",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-3cc8d261",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

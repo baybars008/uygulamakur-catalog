@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-c190b2a0",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-4bf8d043",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-f2ccd3f1",
+      "kind": "desktop",
+      "caption": "Automations"
+    },
+    {
+      "file": "en-3-page-31347420",
+      "kind": "desktop",
+      "caption": "Conversations"
+    },
+    {
+      "file": "en-4-page-feb1ea3f",
+      "kind": "desktop",
+      "caption": "Knowledge"
+    },
+    {
+      "file": "en-p0-landing-3995767b",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-9488edab",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-be0a7a6c",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-95c0a2ea",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-d5266d89",
+      "kind": "desktop",
+      "caption": "Otomasyonlar"
+    },
+    {
+      "file": "tr-3-page-021623c2",
+      "kind": "desktop",
+      "caption": "Konuşmalar"
+    },
+    {
+      "file": "tr-4-page-2ce877c3",
+      "kind": "desktop",
+      "caption": "Bilgi tabanı"
+    },
+    {
+      "file": "tr-p0-landing-1094338a",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-5bc4e6fc",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

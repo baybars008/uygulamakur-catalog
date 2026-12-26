@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-6fd29276",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing2-f57b0b8d",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-98d06f7e",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-5ee4d559",
+      "kind": "desktop",
+      "caption": "Releases"
+    },
+    {
+      "file": "en-3-page-25854e7b",
+      "kind": "desktop",
+      "caption": "Settings"
+    },
+    {
+      "file": "en-p0-landing-9b814c13",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-e287ec45",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-575a982c",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing2-19206650",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-39446cce",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-59b6ca84",
+      "kind": "desktop",
+      "caption": "Sürümler"
+    },
+    {
+      "file": "tr-3-page-63e4955c",
+      "kind": "desktop",
+      "caption": "Ayarlar"
+    },
+    {
+      "file": "tr-p0-landing-391ae129",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-e5f33864",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

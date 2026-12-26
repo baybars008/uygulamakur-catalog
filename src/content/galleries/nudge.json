@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-cfe1f4d6",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-3971d40e",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-d0f37d00",
+      "kind": "desktop",
+      "caption": "Analytics"
+    },
+    {
+      "file": "en-3-page-51e4a1e8",
+      "kind": "desktop",
+      "caption": "A/B tests"
+    },
+    {
+      "file": "en-4-page-d41c629f",
+      "kind": "desktop",
+      "caption": "Install"
+    },
+    {
+      "file": "en-5-page-59182f6b",
+      "kind": "desktop",
+      "caption": "Notifications"
+    },
+    {
+      "file": "en-p0-landing-8b29cff8",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-72fa4444",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-5d39e031",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-9c03ef76",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-06438fd0",
+      "kind": "desktop",
+      "caption": "Analitik"
+    },
+    {
+      "file": "tr-3-page-01b188e6",
+      "kind": "desktop",
+      "caption": "A/B testleri"
+    },
+    {
+      "file": "tr-4-page-68f5d6c5",
+      "kind": "desktop",
+      "caption": "Kurulum"
+    },
+    {
+      "file": "tr-5-page-d88df4e4",
+      "kind": "desktop",
+      "caption": "Bildirimler"
+    },
+    {
+      "file": "tr-p0-landing-45d8c0b6",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-a11cf7fb",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

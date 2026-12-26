@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-c9141660",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-55371212",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-3-tab-cd041e23",
+      "kind": "desktop",
+      "caption": "Production calendar"
+    },
+    {
+      "file": "en-4-tab-b1303290",
+      "kind": "desktop",
+      "caption": "Products & colours"
+    },
+    {
+      "file": "en-5-tab-701cf73a",
+      "kind": "desktop",
+      "caption": "Price & technique"
+    },
+    {
+      "file": "en-2-record-af140484",
+      "kind": "desktop",
+      "caption": "Design screen"
+    },
+    {
+      "file": "en-p0-landing-c1d4c173",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-586af629",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-b74cc539",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-0efb2acf",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-3-tab-6061dbca",
+      "kind": "desktop",
+      "caption": "Üretim takvimi"
+    },
+    {
+      "file": "tr-4-tab-3f70bae7",
+      "kind": "desktop",
+      "caption": "Ürün ve renk"
+    },
+    {
+      "file": "tr-5-tab-72083894",
+      "kind": "desktop",
+      "caption": "Fiyat ve teknik"
+    },
+    {
+      "file": "tr-2-record-0a052815",
+      "kind": "desktop",
+      "caption": "Tasarım ekranı"
+    },
+    {
+      "file": "tr-p0-landing-b5ace776",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-943caa74",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

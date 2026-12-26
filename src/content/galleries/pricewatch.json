@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-01bc499c",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-9cc146e7",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-b7ce4872",
+      "kind": "desktop",
+      "caption": "Price changes"
+    },
+    {
+      "file": "en-3-page-25f80b24",
+      "kind": "desktop",
+      "caption": "Competitors"
+    },
+    {
+      "file": "en-4-page-0a930a97",
+      "kind": "desktop",
+      "caption": "Products"
+    },
+    {
+      "file": "en-5-page-246c6ccc",
+      "kind": "desktop",
+      "caption": "Repricing rules"
+    },
+    {
+      "file": "en-p0-landing-82a1f1bc",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-bc422abb",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-19ef4d9e",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-1daca4b6",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-8e1463c9",
+      "kind": "desktop",
+      "caption": "Fiyat değişimleri"
+    },
+    {
+      "file": "tr-3-page-662724db",
+      "kind": "desktop",
+      "caption": "Rakipler"
+    },
+    {
+      "file": "tr-4-page-1fb4af96",
+      "kind": "desktop",
+      "caption": "Ürünler"
+    },
+    {
+      "file": "tr-5-page-726bba4c",
+      "kind": "desktop",
+      "caption": "Yeniden fiyatlandırma"
+    },
+    {
+      "file": "tr-p0-landing-2748ba2e",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-eec28cb3",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

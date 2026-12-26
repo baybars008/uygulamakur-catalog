@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-897fa746",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-75a37746",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-5712a77c",
+      "kind": "desktop",
+      "caption": "Gallery"
+    },
+    {
+      "file": "en-3-page-1f0da5fa",
+      "kind": "desktop",
+      "caption": "Projects"
+    },
+    {
+      "file": "en-4-page-bdd2aa0a",
+      "kind": "desktop",
+      "caption": "Styles"
+    },
+    {
+      "file": "en-p0-landing-b493fbbe",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-c6c45f7d",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-1c4d385e",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-56eef483",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-0656e4f3",
+      "kind": "desktop",
+      "caption": "Galeri"
+    },
+    {
+      "file": "tr-3-page-aba5fbfc",
+      "kind": "desktop",
+      "caption": "Projeler"
+    },
+    {
+      "file": "tr-4-page-2f53adc5",
+      "kind": "desktop",
+      "caption": "Stiller"
+    },
+    {
+      "file": "tr-p0-landing-a4092d68",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-425fc768",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

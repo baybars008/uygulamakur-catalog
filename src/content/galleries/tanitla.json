@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-ddc0692a",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-fac6274f",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-3-tab-247c705a",
+      "kind": "desktop",
+      "caption": "Create video"
+    },
+    {
+      "file": "en-4-tab-fb92dd4f",
+      "kind": "desktop",
+      "caption": "Ring style"
+    },
+    {
+      "file": "en-7-tab-de3cc749",
+      "kind": "desktop",
+      "caption": "Wall style"
+    },
+    {
+      "file": "en-10-tab-7dd32895",
+      "kind": "desktop",
+      "caption": "Vertical video, closing card"
+    },
+    {
+      "file": "en-p0-landing-84bf30cd",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-df67c3bf",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-f56403bb",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-33d6cf25",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-3-tab-89dca248",
+      "kind": "desktop",
+      "caption": "Videoyu oluştur"
+    },
+    {
+      "file": "tr-4-tab-139d87b0",
+      "kind": "desktop",
+      "caption": "Halka stili"
+    },
+    {
+      "file": "tr-7-tab-dbc4be7f",
+      "kind": "desktop",
+      "caption": "Duvar stili"
+    },
+    {
+      "file": "tr-10-tab-3cdb35d7",
+      "kind": "desktop",
+      "caption": "Dikey video, kapanış kartı"
+    },
+    {
+      "file": "tr-p0-landing-d55fa4cd",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-40a23040",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

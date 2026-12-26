@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-496857e4",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-f82a1ab1",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-3-tab-943397db",
+      "kind": "desktop",
+      "caption": "Collections"
+    },
+    {
+      "file": "en-4-tab-60d21ad6",
+      "kind": "desktop",
+      "caption": "Rent increase"
+    },
+    {
+      "file": "en-5-tab-f2f694f4",
+      "kind": "desktop",
+      "caption": "Expenses"
+    },
+    {
+      "file": "en-7-tab-30a3fff4",
+      "kind": "desktop",
+      "caption": "Messages"
+    },
+    {
+      "file": "en-p0-landing-9dc2d9e5",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-cc64a3e2",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-5779e6f2",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-d68386d7",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-3-tab-12f5424f",
+      "kind": "desktop",
+      "caption": "Tahsilat"
+    },
+    {
+      "file": "tr-4-tab-eb55d39a",
+      "kind": "desktop",
+      "caption": "Kira artışı"
+    },
+    {
+      "file": "tr-5-tab-10497810",
+      "kind": "desktop",
+      "caption": "Giderler"
+    },
+    {
+      "file": "tr-7-tab-b6c4470e",
+      "kind": "desktop",
+      "caption": "Mesajlar"
+    },
+    {
+      "file": "tr-p0-landing-73fb5fcc",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-6e2dd3b8",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

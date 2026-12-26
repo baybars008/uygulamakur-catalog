@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-b574c985",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing2-39537284",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-2a0579c5",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-8c2e66a2",
+      "kind": "desktop",
+      "caption": "Consent log"
+    },
+    {
+      "file": "en-3-page-b314f385",
+      "kind": "desktop",
+      "caption": "Cookies"
+    },
+    {
+      "file": "en-p0-landing-ddc7b917",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-df463867",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-78d586e5",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing2-ff741925",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-95b91a10",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-0f23c598",
+      "kind": "desktop",
+      "caption": "Onay kaydı"
+    },
+    {
+      "file": "tr-3-page-84ae8c86",
+      "kind": "desktop",
+      "caption": "Çerezler"
+    },
+    {
+      "file": "tr-p0-landing-11587f90",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-de299690",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

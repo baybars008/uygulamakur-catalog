@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-a1558024",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-364380f0",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-4-tab-ed4f397c",
+      "kind": "desktop",
+      "caption": "Orders"
+    },
+    {
+      "file": "en-7-tab-a9c574d8",
+      "kind": "desktop",
+      "caption": "Workshops"
+    },
+    {
+      "file": "en-8-tab-511f2716",
+      "kind": "desktop",
+      "caption": "Customers"
+    },
+    {
+      "file": "en-2-page-27e4726a",
+      "kind": "desktop",
+      "caption": "Hazel Bakehouse"
+    },
+    {
+      "file": "en-p0-landing-664f25e9",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-03b10613",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-803e02db",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-f6c53bfb",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-4-tab-db81346f",
+      "kind": "desktop",
+      "caption": "Siparişler"
+    },
+    {
+      "file": "tr-7-tab-fc646ac5",
+      "kind": "desktop",
+      "caption": "Atölyeler"
+    },
+    {
+      "file": "tr-8-tab-5d4b0dce",
+      "kind": "desktop",
+      "caption": "Müşteriler"
+    },
+    {
+      "file": "tr-2-page-d50dc9d3",
+      "kind": "desktop",
+      "caption": "Atölye Fındık"
+    },
+    {
+      "file": "tr-p0-landing-e7430680",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-0446482b",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

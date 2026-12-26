@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-15c143db",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-9ee9ef5d",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-11-tab-6f039e62",
+      "kind": "desktop",
+      "caption": "New device intake"
+    },
+    {
+      "file": "en-5-page-a402fdff",
+      "kind": "desktop",
+      "caption": "Reports"
+    },
+    {
+      "file": "en-9-record-ea355e14",
+      "kind": "desktop",
+      "caption": "Your quote is ready"
+    },
+    {
+      "file": "en-10-record-2c6fbdd8",
+      "kind": "desktop",
+      "caption": "Intake slip"
+    },
+    {
+      "file": "en-p0-landing-0eef6d28",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-b72b46c8",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-cb03ce06",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-aa61f0ce",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-11-tab-3ac9e547",
+      "kind": "desktop",
+      "caption": "Yeni cihaz kabulü"
+    },
+    {
+      "file": "tr-5-page-cc723f4b",
+      "kind": "desktop",
+      "caption": "Raporlar"
+    },
+    {
+      "file": "tr-9-record-7a42a734",
+      "kind": "desktop",
+      "caption": "Teklifiniz hazır"
+    },
+    {
+      "file": "tr-10-record-51a555d2",
+      "kind": "desktop",
+      "caption": "Cihaz kabul fişi"
+    },
+    {
+      "file": "tr-p0-landing-c0a0b406",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-a93bdb7e",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

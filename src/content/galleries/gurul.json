@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-640cf793",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-1ec99036",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-4-tab-34e41038",
+      "kind": "desktop",
+      "caption": "Patterns"
+    },
+    {
+      "file": "en-5-tab-d5351891",
+      "kind": "desktop",
+      "caption": "Elimination"
+    },
+    {
+      "file": "en-6-tab-de11508b",
+      "kind": "desktop",
+      "caption": "Report"
+    },
+    {
+      "file": "en-2-page-fd4d4ab0",
+      "kind": "desktop",
+      "caption": "30-day summary report"
+    },
+    {
+      "file": "en-p0-landing-a359ea87",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-8ec08c0c",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-1e91d6c0",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-92c45197",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-4-tab-da9adb94",
+      "kind": "desktop",
+      "caption": "Desenler"
+    },
+    {
+      "file": "tr-5-tab-552d55a9",
+      "kind": "desktop",
+      "caption": "Eleme"
+    },
+    {
+      "file": "tr-6-tab-0ac9052f",
+      "kind": "desktop",
+      "caption": "Rapor"
+    },
+    {
+      "file": "tr-2-page-6808ed19",
+      "kind": "desktop",
+      "caption": "30 günlük özet rapor"
+    },
+    {
+      "file": "tr-p0-landing-d224027a",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-652e613c",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

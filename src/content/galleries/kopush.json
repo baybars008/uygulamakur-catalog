@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-27adb625",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-6a62af45",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-3-tab-d7bdd73c",
+      "kind": "desktop",
+      "caption": "Urges"
+    },
+    {
+      "file": "en-4-tab-1d5af4e1",
+      "kind": "desktop",
+      "caption": "Journal"
+    },
+    {
+      "file": "en-5-tab-e912122b",
+      "kind": "desktop",
+      "caption": "Reasons"
+    },
+    {
+      "file": "en-6-tab-24cce346",
+      "kind": "desktop",
+      "caption": "Prep"
+    },
+    {
+      "file": "en-p0-landing-56ffe148",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-19cc2237",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-dec32db7",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-be59f974",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-3-tab-1f934347",
+      "kind": "desktop",
+      "caption": "Dürtüler"
+    },
+    {
+      "file": "tr-4-tab-5cc15401",
+      "kind": "desktop",
+      "caption": "Günlük"
+    },
+    {
+      "file": "tr-5-tab-a14370e2",
+      "kind": "desktop",
+      "caption": "Nedenler"
+    },
+    {
+      "file": "tr-6-tab-dabf55ff",
+      "kind": "desktop",
+      "caption": "Hazırlık"
+    },
+    {
+      "file": "tr-p0-landing-ec3423e6",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-06ef9391",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

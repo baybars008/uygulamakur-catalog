@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-5fe2219b",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-7ff511f6",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-048d2ae2",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-534c7a30",
+      "kind": "desktop",
+      "caption": "Posts"
+    },
+    {
+      "file": "en-3-page-e569bae2",
+      "kind": "desktop",
+      "caption": "Subscribers"
+    },
+    {
+      "file": "en-p0-landing-02d2b46c",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-4b65db5f",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-aee2bcba",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-2d2e93b5",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-7eba4c34",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-04c909d7",
+      "kind": "desktop",
+      "caption": "Yazılar"
+    },
+    {
+      "file": "tr-3-page-dfd610ef",
+      "kind": "desktop",
+      "caption": "Aboneler"
+    },
+    {
+      "file": "tr-p0-landing-3b1bb1a5",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-61e05744",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

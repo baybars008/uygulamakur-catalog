@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-e594646c",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-20bebd97",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-692f5170",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-44a0a4f2",
+      "kind": "desktop",
+      "caption": "Requests"
+    },
+    {
+      "file": "en-3-record-33bb15ba",
+      "kind": "desktop",
+      "caption": "Therapist profile"
+    },
+    {
+      "file": "en-p0-landing-d9cab7cd",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-30167498",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-b9efa5c0",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-34d72652",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-4b600887",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-fce9d51e",
+      "kind": "desktop",
+      "caption": "Talepler"
+    },
+    {
+      "file": "tr-3-record-0da69f28",
+      "kind": "desktop",
+      "caption": "Terapist profili"
+    },
+    {
+      "file": "tr-p0-landing-9ac001bb",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-4b10ca09",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

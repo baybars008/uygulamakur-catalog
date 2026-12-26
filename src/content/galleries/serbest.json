@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-00da279c",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-ed607ca4",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-0b52bd60",
+      "kind": "desktop",
+      "caption": "Clients"
+    },
+    {
+      "file": "en-3-page-6b61171e",
+      "kind": "desktop",
+      "caption": "Invoices"
+    },
+    {
+      "file": "en-4-page-d41a0dbb",
+      "kind": "desktop",
+      "caption": "Tax"
+    },
+    {
+      "file": "en-p0-landing-6389d432",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-a9b0d8d9",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-d2f73753",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-4fc0f919",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-bc5f1b0f",
+      "kind": "desktop",
+      "caption": "Müşteriler"
+    },
+    {
+      "file": "tr-3-page-ccb0e6f2",
+      "kind": "desktop",
+      "caption": "Faturalar"
+    },
+    {
+      "file": "tr-4-page-677fb57e",
+      "kind": "desktop",
+      "caption": "Vergi"
+    },
+    {
+      "file": "tr-p0-landing-6a0929a4",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-fb2c30fb",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

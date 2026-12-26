@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-24cfc570",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing2-b84bf26f",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-adfd4432",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-caee7d9e",
+      "kind": "desktop",
+      "caption": "Goals"
+    },
+    {
+      "file": "en-3-page-30746b3b",
+      "kind": "desktop",
+      "caption": "Sites"
+    },
+    {
+      "file": "en-p0-landing-8c9f9836",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-7789cb76",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-5cc65497",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing2-061e8f71",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-b6270bf7",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-886d8b86",
+      "kind": "desktop",
+      "caption": "Hedefler"
+    },
+    {
+      "file": "tr-3-page-2da99661",
+      "kind": "desktop",
+      "caption": "Siteler"
+    },
+    {
+      "file": "tr-p0-landing-609d7030",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-ee6d5b44",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

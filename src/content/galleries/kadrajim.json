@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-2fb25522",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-19e5a191",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-5-tab-49901518",
+      "kind": "desktop",
+      "caption": "New event"
+    },
+    {
+      "file": "en-3-record-7165b158",
+      "kind": "desktop",
+      "caption": "Körfez Half Marathon"
+    },
+    {
+      "file": "en-4-record-b083da28",
+      "kind": "desktop",
+      "caption": "Mavi Kadraj Photography"
+    },
+    {
+      "file": "en-p0-landing-2b100159",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-13633fae",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-e8cafed8",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-ca22e1c7",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-5-tab-2fe6a7b4",
+      "kind": "desktop",
+      "caption": "Yeni etkinlik"
+    },
+    {
+      "file": "tr-3-record-0b04266f",
+      "kind": "desktop",
+      "caption": "Körfez Yarı Maratonu"
+    },
+    {
+      "file": "tr-4-record-8dc33e3d",
+      "kind": "desktop",
+      "caption": "Mavi Kadraj Fotoğraf"
+    },
+    {
+      "file": "tr-p0-landing-1a834da9",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-5c3090fe",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

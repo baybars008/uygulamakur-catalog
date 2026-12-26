@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-58761d9d",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-765b7907",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-6f0c6d45",
+      "kind": "desktop",
+      "caption": "Listings"
+    },
+    {
+      "file": "en-3-page-f7f01041",
+      "kind": "desktop",
+      "caption": "Staging"
+    },
+    {
+      "file": "en-4-page-59e9ddd7",
+      "kind": "desktop",
+      "caption": "Videos"
+    },
+    {
+      "file": "en-p0-landing-bd5d0af3",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-ebd3d2ca",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-3678aa7a",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-25e4d629",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-acb25745",
+      "kind": "desktop",
+      "caption": "İlanlar"
+    },
+    {
+      "file": "tr-3-page-0d9c9e4b",
+      "kind": "desktop",
+      "caption": "Sanal Staging"
+    },
+    {
+      "file": "tr-4-page-370263cf",
+      "kind": "desktop",
+      "caption": "Videolar"
+    },
+    {
+      "file": "tr-p0-landing-48fc6fe2",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-786d124d",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

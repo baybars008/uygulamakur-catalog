@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-54a4ef62",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-3e3b18cb",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-34ba53f0",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-fc6610c3",
+      "kind": "desktop",
+      "caption": "Inventory"
+    },
+    {
+      "file": "en-3-page-74c52356",
+      "kind": "desktop",
+      "caption": "Recipes"
+    },
+    {
+      "file": "en-p0-landing-3b7618bc",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-27edd60b",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-e71770ff",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-51e5609e",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-707d1618",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-af0a4738",
+      "kind": "desktop",
+      "caption": "Envanter"
+    },
+    {
+      "file": "tr-3-page-1b6065a3",
+      "kind": "desktop",
+      "caption": "Reçeteler"
+    },
+    {
+      "file": "tr-p0-landing-232c6c8a",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-251b1ff7",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

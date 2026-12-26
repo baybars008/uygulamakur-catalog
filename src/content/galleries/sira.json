@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-ddeb3a7e",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-5a89a61e",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-bb911b86",
+      "kind": "desktop",
+      "caption": "Emails"
+    },
+    {
+      "file": "en-3-page-9415ffc8",
+      "kind": "desktop",
+      "caption": "Referrals"
+    },
+    {
+      "file": "en-4-page-0815c539",
+      "kind": "desktop",
+      "caption": "Waitlist"
+    },
+    {
+      "file": "en-p0-landing-2f5bab66",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-b31bcc8c",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-e8385a23",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-7fa7e404",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-65609487",
+      "kind": "desktop",
+      "caption": "E-postalar"
+    },
+    {
+      "file": "tr-3-page-f615780f",
+      "kind": "desktop",
+      "caption": "Referanslar"
+    },
+    {
+      "file": "tr-4-page-4f4f776f",
+      "kind": "desktop",
+      "caption": "Liste"
+    },
+    {
+      "file": "tr-p0-landing-d6b234cb",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-78197df9",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

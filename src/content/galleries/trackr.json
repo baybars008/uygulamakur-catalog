@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-07faf2b8",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-38569f82",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-5f9df4c0",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-b5abf2c0",
+      "kind": "desktop",
+      "caption": "Reports"
+    },
+    {
+      "file": "en-3-page-2ac14389",
+      "kind": "desktop",
+      "caption": "Timesheet"
+    },
+    {
+      "file": "en-p0-landing-de5cd265",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-a9fbce24",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-77e91405",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-de851b72",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-a285c41f",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-d2ae15e1",
+      "kind": "desktop",
+      "caption": "Raporlar"
+    },
+    {
+      "file": "tr-3-page-948d2d2d",
+      "kind": "desktop",
+      "caption": "Zaman Çizelgesi"
+    },
+    {
+      "file": "tr-p0-landing-8142a093",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-afe92a13",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

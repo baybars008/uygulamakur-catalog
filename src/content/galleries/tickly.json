@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-5ca52828",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-135794d7",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-1e071cae",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-9d920aa0",
+      "kind": "desktop",
+      "caption": "Agents"
+    },
+    {
+      "file": "en-3-page-d19fca0f",
+      "kind": "desktop",
+      "caption": "Tickets"
+    },
+    {
+      "file": "en-p0-landing-9ff46fc2",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-e1724d54",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-95f7bb05",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-322949de",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-2c59e470",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-caa646c7",
+      "kind": "desktop",
+      "caption": "Ajanlar"
+    },
+    {
+      "file": "tr-3-page-986173a2",
+      "kind": "desktop",
+      "caption": "Talepler"
+    },
+    {
+      "file": "tr-p0-landing-016cbf2b",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-5d076a27",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-4748b37f",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-00f15225",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-4-tab-90dec3c0",
+      "kind": "desktop",
+      "caption": "New survey / quote"
+    },
+    {
+      "file": "en-6-tab-a62a18d9",
+      "kind": "desktop",
+      "caption": "Quotes"
+    },
+    {
+      "file": "en-8-tab-52029440",
+      "kind": "desktop",
+      "caption": "Collections"
+    },
+    {
+      "file": "en-3-record-0d307c2a",
+      "kind": "desktop",
+      "caption": "The quote as the client sees it"
+    },
+    {
+      "file": "en-p0-landing-5d6f55a7",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-415a7a90",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-c0e889cd",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-7b676f00",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-4-tab-caa6b7c6",
+      "kind": "desktop",
+      "caption": "Yeni keşif / teklif"
+    },
+    {
+      "file": "tr-6-tab-21498b2d",
+      "kind": "desktop",
+      "caption": "Teklifler"
+    },
+    {
+      "file": "tr-8-tab-53496196",
+      "kind": "desktop",
+      "caption": "Tahsilat"
+    },
+    {
+      "file": "tr-3-record-74b1b4a1",
+      "kind": "desktop",
+      "caption": "Müşterinin gördüğü teklif"
+    },
+    {
+      "file": "tr-p0-landing-1cf92bd6",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-454879cb",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

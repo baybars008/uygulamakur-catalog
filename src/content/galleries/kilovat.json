@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-f6e19def",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-6407ec02",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-4-tab-3bef99cf",
+      "kind": "desktop",
+      "caption": "New quote"
+    },
+    {
+      "file": "en-7-tab-4f3e3f15",
+      "kind": "desktop",
+      "caption": "Survey calendar"
+    },
+    {
+      "file": "en-8-tab-352eb884",
+      "kind": "desktop",
+      "caption": "Quotes"
+    },
+    {
+      "file": "en-2-page-6b75d5d3",
+      "kind": "desktop",
+      "caption": "How many panels fit your roof?"
+    },
+    {
+      "file": "en-p0-landing-11b6f8a0",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-43ac952c",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-5172084a",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-13bf1c26",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-4-tab-60191e1f",
+      "kind": "desktop",
+      "caption": "Yeni teklif"
+    },
+    {
+      "file": "tr-7-tab-99cd5eba",
+      "kind": "desktop",
+      "caption": "Keşif takvimi"
+    },
+    {
+      "file": "tr-8-tab-7492a0d8",
+      "kind": "desktop",
+      "caption": "Teklifler"
+    },
+    {
+      "file": "tr-2-page-3d8780c5",
+      "kind": "desktop",
+      "caption": "Çatınıza kaç panel sığar?"
+    },
+    {
+      "file": "tr-p0-landing-9568a650",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-db011bce",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

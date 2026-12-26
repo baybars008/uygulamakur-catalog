@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-a1b93703",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-a623b1f7",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-8-tab-66652734",
+      "kind": "desktop",
+      "caption": "Payments"
+    },
+    {
+      "file": "en-9-tab-69ce5e80",
+      "kind": "desktop",
+      "caption": "Reports"
+    },
+    {
+      "file": "en-2-page-c320d31d",
+      "kind": "desktop",
+      "caption": "Today's jobs"
+    },
+    {
+      "file": "en-3-record-0e7f7066",
+      "kind": "desktop",
+      "caption": "Hi Ayşe"
+    },
+    {
+      "file": "en-p0-landing-3036e1c0",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-26cd000b",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-a22db212",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-f4b62391",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-8-tab-8f125425",
+      "kind": "desktop",
+      "caption": "Tahsilat"
+    },
+    {
+      "file": "tr-9-tab-31d77290",
+      "kind": "desktop",
+      "caption": "Raporlar"
+    },
+    {
+      "file": "tr-2-page-ec50f8c6",
+      "kind": "desktop",
+      "caption": "Bugünün işleri"
+    },
+    {
+      "file": "tr-3-record-d16aea5f",
+      "kind": "desktop",
+      "caption": "Merhaba Ayşe"
+    },
+    {
+      "file": "tr-p0-landing-c9b67eec",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-2474b052",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

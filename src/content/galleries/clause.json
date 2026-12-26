@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-61514d12",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-caec258e",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-fe9e4e49",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-adefd013",
+      "kind": "desktop",
+      "caption": "Contracts"
+    },
+    {
+      "file": "en-3-page-caf4c9c7",
+      "kind": "desktop",
+      "caption": "Playbook"
+    },
+    {
+      "file": "en-p0-landing-b135332c",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-ac5bbdf3",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-d777dc01",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-5704414d",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-904e52c6",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-4e4831be",
+      "kind": "desktop",
+      "caption": "Sözleşmeler"
+    },
+    {
+      "file": "tr-3-page-ba25416b",
+      "kind": "desktop",
+      "caption": "Oyun kitabı"
+    },
+    {
+      "file": "tr-p0-landing-7c0dd0cf",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-b562da6e",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

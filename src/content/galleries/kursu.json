@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-1a73da2d",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-0f2e81ba",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-3ab3679e",
+      "kind": "desktop",
+      "caption": "Courses"
+    },
+    {
+      "file": "en-3-page-9b3650c7",
+      "kind": "desktop",
+      "caption": "Revenue"
+    },
+    {
+      "file": "en-4-page-e41f0fc6",
+      "kind": "desktop",
+      "caption": "Students"
+    },
+    {
+      "file": "en-p0-landing-6a375c49",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-355ff523",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-061ffc7a",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-c1f44b9b",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-2adc77c1",
+      "kind": "desktop",
+      "caption": "Kurslar"
+    },
+    {
+      "file": "tr-3-page-093eb8cb",
+      "kind": "desktop",
+      "caption": "Gelir"
+    },
+    {
+      "file": "tr-4-page-d09e7f0f",
+      "kind": "desktop",
+      "caption": "Öğrenciler"
+    },
+    {
+      "file": "tr-p0-landing-bfa5a336",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-03752185",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

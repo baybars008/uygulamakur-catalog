@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-624346b2",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-db1b1e11",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-m-landing3-ed4e7e31",
+      "kind": "desktop",
+      "caption": "Landing page, part 3"
+    },
+    {
+      "file": "en-1-panel-0dd9f5fd",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-c0365962",
+      "kind": "desktop",
+      "caption": "The couple's page"
+    },
+    {
+      "file": "en-p0-landing-8f23e745",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-8ae406a0",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-37fc2213",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-434afaf0",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-m-landing3-b91b7ab5",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 3. bölüm"
+    },
+    {
+      "file": "tr-1-panel-1cfa3ab3",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-ba12a397",
+      "kind": "desktop",
+      "caption": "Çiftin sayfası"
+    },
+    {
+      "file": "tr-p0-landing-d479aa0b",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-9f04dde1",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

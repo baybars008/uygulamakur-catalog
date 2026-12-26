@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-fa9ea6c4",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-a389f11a",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-9c0da1e5",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-54bf863b",
+      "kind": "desktop",
+      "caption": "Checklists"
+    },
+    {
+      "file": "en-3-page-6149d631",
+      "kind": "desktop",
+      "caption": "Flows"
+    },
+    {
+      "file": "en-p0-landing-da448a03",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-9dd6233e",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-942c3998",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-7b0a9152",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-558932d2",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-d9db2a98",
+      "kind": "desktop",
+      "caption": "Kontrol listeleri"
+    },
+    {
+      "file": "tr-3-page-25760d7f",
+      "kind": "desktop",
+      "caption": "Akışlar"
+    },
+    {
+      "file": "tr-p0-landing-54baa131",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-dd8bb002",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

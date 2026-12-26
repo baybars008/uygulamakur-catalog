@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-fcd49fd7",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-1a74040c",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-5fcc7866",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-fd5033e1",
+      "kind": "desktop",
+      "caption": "Appointments"
+    },
+    {
+      "file": "en-3-page-0c76eaa8",
+      "kind": "desktop",
+      "caption": "Patients"
+    },
+    {
+      "file": "en-p0-landing-a9ca91e8",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-4f916321",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-8ac7abee",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-ff5838b5",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-790146b5",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-5ec1a4b3",
+      "kind": "desktop",
+      "caption": "Randevular"
+    },
+    {
+      "file": "tr-3-page-f4a70b5a",
+      "kind": "desktop",
+      "caption": "Hastalar"
+    },
+    {
+      "file": "tr-p0-landing-815b39e0",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-994a6ff7",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

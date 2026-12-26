@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-d57f42ae",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-4acb4c31",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-6e6f15b8",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-54feb660",
+      "kind": "desktop",
+      "caption": "Members"
+    },
+    {
+      "file": "en-3-page-184e4ae2",
+      "kind": "desktop",
+      "caption": "Rewards"
+    },
+    {
+      "file": "en-p0-landing-b41ee564",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-477895eb",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-604e05f9",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-278a8a75",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-0eb5830a",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-d479fce9",
+      "kind": "desktop",
+      "caption": "Üyeler"
+    },
+    {
+      "file": "tr-3-page-0c73b4cd",
+      "kind": "desktop",
+      "caption": "Ödüller"
+    },
+    {
+      "file": "tr-p0-landing-1187e586",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-e6cbf07b",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

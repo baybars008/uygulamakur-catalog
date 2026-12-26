@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-5ac18618",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-ab9aeeb4",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-b0fbc254",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-395d4fb9",
+      "kind": "desktop",
+      "caption": "Changelog"
+    },
+    {
+      "file": "en-3-page-1e5f5fc7",
+      "kind": "desktop",
+      "caption": "Roadmap"
+    },
+    {
+      "file": "en-p0-landing-6759ec65",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-303a3bfd",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-6b60c66d",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-6ac0a76d",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-442719ec",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-b61342f6",
+      "kind": "desktop",
+      "caption": "Yenilikler sayfası"
+    },
+    {
+      "file": "tr-3-page-3b1f260e",
+      "kind": "desktop",
+      "caption": "Yol haritası"
+    },
+    {
+      "file": "tr-p0-landing-d6bec2c5",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-d1db2c23",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

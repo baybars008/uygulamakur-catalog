@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-309be850",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-2420d09e",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-4-tab-8a36bfcf",
+      "kind": "desktop",
+      "caption": "Files"
+    },
+    {
+      "file": "en-5-tab-a916bd86",
+      "kind": "desktop",
+      "caption": "Pre-applications"
+    },
+    {
+      "file": "en-8-tab-b67d2f2e",
+      "kind": "desktop",
+      "caption": "New file"
+    },
+    {
+      "file": "en-9-tab-67e81e3e",
+      "kind": "desktop",
+      "caption": "Firm and plan"
+    },
+    {
+      "file": "en-p0-landing-4e39f864",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-42e12d48",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-2be58a4b",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-ebf992b9",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-4-tab-012b2758",
+      "kind": "desktop",
+      "caption": "Dosyalar"
+    },
+    {
+      "file": "tr-5-tab-13819e96",
+      "kind": "desktop",
+      "caption": "Ön başvurular"
+    },
+    {
+      "file": "tr-8-tab-6ebe38aa",
+      "kind": "desktop",
+      "caption": "Yeni dosya"
+    },
+    {
+      "file": "tr-9-tab-f4e4181d",
+      "kind": "desktop",
+      "caption": "Büro ve plan"
+    },
+    {
+      "file": "tr-p0-landing-74462190",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-1d16c83f",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

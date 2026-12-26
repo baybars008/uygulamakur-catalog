@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-1c8ebb54",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-5799aa57",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-tab-17ac64e2",
+      "kind": "desktop",
+      "caption": "Interview"
+    },
+    {
+      "file": "en-3-tab-2cbecbb3",
+      "kind": "desktop",
+      "caption": "Editor"
+    },
+    {
+      "file": "en-4-tab-6e39b19d",
+      "kind": "desktop",
+      "caption": "Calendar"
+    },
+    {
+      "file": "en-5-tab-7af6dd20",
+      "kind": "desktop",
+      "caption": "Ideas"
+    },
+    {
+      "file": "en-p0-landing-d29705eb",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-d4558c27",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-fcb14c46",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-003d0982",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-tab-88abf903",
+      "kind": "desktop",
+      "caption": "Görüşme"
+    },
+    {
+      "file": "tr-3-tab-1128ffb2",
+      "kind": "desktop",
+      "caption": "Düzenleyici"
+    },
+    {
+      "file": "tr-4-tab-f4eb1f35",
+      "kind": "desktop",
+      "caption": "Takvim"
+    },
+    {
+      "file": "tr-5-tab-e0e4962d",
+      "kind": "desktop",
+      "caption": "Fikirler"
+    },
+    {
+      "file": "tr-p0-landing-494a30e5",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-c74e4c79",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-8a7b9773",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-3b3dbfb5",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-b793f1e6",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-5f76b204",
+      "kind": "desktop",
+      "caption": "Appointments"
+    },
+    {
+      "file": "en-3-page-70d6f8bd",
+      "kind": "desktop",
+      "caption": "Templates"
+    },
+    {
+      "file": "en-p0-landing-35b04108",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-06d61bf9",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-45d814d2",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-8443eadd",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-9c8633d4",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-428b6e5f",
+      "kind": "desktop",
+      "caption": "Randevular"
+    },
+    {
+      "file": "tr-3-page-380e2e26",
+      "kind": "desktop",
+      "caption": "Şablonlar"
+    },
+    {
+      "file": "tr-p0-landing-f826c3e6",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-88b942df",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

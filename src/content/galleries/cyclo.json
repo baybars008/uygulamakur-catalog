@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-d5e8685a",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-efad3b0c",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-fd8e94ee",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-51e4fc59",
+      "kind": "desktop",
+      "caption": "Cycles"
+    },
+    {
+      "file": "en-3-page-019dbfb5",
+      "kind": "desktop",
+      "caption": "Issues"
+    },
+    {
+      "file": "en-p0-landing-2a18b5f2",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-58327073",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-f18b830a",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-5cc06e0e",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-9fe698b9",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-60635ea5",
+      "kind": "desktop",
+      "caption": "Döngüler"
+    },
+    {
+      "file": "tr-3-page-6e25ff72",
+      "kind": "desktop",
+      "caption": "Sorunlar"
+    },
+    {
+      "file": "tr-p0-landing-80cc71d5",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-a3e48c69",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-70b56ed8",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-a7dae9b5",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-5-tab-90326ff7",
+      "kind": "desktop",
+      "caption": "Customers"
+    },
+    {
+      "file": "en-7-tab-b40e0d2b",
+      "kind": "desktop",
+      "caption": "Revenue"
+    },
+    {
+      "file": "en-8-tab-86e3d2d2",
+      "kind": "desktop",
+      "caption": "Price table"
+    },
+    {
+      "file": "en-3-page-4aaf2f65",
+      "kind": "desktop",
+      "caption": "Your price is ready. Pick your day"
+    },
+    {
+      "file": "en-p0-landing-282ba8c1",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-3efe241f",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-55200350",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-cc5e5138",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-5-tab-45dac4cb",
+      "kind": "desktop",
+      "caption": "Müşteriler"
+    },
+    {
+      "file": "tr-7-tab-6291ca02",
+      "kind": "desktop",
+      "caption": "Gelir"
+    },
+    {
+      "file": "tr-8-tab-972b5019",
+      "kind": "desktop",
+      "caption": "Fiyat tablosu"
+    },
+    {
+      "file": "tr-3-page-ab2e0d7a",
+      "kind": "desktop",
+      "caption": "Fiyatın hazır. Gününü seç"
+    },
+    {
+      "file": "tr-p0-landing-5b8c1d80",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-23d7e0a4",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

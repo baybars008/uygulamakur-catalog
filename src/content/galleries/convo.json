@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-5372f297",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing2-a9bc465e",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-2b24d392",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-4c112735",
+      "kind": "desktop",
+      "caption": "Calls"
+    },
+    {
+      "file": "en-3-page-9b0c9328",
+      "kind": "desktop",
+      "caption": "Reps"
+    },
+    {
+      "file": "en-p0-landing-af94ba19",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-fc9da8f4",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-6712f285",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing2-14ad67ac",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-6a8d4726",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-fff1231e",
+      "kind": "desktop",
+      "caption": "Aramalar"
+    },
+    {
+      "file": "tr-3-page-b2c66645",
+      "kind": "desktop",
+      "caption": "Temsilciler"
+    },
+    {
+      "file": "tr-p0-landing-dc3d28fd",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-9a41bf4e",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-f1f8cf9c",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-6485c792",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-m-landing2-7c0fe54a",
+      "kind": "desktop",
+      "caption": "Landing page, part 3"
+    },
+    {
+      "file": "en-1-panel-ecb61c41",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-tab-87135c92",
+      "kind": "desktop",
+      "caption": "My jobs"
+    },
+    {
+      "file": "en-p0-landing-215b5c1e",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-3e73e78c",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-cbca814c",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-e5f4fa3b",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-m-landing2-5c5e5bcb",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 3. bölüm"
+    },
+    {
+      "file": "tr-1-panel-f2ea14b0",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-tab-d7c93799",
+      "kind": "desktop",
+      "caption": "İşlerim"
+    },
+    {
+      "file": "tr-p0-landing-f4190d55",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-9085353e",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

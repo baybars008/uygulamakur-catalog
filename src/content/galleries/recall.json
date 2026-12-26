@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-1c4d6ea2",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-79755f65",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-232f92e3",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-9d36ef39",
+      "kind": "desktop",
+      "caption": "Action items"
+    },
+    {
+      "file": "en-3-page-b3a76b77",
+      "kind": "desktop",
+      "caption": "Meetings"
+    },
+    {
+      "file": "en-p0-landing-ef87aefb",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-e3680882",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-b53950ca",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-dbb530ce",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-98921f2a",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-1d81d5e1",
+      "kind": "desktop",
+      "caption": "Yapılacaklar"
+    },
+    {
+      "file": "tr-3-page-b5b8ddb0",
+      "kind": "desktop",
+      "caption": "Toplantılar"
+    },
+    {
+      "file": "tr-p0-landing-62b86638",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-afd1da48",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

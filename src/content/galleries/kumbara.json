@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-7032b9ad",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-ac07a2c8",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-a4bd2364",
+      "kind": "desktop",
+      "caption": "Budgets"
+    },
+    {
+      "file": "en-3-page-f948d8e3",
+      "kind": "desktop",
+      "caption": "Goals"
+    },
+    {
+      "file": "en-4-page-9e98bf48",
+      "kind": "desktop",
+      "caption": "Transactions"
+    },
+    {
+      "file": "en-p0-landing-ac8b834c",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-89da3476",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-6bf12a04",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-e5707c18",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-0a253756",
+      "kind": "desktop",
+      "caption": "Bütçeler"
+    },
+    {
+      "file": "tr-3-page-0981c8e6",
+      "kind": "desktop",
+      "caption": "Hedefler"
+    },
+    {
+      "file": "tr-4-page-b0331b16",
+      "kind": "desktop",
+      "caption": "Harcamalar"
+    },
+    {
+      "file": "tr-p0-landing-4f38c56f",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-5e590ee7",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

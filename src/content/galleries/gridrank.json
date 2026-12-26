@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-0d7d0e58",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-e05450bd",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-605a678c",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-82606a73",
+      "kind": "desktop",
+      "caption": "Competitors"
+    },
+    {
+      "file": "en-3-page-dace9fb6",
+      "kind": "desktop",
+      "caption": "Keywords"
+    },
+    {
+      "file": "en-p0-landing-e99eff65",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-1171276f",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-8fb53bda",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-af837862",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-c37b6aa6",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-01442f38",
+      "kind": "desktop",
+      "caption": "Rakipler"
+    },
+    {
+      "file": "tr-3-page-5dfff345",
+      "kind": "desktop",
+      "caption": "Anahtar kelimeler"
+    },
+    {
+      "file": "tr-p0-landing-4d48ca8d",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-bb3ad5f8",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

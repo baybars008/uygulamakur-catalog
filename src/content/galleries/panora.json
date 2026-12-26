@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-169aa1a1",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-324958a5",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-2e814691",
+      "kind": "desktop",
+      "caption": "Campaigns"
+    },
+    {
+      "file": "en-3-page-3b43b9ff",
+      "kind": "desktop",
+      "caption": "Channels"
+    },
+    {
+      "file": "en-4-page-1d9c8e3c",
+      "kind": "desktop",
+      "caption": "Reports"
+    },
+    {
+      "file": "en-p0-landing-7797078e",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-cffb9599",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-439d3e04",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-17afb14c",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-a84e20bd",
+      "kind": "desktop",
+      "caption": "Kampanyalar"
+    },
+    {
+      "file": "tr-3-page-67265531",
+      "kind": "desktop",
+      "caption": "Kanallar"
+    },
+    {
+      "file": "tr-4-page-76c92aed",
+      "kind": "desktop",
+      "caption": "Raporlar"
+    },
+    {
+      "file": "tr-p0-landing-c6db15c4",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-c9f04286",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

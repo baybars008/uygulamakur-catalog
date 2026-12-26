@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-f59353d7",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-9be19ef3",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-beee3e50",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-e25a459d",
+      "kind": "desktop",
+      "caption": "Rates"
+    },
+    {
+      "file": "en-3-page-95b01c50",
+      "kind": "desktop",
+      "caption": "Reservations"
+    },
+    {
+      "file": "en-p0-landing-8fe11a1c",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-1ac29308",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-fa18511d",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-8eb1a152",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-f9237f58",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-799a0205",
+      "kind": "desktop",
+      "caption": "Fiyatlar"
+    },
+    {
+      "file": "tr-3-page-c0e6daf3",
+      "kind": "desktop",
+      "caption": "Rezervasyonlar"
+    },
+    {
+      "file": "tr-p0-landing-6ba68db2",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-1338c88e",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

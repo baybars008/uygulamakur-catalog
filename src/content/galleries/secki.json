@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-96e02f92",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-15a18361",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-5-tab-40a62b8e",
+      "kind": "desktop",
+      "caption": "Queue"
+    },
+    {
+      "file": "en-2-page-a54e133e",
+      "kind": "desktop",
+      "caption": "Submit your product"
+    },
+    {
+      "file": "en-3-record-1ddd3bf2",
+      "kind": "desktop",
+      "caption": "Product page"
+    },
+    {
+      "file": "en-4-record-b6c22381",
+      "kind": "desktop",
+      "caption": "Accounting & invoicing"
+    },
+    {
+      "file": "en-p0-landing-32417611",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-6ca9e1d6",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-69fac0ad",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-5c77ec6b",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-5-tab-eb4a2f06",
+      "kind": "desktop",
+      "caption": "Kuyruk"
+    },
+    {
+      "file": "tr-2-page-5f887446",
+      "kind": "desktop",
+      "caption": "Ürününü gönder"
+    },
+    {
+      "file": "tr-3-record-e62d3a9d",
+      "kind": "desktop",
+      "caption": "Ürün sayfası"
+    },
+    {
+      "file": "tr-4-record-6acdff1a",
+      "kind": "desktop",
+      "caption": "Muhasebe ve fatura"
+    },
+    {
+      "file": "tr-p0-landing-6f667a96",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-40bad78f",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

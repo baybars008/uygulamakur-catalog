@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-ef614ea8",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-3fbc6053",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-e64f58f3",
+      "kind": "desktop",
+      "caption": "Generate"
+    },
+    {
+      "file": "en-3-page-7854a55f",
+      "kind": "desktop",
+      "caption": "Products"
+    },
+    {
+      "file": "en-4-page-03673a49",
+      "kind": "desktop",
+      "caption": "Scenes"
+    },
+    {
+      "file": "en-p0-landing-adac5fde",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-84b4bdef",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-b8b18685",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-e13b714b",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-ad4b9a7a",
+      "kind": "desktop",
+      "caption": "Üret"
+    },
+    {
+      "file": "tr-3-page-5ee33f41",
+      "kind": "desktop",
+      "caption": "Ürünler"
+    },
+    {
+      "file": "tr-4-page-b3f2224b",
+      "kind": "desktop",
+      "caption": "Sahneler"
+    },
+    {
+      "file": "tr-p0-landing-20f98e23",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-6d390544",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

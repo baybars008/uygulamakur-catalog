@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-f819f1b8",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-83592cd4",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-8-tab-e25153b2",
+      "kind": "desktop",
+      "caption": "Matching"
+    },
+    {
+      "file": "en-9-tab-3a06795c",
+      "kind": "desktop",
+      "caption": "Commission"
+    },
+    {
+      "file": "en-4-page-cc17c7d6",
+      "kind": "desktop",
+      "caption": "Listings"
+    },
+    {
+      "file": "en-5-record-13840d75",
+      "kind": "desktop",
+      "caption": "Listing details"
+    },
+    {
+      "file": "en-p0-landing-fad20bf3",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-a7961d1c",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-de049e63",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-7288af88",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-8-tab-588538cb",
+      "kind": "desktop",
+      "caption": "Eşleştirme"
+    },
+    {
+      "file": "tr-9-tab-28ccae56",
+      "kind": "desktop",
+      "caption": "Komisyon"
+    },
+    {
+      "file": "tr-4-page-5fdaf4fa",
+      "kind": "desktop",
+      "caption": "İlanlar"
+    },
+    {
+      "file": "tr-5-record-2f19bc04",
+      "kind": "desktop",
+      "caption": "İlan ayrıntısı"
+    },
+    {
+      "file": "tr-p0-landing-ce55ceee",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-2adf5ea9",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

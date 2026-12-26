@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-66782674",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-12361b22",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-84fae945",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-7758cbb3",
+      "kind": "desktop",
+      "caption": "Candidates"
+    },
+    {
+      "file": "en-3-page-d7143676",
+      "kind": "desktop",
+      "caption": "Jobs"
+    },
+    {
+      "file": "en-p0-landing-7bbcaaf6",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-b8109f34",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-39ba2c5c",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-98703cb5",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-0dc9ef71",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-07577a33",
+      "kind": "desktop",
+      "caption": "Adaylar"
+    },
+    {
+      "file": "tr-3-page-22952b55",
+      "kind": "desktop",
+      "caption": "İlanlar"
+    },
+    {
+      "file": "tr-p0-landing-d265e00e",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-4ddd9333",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

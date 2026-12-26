@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-5675fcf5",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-838e9973",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-3-tab-cd4f9aba",
+      "kind": "desktop",
+      "caption": "Files"
+    },
+    {
+      "file": "en-5-tab-4b3971f5",
+      "kind": "desktop",
+      "caption": "Commission"
+    },
+    {
+      "file": "en-7-tab-9db78fa4",
+      "kind": "desktop",
+      "caption": "New sale file"
+    },
+    {
+      "file": "en-2-record-08b3e13d",
+      "kind": "desktop",
+      "caption": "Current stage: Land registry appointment"
+    },
+    {
+      "file": "en-p0-landing-d043c719",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-d04a49e4",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-ebd70f38",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-d7f0f697",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-3-tab-7058ab30",
+      "kind": "desktop",
+      "caption": "Dosyalar"
+    },
+    {
+      "file": "tr-5-tab-9c365645",
+      "kind": "desktop",
+      "caption": "Komisyon"
+    },
+    {
+      "file": "tr-7-tab-2469cb83",
+      "kind": "desktop",
+      "caption": "Yeni satış dosyası"
+    },
+    {
+      "file": "tr-2-record-6a8bb415",
+      "kind": "desktop",
+      "caption": "Şu an: Tapu randevusu"
+    },
+    {
+      "file": "tr-p0-landing-22b97cdf",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-0404e7fa",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

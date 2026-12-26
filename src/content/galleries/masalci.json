@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-20c0bd4f",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-8f4273fd",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-088f9c85",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-3-page-98dfa2c0",
+      "kind": "desktop",
+      "caption": "Parents' gate"
+    },
+    {
+      "file": "en-4-record-906a8b85",
+      "kind": "desktop",
+      "caption": "Reading a story"
+    },
+    {
+      "file": "en-p0-landing-d440072f",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-4ebd21d9",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-f82453dd",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-93e352c3",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-9d615cbe",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-3-page-b7496594",
+      "kind": "desktop",
+      "caption": "Ebeveyn kapısı"
+    },
+    {
+      "file": "tr-4-record-b833bd07",
+      "kind": "desktop",
+      "caption": "Masal okuma"
+    },
+    {
+      "file": "tr-p0-landing-382668cd",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-ff607dc0",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-35c1a094",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-5a9ea198",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-3d7f4fac",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-763ff7c0",
+      "kind": "desktop",
+      "caption": "Draft with AI"
+    },
+    {
+      "file": "en-3-page-8bb09ba3",
+      "kind": "desktop",
+      "caption": "Templates"
+    },
+    {
+      "file": "en-p0-landing-08d1b123",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-228b1e9a",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-3b20d5d2",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-712e43b2",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-868ea770",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-ba482991",
+      "kind": "desktop",
+      "caption": "AI ile teklif yaz"
+    },
+    {
+      "file": "tr-3-page-603366e3",
+      "kind": "desktop",
+      "caption": "Şablonlar"
+    },
+    {
+      "file": "tr-p0-landing-f52db26f",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-1e2cca60",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-27366682",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-f39c1eee",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-tab-9ce5c9c5",
+      "kind": "desktop",
+      "caption": "New service form"
+    },
+    {
+      "file": "en-4-tab-32afbef7",
+      "kind": "desktop",
+      "caption": "Customers"
+    },
+    {
+      "file": "en-5-tab-1602c4d1",
+      "kind": "desktop",
+      "caption": "Company & templates"
+    },
+    {
+      "file": "en-p0-landing-1768e272",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-07c6fe0b",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-dad60bc1",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-3e842a74",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-tab-7c220605",
+      "kind": "desktop",
+      "caption": "Yeni servis formu"
+    },
+    {
+      "file": "tr-4-tab-f7df27da",
+      "kind": "desktop",
+      "caption": "Müşteriler"
+    },
+    {
+      "file": "tr-5-tab-711e68ec",
+      "kind": "desktop",
+      "caption": "Firma ve şablonlar"
+    },
+    {
+      "file": "tr-p0-landing-2137251a",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-88490ac8",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

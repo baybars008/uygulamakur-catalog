@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-c2e43fe6",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-768cc588",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-7add9022",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-a76916a4",
+      "kind": "desktop",
+      "caption": "Clients"
+    },
+    {
+      "file": "en-3-page-39e0bc3d",
+      "kind": "desktop",
+      "caption": "Invoices"
+    },
+    {
+      "file": "en-p0-landing-c8928aae",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-be78657c",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-a8881416",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-e371bd9b",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-b90becae",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-1c63b0a2",
+      "kind": "desktop",
+      "caption": "Müşteriler"
+    },
+    {
+      "file": "tr-3-page-e3635fc7",
+      "kind": "desktop",
+      "caption": "Faturalar"
+    },
+    {
+      "file": "tr-p0-landing-5648a7da",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-da768468",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

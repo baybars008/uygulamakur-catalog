@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-0b68c565",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-0b70e279",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-59203e17",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-ec25a532",
+      "kind": "desktop",
+      "caption": "Registrants"
+    },
+    {
+      "file": "en-3-page-17349d76",
+      "kind": "desktop",
+      "caption": "Webinars"
+    },
+    {
+      "file": "en-p0-landing-5f0d6bd1",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-2e1bbd2f",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-f2dc6d0d",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-ca78abcc",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-48d21a8b",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-e78fa591",
+      "kind": "desktop",
+      "caption": "Katılımcılar"
+    },
+    {
+      "file": "tr-3-page-c7239a43",
+      "kind": "desktop",
+      "caption": "Webinarlar"
+    },
+    {
+      "file": "tr-p0-landing-53282f14",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-d9867a37",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

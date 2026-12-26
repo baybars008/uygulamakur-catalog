@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-3fbe7f0b",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-2a0bf840",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-tab-cf98b75e",
+      "kind": "desktop",
+      "caption": "Wins"
+    },
+    {
+      "file": "en-4-tab-4375c910",
+      "kind": "desktop",
+      "caption": "Visibility"
+    },
+    {
+      "file": "en-6-tab-79b16b1a",
+      "kind": "desktop",
+      "caption": "HR report"
+    },
+    {
+      "file": "en-7-tab-66a17cac",
+      "kind": "desktop",
+      "caption": "Give kudos"
+    },
+    {
+      "file": "en-p0-landing-540b82da",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-a83922b3",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-445d6f15",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-36548132",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-tab-dd53efee",
+      "kind": "desktop",
+      "caption": "Kazanımlar"
+    },
+    {
+      "file": "tr-4-tab-7fc9a5b0",
+      "kind": "desktop",
+      "caption": "Görünürlük"
+    },
+    {
+      "file": "tr-6-tab-3df44fbe",
+      "kind": "desktop",
+      "caption": "İK raporu"
+    },
+    {
+      "file": "tr-7-tab-99627872",
+      "kind": "desktop",
+      "caption": "Takdir et"
+    },
+    {
+      "file": "tr-p0-landing-d1e6f7d1",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-9b8736d8",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

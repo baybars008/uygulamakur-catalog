@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-9b961dc3",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing1-d87803da",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-aa2f1f75",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-876d3b09",
+      "kind": "desktop",
+      "caption": "Items"
+    },
+    {
+      "file": "en-3-page-7dc8b4f4",
+      "kind": "desktop",
+      "caption": "Purchase orders"
+    },
+    {
+      "file": "en-p0-landing-9de00c42",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-58a6957a",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-d04abbd5",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing1-f4caff1f",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-f4642ec2",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-e6e6250b",
+      "kind": "desktop",
+      "caption": "Kalemler"
+    },
+    {
+      "file": "tr-3-page-b0215c53",
+      "kind": "desktop",
+      "caption": "Satın alma"
+    },
+    {
+      "file": "tr-p0-landing-cbf8e32a",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-5e38da2e",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

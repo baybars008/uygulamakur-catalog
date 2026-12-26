@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-6cb52d46",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-1fa3a0f4",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-tab-e5659690",
+      "kind": "desktop",
+      "caption": "Plans"
+    },
+    {
+      "file": "en-4-tab-b5a29fb2",
+      "kind": "desktop",
+      "caption": "Follow-up"
+    },
+    {
+      "file": "en-8-tab-a00c9e8d",
+      "kind": "desktop",
+      "caption": "Canned replies"
+    },
+    {
+      "file": "en-9-tab-9d6bea59",
+      "kind": "desktop",
+      "caption": "Summary"
+    },
+    {
+      "file": "en-p0-landing-c64f1029",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-39e3afa4",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-e5b3a39d",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-fab52d5e",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-tab-15c7990e",
+      "kind": "desktop",
+      "caption": "Paketler"
+    },
+    {
+      "file": "tr-4-tab-b2a09315",
+      "kind": "desktop",
+      "caption": "Takip"
+    },
+    {
+      "file": "tr-8-tab-1830948d",
+      "kind": "desktop",
+      "caption": "Hazır cevaplar"
+    },
+    {
+      "file": "tr-9-tab-1386d5b7",
+      "kind": "desktop",
+      "caption": "Özet"
+    },
+    {
+      "file": "tr-p0-landing-d45e80f5",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-e483ff46",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

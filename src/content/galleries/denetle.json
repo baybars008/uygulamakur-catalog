@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-efc3d152",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-81b5934a",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-5-tab-a9fbe3f3",
+      "kind": "desktop",
+      "caption": "New audit"
+    },
+    {
+      "file": "en-2-record-5953887b",
+      "kind": "desktop",
+      "caption": "Audit form"
+    },
+    {
+      "file": "en-3-record-c08d4df8",
+      "kind": "desktop",
+      "caption": "Bornova · Food hygiene self-check"
+    },
+    {
+      "file": "en-4-record-5af54d12",
+      "kind": "desktop",
+      "caption": "Bornova"
+    },
+    {
+      "file": "en-p0-landing-99771b6e",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-ee592f15",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-02baec64",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-8775a3da",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-5-tab-e01d2806",
+      "kind": "desktop",
+      "caption": "Yeni denetim"
+    },
+    {
+      "file": "tr-2-record-4f5174f3",
+      "kind": "desktop",
+      "caption": "Denetim formu"
+    },
+    {
+      "file": "tr-3-record-92b09561",
+      "kind": "desktop",
+      "caption": "Bornova · Gıda hijyeni öz kontrol"
+    },
+    {
+      "file": "tr-4-record-244a261f",
+      "kind": "desktop",
+      "caption": "Bornova şubesi"
+    },
+    {
+      "file": "tr-p0-landing-afca3c11",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-7a4ba2e4",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

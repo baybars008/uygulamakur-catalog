@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-84ff4f84",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-b73b44a8",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-c194919c",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-a69bb1a1",
+      "kind": "desktop",
+      "caption": "Members"
+    },
+    {
+      "file": "en-3-page-df00cf0e",
+      "kind": "desktop",
+      "caption": "Tiers & Plans"
+    },
+    {
+      "file": "en-p0-landing-5c7753e3",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-662d9212",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-f5d08b86",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-b60c5c9f",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-16edac8d",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-98ed4295",
+      "kind": "desktop",
+      "caption": "Üyeler"
+    },
+    {
+      "file": "tr-3-page-85dc5e12",
+      "kind": "desktop",
+      "caption": "Seviyeler & Planlar"
+    },
+    {
+      "file": "tr-p0-landing-970121b2",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-0c2ecc78",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

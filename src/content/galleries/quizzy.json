@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-d42650f5",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-09f8bdf0",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-0727ab3e",
+      "kind": "desktop",
+      "caption": "Leads"
+    },
+    {
+      "file": "en-3-page-c64d92f5",
+      "kind": "desktop",
+      "caption": "Quizzes"
+    },
+    {
+      "file": "en-4-page-67b1ba33",
+      "kind": "desktop",
+      "caption": "Responses"
+    },
+    {
+      "file": "en-p0-landing-98f40605",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-269b89ac",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-50bc39cd",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-aeab0ca5",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-d5f3e51f",
+      "kind": "desktop",
+      "caption": "Lead'ler"
+    },
+    {
+      "file": "tr-3-page-c15dd8e6",
+      "kind": "desktop",
+      "caption": "Quizler"
+    },
+    {
+      "file": "tr-4-page-72fe34e8",
+      "kind": "desktop",
+      "caption": "Yanıtlar"
+    },
+    {
+      "file": "tr-p0-landing-70e99306",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-e667c0c9",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

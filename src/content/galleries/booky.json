@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-2e4d7b09",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-m-landing3-33324eed",
+      "kind": "desktop",
+      "caption": "Landing page, part 2"
+    },
+    {
+      "file": "en-1-panel-fc668896",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-92f0bee5",
+      "kind": "desktop",
+      "caption": "Calendar"
+    },
+    {
+      "file": "en-3-page-f45c6501",
+      "kind": "desktop",
+      "caption": "Clients"
+    },
+    {
+      "file": "en-p0-landing-0ffdba6a",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-8a9014b3",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-f569aecd",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-m-landing3-f033ac6e",
+      "kind": "desktop",
+      "caption": "Açılış sayfası, 2. bölüm"
+    },
+    {
+      "file": "tr-1-panel-66b5ccfd",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-eee9d367",
+      "kind": "desktop",
+      "caption": "Takvim"
+    },
+    {
+      "file": "tr-3-page-b560fe28",
+      "kind": "desktop",
+      "caption": "Müşteriler"
+    },
+    {
+      "file": "tr-p0-landing-fd85a02d",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-b5c5d1b5",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

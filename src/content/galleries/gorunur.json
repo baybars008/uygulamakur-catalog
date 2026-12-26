@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-ad204c7b",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-6433e309",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-3-tab-14a24d06",
+      "kind": "desktop",
+      "caption": "Clients"
+    },
+    {
+      "file": "en-5-tab-1f1a104d",
+      "kind": "desktop",
+      "caption": "Questions"
+    },
+    {
+      "file": "en-9-tab-934b73cb",
+      "kind": "desktop",
+      "caption": "Report"
+    },
+    {
+      "file": "en-2-page-9b2d4eff",
+      "kind": "desktop",
+      "caption": "Moda Dental Clinic"
+    },
+    {
+      "file": "en-p0-landing-c2e6d576",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-9be5f097",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-8dae52d6",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-253c5744",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-3-tab-552ed722",
+      "kind": "desktop",
+      "caption": "Müşteriler"
+    },
+    {
+      "file": "tr-5-tab-6e7a65c2",
+      "kind": "desktop",
+      "caption": "Sorular"
+    },
+    {
+      "file": "tr-9-tab-2434f64f",
+      "kind": "desktop",
+      "caption": "Rapor"
+    },
+    {
+      "file": "tr-2-page-f2425414",
+      "kind": "desktop",
+      "caption": "Diş Kliniği Moda"
+    },
+    {
+      "file": "tr-p0-landing-f1e27ef3",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-7d20743f",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-7082b895",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-379ec435",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-4-tab-b91ae9a3",
+      "kind": "desktop",
+      "caption": "Club"
+    },
+    {
+      "file": "en-5-tab-5cd982ab",
+      "kind": "desktop",
+      "caption": "New event"
+    },
+    {
+      "file": "en-2-record-1d456fc3",
+      "kind": "desktop",
+      "caption": "Event page"
+    },
+    {
+      "file": "en-3-record-f36cde5d",
+      "kind": "desktop",
+      "caption": "Results"
+    },
+    {
+      "file": "en-p0-landing-a1186369",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-239a5f3e",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-2416b7a4",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-9cd43b8f",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-4-tab-00cdad37",
+      "kind": "desktop",
+      "caption": "Kulüp"
+    },
+    {
+      "file": "tr-5-tab-774ec994",
+      "kind": "desktop",
+      "caption": "Yeni etkinlik"
+    },
+    {
+      "file": "tr-2-record-eb208e1b",
+      "kind": "desktop",
+      "caption": "Etkinlik sayfası"
+    },
+    {
+      "file": "tr-3-record-d18c8a6a",
+      "kind": "desktop",
+      "caption": "Sonuçlar"
+    },
+    {
+      "file": "tr-p0-landing-2554e499",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-bda59713",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

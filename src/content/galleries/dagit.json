@@ -1,0 +1,86 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-fdf98b33",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-63686ede",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-5-tab-c65471b2",
+      "kind": "desktop",
+      "caption": "Routing rules"
+    },
+    {
+      "file": "en-6-tab-aa108cfa",
+      "kind": "desktop",
+      "caption": "Team"
+    },
+    {
+      "file": "en-9-tab-d2e4d448",
+      "kind": "desktop",
+      "caption": "Add lead"
+    },
+    {
+      "file": "en-3-record-14705871",
+      "kind": "desktop",
+      "caption": "The form that clients fill in"
+    },
+    {
+      "file": "en-p0-landing-a5e4edee",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-8e490d4a",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-41686492",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-02b6e995",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-5-tab-75372c6b",
+      "kind": "desktop",
+      "caption": "Dağıtım kuralları"
+    },
+    {
+      "file": "tr-6-tab-f944de28",
+      "kind": "desktop",
+      "caption": "Ekip"
+    },
+    {
+      "file": "tr-9-tab-94d8691c",
+      "kind": "desktop",
+      "caption": "Talep ekle"
+    },
+    {
+      "file": "tr-3-record-b847013e",
+      "kind": "desktop",
+      "caption": "Müşterinin doldurduğu form"
+    },
+    {
+      "file": "tr-p0-landing-6d5cbf45",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-58f8416e",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}

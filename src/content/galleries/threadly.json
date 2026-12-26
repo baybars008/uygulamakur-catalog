@@ -1,0 +1,76 @@
+{
+  "en": [
+    {
+      "file": "en-0-landing-4b942563",
+      "kind": "desktop",
+      "caption": "Landing page"
+    },
+    {
+      "file": "en-1-panel-396d7154",
+      "kind": "desktop",
+      "caption": "Dashboard"
+    },
+    {
+      "file": "en-2-page-0fbd0d6f",
+      "kind": "desktop",
+      "caption": "Analytics"
+    },
+    {
+      "file": "en-3-page-be2ffdbc",
+      "kind": "desktop",
+      "caption": "Composer"
+    },
+    {
+      "file": "en-4-page-63f2f0de",
+      "kind": "desktop",
+      "caption": "Library"
+    },
+    {
+      "file": "en-p0-landing-9af96b8c",
+      "kind": "phone",
+      "caption": "Landing page on a phone"
+    },
+    {
+      "file": "en-p1-panel-9945befc",
+      "kind": "phone",
+      "caption": "Dashboard on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-0-landing-6b093cb9",
+      "kind": "desktop",
+      "caption": "Açılış sayfası"
+    },
+    {
+      "file": "tr-1-panel-0acd8540",
+      "kind": "desktop",
+      "caption": "Panel"
+    },
+    {
+      "file": "tr-2-page-fedf229e",
+      "kind": "desktop",
+      "caption": "Analitik"
+    },
+    {
+      "file": "tr-3-page-24005dea",
+      "kind": "desktop",
+      "caption": "Düzenleyici"
+    },
+    {
+      "file": "tr-4-page-0039519b",
+      "kind": "desktop",
+      "caption": "Kütüphane"
+    },
+    {
+      "file": "tr-p0-landing-997777d8",
+      "kind": "phone",
+      "caption": "Telefonda açılış sayfası"
+    },
+    {
+      "file": "tr-p1-panel-fb849290",
+      "kind": "phone",
+      "caption": "Telefonda panel"
+    }
+  ]
+}
