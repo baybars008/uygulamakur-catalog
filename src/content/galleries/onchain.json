@@ -38,7 +38,7 @@
   ],
   "tr": [
     {
-      "file": "tr-0-landing-931efb85",
+      "file": "tr-0-landing-322b9325",
       "kind": "desktop",
       "caption": "Açılış sayfası"
     },
@@ -48,17 +48,17 @@
       "caption": "Açılış sayfası, 2. bölüm"
     },
     {
-      "file": "tr-1-panel-d383874b",
+      "file": "tr-1-panel-56651479",
       "kind": "desktop",
       "caption": "Panel"
     },
     {
-      "file": "tr-2-page-92dab1e9",
+      "file": "tr-2-page-ae7c5edb",
       "kind": "desktop",
       "caption": "Portföy"
     },
     {
-      "file": "tr-3-page-92e25939",
+      "file": "tr-3-page-fb461d65",
       "kind": "desktop",
       "caption": "Cüzdan takibi"
     },
@@ -68,7 +68,7 @@
       "caption": "Telefonda açılış sayfası"
     },
     {
-      "file": "tr-p1-panel-214717f1",
+      "file": "tr-p1-panel-bbca37c8",
       "kind": "phone",
       "caption": "Telefonda panel"
     }

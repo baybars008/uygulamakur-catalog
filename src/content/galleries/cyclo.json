@@ -38,7 +38,7 @@
   ],
   "tr": [
     {
-      "file": "tr-0-landing-f18b830a",
+      "file": "tr-0-landing-7cab618a",
       "kind": "desktop",
       "caption": "Açılış sayfası"
     },
@@ -48,17 +48,17 @@
       "caption": "Açılış sayfası, 2. bölüm"
     },
     {
-      "file": "tr-1-panel-9fe698b9",
+      "file": "tr-1-panel-6d3220b4",
       "kind": "desktop",
       "caption": "Panel"
     },
     {
-      "file": "tr-2-page-60635ea5",
+      "file": "tr-2-page-d807425a",
       "kind": "desktop",
       "caption": "Döngüler"
     },
     {
-      "file": "tr-3-page-6e25ff72",
+      "file": "tr-3-page-7d94b786",
       "kind": "desktop",
       "caption": "Sorunlar"
     },
@@ -68,7 +68,7 @@
       "caption": "Telefonda açılış sayfası"
     },
     {
-      "file": "tr-p1-panel-a3e48c69",
+      "file": "tr-p1-panel-8fc033a0",
       "kind": "phone",
       "caption": "Telefonda panel"
     }

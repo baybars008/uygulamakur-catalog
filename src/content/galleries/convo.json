@@ -38,7 +38,7 @@
   ],
   "tr": [
     {
-      "file": "tr-0-landing-6712f285",
+      "file": "tr-0-landing-2edef55c",
       "kind": "desktop",
       "caption": "Açılış sayfası"
     },
@@ -48,7 +48,7 @@
       "caption": "Açılış sayfası, 2. bölüm"
     },
     {
-      "file": "tr-1-panel-6a8d4726",
+      "file": "tr-1-panel-9376366e",
       "kind": "desktop",
       "caption": "Panel"
     },
@@ -68,7 +68,7 @@
       "caption": "Telefonda açılış sayfası"
     },
     {
-      "file": "tr-p1-panel-9a41bf4e",
+      "file": "tr-p1-panel-8a6651fa",
       "kind": "phone",
       "caption": "Telefonda panel"
     }
