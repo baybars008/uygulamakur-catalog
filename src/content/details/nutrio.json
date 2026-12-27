@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A dietitian's website that explains body analysis, weekly menu and regular meetings to clients in advance and lets them choose a day to come.",
+    "about": [
+      "The menu lists eight kinds of counselling: individual, sports, infant, women's and pregnancy nutrition, diabetes, digestive disorders and eating disorders. Each page explains what the counselling covers and how it runs. In the appointment form the visitor gives name, e-mail and phone, then chooses the kind of counselling and a day. The home page adds client comments, your team, a film and photo albums.",
+      "Appointment requests have a list of their own in the admin panel, with name, phone, kind of counselling and chosen date side by side. From the same menu you write articles, open new counselling pages and enter the questions, the albums and what your clients say. The first screen after you sign in shows the latest messages and how many people visited the site."
+    ],
+    "features": [
+      { "title": "Nutrition for health conditions", "text": "Diabetes, digestive disorders and eating disorders each have a page beside sports and individual nutrition, so a visitor with a diagnosis soon finds the right subject." },
+      { "title": "Three steps from goal to menu", "text": "Body analysis and goal, a weekly menu, then meetings at which the plan is brought up to date: every counselling page shows how the work goes on." },
+      { "title": "Articles by the dietitian", "text": "Preparing a weekly menu, the right time for fruit, a diet that is kind to the heart: the sample articles show what kind of advice fits here." },
+      { "title": "What people ask before they come", "text": "How long is the first meeting, should I bring blood tests, how much weight per week is healthy, does remote counselling work as well as meeting in person? Each question has its answer." },
+      { "title": "Your team and your numbers", "text": "In the panel you enter dietitians and medical advisers with photo and title, and fill in the figures on the home page, such as clients, recipes and years." },
+      { "title": "E-bulletin addresses", "text": "Visitors can leave their e-mail address on the site if they want to hear from you. The panel keeps these addresses in a list of their own." }
+    ],
+    "audience": ["Dietitians", "Nutrition counselling centres", "Clinics with a nutrition department"]
+  },
+  "tr": {
+    "lead": "Danışana vücut analizini, haftalık menüyü ve düzenli görüşmeleri baştan anlatan, randevu gününü de seçtiren diyetisyen sitesi.",
+    "about": [
+      "Menüde sekiz danışmanlık türü sıralanır: bireysel, sporcu, bebek, kadınlara özel ve hamilelik beslenmesi, diyabet, sindirim sistemi hastalıkları ve yeme bozuklukları. Her sayfa danışmanlığın neleri kapsadığını ve nasıl yürüdüğünü anlatır. Ziyaretçi randevu formuna ad, e-posta ve telefon yazar, danışmanlık türünü ve günü seçer. Ana sayfada bunlara danışan yorumları, ekibiniz, bir film ve fotoğraf albümleri eklenir.",
+      "Yönetim panelinde randevu isteklerinin ayrı bir listesi var: ad, telefon, danışmanlık türü ve seçilen tarih yan yana durur. Aynı menüden makale yazar, yeni danışmanlık sayfası açar, soruları, albümleri ve danışan yorumlarını girersiniz. Panele girdiğinizde ilk ekran son mesajları ve siteyi kaç kişinin ziyaret ettiğini gösterir."
+    ],
+    "features": [
+      { "title": "Hastalıklarda beslenme", "text": "Diyabet, sindirim sistemi hastalıkları ve yeme bozuklukları, sporcu ve bireysel beslenmenin yanında kendi sayfalarında anlatılır. Tanısı olan ziyaretçi konusunu kolayca bulur." },
+      { "title": "Hedeften menüye üç adım", "text": "Vücut analizi ve hedef, haftalık menü, ardından planın güncellendiği görüşmeler: her danışmanlık sayfası çalışmanın nasıl sürdüğünü gösterir." },
+      { "title": "Diyetisyenden makaleler", "text": "Haftalık menü hazırlamak, meyvenin zamanı, kalp dostu beslenme: örnek yazılar buraya ne tür öneriler yakıştığını gösterir." },
+      { "title": "Gelmeden önce sorulanlar", "text": "İlk görüşme ne kadar sürer, kan tahlili getirmeli miyim, haftada kaç kilo vermek sağlıklı, uzaktan danışmanlık yüz yüze kadar işe yarar mı? Her sorunun yanıtı yazılıdır." },
+      { "title": "Ekibiniz ve sayılarınız", "text": "Diyetisyenleri ve danışman hekimleri fotoğraf ve unvanıyla panelden girersiniz. Ana sayfadaki danışan, tarif ve yıl sayılarını da siz yazarsınız." },
+      { "title": "E-bülten adresleri", "text": "Sizden haber almak isteyen ziyaretçi e-posta adresini siteye bırakabilir. Panel bu adresleri ayrı bir listede tutar." }
+    ],
+    "audience": ["Diyetisyenler", "Beslenme danışmanlığı merkezleri", "Beslenme bölümü olan klinikler"]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Cold radiators, boiler faults and leaking pipes each have a page on this heating service website, with call and WhatsApp buttons always in view.",
+    "about": [
+      "People come to a heating service with a problem, and that is where this site begins. There are pages for radiator cleaning, boiler maintenance, underfloor heating, circuit board repair, room thermostats and sealing leaks without breaking walls. The home page also shows the kinds of buildings you look after, your certificates, photos of the work and customer reviews. Anyone who prefers to write fills in name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "The admin panel follows the heating season. In autumn you can put boiler maintenance on the large pictures at the top of the home page, in summer thermostats or underfloor heating. Technicians, common questions, certificates, references and reviews each have a screen of their own. As soon as you open the panel you see the latest messages and form answers."
+    ],
+    "features": [
+      { "title": "A page for every fault", "text": "The radiator page explains why the lower part stays cold and how the sludge is washed out without taking the radiators off the wall." },
+      { "title": "Your number is always in sight", "text": "Call and WhatsApp buttons stay in the corner of all pages, and beside every service there is a box with your phone number." },
+      { "title": "The buildings you know", "text": "Housing estates, apartment blocks, hotels, schools, restaurants, offices: a row of references tells visitors where you already work." },
+      { "title": "Will the house get dirty?", "text": "This is a sample question on the about page. The same page introduces your technicians with their special fields, from boilers to radiator cleaning." },
+      { "title": "Posts about bills and warmth", "text": "Two sample posts deal with the effect of maintenance on the gas bill and with radiators that stay cold at the bottom. You write the next ones in the panel." },
+      { "title": "Reviews you enter yourself", "text": "Type in what customers say, their name and who they are, for example a building manager or a shopkeeper. The reviews have their own section on the home page." }
+    ],
+    "audience": ["Boiler and heating services", "Radiator cleaning firms", "Heating and plumbing installers"]
+  },
+  "tr": {
+    "lead": "Isınmayan petek, arızalı kombi ya da su kaçağı için doğru sayfayı açan, arama ve WhatsApp düğmeleri hep köşede duran servis sitesi.",
+    "about": [
+      "Isıtma servisi arayan kişinin bir derdi vardır, site de oradan başlar. Petek temizliği, kombi bakımı, yerden ısıtma, kombi kartı onarımı, oda termostatı ve kırmadan kaçak onarımı için ayrı sayfalar bulunur. Ana sayfada hangi binalara hizmet verdiğiniz, belgeleriniz, çalışma fotoğrafları ve müşteri yorumları da yer alır. Yazmayı tercih eden ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurur.",
+      "Yönetim paneli ısıtma sezonuna ayak uydurur: sonbaharda ana sayfanın üstündeki kayan görsellere kombi bakımını, yazın termostatı ya da yerden ısıtmayı koyabilirsiniz. Teknisyenler, sık sorulan sorular, belgeler, referanslar ve yorumlar için ayrı ekranlar var. Paneli açar açmaz son mesajları ve form yanıtlarını görürsünüz."
+    ],
+    "features": [
+      { "title": "Her arızanın bir sayfası", "text": "Petek sayfası, alt kısmın neden soğuk kaldığını ve biriken çamurun petek yerinden sökülmeden nasıl temizlendiğini anlatır." },
+      { "title": "Numaranız hep göz önünde", "text": "Arama ve WhatsApp düğmeleri bütün sayfalarda köşede durur, her hizmetin yanında da telefon numaranızın yazdığı bir kutu vardır." },
+      { "title": "Tanıdığınız binalar", "text": "Site yönetimleri, apartmanlar, oteller, okullar, restoranlar, ofisler: referans satırı nerelerde çalıştığınızı ziyaretçiye söyler." },
+      { "title": "Evim kirlenir mi sorusu", "text": "Kurumsal sayfasındaki örnek sorulardan biri. Aynı sayfada teknisyenleriniz de kombiden petek temizliğine uzmanlık alanlarıyla tanıtılır." },
+      { "title": "Fatura ve ısınma yazıları", "text": "İki örnek yazı, bakımın doğalgaz faturasına etkisini ve altı soğuk kalan petekleri ele alıyor. Sonrakileri panelden siz yazarsınız." },
+      { "title": "Yorumları siz girersiniz", "text": "Müşterinin sözünü, adını ve kim olduğunu yazarsınız, örneğin site yöneticisi ya da esnaf. Yorumların ana sayfada kendi bölümü var." }
+    ],
+    "audience": ["Kombi ve ısıtma servisleri", "Petek temizliği yapan firmalar", "Kalorifer ve su tesisatçıları"]
+  }
+}

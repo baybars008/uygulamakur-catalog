@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "file": "tr-home-4a64b003",
+      "kind": "desktop",
+      "caption": "Home page"
+    },
+    {
+      "file": "tr-home2-a5d38e68",
+      "kind": "desktop",
+      "caption": "Services on the home page"
+    },
+    {
+      "file": "tr-detail-999592d3",
+      "kind": "desktop",
+      "caption": "A service page"
+    },
+    {
+      "file": "tr-gallery-6ab8cac4",
+      "kind": "desktop",
+      "caption": "Photo gallery"
+    },
+    {
+      "file": "tr-contact-29c66751",
+      "kind": "desktop",
+      "caption": "Contact page"
+    },
+    {
+      "file": "tr-edit-fe3328b1",
+      "kind": "desktop",
+      "caption": "Editing a service in the panel"
+    },
+    {
+      "file": "tr-modules-e815b452",
+      "kind": "desktop",
+      "caption": "Switching sections on and off"
+    },
+    {
+      "file": "tr-p0-d65327f1",
+      "kind": "phone",
+      "caption": "Home page on a phone"
+    },
+    {
+      "file": "tr-p1-49dc15cb",
+      "kind": "phone",
+      "caption": "Service page on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-home-4a64b003",
+      "kind": "desktop",
+      "caption": "Ana sayfa"
+    },
+    {
+      "file": "tr-home2-a5d38e68",
+      "kind": "desktop",
+      "caption": "Ana sayfada hizmetler"
+    },
+    {
+      "file": "tr-detail-999592d3",
+      "kind": "desktop",
+      "caption": "Hizmet sayfası"
+    },
+    {
+      "file": "tr-gallery-6ab8cac4",
+      "kind": "desktop",
+      "caption": "Fotoğraf galerisi"
+    },
+    {
+      "file": "tr-contact-29c66751",
+      "kind": "desktop",
+      "caption": "İletişim sayfası"
+    },
+    {
+      "file": "tr-edit-fe3328b1",
+      "kind": "desktop",
+      "caption": "Panelde hizmet düzenleme"
+    },
+    {
+      "file": "tr-modules-e815b452",
+      "kind": "desktop",
+      "caption": "Panelde bölümleri açma ve kapatma"
+    },
+    {
+      "file": "tr-p0-d65327f1",
+      "kind": "phone",
+      "caption": "Telefonda ana sayfa"
+    },
+    {
+      "file": "tr-p1-49dc15cb",
+      "kind": "phone",
+      "caption": "Telefonda hizmet sayfası"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "file": "en-home-b6f963df",
+      "kind": "desktop",
+      "caption": "Home page"
+    },
+    {
+      "file": "en-home2-82b40ed2",
+      "kind": "desktop",
+      "caption": "Further down the home page"
+    },
+    {
+      "file": "en-list-30de52ec",
+      "kind": "desktop",
+      "caption": "Services"
+    },
+    {
+      "file": "en-detail-22774d47",
+      "kind": "desktop",
+      "caption": "A service page"
+    },
+    {
+      "file": "en-projects-604a5ab5",
+      "kind": "desktop",
+      "caption": "Projects"
+    },
+    {
+      "file": "tr-items-50c21a53",
+      "kind": "desktop",
+      "caption": "Services in the admin panel"
+    },
+    {
+      "file": "tr-modules-640f82f9",
+      "kind": "desktop",
+      "caption": "Switching sections on and off"
+    },
+    {
+      "file": "en-p0-13233608",
+      "kind": "phone",
+      "caption": "Home page on a phone"
+    },
+    {
+      "file": "en-p1-221505ce",
+      "kind": "phone",
+      "caption": "Service page on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-home-e2c5dbaa",
+      "kind": "desktop",
+      "caption": "Ana sayfa"
+    },
+    {
+      "file": "tr-home2-ba58a82b",
+      "kind": "desktop",
+      "caption": "Ana sayfanın devamı"
+    },
+    {
+      "file": "tr-list-830a1e8e",
+      "kind": "desktop",
+      "caption": "Hizmetler"
+    },
+    {
+      "file": "tr-detail-28363285",
+      "kind": "desktop",
+      "caption": "Hizmet sayfası"
+    },
+    {
+      "file": "tr-projects-f93bb5e2",
+      "kind": "desktop",
+      "caption": "Projeler"
+    },
+    {
+      "file": "tr-items-50c21a53",
+      "kind": "desktop",
+      "caption": "Panelde hizmet listesi"
+    },
+    {
+      "file": "tr-modules-640f82f9",
+      "kind": "desktop",
+      "caption": "Panelde bölümleri açma ve kapatma"
+    },
+    {
+      "file": "tr-p0-79d89104",
+      "kind": "phone",
+      "caption": "Telefonda ana sayfa"
+    },
+    {
+      "file": "tr-p1-6b2ae527",
+      "kind": "phone",
+      "caption": "Telefonda hizmet sayfası"
+    }
+  ]
+}

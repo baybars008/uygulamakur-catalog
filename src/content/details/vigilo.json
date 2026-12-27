@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A pest control website that sorts your services by problem and by place: bed bugs, rodents, gardens, homes, offices, warehouses and factories.",
+    "about": [
+      "A visitor with bed bugs or mice finds a page that describes how you work: what is checked, how the treatment is done and when a second one follows. Gardens, homes, offices, warehouses and factories have pages too. The projects page shows finished jobs such as a shop's storehouse, a housing estate and the shared areas of a shopping centre. Reviews, blog posts and answers about night work and contracts for companies complete the site, together with a contact form for name, phone, e-mail, subject and message.",
+      "The admin panel has separate lists for services, projects, references, questions, team members, reviews and blog posts, and you add, edit or delete each entry. The contact form has its own menu item, and the first screen shows the latest requests. If several people look after the site, you create further administrators."
+    ],
+    "features": [
+      { "title": "Pages by pest and by place", "text": "Somebody with rats in the storehouse needs other information than somebody with mosquitoes in the garden. Six service pages keep these cases apart." },
+      { "title": "What happens during a treatment", "text": "The bed bug page tells how bed, base and skirting boards are checked and why a second treatment is needed, so people know what to expect in their home." },
+      { "title": "Jobs you have finished", "text": "A storehouse, a housing estate, a shopping centre: the projects show companies and site managers that you work on large areas as well." },
+      { "title": "Advice for the days afterwards", "text": "Blog posts explain how long to air the rooms, which places not to wipe and how to deal with insects in summer. New posts are written in the panel." },
+      { "title": "Requests with a phone number", "text": "The panel lists requests with date, name, phone and subject. People with a pest at home are in a hurry, and you can ring them straight away." },
+      { "title": "More than one administrator", "text": "Give a colleague from the office an account of their own, so that texts and pictures do not all depend on you." }
+    ],
+    "audience": ["Pest control companies", "Disinfection services", "Firms that look after warehouses and estates"]
+  },
+  "tr": {
+    "lead": "Hizmetlerinizi soruna ve yere göre ayıran ilaçlama firması sitesi: yatak böceği, kemirgen, bahçe, ev, ofis, depo ve fabrika.",
+    "about": [
+      "Yatak böceği ya da fare sorunu olan ziyaretçi, nasıl çalıştığınızı anlatan bir sayfa bulur: nereler kontrol edilir, uygulama nasıl yapılır, ikincisi ne zaman gerekir. Bahçe, ev, ofis, depo ve fabrika için de ayrı sayfalar vardır. Projeler sayfası market deposu, konut sitesi ve alışveriş merkezinin ortak alanları gibi biten işleri gösterir. Yorumlar, blog yazıları, gece çalışması ve kurumsal sözleşmeler hakkında cevaplar da sitede yer alır. Haşere sorununu yazarak anlatmak isteyenler için ad, telefon, e-posta, konu ve mesaj soran bir form vardır.",
+      "Yönetim panelinde hizmetler, projeler, referanslar, sorular, ekip üyeleri, yorumlar ve blog yazıları için ayrı listeler vardır; her kaydı ekler, düzenler ya da silersiniz. İletişim formunun menüde kendi yeri bulunur, açılış ekranı da son talepleri gösterir. Siteyle birden fazla kişi ilgileniyorsa yeni yöneticiler tanımlarsınız."
+    ],
+    "features": [
+      { "title": "Zararlıya ve yere göre sayfalar", "text": "Deposunda fare gören ile bahçesinde sivrisinekten bunalan aynı bilgiyi aramaz. Altı hizmet sayfası bu durumları birbirinden ayırır." },
+      { "title": "Uygulama sırasında neler olur", "text": "Yatak böceği sayfası yatak, baza ve süpürgeliklerin nasıl kontrol edildiğini, ikinci uygulamanın neden gerektiğini anlatır. Müşteri evinde ne olacağını bilir." },
+      { "title": "Tamamladığınız işler", "text": "Depo, konut sitesi, alışveriş merkezi: projeler, şirketlere ve site yönetimlerine geniş alanlarda da çalıştığınızı gösterir." },
+      { "title": "Sonraki günler için öneriler", "text": "Blog yazıları odaların ne kadar havalandırılacağını, nerelerin silinmemesi gerektiğini ve yaz böcekleriyle nasıl baş edileceğini anlatır. Yenilerini panelden yazarsınız." },
+      { "title": "Telefon numarasıyla talepler", "text": "Panel talepleri tarih, ad, telefon ve konusuyla listeler. Evinde haşere gören müşterinin acelesi vardır, hemen arayabilirsiniz." },
+      { "title": "Birden fazla yönetici", "text": "Ofisten bir arkadaşınıza kendi hesabını açarsınız, yazılar ve görseller yalnızca size kalmaz." }
+    ],
+    "audience": ["İlaçlama firmaları", "Dezenfeksiyon hizmeti verenler", "Depo ve sitelere bakım hizmeti veren firmalar"]
+  }
+}

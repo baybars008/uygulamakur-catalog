@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A veterinary clinic website that puts emergency care on the first screen and your departments, patient photos and owners' reviews just below.",
+    "about": [
+      "The site opens with two sliding pictures, one for the clinic and one for emergency and intensive care. Below them come departments such as surgery, internal medicine and laboratory, vaccination, dental care and grooming, followed by certificates and reviews from pet owners. Anyone who wants an appointment is taken to the contact form, which asks for name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "You renew the sliding pictures, departments, vets and reviews in the admin panel. You decide on the categories of the gallery and give each photo a title. Blog posts, certificates, references and the figures on the home page are in the same menu, and incoming messages are collected in one list."
+    ],
+    "features": [
+      { "title": "A button for emergencies", "text": "One of the sliding pictures carries an emergency contact button, and the phone button sits at the edge of every page." },
+      { "title": "An album of happy patients", "text": "Visitors filter the gallery by clinic rooms, happy patients and treatments. In the sample photos the patients appear with their names." },
+      { "title": "Surgery, laboratory, grooming", "text": "Each of the six departments has a page. Preventive care covers vaccinations and parasites, the dental page covers scaling and extractions." },
+      { "title": "Birds and rabbits too?", "text": "The common questions explain which animals you treat, whether people can come without an appointment and how to reach you in an emergency." },
+      { "title": "Appointment request form", "text": "A sample form asking for the animal, its age, the date and the complaint is ready in the panel. Once you add it to a page, its answers are collected in the panel." },
+      { "title": "Reviews by pet owners", "text": "Reviews on the home page show the name of the owner and the pet. You add new ones in the panel, change their order or hide them." }
+    ],
+    "audience": ["Veterinary clinics", "Animal hospitals", "Pet grooming salons"]
+  },
+  "tr": {
+    "lead": "Acil servisi ilk ekranda, klinik birimlerini, hasta fotoğraflarını ve hayvan sahiplerinin yorumlarını hemen altında gösteren veteriner kliniği sitesi.",
+    "about": [
+      "Site iki kayan görselle açılır: biri kliniği, diğeri acil servisi ve yoğun bakımı tanıtır. Altında cerrahi, dahiliye ve laboratuvar, aşı takvimi, ağız ve diş sağlığı, pet kuaför gibi birimler, ardından sertifikalar ve hayvan sahiplerinin yorumları gelir. Randevu isteyen ziyaretçi iletişim formuna yönlendirilir; form ad soyad, e-posta, telefon, konu ve mesaj sorar.",
+      "Kayan görselleri, birimleri, hekim kadrosunu ve yorumları yönetim panelinden siz yenilersiniz. Galerinin kategorilerini siz belirler, her fotoğrafa başlık yazarsınız. Blog yazıları, sertifikalar, referanslar ve ana sayfadaki sayılar da aynı menüdedir; gelen mesajlar tek listede toplanır."
+    ],
+    "features": [
+      { "title": "Acil durum için düğme", "text": "Kayan görsellerden birinde acil iletişim düğmesi bulunur, telefon düğmesi de her sayfanın kenarında durur." },
+      { "title": "Mutlu dostlar albümü", "text": "Ziyaretçi galeriyi klinik alanları, mutlu dostlar ve tedavi süreçleri olarak süzer. Örnek fotoğraflarda hastalar adlarıyla yer alır." },
+      { "title": "Cerrahi, laboratuvar, kuaför", "text": "Altı birimin her biri kendi sayfasındadır. Koruyucu hekimlik aşı takvimini ve parazit mücadelesini, diş sağlığı sayfası diş taşı temizliğini ve çekimi anlatır." },
+      { "title": "Kuşa ve tavşana da bakılıyor mu?", "text": "Hangi hayvanları tedavi ettiğiniz, randevusuz gelinip gelinemeyeceği ve acilde size nasıl ulaşılacağı sık sorulan sorularda yanıtlanır." },
+      { "title": "Randevu talep formu", "text": "Hayvanın türünü, yaşını, istenen tarihi ve şikâyeti soran örnek form panelde hazırdır. Bir sayfaya eklediğinizde yanıtları panelde toplanır." },
+      { "title": "Hayvan sahiplerinin yorumları", "text": "Ana sayfadaki yorumlarda sahibin ve evcil dostunun adı yazar. Yenilerini panelden ekler, sıralarını değiştirir ya da gizlersiniz." }
+    ],
+    "audience": ["Veteriner klinikleri", "Hayvan hastaneleri", "Pet kuaförleri"]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Road, sea and air freight, customs and storage set out page by page for importers and exporters, on a website for logistics companies.",
+    "about": [
+      "A firm with goods to move learns in a few lines what you carry and where: international road freight, sea and port logistics, air cargo, customs clearance and insurance, storage and stock management, project cargo. Every service page has a picture, a description and a box with your phone number. The about page introduces the operations manager, the customs adviser and the coordinator and says which countries you serve. In the contact form the visitor enters name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "All of this is yours to change in the admin panel. You describe a new route or service, upload photos of lorries, ships and warehouses, and write about transport topics. The figures on the home page, from journeys a year to countries served, are entered there as well. Contact messages are kept in one list, the answers to forms you have made yourself in another."
+    ],
+    "features": [
+      { "title": "Customs work on a page of its own", "text": "Clearance and insurance do not disappear between the lines. Importers and exporters can read which formalities you take off their hands." },
+      { "title": "Heavy here, urgent there", "text": "Oversized and heavy loads belong to project cargo, urgent ones to air cargo. On the home page every service has an icon and a one-sentence summary." },
+      { "title": "Pictures from the road and the port", "text": "A section on the home page and the gallery page show lorries, container ships and warehouse shelves. Put in photos of your own fleet." },
+      { "title": "Reading matter for shippers", "text": "The blog has three categories: the world of logistics, sustainability and a transport guide. A search field beside the posts finds the right one." },
+      { "title": "Quote form with your questions", "text": "Loading place, destination, weight: build a form that asks exactly what your offer depends on. The panel lists the answers." },
+      { "title": "Home page texts, section by section", "text": "Headings, short texts and button labels for services, photos, blog and the call for a quote are all edited on one screen." }
+    ],
+    "audience": ["Logistics companies", "Haulage and air cargo firms", "Customs consultancies", "Warehouse operators"]
+  },
+  "tr": {
+    "lead": "İthalatçı ve ihracatçı, lojistik firmanızın kara, deniz ve hava taşımacılığını, gümrükleme ve depolamasını burada sayfa sayfa okur.",
+    "about": [
+      "Taşınacak yükü olan bir firma, neyi nereye götürdüğünüzü birkaç satırda öğrenir: uluslararası karayolu, denizyolu ve liman lojistiği, havayolu kargo, gümrükleme ve sigorta, depolama ve stok yönetimi, proje taşımacılığı. Her hizmet sayfasında görsel, açıklama ve telefon numaranızın olduğu bir kutu bulunur. Kurumsal sayfası operasyon müdürünü, gümrük müşavirini ve koordinatörü tanıtır, hangi ülkelere çalıştığınızı söyler. İletişim formuna ad soyad, e-posta, telefon, konu ve mesaj yazılır.",
+      "Bunların hepsini yönetim panelinden değiştirirsiniz. Yeni bir hattı ya da hizmeti anlatır, tır, gemi ve depo fotoğrafları yükler, taşımacılık üzerine yazılar yazarsınız. Yıllık seferden ülke sayısına, ana sayfadaki rakamlar da oradan girilir. İletişim mesajları bir listede, kendi hazırladığınız formların yanıtları başka bir listede durur."
+    ],
+    "features": [
+      { "title": "Gümrük işlerine ayrı sayfa", "text": "Gümrükleme ve sigorta satır aralarında kaybolmaz. İthalat ya da ihracat yapan müşteri, hangi işlemleri üstlendiğinizi ayrıca okur." },
+      { "title": "Ağır yük ayrı, acil yük ayrı", "text": "Gabari dışı ve ağır yükler proje taşımacılığında, acil gönderiler havayolu kargoda anlatılır. Ana sayfada her hizmetin bir simgesi ve tek cümlelik özeti var." },
+      { "title": "Yoldan ve limandan kareler", "text": "Ana sayfadaki bir bölüm ve galeri sayfası tırları, konteyner gemilerini ve depo raflarını gösterir. Yerlerine kendi filonuzun fotoğraflarını koyarsınız." },
+      { "title": "Yük sahipleri için yazılar", "text": "Blogda üç kategori var: lojistik dünyası, sürdürülebilirlik ve taşımacılık rehberi. Yazıların yanındaki arama alanı aranan konuyu buldurur." },
+      { "title": "Sizin sorularınızla teklif formu", "text": "Yükleme yeri, varış noktası, ağırlık: teklifiniz neye bağlıysa onu soran bir form hazırlayın. Yanıtlar panelde listelenir." },
+      { "title": "Ana sayfa yazıları, bölüm bölüm", "text": "Hizmetler, fotoğraflar, blog ve teklif çağrısı için başlıklar, kısa metinler ve düğme yazıları tek ekranda düzenlenir." }
+    ],
+    "audience": ["Lojistik şirketleri", "Nakliye ve hava kargo firmaları", "Gümrük müşavirlikleri", "Depo işletmecileri"]
+  }
+}

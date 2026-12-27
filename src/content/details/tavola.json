@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A restaurant website where guests look through the menu with photos and prices and open the table booking form from any page.",
+    "about": [
+      "Guests go through the menu by starters, main courses and desserts and see each dish with a picture, a short description and its price. The booking button at the top opens a form for name, phone, number of guests, date, time and a message. Further down the home page come guest reviews, the people in the kitchen and news such as the winter menu. Your opening hours stand at the foot of the page.",
+      "Dishes are entered in the admin panel with name, menu group, price, short text and photo. A new menu group gets a name and a picture of its own. Reservations are listed with phone number, number of guests and date. Opening hours, reviews, the team and news are changed in the same panel, in Turkish and in English."
+    ],
+    "features": [
+      { "title": "The menu in three tabs", "text": "On the home page guests switch between starters, mains and desserts without leaving it. Each group also has a page where all its dishes stand together." },
+      { "title": "Booking while reading", "text": "The reservation form opens in a window over the page, so guests do not lose their place in the menu when they decide on an evening." },
+      { "title": "Faces from the kitchen", "text": "Restaurant manager, chef, grill master, pastry chef: the team section introduces the people behind the plates, each with photo and position." },
+      { "title": "News for regular guests", "text": "The new season's menu, tips for cooking steak at home, the secrets of a good plate: short posts give people a reason to look in again." },
+      { "title": "New season, new prices", "text": "Open the dish in the panel, correct price, text or photo and save. A dish that is not on offer at the moment is simply hidden." },
+      { "title": "Albums for room and table", "text": "The restaurant, the dishes and moments at the table have separate albums. You fill them in the panel and open further ones, for example for the garden." }
+    ],
+    "audience": ["Restaurants and grill houses", "Hotel restaurants", "Cafes with a full kitchen"]
+  },
+  "tr": {
+    "lead": "Menüsünde her yemeğin fotoğrafı ve fiyatı duran, masa ayırtma formu her sayfadan açılan restoran sitesi.",
+    "about": [
+      "Misafir menüyü başlangıçlar, ana yemekler ve tatlılar olarak gezer, her yemeğin fotoğrafını, kısa tarifini ve fiyatını görür. Üstteki rezervasyon düğmesi ad, telefon, kişi sayısı, tarih, saat ve mesaj soran formu açar. Ana sayfanın devamında misafir yorumları, mutfaktaki ekip ve kış menüsü gibi haberler gelir. Çalışma saatleriniz sayfanın altında yazar.",
+      "Yemekler yönetim paneline adı, menü grubu, fiyatı, kısa yazısı ve fotoğrafıyla girilir. Yeni bir menü grubuna kendi adını ve görselini verirsiniz. Rezervasyonlar telefon, kişi sayısı ve tarihle listelenir. Çalışma saatleri, yorumlar, ekip ve haberler de aynı panelden, Türkçe ve İngilizce olarak değişir."
+    ],
+    "features": [
+      { "title": "Üç sekmede menü", "text": "Misafir ana sayfadan ayrılmadan başlangıçlar, ana yemekler ve tatlılar arasında geçiş yapar. Her grubun bütün yemeklerinin bir arada durduğu kendi sayfası da var." },
+      { "title": "Menüye bakarken masa ayırtmak", "text": "Rezervasyon formu sayfanın üzerinde bir pencerede açılır, misafir hangi akşam geleceğine karar verirken menüde kaldığı yeri kaybetmez." },
+      { "title": "Mutfaktan yüzler", "text": "Restoran müdürü, şef, ızgara ustası, pasta şefi: ekip bölümü tabakların arkasındaki kişileri fotoğrafı ve göreviyle tanıtır." },
+      { "title": "Müdavimlere haberler", "text": "Yeni sezonun menüsü, evde et pişirmenin püf noktaları, iyi bir tabağın sırları: kısa yazılar siteye yeniden bakmak için bir neden verir." },
+      { "title": "Yeni sezon, yeni fiyat", "text": "Panelde yemeği açar, fiyatını, yazısını ya da fotoğrafını düzeltip kaydedersiniz. O gün sunmadığınız yemeği gizlemeniz yeter." },
+      { "title": "Salon ve sofra için albümler", "text": "Restoranınız, yemekleriniz ve sofradaki anlar ayrı albümlerde durur. Panelden doldurur, örneğin bahçeniz için yeni bir albüm açarsınız." }
+    ],
+    "audience": ["Restoranlar ve ızgara salonları", "Otel restoranları", "Mutfağı olan kafeler"]
+  }
+}

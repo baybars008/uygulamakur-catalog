@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A manufacturing website that shows engineers which methods you work with, which certificates you hold and which drawing files you accept.",
+    "about": [
+      "The site presents six services: CNC machining, precision prototypes, sheet metal forming, mould design and making, industrial assembly, quality control and measurement. The home page has a section for photos of your parts and another for your certificates. To ask for a quote, visitors can enter name, e-mail, phone and subject in the contact form and describe the part in the message. The demo content is in Turkish.",
+      "When you receive a new certificate, you add its name, description and picture in the admin panel. Services, photos of parts, technical posts, the team and common questions are updated there too. The title and description that search engines show for a service are entered on the same screen as the service itself."
+    ],
+    "features": [
+      { "title": "Machining, sheet metal, moulds", "text": "The machining page covers the metals and plastics you work with, the sheet metal page laser cutting, bending and welding, the mould page injection moulds." },
+      { "title": "Certificates on the home page", "text": "A section for quality, aviation and environmental certificates shows each one by name with a short description." },
+      { "title": "Drawings and quantities", "text": "Which drawing files do you accept, is there a minimum order, do customers get a measurement report? The about page tells them." },
+      { "title": "Technical quote form", "text": "The panel has a sample form that asks for company, type of project and notes on tolerances. You can add separate fields for material and quantity." },
+      { "title": "Posts that help designers", "text": "Two sample posts deal with designing parts for milling and with the role of tolerances. Readers find them under production tips and technology." },
+      { "title": "Machines and figures", "text": "Enter figures such as machines, finished projects and years in business in the panel, and take sections you do not want off the home page." }
+    ],
+    "audience": ["CNC machine shops", "Mould makers", "Sheet metal fabricators", "Parts suppliers to industry"]
+  },
+  "tr": {
+    "lead": "Parça ürettirecek mühendise hangi yöntemlerle çalıştığınızı, belgelerinizi ve kabul ettiğiniz çizim dosyalarını gösteren imalat firması sitesi.",
+    "about": [
+      "Sitede altı hizmet tanıtılır: CNC talaşlı imalat, hassas prototip, sac metal şekillendirme, kalıp tasarımı ve imalatı, endüstriyel montaj, kalite kontrol ve ölçüm. Ana sayfada parça fotoğraflarınız ve belgeleriniz için birer bölüm bulunur. Teklif isteyen ziyaretçi, iletişim formunda ad soyad, e-posta, telefon ve konuyu doldurup mesajında parçayı anlatabilir.",
+      "Yeni bir belge aldığınızda adını, açıklamasını ve görselini yönetim panelinden eklersiniz. Hizmetler, parça fotoğrafları, teknik yazılar, ekip ve sık sorulan sorular da oradan güncellenir. Bir hizmetin arama motorlarında görünecek başlığını ve açıklamasını, hizmetin kendi ekranında yazarsınız."
+    ],
+    "features": [
+      { "title": "Talaşlı imalat, sac metal, kalıp", "text": "Talaşlı imalat sayfası işlenen metal ve plastikleri, sac metal sayfası lazer kesimi, bükümü ve kaynağı, kalıp sayfası enjeksiyon kalıplarını anlatır." },
+      { "title": "Belgeler ana sayfada", "text": "Kalite, havacılık ve çevre yönetimi belgeleri için ayrılmış bölümde her belge, adı ve kısa açıklamasıyla yer alır." },
+      { "title": "Çizim dosyası ve adet", "text": "Hangi çizim dosyalarını kabul edersiniz, en az sipariş adedi var mı, ölçüm raporu verilir mi? Kurumsal sayfası bunları yanıtlar." },
+      { "title": "Teknik teklif formu", "text": "Panelde firma adını, proje tipini ve tolerans notlarını soran örnek bir form var. Malzeme ve adet için ayrı alanlar ekleyebilirsiniz." },
+      { "title": "Tasarımcıya yol gösteren yazılar", "text": "İki örnek yazı frezelemeye uygun parça tasarımını ve toleransların önemini anlatır. Yazılar üretim ipuçları ve teknoloji gibi kategorilerde durur." },
+      { "title": "Makine parkuru ve sayılar", "text": "Makine sayısı, tamamlanan proje ve deneyim yılı gibi bilgileri panelden yazar, istemediğiniz bölümü ana sayfadan kaldırırsınız." }
+    ],
+    "audience": ["CNC ve talaşlı imalat atölyeleri", "Kalıp üreticileri", "Sac metal işleyen firmalar", "Yan sanayi üreticileri"]
+  }
+}

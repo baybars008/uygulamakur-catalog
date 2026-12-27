@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Oil change, brakes, gearbox, air conditioning: a car repair website that tells drivers what each job covers and when your workshop is open.",
+    "about": [
+      "A driver hears a noise or sees a warning light and looks for a workshop. Six pages are waiting: regular service, engine and mechanical repair, computer diagnosis, brakes, gearbox and clutch, car electrics and air conditioning. The home page adds pictures from the workshop, room for figures such as cars repaired and a guide with tips for drivers. The contact page shows your opening hours beside a form for name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "Does your service cover more than before? You change the text in the admin panel, add a page for tyres or bodywork if you do that too, and upload photos of the workshop. The team, common questions, reviews and certificates each have a place in the menu. The last two are empty in the demo and wait for you to fill them. What visitors write to you appears among the latest messages."
+    ],
+    "features": [
+      { "title": "What a regular service includes", "text": "The page speaks of oil, filters and a safety check. Customers know what will be done before they bring the car in." },
+      { "title": "When the warning light comes on", "text": "What should a driver do then? A sample question on the about page answers this, and the service on computer diagnosis says how the fault is read." },
+      { "title": "Pads, clutch, battery", "text": "The short texts use the words drivers use: brake pads and discs, clutch set, battery, gas for the air conditioning." },
+      { "title": "A guide for drivers", "text": "The latest posts appear on the home page under this name. Categories cover care, driving safety and technology, and the sample post says when a service is due." },
+      { "title": "Appointment form for the counter", "text": "Number plate, model, mileage: make a form with the questions you ask anyway. The panel has the tool for it and a list of the answers." },
+      { "title": "New number, new address", "text": "Phone, e-mail and address have their own settings screen. When the workshop moves, that is the place to change them." }
+    ],
+    "audience": ["Car repair shops", "Garages for all makes", "Brake and gearbox specialists", "Car electrics and air conditioning workshops"]
+  },
+  "tr": {
+    "lead": "Yağ değişimi, fren, şanzıman, klima: sürücüye her işlemin neyi kapsadığını ve servisinizin ne zaman açık olduğunu söyleyen oto servis sitesi.",
+    "about": [
+      "Sürücü bir ses duyar ya da arıza lambasını görür, servis aramaya başlar. Onu altı sayfa bekler: periyodik bakım, motor ve mekanik onarım, bilgisayarlı arıza tespiti, fren, şanzıman ve debriyaj, oto elektrik ve klima. Ana sayfada atölyeden görüntüler, onarılan araç gibi rakamlar için yer ve sürücülere ipuçları veren bir rehber de var. İletişim sayfasında çalışma saatleriniz, ad soyad, e-posta, telefon, konu ve mesaj soran formun yanında durur.",
+      "Bakımın kapsamı mı değişti? Yazısını yönetim panelinden yeniler, lastik ya da kaporta işi de yapıyorsanız ona sayfa açar, atölye fotoğraflarını yüklersiniz. Ekip, sık sorulan sorular, yorumlar ve sertifikaların menüde yeri var. Son ikisi demoda boş, doldurmanızı bekliyor. Ziyaretçilerin yazdıkları son mesajlar arasında görünür."
+    ],
+    "features": [
+      { "title": "Periyodik bakımda neler var", "text": "Sayfa yağdan, filtrelerden ve güvenlik kontrolünden söz eder. Müşteri aracını getirmeden önce ne yapılacağını bilir." },
+      { "title": "Arıza lambası yanınca", "text": "Sürücü o anda ne yapmalı? Kurumsal sayfasındaki örnek soru bunu yanıtlar, bilgisayarlı arıza tespiti de hatanın nasıl okunduğunu anlatır." },
+      { "title": "Balata, debriyaj, akü", "text": "Kısa metinler sürücünün bildiği sözcükleri kullanır: fren balatası ve disk, debriyaj seti, akü, klima gazı." },
+      { "title": "Sürücü rehberi", "text": "Son yazılar ana sayfada bu adla durur. Kategoriler bakım, sürüş güvenliği ve teknoloji için, örnek yazı bakımın ne zaman yapılacağını anlatıyor." },
+      { "title": "Danışmadaki sorularla randevu formu", "text": "Plaka, model, kilometre: zaten sorduğunuz soruları bir forma dönüştürün. Panelde bunun aracı da yanıtların listesi de var." },
+      { "title": "Yeni numara, yeni adres", "text": "Telefon, e-posta ve adresin kendi ayar ekranı var. Servis taşındığında bunları oradan değiştirirsiniz." }
+    ],
+    "audience": ["Oto servisler", "Her markaya bakan tamirhaneler", "Fren ve şanzıman ustaları", "Oto elektrik ve klima servisleri"]
+  }
+}

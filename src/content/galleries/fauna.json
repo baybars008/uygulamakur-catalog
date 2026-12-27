@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "file": "en-home-e3cbb2e2",
+      "kind": "desktop",
+      "caption": "Home page"
+    },
+    {
+      "file": "en-home2-f272e146",
+      "kind": "desktop",
+      "caption": "Further down the home page"
+    },
+    {
+      "file": "en-list-0994f96c",
+      "kind": "desktop",
+      "caption": "Services"
+    },
+    {
+      "file": "en-detail-78ff978f",
+      "kind": "desktop",
+      "caption": "A service page"
+    },
+    {
+      "file": "en-gallery-0a4593a8",
+      "kind": "desktop",
+      "caption": "Photo gallery"
+    },
+    {
+      "file": "tr-items-53334138",
+      "kind": "desktop",
+      "caption": "Services in the admin panel"
+    },
+    {
+      "file": "tr-modules-97250bd0",
+      "kind": "desktop",
+      "caption": "Switching sections on and off"
+    },
+    {
+      "file": "en-p0-315edda1",
+      "kind": "phone",
+      "caption": "Home page on a phone"
+    },
+    {
+      "file": "en-p1-0776d050",
+      "kind": "phone",
+      "caption": "Service page on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-home-e7fb8064",
+      "kind": "desktop",
+      "caption": "Ana sayfa"
+    },
+    {
+      "file": "tr-home2-3a6797a7",
+      "kind": "desktop",
+      "caption": "Ana sayfanın devamı"
+    },
+    {
+      "file": "tr-list-593e7a52",
+      "kind": "desktop",
+      "caption": "Hizmetler"
+    },
+    {
+      "file": "tr-detail-edf84a66",
+      "kind": "desktop",
+      "caption": "Hizmet sayfası"
+    },
+    {
+      "file": "tr-gallery-c652bdd2",
+      "kind": "desktop",
+      "caption": "Fotoğraf galerisi"
+    },
+    {
+      "file": "tr-items-53334138",
+      "kind": "desktop",
+      "caption": "Panelde hizmet listesi"
+    },
+    {
+      "file": "tr-modules-97250bd0",
+      "kind": "desktop",
+      "caption": "Panelde bölümleri açma ve kapatma"
+    },
+    {
+      "file": "tr-p0-091e1085",
+      "kind": "phone",
+      "caption": "Telefonda ana sayfa"
+    },
+    {
+      "file": "tr-p1-d91049fc",
+      "kind": "phone",
+      "caption": "Telefonda hizmet sayfası"
+    }
+  ]
+}

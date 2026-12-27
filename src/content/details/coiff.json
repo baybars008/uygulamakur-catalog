@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A hair salon website that goes from the everyday cut to the bridal look, with salon photos on the first page and your opening hours at the foot of it.",
+    "about": [
+      "Cutting, colouring, blow-drying, make-up, manicure and pedicure, and bridal hair each have a page. The one on cutting tells clients that you talk first, choose a style that fits the time they have for their hair and show them how to style it at home. The home page has a photo gallery, your numbers, client reviews and posts on hair colours and care. Clients with a question can fill in a short form with name, e-mail, phone, subject and message.",
+      "You keep the site up to date from the admin panel: services with picture and text, the photo gallery, the stylists, reviews, questions and blog posts. The menu and the footer have their own settings. Messages are listed with date, name and subject, and the panel shows which ones you have already read."
+    ],
+    "features": [
+      { "title": "Bridal hair with a rehearsal", "text": "The bridal page and the answers below the services tell the bride that hair and make-up are tried out before the wedding day." },
+      { "title": "Colour ideas", "text": "The colouring page describes ombre, sombre and balayage, and a blog post presents the shades people ask for most." },
+      { "title": "Which cut suits my face?", "text": "Posts on face shapes and on common mistakes in hair care give clients a reason to read on, even before they book." },
+      { "title": "Opening hours and address", "text": "Hours for weekdays and for the weekend stand at the foot of the page, next to the address, phone number and e-mail." },
+      { "title": "Fill the gallery yourself", "text": "Add photos of a new style in the panel the same evening and take out the ones you no longer like." },
+      { "title": "New faces in the team", "text": "When a stylist joins, you enter name and role in the panel, for example make-up artist or hair care specialist, and they appear on the team page." }
+    ],
+    "audience": ["Hair salons", "Bridal hair and make-up studios", "Beauty salons with a hairdresser"]
+  },
+  "tr": {
+    "lead": "Günlük kesimden gelin saçına hizmetlerinizi anlatan, salon fotoğraflarını ilk sayfada, çalışma saatlerini sayfanın altında gösteren kuaför sitesi.",
+    "about": [
+      "Saç kesimi, boya, fön, makyaj, manikür ve pedikür, gelin saçı için ayrı sayfalar vardır. Kesim sayfası önce konuştuğunuzu, modeli müşterinin saçına ayırabildiği zamana göre seçtiğinizi ve evde nasıl şekil vereceğini gösterdiğinizi anlatır. Ana sayfada fotoğraf galerisi, rakamlarınız, müşteri yorumları, saç renkleri ve bakımı üzerine yazılar bulunur. Sorusu olan müşteri ad, e-posta, telefon, konu ve mesajdan oluşan kısa formu doldurabilir.",
+      "Siteyi yönetim panelinden güncel tutarsınız: görseli ve metniyle hizmetler, fotoğraf galerisi, ekip, yorumlar, sorular ve blog yazıları. Menünün ve sayfa altının kendi ayarları vardır. Mesajlar tarih, ad ve konusuyla listelenir, hangilerini okuduğunuz da görünür."
+    ],
+    "features": [
+      { "title": "Provalı gelin saçı", "text": "Gelin saçı sayfası ve hizmetlerin altındaki cevaplar, saçın ve makyajın düğün gününden önce denendiğini anlatır." },
+      { "title": "Renk fikirleri", "text": "Boya sayfası ombre, sombre ve balyajı anlatır, bir blog yazısı da en çok istenen tonları tanıtır." },
+      { "title": "Hangi kesim bana yakışır?", "text": "Yüz tipleri ve saç bakımında yapılan hatalar üzerine yazılar, müşteriye daha randevu almadan okuyacak bir şey verir." },
+      { "title": "Çalışma saatleri ve adres", "text": "Hafta içi ve hafta sonu saatleriniz sayfanın altında adresiniz, telefonunuz ve e-postanızla birlikte yazar." },
+      { "title": "Galeriyi siz doldurursunuz", "text": "Yeni bir modelin fotoğrafını aynı akşam panelden ekler, artık beğenmediklerinizi çıkarırsınız." },
+      { "title": "Ekipte yeni yüzler", "text": "Yeni bir çalışan geldiğinde adını ve görevini panele yazarsınız, örneğin makyaj uzmanı ya da saç bakım uzmanı, ekip sayfasında yerini alır." }
+    ],
+    "audience": ["Kuaför salonları", "Gelin saçı ve makyajı stüdyoları", "Kuaför bölümü olan güzellik salonları"]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "file": "en-home-9195bcb1",
+      "kind": "desktop",
+      "caption": "Home page"
+    },
+    {
+      "file": "en-list-89f6c110",
+      "kind": "desktop",
+      "caption": "Services"
+    },
+    {
+      "file": "en-detail-a94cbce3",
+      "kind": "desktop",
+      "caption": "A service page"
+    },
+    {
+      "file": "en-gallery-566ec006",
+      "kind": "desktop",
+      "caption": "Photo gallery"
+    },
+    {
+      "file": "en-ask-524dadd5",
+      "kind": "desktop",
+      "caption": "Appointment form"
+    },
+    {
+      "file": "tr-edit-acb1244b",
+      "kind": "desktop",
+      "caption": "Editing a service in the panel"
+    },
+    {
+      "file": "tr-modules-5433b47c",
+      "kind": "desktop",
+      "caption": "Switching sections on and off"
+    },
+    {
+      "file": "en-p0-e05f0f0e",
+      "kind": "phone",
+      "caption": "Home page on a phone"
+    },
+    {
+      "file": "en-p1-8b4d1436",
+      "kind": "phone",
+      "caption": "Service page on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-home-9cd0de4f",
+      "kind": "desktop",
+      "caption": "Ana sayfa"
+    },
+    {
+      "file": "tr-list-caeb0ad2",
+      "kind": "desktop",
+      "caption": "Hizmetler"
+    },
+    {
+      "file": "tr-detail-1b4392e2",
+      "kind": "desktop",
+      "caption": "Hizmet sayfası"
+    },
+    {
+      "file": "tr-gallery-45e8ca65",
+      "kind": "desktop",
+      "caption": "Fotoğraf galerisi"
+    },
+    {
+      "file": "tr-ask-d71a9acc",
+      "kind": "desktop",
+      "caption": "Randevu formu"
+    },
+    {
+      "file": "tr-edit-acb1244b",
+      "kind": "desktop",
+      "caption": "Panelde hizmet düzenleme"
+    },
+    {
+      "file": "tr-modules-5433b47c",
+      "kind": "desktop",
+      "caption": "Panelde bölümleri açma ve kapatma"
+    },
+    {
+      "file": "tr-p0-fd4644d5",
+      "kind": "phone",
+      "caption": "Telefonda ana sayfa"
+    },
+    {
+      "file": "tr-p1-dda37d57",
+      "kind": "phone",
+      "caption": "Telefonda hizmet sayfası"
+    }
+  ]
+}

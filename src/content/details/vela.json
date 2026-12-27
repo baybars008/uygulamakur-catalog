@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Motor yachts, gulets, catamarans and sailing boats: a yacht charter website that presents your fleet, your routes and events on board.",
+    "about": [
+      "Guests planning a holiday start with the kind of boat: a luxury motor yacht, a wooden gulet, a catamaran or a sailing yacht. Then come the pages on tailor-made routes, celebrations and meetings on board, and transfers from the airport to the yacht. The fleet photos carry titles, for example Motor Yacht or Diving Route. For a quote, guests can fill in the contact form; it asks for name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "At the start of the season you renew your fleet in the admin panel: the boat pages, the photos and their titles, the sliding pictures for the home page. You introduce the captain and crew in the team section and add guest reviews and questions. Incoming messages and the answers to request forms are kept in separate lists."
+    ],
+    "features": [
+      { "title": "Which boat should it be?", "text": "Motor yachts and gulets each have a page, catamarans and sailing yachts share one. The motor yacht page mentions daily and weekly charter with crew." },
+      { "title": "Fleet photos with titles", "text": "The fleet section on the home page and the gallery show every photo with a title of its own, such as Mega Yacht, Bay Stop or Dinner on Deck." },
+      { "title": "What does the charter fee cover?", "text": "The questions on the about page explain what is included in the fee, what is charged separately and who does the food shopping." },
+      { "title": "Posts about routes", "text": "The sample post describes a one-week route through the bays of Gocek. The blog has categories for cruise advice, destinations and life on board." },
+      { "title": "Charter request form", "text": "A sample form asking for type of yacht, number of guests and dates is in the panel. Change the questions and put it below your boat pages if you like." },
+      { "title": "A page for each route", "text": "Open a new page in the panel to describe a route or a harbour with a picture, and show it in the top or bottom menu." }
+    ],
+    "audience": ["Yacht charter companies", "Gulet owners and captains", "Blue cruise agencies", "Boat tour operators"]
+  },
+  "tr": {
+    "lead": "Motor yat, gulet, katamaran ve yelkenli: filonuzu, rotalarınızı ve teknedeki davetleri tanıtan yat kiralama sitesi.",
+    "about": [
+      "Tatilini planlayan misafir tekne türünden başlar: lüks motor yat, ahşap gulet, katamaran ya da yelkenli. Ardından kişiye özel rota ve mavi yolculuk, yatta kutlama ve toplantı, havalimanından yata transfer sayfaları gelir. Filo fotoğraflarının başlıkları vardır, örneğin Motor Yat ya da Dalış Rotası. Teklif isteyen misafir iletişim formunu doldurabilir; form ad soyad, e-posta, telefon, konu ve mesaj sorar.",
+      "Sezon açılırken filonuzu yönetim panelinden siz yenilersiniz: tekne sayfaları, fotoğraflar ve başlıkları, ana sayfa için kayan görseller. Kaptan ve mürettebatı ekip bölümünde tanıtır, misafir yorumlarını ve soruları eklersiniz. Gelen mesajlar ile talep formlarının yanıtları ayrı listelerde durur."
+    ],
+    "features": [
+      { "title": "Hangi tekneyle açılmalı?", "text": "Motor yatların ve guletlerin kendi sayfası var, katamaranla yelkenliler bir sayfayı paylaşır. Motor yat sayfasında mürettebatlı günlük ve haftalık kiralamadan söz edilir." },
+      { "title": "Başlıklı filo fotoğrafları", "text": "Ana sayfadaki filo bölümü ve galeri her fotoğrafı kendi başlığıyla gösterir: Mega Yat, Koy Molası, Güvertede Akşam Yemeği." },
+      { "title": "Kira bedeline neler dahil?", "text": "Kurumsal sayfasındaki sorular, bedelin neleri kapsadığını, nelerin ayrıca hesaplandığını ve kumanya alışverişini kimin yaptığını açıklar." },
+      { "title": "Rota yazıları", "text": "Örnek yazı Göcek koylarında bir haftalık rotayı anlatır. Blogda mavi yolculuk rehberi, destinasyonlar ve yat hayatı için ayrı kategoriler var." },
+      { "title": "Kiralama talep formu", "text": "Yat tipini, kişi sayısını ve tarih aralığını soran örnek form panelde durur. Soruları değiştirir, formu isterseniz tekne sayfalarının altına koyarsınız." },
+      { "title": "Her rotaya bir sayfa", "text": "Panelden yeni sayfa açıp bir rotayı ya da limanı görseliyle anlatabilir, sayfayı üst veya alt menüde gösterebilirsiniz." }
+    ],
+    "audience": ["Yat kiralama firmaları", "Gulet sahipleri ve kaptanlar", "Mavi yolculuk acenteleri", "Tekne turu düzenleyenler"]
+  }
+}

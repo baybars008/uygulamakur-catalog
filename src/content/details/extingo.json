@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Treatments for homes, gardens and food businesses, your permits and the questions everyone asks, all on one website for pest control firms.",
+    "about": [
+      "Someone who has just seen a cockroach or a mouse wants to know whether you can help. The home page answers with six services, each in one sentence: odourless treatment, disinfection, rodent control, industrial pest control, garden spraying, and bird and reptile control. Further down come the sectors you work for, your permits and certificates, photos of the work and customer reviews. Whoever needs help can fill in name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "When the season changes, you change the site. You replace the large pictures at the top of the home page, write a post about ticks or mosquitoes and put up a new announcement. The admin panel lets you add services, set their order and hide the ones you do not offer at the moment. Your team, the questions and the texts of the home page are edited there too, and incoming messages are listed on the first screen."
+    ],
+    "features": [
+      { "title": "For the home and for the food plant", "text": "Odourless treatment deals with cockroaches and ants at home, industrial pest control is meant for food factories and warehouses. Every service has a page with its own picture and text." },
+      { "title": "Room for permits and certificates", "text": "The home page has a section for documents such as the health ministry's permit for biocidal products. Each one has a title and a line of explanation." },
+      { "title": "What people ask before you spray", "text": "Does it harm children or pets, can I mop the floor afterwards? The about page introduces your team and then answers questions like these." },
+      { "title": "A pest guide in the blog", "text": "Categories for a pest guide, for hygiene and health and for industry notices are in place. The sample post is about ticks and fleas in summer." },
+      { "title": "Seasonal offer in a window", "text": "In the demo a spring campaign against ticks and fleas opens over the home page. You write the text in the panel, or switch the window off." },
+      { "title": "References and reviews in your hands", "text": "Add the kinds of client you work for, from hotels to food stores, and type in what customers say. Both have their own screen in the panel." }
+    ],
+    "audience": ["Pest control firms", "Disinfection services", "Hygiene firms serving hotels and food businesses"]
+  },
+  "tr": {
+    "lead": "Böcek ilaçlama firmaları için bir site: ev, bahçe ve gıda tesisi hizmetleri, izin belgeleri ve en çok sorulan sorular bir arada.",
+    "about": [
+      "Evinde hamam böceği ya da fare gören biri, yardım edip edemeyeceğinizi öğrenmek ister. Ana sayfa altı hizmeti birer cümleyle tanıtır: kokusuz haşere ilaçlama, dezenfeksiyon, kemirgen kontrolü, endüstriyel pest kontrol, bahçe ilaçlaması, kuş ve sürüngen kontrolü. Aşağıda çalıştığınız sektörler, izin ve kalite belgeleri, uygulama fotoğrafları ve müşteri yorumları gelir. İletişim formunda ad soyad, e-posta, telefon, konu ve mesaj alanları vardır.",
+      "Mevsim değişince siteyi de siz değiştirirsiniz: ana sayfanın üstündeki kayan görselleri yeniler, kene ya da sivrisinek üzerine bir yazı ekler, yeni bir duyuru koyarsınız. Yönetim panelinden hizmet ekler, sıralarını belirler, o dönem vermediğiniz hizmeti gizlersiniz. Ekip, sorular ve ana sayfa yazıları da oradan düzenlenir, gelen mesajlar ilk ekranda listelenir."
+    ],
+    "features": [
+      { "title": "Hem eve hem gıda tesisine", "text": "Kokusuz ilaçlama evdeki hamam böceği ve karınca içindir, endüstriyel pest kontrol ise gıda üreten tesisler ve depolar için. Her hizmetin kendi görseli ve yazısıyla bir sayfası var." },
+      { "title": "İzin ve belgeler için yer", "text": "Ana sayfada Sağlık Bakanlığı biyosidal uygulama izni gibi belgeler için bir bölüm var. Her belge başlığı ve kısa bir açıklamayla durur." },
+      { "title": "İlaçlamadan önce sorulanlar", "text": "Çocuğa ya da evcil hayvana zararı olur mu, ardından yerler silinir mi? Kurumsal sayfası önce ekibinizi tanıtır, sonra bu tür soruları yanıtlar." },
+      { "title": "Blogda zararlı rehberi", "text": "Zararlı rehberi, hijyen ve sağlık, sektörel duyurular için kategoriler hazır. Örnek yazı, yazın kene ve pireden korunmayı anlatıyor." },
+      { "title": "Mevsim kampanyası açılır duyuruda", "text": "Demoda kene ve pireye karşı bir bahar kampanyası ana sayfanın üzerinde açılıyor. Metnini panelden siz yazar, istemezseniz duyuruyu kapatırsınız." },
+      { "title": "Referanslar ve yorumlar elinizde", "text": "Otellerden gıda depolarına kimlerle çalıştığınızı ekler, müşterilerin sözlerini girersiniz. Panelde ikisinin de kendi ekranı var." }
+    ],
+    "audience": ["Böcek ilaçlama firmaları", "Dezenfeksiyon hizmeti verenler", "Otel ve gıda işletmelerine çalışan hijyen firmaları"]
+  }
+}

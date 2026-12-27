@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A software firm's website that tells clients how long a project takes, who owns the source code and what you have built so far.",
+    "about": [
+      "Custom software, cloud infrastructure, cyber security, digital transformation, data analysis and technical support each have a page that says in everyday words what the client gets. Projects are sorted into ongoing and completed, with samples such as a warehouse system, a clinic appointment app and a sales screen for regional teams. The quote form asks for name, e-mail, subject and the service wanted and leaves room for a description.",
+      "Quote requests and contact messages have separate lists in the admin panel. There you enter projects with dates, place and pictures, answer common questions, rewrite the four highlights under the first picture and choose which client comments are shown. Service pages, posts and menus exist in Turkish and English, and you edit each language for itself."
+    ],
+    "features": [
+      { "title": "What runs, what is being built", "text": "Vehicle fleet portal, sales screen, clinic app, warehouse system: clients see which of your projects are finished and which are still under way." },
+      { "title": "Delivery in short stages", "text": "The client's working day is studied on site, scope and budget are put in writing, then the software arrives piece by piece. These steps stand below every service." },
+      { "title": "Straight answers before the contract", "text": "Who owns the source code, does it work with our present programs, must we take a support plan? Buyers find these points settled on the questions page." },
+      { "title": "Posts for decision makers", "text": "Where to begin with digital transformation, how to deal with passwords, ready-made or custom software: three samples show the tone that suits the blog." },
+      { "title": "Requests you can work through", "text": "Open a quote request in the panel and you see sender, date, service and message on one page. Requests you have opened are marked as read." },
+      { "title": "The people behind the code", "text": "General manager, project manager, software architect, customer contact: replace the sample team with your own people, photo and position included." }
+    ],
+    "audience": ["Software companies", "IT service and support firms", "Consultants for digital projects"]
+  },
+  "tr": {
+    "lead": "Proje ne kadar sürer, kaynak kodu kimin olur, daha önce neler yapıldı: müşteri hepsini yazılım firmanızın sitesinde okur.",
+    "about": [
+      "Özel yazılım, bulut altyapısı, siber güvenlik, dijital dönüşüm, veri analizi ve teknik destek için ayrı sayfalar var, her biri müşterinin eline ne geçeceğini günlük dille söyler. Projeler devam eden ve tamamlanan diye ayrılır; depo yönetim sistemi, klinik randevu uygulaması ve bölge ekipleri için satış panosu örnekler arasında. Teklif formu ad, e-posta, konu ve istenen hizmeti sorar, açıklama için yer bırakır.",
+      "Yönetim panelinde teklif istekleri ile iletişim mesajları ayrı listelerdedir. Projeleri tarihi, yeri ve görselleriyle burada girer, sık sorulan soruları yanıtlar, ilk görselin altındaki dört maddeyi yeniden yazar, hangi müşteri yorumlarının görüneceğini seçersiniz. Hizmet sayfaları, yazılar ve menüler Türkçe ve İngilizce olarak durur, her dili ayrı düzenlersiniz."
+    ],
+    "features": [
+      { "title": "Çalışan ve yapılmakta olan işler", "text": "Filo takip portalı, satış panosu, klinik uygulaması, depo sistemi: müşteri hangi projenizin bittiğini, hangisinin sürdüğünü görür." },
+      { "title": "Kısa aşamalarla teslim", "text": "Müşterinin iş akışı yerinde incelenir, kapsam ve bütçe yazıya dökülür, yazılım parça parça teslim edilir. Bu adımlar her hizmetin altında yazar." },
+      { "title": "Sözleşmeden önce net yanıtlar", "text": "Kaynak kodu kimin, eldeki programlarla çalışır mı, destek paketi almak zorunlu mu? Alıcı bu konuları sorular sayfasında yanıtlanmış bulur." },
+      { "title": "Karar verenlere yazılar", "text": "Dijital dönüşüme nereden başlanır, parolalar nasıl korunur, hazır yazılım mı özel yazılım mı: üç örnek yazı bloga yakışan dili gösterir." },
+      { "title": "Tek sayfada okunan istekler", "text": "Panelde bir teklif isteğini açınca gönderen, tarih, hizmet ve mesaj tek sayfada görünür. Açtığınız istekler okundu olarak işaretlenir." },
+      { "title": "Kodun arkasındaki kişiler", "text": "Genel müdür, proje yöneticisi, yazılım mimarı, müşteri sorumlusu: örnek ekibin yerine kendi çalışanlarınızı fotoğraf ve göreviyle koyarsınız." }
+    ],
+    "audience": ["Yazılım firmaları", "Bilişim hizmeti ve teknik destek firmaları", "Dijital proje danışmanları"]
+  }
+}

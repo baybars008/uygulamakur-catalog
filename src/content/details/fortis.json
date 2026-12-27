@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Site visit, fixed offer, weekly photos, handover: a contractor's website that shows clients how you work and what you have built.",
+    "about": [
+      "Six fields of work are explained on pages of their own: housing, commercial buildings, industrial facilities, reinforcement and repair, project and engineering, roofs and facades. The projects page keeps the buildings you are working on apart from those already handed over. On the first page visitors read four reasons to choose you, earthquake safety and your own crew among them, and find a message form with name, e-mail, phone and message.",
+      "Every project has its own entry in the admin panel: group, start and end date, address, short text and a photo gallery. You also look after the fields of work, the four reasons, client comments and the questions with their answers. Messages from visitors are listed with phone number and date, and you see at a glance which ones you have not opened yet."
+    ],
+    "features": [
+      { "title": "Finished and ongoing buildings", "text": "A housing estate, a school, an office tower and forest houses show how a finished and an ongoing job look here, each with dates, place and photos." },
+      { "title": "Reinforce or rebuild?", "text": "A page on reinforcement and an article on whether an old building should be strengthened or replaced speak to owners who worry about earthquakes." },
+      { "title": "What happens after the first call", "text": "Under each field of work stand three steps: a visit to the site, a project with schedule and fixed offer, then site management with a photo report every week." },
+      { "title": "Time, money and warranty", "text": "Do you charge for an offer, how long does a villa take, what does the warranty cover, do you work in other cities? One page holds the answers." },
+      { "title": "Comments from your clients", "text": "You type name, type of project and comment into the panel and set the order. The sample shows how a villa owner's words look on the home page." },
+      { "title": "Albums from the building site", "text": "Sites, completed buildings and the team at work have an album each. In the panel you open new ones, choose the cover and add pictures whenever a job moves on." }
+    ],
+    "audience": ["Building contractors", "Construction firms for homes and commercial buildings", "Reinforcement and repair firms"]
+  },
+  "tr": {
+    "lead": "Keşif, sabit fiyatlı teklif, haftalık fotoğraf, teslim: iş sahibine nasıl çalıştığınızı ve neler yaptığınızı gösteren müteahhit sitesi.",
+    "about": [
+      "Altı iş alanı kendi sayfalarında anlatılır: konut, ticari yapılar, endüstriyel tesisler, güçlendirme ve onarım, proje ve mühendislik, çatı ve cephe işleri. Projeler sayfası süren inşaatlarınızı teslim ettiklerinizden ayırır. Ziyaretçi ilk sayfada sizi seçmek için dört neden okur, deprem güvenliği ve kendi ekibiniz bunların arasındadır, ayrıca ad, e-posta, telefon ve mesaj soran bir form bulur.",
+      "Yönetim panelinde her projenin kendi kaydı var: grup, başlangıç ve bitiş tarihi, adres, kısa yazı ve fotoğraf galerisi. İş alanlarını, dört nedeni, müşteri yorumlarını ve soruların yanıtlarını da buradan düzenlersiniz. Ziyaretçi mesajları telefon numarası ve tarihle listelenir, henüz açmadıklarınızı bir bakışta görürsünüz."
+    ],
+    "features": [
+      { "title": "Biten ve süren inşaatlar", "text": "Bir konut sitesi, bir okul, bir iş kulesi ve orman evleri, biten ve süren işlerin burada nasıl durduğunu tarihi, yeri ve fotoğraflarıyla gösterir." },
+      { "title": "Güçlendirmek mi, yeniden yapmak mı?", "text": "Güçlendirme sayfası ve eski binanın güçlendirilmesi mi yenilenmesi mi gerektiğini ele alan yazı, deprem kaygısı taşıyan bina sahiplerine seslenir." },
+      { "title": "İlk telefondan sonra ne olur", "text": "Her iş alanının altında üç adım yazar: yerinde keşif, takvimi ve sabit fiyatı belli proje, ardından her hafta fotoğraflı rapor verilen şantiye yönetimi." },
+      { "title": "Süre, para ve garanti", "text": "Teklif ücretli mi, bir villa ne kadar sürer, garanti neleri kapsar, başka şehirde çalışıyor musunuz? Yanıtlar tek sayfada durur." },
+      { "title": "Müşterilerinizin sözleri", "text": "Panele ad, proje türü ve yorumu yazar, sırasını belirlersiniz. Örnekte bir villa sahibinin sözlerinin ana sayfada nasıl göründüğü var." },
+      { "title": "Şantiyeden albümler", "text": "Şantiyeler, biten yapılar ve iş başındaki ekip için birer albüm var. Panelde yenisini açar, kapağını seçer, iş ilerledikçe fotoğraf eklersiniz." }
+    ],
+    "audience": ["Müteahhitler", "Konut ve iş yeri yapan inşaat firmaları", "Güçlendirme ve onarım firmaları"]
+  }
+}

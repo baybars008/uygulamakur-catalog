@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Home roof, factory or field: this solar company website explains each system and answers how long panels last and what happens in a power cut.",
+    "about": [
+      "The services run from panels on a house roof to large plants on open land, from solar pumps for irrigation to battery systems and maintenance with a thermal camera. The home page has a gallery for the plants you have built, a blog and a button that asks for a survey. Common questions deal with the life of the panels and with power cuts. In the contact form people enter name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "In the panel there is a survey form for solar projects: name, e-mail, phone, size of the roof or land, kind of project and a message. You decide where it stands. Services, photos, blog, team and questions are changed there too. A switch turns single sections of the site on or off, and you choose the main colour and the colours of header and footer."
+    ],
+    "features": [
+      {
+        "title": "Roof, industrial site or farmland",
+        "text": "House roofs, industrial plants and farm irrigation are explained on separate pages, each with a contact button for those who want a survey."
+      },
+      {
+        "title": "What happens in a power cut",
+        "text": "One of the answers explains the difference between a system tied to the grid and one with batteries. Battery systems also have a page of their own."
+      },
+      {
+        "title": "When does it pay for itself?",
+        "text": "The sample blog post goes through costs, support schemes and savings on the bill. Technology, saving and sustainability are ready as categories."
+      },
+      {
+        "title": "Care for existing plants",
+        "text": "Cleaning of panels, fault finding with a thermal camera and cable checks are put together for owners who already have a system."
+      },
+      {
+        "title": "Roof area and project type",
+        "text": "The survey form asks for both. You can add a question about the monthly electricity bill and decide which fields may be left empty."
+      },
+      {
+        "title": "Installed power as a counter",
+        "text": "Customers, installed power, years of experience: you set title, value and icon of each figure and delete the ones you do not want to show."
+      }
+    ],
+    "audience": [
+      "Solar installation companies",
+      "Solar engineering offices",
+      "Suppliers of solar irrigation",
+      "Solar plant maintenance firms"
+    ]
+  },
+  "tr": {
+    "lead": "Ev çatısı, fabrika ya da tarla: her sistemi ayrı anlatan, panel ömrü ve elektrik kesintisi sorularını yanıtlayan güneş enerjisi firması sitesi.",
+    "about": [
+      "Hizmetler ev çatısındaki panelden arazideki büyük santrale, tarımsal sulama pompasından akülü sistemlere ve termal kameralı bakıma uzanır. Ana sayfada kurduğunuz santraller için bir galeri, blog ve keşif isteme düğmesi vardır. Sık sorulan sorular panellerin ömrünü ve elektrik kesintisini ele alır. Ziyaretçi ad, e-posta, telefon, konu ve mesajla iletişim formunu doldurabilir.",
+      "Yönetim panelinde güneş enerjisi projeleri için bir keşif formu durur: ad, e-posta, telefon, çatı ya da arazi alanı, proje tipi ve mesaj. Nerede görüneceğine siz karar verirsiniz. Hizmetler, fotoğraflar, blog, ekip ve sorular da burada değişir. Sitenin bölümlerini tek tek açıp kapatır, ana rengi ve sayfanın üst ve alt bölümünün renklerini seçersiniz."
+    ],
+    "features": [
+      {
+        "title": "Çatı, sanayi tesisi ya da tarla",
+        "text": "Ev çatısı, sanayi tesisi ve tarımsal sulama ayrı sayfalarda anlatılır. Keşif isteyenler için her birinde iletişim düğmesi vardır."
+      },
+      {
+        "title": "Elektrik kesilince ne olur",
+        "text": "Cevaplardan biri, şebekeye bağlı sistemle akülü sistem arasındaki farkı açıklar. Akülü sistemlerin ayrıca kendi sayfası vardır."
+      },
+      {
+        "title": "Kendini ne zaman öder?",
+        "text": "Örnek blog yazısı maliyeti, teşvikleri ve faturadaki tasarrufu ele alır. Teknoloji, tasarruf ve sürdürülebilirlik kategorileri hazırdır."
+      },
+      {
+        "title": "Kurulu santrale bakım",
+        "text": "Panel temizliği, termal kamerayla arıza tespiti ve kablo kontrolü, sistemi zaten kurulu olanlar için bir araya getirilmiştir."
+      },
+      {
+        "title": "Çatı alanı ve proje tipi",
+        "text": "Keşif formu ikisini de sorar. Aylık elektrik faturası için bir soru ekleyebilir, hangi alanların boş kalabileceğine karar verebilirsiniz."
+      },
+      {
+        "title": "Kurulu gücünüz sayaçta",
+        "text": "Müşteri, kurulu güç, deneyim yılı: her rakamın başlığını, değerini ve simgesini belirler, göstermek istemediklerinizi silersiniz."
+      }
+    ],
+    "audience": [
+      "Güneş paneli kuran firmalar",
+      "Güneş enerjisi mühendislik ofisleri",
+      "Güneş enerjili sulama firmaları",
+      "Santral bakım firmaları"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A property website where visitors search by sale, rent or daily rent and ask for a viewing from the listing itself.",
+    "about": [
+      "The search on the home page asks for sale, rent or daily rent, then for province, district and kind of property, from flat and villa to land, shop and field. In the list visitors filter by price range and number of rooms and sort by newest, price or popularity. A listing shows photos, gross and net area, floor, age of the building and heating. Visitors can ask for a viewing with name, phone, e-mail and message, print the listing, save it as a PDF or mark it with a heart.",
+      "The panel follows the daily work of an agency: listings, categories, advisers, messages, viewing requests and contracts each have a menu item. In the listing form you enter price, location, area, monthly dues, heating, photos and a video link and choose the adviser in charge. The first screen counts the listings for sale, for rent and by the day. Users, an activity log, blog posts and the home page are managed there too."
+    ],
+    "features": [
+      { "title": "A search with the right fields", "text": "Visitors choose sale, rent or daily rent first and narrow the rest by place and kind of property." },
+      { "title": "Viewing requests for each listing", "text": "The request form stands on the listing page. In the panel you see which property a request belongs to and whether it has been read." },
+      { "title": "The adviser beside the property", "text": "Each listing names the adviser in charge with photo, phone, WhatsApp and e-mail, so visitors know whom to ask." },
+      { "title": "Deals and featured listings", "text": "Mark a property as a deal or as featured in the panel. Deals have their own menu item on the site, featured ones stand on the home page." },
+      { "title": "From first question to contract", "text": "Messages, viewing requests and contracts stand together in one group of the panel menu, next to the list of your advisers." },
+      { "title": "Several languages", "text": "Visitors change the language at the top of the site, and in the panel each listing has a button for its translations." }
+    ],
+    "audience": ["Estate agencies", "Property advisers", "Daily rental businesses", "Land and commercial property offices"]
+  },
+  "tr": {
+    "lead": "Satılık, kiralık ve günlük kiralık ilanlarda arama yapılan, yer gösterme randevusunun ilan sayfasından istenebildiği emlak sitesi.",
+    "about": [
+      "Ana sayfadaki arama önce satılık, kiralık ya da günlük kiralık seçimini, sonra il, ilçe ve emlak türünü sorar; daire ve villadan arsa, dükkân ve tarlaya kadar. Ziyaretçi listeyi fiyat aralığına ve oda sayısına göre süzer, yeniliğe, fiyata ya da ilgiye göre sıralar. İlan sayfası fotoğrafları, brüt ve net alanı, katı, bina yaşını ve ısıtmayı gösterir. Ziyaretçi ad, telefon, e-posta ve mesajla randevu isteyebilir, ilanı yazdırabilir, PDF olarak indirebilir ya da kalple işaretleyebilir.",
+      "Panel bir emlak ofisinin günlük işini izler: ilanlar, kategoriler, danışmanlar, mesajlar, randevular ve sözleşmelerin ayrı menü başlığı vardır. İlan formuna fiyat, konum, alan, aidat, ısıtma, fotoğraflar ve video bağlantısı girer, sorumlu danışmanı seçersiniz. İlk ekran satılık, kiralık ve günlük ilanları sayar. Kullanıcılar, işlem kayıtları, blog yazıları ve ana sayfa da buradan yönetilir."
+    ],
+    "features": [
+      { "title": "Doğru alanlarla arama", "text": "Ziyaretçi önce satılık, kiralık ya da günlük kiralığı seçer, gerisini yere ve emlak türüne göre daraltır." },
+      { "title": "İlana bağlı randevu talepleri", "text": "Talep formu ilan sayfasındadır. Panelde talebin hangi ilana ait olduğunu ve okunup okunmadığını görürsünüz." },
+      { "title": "İlanın yanında danışman", "text": "Her ilanda sorumlu danışman fotoğrafı, telefonu, WhatsApp hattı ve e-postasıyla yer alır. Ziyaretçi kime soracağını bilir." },
+      { "title": "Fırsatlar ve öne çıkanlar", "text": "Bir ilanı panelde fırsat ya da öne çıkan olarak işaretlersiniz. Fırsatların sitede kendi menü başlığı vardır, öne çıkanlar ana sayfada durur." },
+      { "title": "İlk sorudan sözleşmeye", "text": "Mesajlar, randevular ve sözleşmeler panel menüsünde aynı grupta durur, danışmanlarınızın listesi de hemen yanlarındadır." },
+      { "title": "Birden fazla dil", "text": "Ziyaretçi dili sitenin üstünden değiştirir, panelde her ilanın çevirileri için bir düğme vardır." }
+    ],
+    "audience": ["Emlak ofisleri", "Gayrimenkul danışmanları", "Günlük kiralama yapan işletmeler", "Arsa ve ticari emlak ofisleri"]
+  }
+}

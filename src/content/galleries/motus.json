@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "file": "en-home-2e42e730",
+      "kind": "desktop",
+      "caption": "Home page"
+    },
+    {
+      "file": "en-list-653d6b37",
+      "kind": "desktop",
+      "caption": "Packages"
+    },
+    {
+      "file": "en-detail-32238000",
+      "kind": "desktop",
+      "caption": "A package page"
+    },
+    {
+      "file": "en-gallery-cf4c00bc",
+      "kind": "desktop",
+      "caption": "Photo gallery"
+    },
+    {
+      "file": "en-contact-c4fa6df1",
+      "kind": "desktop",
+      "caption": "Contact page"
+    },
+    {
+      "file": "tr-edit-7cbb3a6c",
+      "kind": "desktop",
+      "caption": "Editing a package in the panel"
+    },
+    {
+      "file": "tr-modules-2b5a9144",
+      "kind": "desktop",
+      "caption": "Switching sections on and off"
+    },
+    {
+      "file": "en-p0-d2b35113",
+      "kind": "phone",
+      "caption": "Home page on a phone"
+    },
+    {
+      "file": "en-p1-7984b979",
+      "kind": "phone",
+      "caption": "Package page on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-home-059a67b2",
+      "kind": "desktop",
+      "caption": "Ana sayfa"
+    },
+    {
+      "file": "tr-list-fd8c97b2",
+      "kind": "desktop",
+      "caption": "Paketler"
+    },
+    {
+      "file": "tr-detail-43fef2c1",
+      "kind": "desktop",
+      "caption": "Paket sayfası"
+    },
+    {
+      "file": "tr-gallery-e87a6146",
+      "kind": "desktop",
+      "caption": "Fotoğraf galerisi"
+    },
+    {
+      "file": "tr-contact-56ad9070",
+      "kind": "desktop",
+      "caption": "İletişim sayfası"
+    },
+    {
+      "file": "tr-edit-7cbb3a6c",
+      "kind": "desktop",
+      "caption": "Panelde paket düzenleme"
+    },
+    {
+      "file": "tr-modules-2b5a9144",
+      "kind": "desktop",
+      "caption": "Panelde bölümleri açma ve kapatma"
+    },
+    {
+      "file": "tr-p0-7902c5e3",
+      "kind": "phone",
+      "caption": "Telefonda ana sayfa"
+    },
+    {
+      "file": "tr-p1-6357d893",
+      "kind": "phone",
+      "caption": "Telefonda paket sayfası"
+    }
+  ]
+}

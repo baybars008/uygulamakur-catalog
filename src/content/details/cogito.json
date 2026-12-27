@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Explains each kind of therapy, names the therapists and keeps an appointment button on every page: a website for psychologists.",
+    "about": [
+      "Many people read for a while before they write to a therapist. Here they find a page each on individual therapy, couple and family therapy, counselling for children and teenagers, EMDR, online therapy and support for companies. The about page introduces your psychologists with their field, then answers how a first session goes, how long a session lasts and whether online therapy helps. Those who are ready to write fill in name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "You look after the site yourself in the admin panel. When a colleague joins the practice you add them to the team, and when you start group work you write a page for it. The questions and answers, the texts of the home page and the about page, the pictures and the colours are changed in the same way. New messages are listed on the first screen."
+    ],
+    "features": [
+      { "title": "Every therapy on its own page", "text": "The page on individual therapy mentions anxiety, depression, stress and self-confidence. EMDR, for people who carry a trauma, is explained separately." },
+      { "title": "Who works with whom", "text": "Clinical psychologist, child and adolescent psychologist, couple and family therapist: visitors can see who is right for them before they ask for an appointment." },
+      { "title": "What happens in the first session", "text": "A section of questions and answers takes some of the uncertainty out of the first visit. You add the questions you hear most often." },
+      { "title": "Blog on relationships and worry", "text": "The sample posts are about mistakes in communication and ways of coping with anxiety. A category for child development is ready for you to fill." },
+      { "title": "A form for new clients", "text": "Ask which therapy someone is interested in and which days suit them. You write the questions in the panel, and the answers are listed there." },
+      { "title": "Photos of your rooms", "text": "The gallery page and a strip on the home page show visitors where they will be sitting. You add and replace the pictures in the panel." }
+    ],
+    "audience": ["Psychologists in private practice", "Counselling and therapy centres", "Couple and family therapists"]
+  },
+  "tr": {
+    "lead": "Terapi türleri ayrı sayfalarda, uzmanlarınız adıyla, randevu düğmesi her yerde: psikologlar ve danışmanlık merkezleri için site.",
+    "about": [
+      "Birçok kişi bir terapiste yazmadan önce bir süre okur. Burada bireysel terapi, çift ve aile terapisi, çocuk ve ergen danışmanlığı, EMDR, çevrim içi terapi ve kurumsal danışmanlık için birer sayfa bulur. Kurumsal sayfası psikologlarınızı alanlarıyla tanıtır, ardından ilk seansın nasıl geçtiğini, seansın ne kadar sürdüğünü ve çevrim içi terapinin işe yarayıp yaramadığını yanıtlar. Yazmaya hazır olan kişi ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurur.",
+      "Siteyle yönetim panelinden kendiniz ilgilenirsiniz. Merkeze yeni bir uzman katılınca ekibe ekler, grup çalışmasına başlayınca ona bir sayfa yazarsınız. Soru ve yanıtlar, ana sayfa ve kurumsal yazıları, görseller ve renkler de aynı yoldan değişir. Yeni mesajlar ilk ekranda listelenir."
+    ],
+    "features": [
+      { "title": "Her terapinin kendi sayfası", "text": "Bireysel terapi sayfası kaygı, depresyon, stres ve özgüven konularını sayar. Travma yaşamış kişilere yönelik EMDR ayrıca anlatılır." },
+      { "title": "Kim kiminle çalışıyor", "text": "Klinik psikolog, çocuk ve ergen psikoloğu, çift ve aile terapisti: danışan, randevu istemeden önce kendisine uygun kişiyi görür." },
+      { "title": "İlk seansta neler olur", "text": "Soru ve yanıt bölümü ilk görüşmenin belirsizliğini biraz olsun giderir. En sık duyduğunuz soruları siz eklersiniz." },
+      { "title": "İlişkiler ve kaygı üzerine blog", "text": "Örnek yazılar iletişim hatalarını ve kaygıyla başa çıkma yollarını konu alıyor. Çocuk gelişimi kategorisi sizin yazılarınızı bekliyor." },
+      { "title": "Yeni danışanlar için form", "text": "Hangi terapiyle ilgilendiklerini ve hangi günlerin uygun olduğunu sorabilirsiniz. Soruları panelde yazarsınız, yanıtlar da orada listelenir." },
+      { "title": "Odalarınızın fotoğrafları", "text": "Galeri sayfası ve ana sayfadaki bölüm, danışana nerede oturacağını gösterir. Görselleri panelden ekler, yenileriyle değiştirirsiniz." }
+    ],
+    "audience": ["Serbest çalışan psikologlar", "Psikolojik danışmanlık ve terapi merkezleri", "Çift ve aile terapistleri"]
+  }
+}

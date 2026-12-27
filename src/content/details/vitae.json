@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A dietitian's website that speaks to each group in turn: companies, mothers-to-be, athletes and people who want to gain or lose weight.",
+    "about": [
+      "Each kind of advice has a page: nutrition for companies, for pregnancy and breastfeeding, for athletes, for gaining weight and for losing it. The home page adds a text about you, your numbers, client reviews and the latest blog posts, for example on children's meals or intermittent fasting. The team page introduces every dietitian with a speciality. Those who would like advice can fill in the contact form with name, e-mail, phone, subject and message.",
+      "Services, blog, questions, team and the photo and video galleries are all edited in the admin panel. Client reviews and the numbers on the home page have screens of their own. After logging in you first see how often the site was visited and the last five messages with the subject of each one."
+    ],
+    "features": [
+      { "title": "Everyone finds their own topic", "text": "A mother-to-be, a runner and a personnel manager look for different things. Each finds a page written for them, with your other services listed on it." },
+      { "title": "Nutrition at the workplace", "text": "The page for companies presents seminars for staff, personal consultations and healthy living projects, so firms can become clients too." },
+      { "title": "Dietitians and what they advise on", "text": "Nutrition in illness, children, sport, weight management: the team page shows which of your dietitians is the right one to ask." },
+      { "title": "Clear answers to common doubts", "text": "May I eat sweets on a diet? Is there follow-up afterwards? How do I begin? The answers stand on the home page and in the questions section." },
+      { "title": "Your own numbers", "text": "Satisfied clients, recommendations, years of experience: you write the figures and their labels in the statistics screen and the home page shows them." },
+      { "title": "New posts and photos", "text": "When you have something to tell, you add a blog post, a question or a photo gallery in the panel without asking anybody." }
+    ],
+    "audience": ["Dietitians", "Nutrition advice centres", "Clinics with a nutrition department"]
+  },
+  "tr": {
+    "lead": "Şirketlere, anne adaylarına, sporculara, kilo almak ve kilo vermek isteyenlere ayrı ayrı seslenen diyetisyen sitesi.",
+    "about": [
+      "Her danışmanlığın kendi sayfası var: kurumsal beslenme, hamilelik ve emzirme, sporcu beslenmesi, kilo alma ve kilo verme. Ana sayfada sizi anlatan bir yazı, rakamlarınız, danışan yorumları ve son blog yazıları bulunur, örneğin çocukların beslenmesi ya da aralıklı oruç üzerine. Ekip sayfası her diyetisyeni uzmanlığıyla tanıtır. Danışmanlık almak isteyen kişi ad, e-posta, telefon, konu ve mesaj alanları olan iletişim formunu doldurabilir.",
+      "Hizmetler, blog, sorular, ekip, fotoğraf ve video galerileri yönetim panelinden düzenlenir. Danışan yorumları ve ana sayfadaki rakamlar için ayrı ekranlar vardır. Giriş yaptığınızda önce sitenin ne kadar ziyaret edildiğini ve son beş mesajı konusuyla birlikte görürsünüz."
+    ],
+    "features": [
+      { "title": "Herkes kendi konusunu bulur", "text": "Anne adayı, sporcu ve insan kaynakları sorumlusu farklı şeyler arar. Her biri kendisi için yazılmış bir sayfa bulur, diğer hizmetleriniz de o sayfada listelenir." },
+      { "title": "İş yerleri için beslenme", "text": "Kurumsal sayfa çalışanlara yönelik seminerleri, bireysel danışmanlığı ve kurum içi sağlıklı yaşam projelerini anlatır. Böylece şirketlere de seslenirsiniz." },
+      { "title": "Diyetisyenler ve uzmanlıkları", "text": "Hastalıklarda beslenme, çocuk, sporcu, kilo yönetimi: ekip sayfası hangi diyetisyeninize danışılacağını gösterir." },
+      { "title": "Sık gelen tereddütlere açık cevap", "text": "Diyette tatlı yenir mi? Sonrasında takip olur mu? Nereden başlanır? Cevaplar ana sayfada ve sorular bölümünde durur." },
+      { "title": "Kendi rakamlarınız", "text": "Memnun danışan, tavsiye oranı, deneyim yılı: rakamları ve başlıklarını istatistikler ekranına siz yazarsınız, ana sayfa gösterir." },
+      { "title": "Yeni yazılar ve fotoğraflar", "text": "Anlatacak bir şeyiniz olduğunda blog yazısını, soruyu ya da fotoğraf galerisini kimseye sormadan panelden eklersiniz." }
+    ],
+    "audience": ["Diyetisyenler", "Beslenme danışmanlığı merkezleri", "Beslenme bölümü olan klinikler"]
+  }
+}

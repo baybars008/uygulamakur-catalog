@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "file": "en-home-d9dff6b5",
+      "kind": "desktop",
+      "caption": "Home page"
+    },
+    {
+      "file": "en-menu-5e0c1a1a",
+      "kind": "desktop",
+      "caption": "Menu"
+    },
+    {
+      "file": "en-course-771b8129",
+      "kind": "desktop",
+      "caption": "Main courses"
+    },
+    {
+      "file": "en-gallery-5d91a65f",
+      "kind": "desktop",
+      "caption": "Photo gallery"
+    },
+    {
+      "file": "en-contact-00b29c8e",
+      "kind": "desktop",
+      "caption": "Contact page"
+    },
+    {
+      "file": "tr-dishes-8c7ae20c",
+      "kind": "desktop",
+      "caption": "Dishes and prices in the panel"
+    },
+    {
+      "file": "tr-modules-1b565c2b",
+      "kind": "desktop",
+      "caption": "Switching sections on and off"
+    },
+    {
+      "file": "en-p0-0187dfb2",
+      "kind": "phone",
+      "caption": "Home page on a phone"
+    },
+    {
+      "file": "en-p1-0f511afd",
+      "kind": "phone",
+      "caption": "Main courses on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-home-fcd39cfa",
+      "kind": "desktop",
+      "caption": "Ana sayfa"
+    },
+    {
+      "file": "tr-menu-d03080e1",
+      "kind": "desktop",
+      "caption": "Menü"
+    },
+    {
+      "file": "tr-course-57012cb8",
+      "kind": "desktop",
+      "caption": "Ana yemekler"
+    },
+    {
+      "file": "tr-gallery-78a45a9d",
+      "kind": "desktop",
+      "caption": "Fotoğraf galerisi"
+    },
+    {
+      "file": "tr-contact-2d707d7f",
+      "kind": "desktop",
+      "caption": "İletişim sayfası"
+    },
+    {
+      "file": "tr-dishes-8c7ae20c",
+      "kind": "desktop",
+      "caption": "Panelde yemekler ve fiyatlar"
+    },
+    {
+      "file": "tr-modules-1b565c2b",
+      "kind": "desktop",
+      "caption": "Panelde bölümleri açma ve kapatma"
+    },
+    {
+      "file": "tr-p0-b1666c08",
+      "kind": "phone",
+      "caption": "Telefonda ana sayfa"
+    },
+    {
+      "file": "tr-p1-8962966d",
+      "kind": "phone",
+      "caption": "Telefonda ana yemekler"
+    }
+  ]
+}

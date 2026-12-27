@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A driving school website that sets out licence classes, driving lessons and exam news for learner drivers.",
+    "about": [
+      "Learners see on the home page which training they need: a licence for cars, motorcycles or heavy vehicles, private driving lessons, first aid and traffic theory, or help with psychotechnical tests and professional driver certificates. They look at photos of your training areas and vehicles and find the age limits among the common questions. The pre-registration button opens the contact page, where the form asks for name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "When a new term starts, you put up the registration notice yourself in the admin panel: as an announcement window, a sliding picture or a blog post. Courses, instructors, vehicle photos and questions are updated there too. Messages from learners are listed with their subject, and you can write your reply in the panel."
+    ],
+    "features": [
+      { "title": "Car, motorcycle, heavy vehicle", "text": "Each licence class has a separate page. The car course mentions manual and automatic gears, the heavy vehicle page deals with lorries and buses." },
+      { "title": "For nervous drivers", "text": "The page on private lessons speaks to people who have a licence but avoid traffic, or who want to practise parking." },
+      { "title": "Age limits and the computer exam", "text": "The about page explains how old you must be for a car or motorcycle licence and how the computer-based theory exam works." },
+      { "title": "Pre-registration form", "text": "A sample form that asks for the licence class and the preferred gearbox is ready in the panel. Applications are listed on the form answers screen." },
+      { "title": "Exam dates and news", "text": "The blog has a category for notices and exams, next to licence advice and safe driving. The sample post prepares readers for the driving test." },
+      { "title": "Add pages of your own", "text": "In the panel you write a page on required documents, the timetable or your vehicles, add a picture and show it in the top or bottom menu." }
+    ],
+    "audience": ["Driving schools", "Driving instructors", "Motorcycle training centres", "Heavy vehicle training centres"]
+  },
+  "tr": {
+    "lead": "Ehliyet sınıflarını, direksiyon derslerini ve sınav duyurularını aday sürücüye anlatan sürücü kursu sitesi.",
+    "about": [
+      "Aday sürücü hangi eğitime ihtiyacı olduğunu ana sayfada görür: otomobil, motosiklet ya da ağır vasıta ehliyeti, özel direksiyon dersi, ilk yardım ve trafik eğitimi, psikoteknik ve SRC belgesi danışmanlığı. Eğitim alanlarınızın ve araçlarınızın fotoğraflarına bakar, yaş sınırlarını sık sorulan sorulardan öğrenir. Ön kayıt düğmesi iletişim sayfasını açar; oradaki form ad soyad, e-posta, telefon, konu ve mesaj sorar.",
+      "Yeni dönem başlarken kayıt duyurusunu yönetim panelinden siz koyarsınız: açılır duyuruyla, kayan görselle ya da blog yazısıyla. Eğitimleri, eğitmenleri, araç fotoğraflarını ve soruları da oradan yenilersiniz. Adaylardan gelen mesajlar konusuyla birlikte listelenir, yanıtınızı da panelden yazabilirsiniz."
+    ],
+    "features": [
+      { "title": "Otomobil, motosiklet, ağır vasıta", "text": "Her ehliyet sınıfı ayrı sayfadadır. Otomobil eğitiminde manuel ve otomatik vites, ağır vasıtada kamyon ve otobüs anlatılır." },
+      { "title": "Trafiğe çıkmaya çekinenlere", "text": "Özel direksiyon dersi sayfası, ehliyeti olup trafiğe çıkmaya çekinen ya da park etmeyi geliştirmek isteyen sürücülere seslenir." },
+      { "title": "Yaş sınırı ve elektronik sınav", "text": "Otomobil ve motosiklet ehliyeti için kaç yaşında olmak gerektiği ve elektronik sınavın nasıl yapıldığı kurumsal sayfasında açıklanır." },
+      { "title": "Ön kayıt formu", "text": "Panelde ehliyet sınıfını ve vites tercihini soran örnek bir ön kayıt formu hazır. Gelen başvurular form yanıtları ekranında listelenir." },
+      { "title": "Sınav tarihleri ve duyurular", "text": "Blogda duyurular ve sınavlar için ayrı bir kategori var; yanında ehliyet rehberi ve güvenli sürüş yer alır. Örnek yazı direksiyon sınavına hazırlar." },
+      { "title": "Kendi sayfalarınızı açın", "text": "Panelde gerekli belgeler, ders programı ya da araçlarınız için sayfa yazar, görsel ekler, üst veya alt menüde gösterirsiniz." }
+    ],
+    "audience": ["Sürücü kursları", "Direksiyon eğitmenleri", "Motosiklet eğitim merkezleri", "Ağır vasıta eğitim merkezleri"]
+  }
+}

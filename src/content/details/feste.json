@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "The hall, the menu, the stage and the light: this website for wedding and event firms shows hosts what an evening with you looks like.",
+    "about": [
+      "Services are sorted by occasion: weddings, engagements and henna nights, company events and galas, birthdays, anniversaries and graduation balls. Catering and stage design with sound and light have their own pages. Hosts find answers on the number of guests, the menu tasting and what a package includes. They can look through photos of past events and fill in the contact form with name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "The panel already has a quote form for hosts. Besides name, e-mail and phone it asks for the event date, the number of guests, the kind of event and special wishes, and it goes on a page of your choice. The gallery, the services, the blog, the team and the large opening pictures are in your hands, and you can announce free dates in a window that opens on the site."
+    ],
+    "features": [
+      {
+        "title": "Every occasion has its page",
+        "text": "A henna night needs a throne and dances, a product launch needs screens and a stage. Each kind of event is described in its own words."
+      },
+      {
+        "title": "Menu and tasting",
+        "text": "The catering page describes food from cocktail snacks to a full banquet, and one of the common questions says when the tasting takes place."
+      },
+      {
+        "title": "Sound, light and stage",
+        "text": "Sound systems, moving lights, lasers and large screens are presented as a service of their own, useful for company events too."
+      },
+      {
+        "title": "A road map for the wedding",
+        "text": "The sample blog post takes couples through the steps of planning. Further categories are there for concept ideas and for menus."
+      },
+      {
+        "title": "Date and number of guests first",
+        "text": "The quote form asks for the two things you need to know before anything else. Wording, order and extra questions are up to you."
+      },
+      {
+        "title": "Opening pictures for each season",
+        "text": "Add several large pictures, give each a title, a short line and a button, and change their order when the wedding season begins."
+      }
+    ],
+    "audience": [
+      "Wedding venues",
+      "Event and wedding planners",
+      "Catering companies",
+      "Engagement and henna night organisers"
+    ]
+  },
+  "tr": {
+    "lead": "Salon, menü, sahne ve ışık: davet sahibine sizinle bir gecenin nasıl geçeceğini gösteren düğün ve organizasyon firması sitesi.",
+    "about": [
+      "Hizmetler davetin türüne göre ayrılır: düğün, nişan ve kına gecesi, kurumsal etkinlik ve gala, doğum günü, yıl dönümü ve mezuniyet balosu. İkram ile ses, ışık ve sahne tasarımının ayrı sayfaları vardır. Davet sahibi konuk sayısı, menü tadımı ve paketlerin içeriği hakkında cevap bulur. Geçmiş davetlerin fotoğraflarına bakabilir, iletişim formunu ad, e-posta, telefon, konu ve mesajla doldurabilir.",
+      "Yönetim panelinde davet sahipleri için bir teklif formu hazırdır. Ad, e-posta ve telefonun yanında etkinlik tarihini, konuk sayısını, davetin türünü ve özel istekleri sorar, dilediğiniz sayfaya eklenir. Galeri, hizmetler, blog, ekip ve girişteki kayan görseller sizin elinizdedir. Boş tarihlerinizi bir açılır duyuruyla bildirebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Her davetin kendi sayfası",
+        "text": "Kına gecesi taht ve dans ister, ürün lansmanı ise ekran ve sahne. Her davet türü kendi diliyle anlatılır."
+      },
+      {
+        "title": "Menü ve tadım",
+        "text": "İkram sayfası kokteylden ziyafet menüsüne kadar sunulanları anlatır, sık sorulan sorulardan biri de tadımın ne zaman yapıldığını söyler."
+      },
+      {
+        "title": "Ses, ışık ve sahne",
+        "text": "Ses sistemleri, hareketli ışıklar, lazer gösterisi ve büyük ekranlar ayrı bir hizmet olarak tanıtılır, şirket etkinliklerine de uyar."
+      },
+      {
+        "title": "Düğün için yol haritası",
+        "text": "Örnek blog yazısı çiftlere planlamanın adımlarını anlatır. Konsept fikirleri ve menüler için de kategoriler vardır."
+      },
+      {
+        "title": "Önce tarih ve konuk sayısı",
+        "text": "Teklif formu, her şeyden önce bilmeniz gereken iki şeyi sorar. Soruların sözleri, sırası ve ekleyecekleriniz size kalır."
+      },
+      {
+        "title": "Mevsime göre açılış görselleri",
+        "text": "Birden fazla büyük görsel ekler, her birine başlık, kısa bir satır ve düğme verirsiniz. Düğün mevsimi başlayınca sıralarını değiştirirsiniz."
+      }
+    ],
+    "audience": [
+      "Düğün salonları",
+      "Organizasyon firmaları",
+      "İkram ve yemek firmaları",
+      "Nişan ve kına gecesi düzenleyenler"
+    ]
+  }
+}

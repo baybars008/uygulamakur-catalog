@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "file": "en-home-4425d447",
+      "kind": "desktop",
+      "caption": "Home page"
+    },
+    {
+      "file": "en-list-bbc76e47",
+      "kind": "desktop",
+      "caption": "Kinds of stay"
+    },
+    {
+      "file": "en-detail-f6b1056a",
+      "kind": "desktop",
+      "caption": "The bungalow page"
+    },
+    {
+      "file": "en-projects-3aeb9fba",
+      "kind": "desktop",
+      "caption": "Houses"
+    },
+    {
+      "file": "en-ask-9ef2105e",
+      "kind": "desktop",
+      "caption": "Quote form"
+    },
+    {
+      "file": "tr-edit-4af36c54",
+      "kind": "desktop",
+      "caption": "Editing a stay in the panel"
+    },
+    {
+      "file": "tr-modules-034fdb1e",
+      "kind": "desktop",
+      "caption": "Switching sections on and off"
+    },
+    {
+      "file": "en-p0-d0fd2413",
+      "kind": "phone",
+      "caption": "Home page on a phone"
+    },
+    {
+      "file": "en-p1-f30686fa",
+      "kind": "phone",
+      "caption": "The bungalow page on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-home-1965e49f",
+      "kind": "desktop",
+      "caption": "Ana sayfa"
+    },
+    {
+      "file": "tr-list-d45cfaf1",
+      "kind": "desktop",
+      "caption": "Konaklama seçenekleri"
+    },
+    {
+      "file": "tr-detail-8d24be8a",
+      "kind": "desktop",
+      "caption": "Bungalov sayfası"
+    },
+    {
+      "file": "tr-projects-2d50df5d",
+      "kind": "desktop",
+      "caption": "Evler"
+    },
+    {
+      "file": "tr-ask-05a818d5",
+      "kind": "desktop",
+      "caption": "Teklif formu"
+    },
+    {
+      "file": "tr-edit-4af36c54",
+      "kind": "desktop",
+      "caption": "Panelde konaklama düzenleme"
+    },
+    {
+      "file": "tr-modules-034fdb1e",
+      "kind": "desktop",
+      "caption": "Panelde bölümleri açma ve kapatma"
+    },
+    {
+      "file": "tr-p0-6fa24bc9",
+      "kind": "phone",
+      "caption": "Telefonda ana sayfa"
+    },
+    {
+      "file": "tr-p1-a3977e42",
+      "kind": "phone",
+      "caption": "Telefonda bungalov sayfası"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Before they call, clients can read how a case moves forward: a website for law firms, built around your practice areas.",
+    "about": [
+      "The first page introduces the firm, gives four reasons to choose it and leads on to six practice areas: commercial and corporate, family, criminal, employment, real estate and inheritance law. Each area has its own page and closes with the same three steps, from the study of the documents to the report on the result. Visitors who want to meet you can fill in an appointment form with name, e-mail, subject, practice area and message.",
+      "You write the practice areas, articles, questions and team entries yourself in the admin panel, once in Turkish and once in English. Appointment requests have their own list, apart from the general contact messages, and unread ones are marked. The four reasons, the photo albums and the pictures of the site are changed there as well."
+    ],
+    "features": [
+      { "title": "Six fields of law, six pages", "text": "A tenant goes to real estate law, a business partner to company law. The menu lists all six fields, and each page says in plain words which matters you take on." },
+      { "title": "The path of a case in three steps", "text": "Documents are studied first, then options, time limits and costs are set out in writing, then the case is followed and reported on. Clients know this before they sign." },
+      { "title": "Fees, duration, documents", "text": "Is the first meeting charged, how long does a lawsuit take, what should I bring? The questions page deals with what people hesitate to ask on the phone." },
+      { "title": "Lawyers and the work they do", "text": "The team section shows each lawyer with a photo and a field, for example family and inheritance law or criminal law. Clients see who will look after them." },
+      { "title": "Articles you write yourself", "text": "The samples deal with founding a company, mediation and signing a lease. In the panel you replace them with your own, add a picture and a description for search engines." },
+      { "title": "Sections you can hide", "text": "Moving pictures, reasons, message form, team, news: each part of the home page has a switch in the panel. A section for numbers is ready too, switched off in this demo." }
+    ],
+    "audience": ["Law firms", "Lawyers working on their own", "Mediation offices"]
+  },
+  "tr": {
+    "lead": "Müvekkil adayı sizi aramadan önce dosyanın nasıl ilerlediğini okur: hukuk büroları için, çalışma alanlarına göre kurulmuş bir web sitesi.",
+    "about": [
+      "İlk sayfa büronuzu tanıtır, sizi seçmek için dört neden verir ve altı çalışma alanına götürür: ticaret ve şirketler, aile, ceza, iş, gayrimenkul ve miras hukuku. Her alanın kendi sayfası vardır, bu sayfalar belgelerin incelenmesinden sonucun bildirilmesine kadar aynı üç adımla biter. Sizinle görüşmek isteyen ziyaretçi ad, e-posta, konu, çalışma alanı ve mesaj soran randevu formunu doldurabilir.",
+      "Çalışma alanlarını, makaleleri, soruları ve ekip bilgilerini yönetim panelinde kendiniz yazarsınız, bir kez Türkçe, bir kez İngilizce. Randevu istekleri genel iletişim mesajlarından ayrı bir listede durur, okunmayanlar işaretlenir. Sizi seçmek için verdiğiniz dört neden, fotoğraf albümleri ve sitenin görselleri de aynı yerden değişir."
+    ],
+    "features": [
+      { "title": "Altı hukuk dalı, altı sayfa", "text": "Kiracı gayrimenkul hukukuna, şirket ortağı ticaret hukukuna gider. Menü altı alanı da sıralar, her sayfa hangi işlere baktığınızı sade bir dille anlatır." },
+      { "title": "Üç adımda dosyanın yolu", "text": "Önce belgeler incelenir, sonra seçenekler, süreler ve masraflar yazılı sunulur, ardından dosya takip edilip sonuç bildirilir. Müvekkil imza atmadan bu yolu bilir." },
+      { "title": "Ücret, süre, belgeler", "text": "İlk görüşme ücretli mi, dava ne kadar sürer, yanımda ne getirmeliyim? Sorular sayfası, telefonda sormaya çekinilen konuları yanıtlar." },
+      { "title": "Avukatlar ve baktıkları işler", "text": "Ekip bölümünde her avukat fotoğrafı ve alanıyla yer alır, örneğin aile ve miras hukuku ya da ceza hukuku. Müvekkil dosyasına kimin bakacağını görür." },
+      { "title": "Kendi yazdığınız makaleler", "text": "Örnek yazılar şirket kurmayı, arabuluculuğu ve kira sözleşmesini ele alır. Panelde bunları kendi yazılarınızla değiştirir, görsel ve arama motoru açıklaması eklersiniz." },
+      { "title": "Gizleyebildiğiniz bölümler", "text": "Kayan görseller, nedenler, mesaj formu, ekip, haberler: ana sayfanın her parçasının panelde bir anahtarı var. Sayılar bölümü de hazır, bu demoda kapalı duruyor." }
+    ],
+    "audience": ["Hukuk büroları", "Kendi adına çalışan avukatlar", "Arabuluculuk büroları"]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "file": "en-home-6412cee8",
+      "kind": "desktop",
+      "caption": "Home page"
+    },
+    {
+      "file": "en-list-dcddf3c4",
+      "kind": "desktop",
+      "caption": "Services"
+    },
+    {
+      "file": "en-detail-af7af676",
+      "kind": "desktop",
+      "caption": "A service page"
+    },
+    {
+      "file": "en-projects-fc96f77e",
+      "kind": "desktop",
+      "caption": "Projects"
+    },
+    {
+      "file": "en-ask-f7741059",
+      "kind": "desktop",
+      "caption": "Quote form"
+    },
+    {
+      "file": "tr-edit-ea5d795b",
+      "kind": "desktop",
+      "caption": "Editing a service in the panel"
+    },
+    {
+      "file": "tr-modules-fe10745f",
+      "kind": "desktop",
+      "caption": "Switching sections on and off"
+    },
+    {
+      "file": "en-p0-8e11800b",
+      "kind": "phone",
+      "caption": "Home page on a phone"
+    },
+    {
+      "file": "en-p1-9099c8de",
+      "kind": "phone",
+      "caption": "Service page on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-home-c6439b33",
+      "kind": "desktop",
+      "caption": "Ana sayfa"
+    },
+    {
+      "file": "tr-list-dc3d3875",
+      "kind": "desktop",
+      "caption": "Hizmetler"
+    },
+    {
+      "file": "tr-detail-cad934d3",
+      "kind": "desktop",
+      "caption": "Hizmet sayfası"
+    },
+    {
+      "file": "tr-projects-ef70106b",
+      "kind": "desktop",
+      "caption": "Projeler"
+    },
+    {
+      "file": "tr-ask-421f2d47",
+      "kind": "desktop",
+      "caption": "Teklif formu"
+    },
+    {
+      "file": "tr-edit-ea5d795b",
+      "kind": "desktop",
+      "caption": "Panelde hizmet düzenleme"
+    },
+    {
+      "file": "tr-modules-fe10745f",
+      "kind": "desktop",
+      "caption": "Panelde bölümleri açma ve kapatma"
+    },
+    {
+      "file": "tr-p0-dc029fa1",
+      "kind": "phone",
+      "caption": "Telefonda ana sayfa"
+    },
+    {
+      "file": "tr-p1-8b92fdd8",
+      "kind": "phone",
+      "caption": "Telefonda hizmet sayfası"
+    }
+  ]
+}

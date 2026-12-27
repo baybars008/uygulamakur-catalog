@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Design, permit and building site in one pair of hands: a website for architecture offices that also build what they draw.",
+    "about": [
+      "The first page opens with two buildings in large pictures and goes on to four highlights, your services and what clients say. The menu leads to six fields: design, architecture, interior design, urban renewal, construction and consulting. On the projects page visitors choose between ongoing, completed and planned and open a museum, a cultural centre or a house by the sea. If they want an offer, a form takes name, e-mail, subject, service and message.",
+      "A project in the admin panel takes a group, dates, an address, a text, photos, the place on a map and a film if you have one. The same menu holds the quote requests, the service pages, the four highlights, the numbers on the home page and the albums. Parts of the home page that you have no use for can be switched off one by one."
+    ],
+    "features": [
+      { "title": "Six buildings, three stages", "text": "Cultural centre, exhibition hall, shore house, ring-shaped office block, museum and plaza stand as samples, sorted by how far each of them has come." },
+      { "title": "Urban renewal, step by step", "text": "Flat owners get a service page and an article that takes them through the process, from the risk report to the new title deed." },
+      { "title": "The building before it is built", "text": "Visitors read how you work: a visit to the plot, a three-dimensional design with a detailed budget for approval, then a report every week." },
+      { "title": "Only the drawings, please", "text": "Can we order the design alone, how long will it take, will the budget change on the way? Your answers stand on the questions page." },
+      { "title": "Albums for buildings and details", "text": "Cultural buildings, offices and shops, facades and details: you arrange your pictures by subject in the panel and choose the cover of each album." },
+      { "title": "Your office at a glance", "text": "Founding architect, interior designer, site manager and coordinator are entered in the panel with photo and position, next to figures such as years and completed projects." }
+    ],
+    "audience": ["Architecture offices that also build", "Interior design offices", "Urban renewal firms"]
+  },
+  "tr": {
+    "lead": "Çizim, ruhsat ve şantiye tek elde: çizdiğini kendisi de inşa eden mimarlık ofisleri için projeleri öne alan bir site.",
+    "about": [
+      "İlk sayfa büyük görsellerle iki yapıyı tanıtarak açılır, dört öne çıkan özellik, hizmetler ve müşteri sözleriyle sürer. Menü altı alana götürür: tasarım, mimari, iç mimari, kentsel dönüşüm, inşaat ve konsültasyon. Projeler sayfasında ziyaretçi devam eden, tamamlanan ve planlanan işler arasında seçim yapar, bir müzeyi, bir kültür merkezini ya da deniz kıyısındaki bir evi açar. Teklif isteyen için ad, e-posta, konu, hizmet ve mesaj soran bir form var.",
+      "Yönetim panelinde bir projeye grup, tarihler, adres, yazı, fotoğraflar, haritadaki yeri ve varsa film eklenir. Teklif istekleri, hizmet sayfaları, dört öne çıkan özellik, ana sayfadaki sayılar ve albümler de aynı menüdedir. Ana sayfanın işinize yaramayan bölümlerini tek tek kapatabilirsiniz."
+    ],
+    "features": [
+      { "title": "Altı yapı, üç aşama", "text": "Kültür merkezi, sergi salonu, kıyı evi, halka biçimli ofis binası, müze ve plaza örnek olarak durur, her biri geldiği aşamaya göre ayrılır." },
+      { "title": "Adım adım kentsel dönüşüm", "text": "Kat malikleri için bir hizmet sayfası ve bir yazı var, süreci risk raporundan yeni tapuya kadar anlatır." },
+      { "title": "Yapıyı yapılmadan görmek", "text": "Ziyaretçi nasıl çalıştığınızı okur: arsa gezilir, üç boyutlu tasarım ayrıntılı bütçeyle onaya sunulur, sonra her hafta rapor verilir." },
+      { "title": "Yalnızca çizim isteyenler", "text": "Sadece tasarım alabilir miyiz, iş ne kadar sürer, bütçe yolda değişir mi? Yanıtlarınız sorular sayfasında yazar." },
+      { "title": "Yapılar ve ayrıntılar için albümler", "text": "Kültür yapıları, ofis ve ticari yapılar, cepheler ve ayrıntılar: fotoğraflarınızı panelde konuya göre dizer, her albümün kapağını seçersiniz." },
+      { "title": "Bir bakışta ofisiniz", "text": "Kurucu mimar, iç mimar, şantiye şefi ve koordinatör panele fotoğraf ve göreviyle girilir. Yıl ve tamamlanan proje gibi sayıların da kendi ekranı var." }
+    ],
+    "audience": ["Uygulama da yapan mimarlık ofisleri", "İç mimarlık ofisleri", "Kentsel dönüşüm firmaları"]
+  }
+}

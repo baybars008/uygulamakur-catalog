@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Locked out, key lost or car broken down: a locksmith website that puts your phone number and WhatsApp within reach on every page.",
+    "about": [
+      "Six services have their own pages: opening doors at home and at work, car keys, lock changes, roadside help with towing, safes and smart locks. The phone number stands at the top, on every service page and on a round button at the edge. The about page answers whether the door gets damaged, how soon you arrive and what to do about a lost car key. A form with name, e-mail, phone, subject and message is there for less urgent matters. The demo content is in Turkish.",
+      "The panel holds a form for urgent jobs: name, phone, kind of service, district and a description of the place. You put it on the page you want. Services, blog posts, photos, team, questions and the headings of the home page are edited there too. Messages from the contact page are listed with subject and date, and you see which ones you have answered."
+    ],
+    "features": [
+      {
+        "title": "House door or car door",
+        "text": "Homes and offices are on one page, cars on another. The car page also covers coded spare keys for owners who have lost every key they had."
+      },
+      {
+        "title": "Help at the roadside",
+        "text": "Towing, a flat battery, a tyre change: the breakdown service has its own page. A blog post tells drivers what to watch for before they call the tow truck."
+      },
+      {
+        "title": "Smart locks for shops and flats",
+        "text": "Card, code and fingerprint systems are presented separately, for workplaces, apartment buildings and private property."
+      },
+      {
+        "title": "Emergency band on the home page",
+        "text": "A wide band near the foot of the page asks whether somebody needs a locksmith or a tow now and leads to your contact page and phone. You write its text yourself."
+      },
+      {
+        "title": "Urgent job form",
+        "text": "House door, lock change, car locksmith, tow, battery: these choices are already in the form, followed by the district and the address details."
+      },
+      {
+        "title": "New number? Change it once",
+        "text": "Phone, WhatsApp and Instagram are entered in the settings. Change them there and the round buttons at the edge of every page follow."
+      }
+    ],
+    "audience": [
+      "Locksmiths",
+      "Car key specialists",
+      "Roadside assistance and towing firms",
+      "Lock and access system fitters"
+    ]
+  },
+  "tr": {
+    "lead": "Kapıda kalan, anahtarını kaybeden ya da yolda kalan kişiye telefonunuzu ve WhatsApp düğmesini her sayfada gösteren çilingir sitesi.",
+    "about": [
+      "Altı hizmetin ayrı sayfası vardır: ev ve iş yeri kapısı açma, oto anahtarı, kilit değişimi, çekicili yol yardım, çelik kasa ve akıllı kilit. Telefon numarası en üstte, her hizmet sayfasında ve kenardaki yuvarlak düğmede durur. Kurumsal sayfası kapının zarar görüp görmeyeceğini, ne kadar sürede geldiğinizi ve kaybolan oto anahtarında ne yapılacağını yanıtlar. Acelesi olmayanlar için ad, e-posta, telefon, konu ve mesaj soran bir form vardır.",
+      "Yönetim panelinde acil işler için bir form hazır bekler: ad, telefon, hizmet türü, ilçe ve yerin tarifi. Onu istediğiniz sayfaya koyarsınız. Hizmetler, blog yazıları, fotoğraflar, ekip, sorular ve ana sayfa başlıkları da buradan düzenlenir. İletişim sayfasından gelen mesajlar konu ve tarihle listelenir, hangilerini yanıtladığınız görünür."
+    ],
+    "features": [
+      {
+        "title": "Ev kapısı mı, araba kapısı mı",
+        "text": "Ev ve iş yerleri bir sayfada, araçlar başka bir sayfadadır. Araç sayfası, elinde hiç anahtarı kalmayanlar için kodlu yedek anahtarı da anlatır."
+      },
+      {
+        "title": "Yolda kalana yardım",
+        "text": "Çekici, biten akü, lastik değişimi: yol yardımın kendi sayfası vardır. Bir blog yazısı da sürücüye çekici çağırmadan önce nelere dikkat edeceğini anlatır."
+      },
+      {
+        "title": "İş yeri ve apartmana akıllı kilit",
+        "text": "Kartlı, şifreli ve parmak izli sistemler iş yerleri, apartmanlar ve özel mülkler için ayrı bir sayfada tanıtılır."
+      },
+      {
+        "title": "Ana sayfada acil çağrı bandı",
+        "text": "Sayfanın sonuna doğru geniş bir bant, ziyaretçiye çilingire ya da çekiciye ihtiyacı olup olmadığını sorar, onu iletişim sayfanıza ve telefonunuza götürür. Metnini siz yazarsınız."
+      },
+      {
+        "title": "Acil iş formu",
+        "text": "Ev kapısı, kilit değişimi, oto çilingir, çekici, akü: bu seçenekler formda hazırdır, ardından ilçe ve adres tarifi sorulur."
+      },
+      {
+        "title": "Numara değişirse tek yerden",
+        "text": "Telefon, WhatsApp ve Instagram bilgilerini ayarlara girersiniz. Orada değiştirdiğinizde her sayfanın kenarındaki yuvarlak düğmeler de değişir."
+      }
+    ],
+    "audience": [
+      "Çilingirler",
+      "Oto anahtarcılar",
+      "Yol yardım ve çekici firmaları",
+      "Kilit ve geçiş sistemi kuran firmalar"
+    ]
+  }
+}

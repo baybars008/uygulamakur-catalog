@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Garden design, turf, irrigation and plants on a landscaping website where visitors sort your finished gardens by type.",
+    "about": [
+      "Two large garden pictures open the home page. Below them come the services: garden design, automatic irrigation, roll-out turf, vertical gardens and terraces, ornamental plants and regular care. Visitors also find a choice of finished projects, the clients you work for, your certificates and reviews. Anyone who would like you to come and look at their garden can fill in name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "Work in the garden follows the seasons, and the site can do the same. From the admin panel you put up a new large picture in spring, move irrigation to the front in summer and write a post on what to plant in autumn. After a job you upload the photos, give each one a caption and a category and add the client to your references. The team, the questions and the texts of the home page are edited there as well."
+    ],
+    "features": [
+      { "title": "The garden before the digging starts", "text": "The page on garden design explains that customers see a three-dimensional picture of their garden before any work is done." },
+      { "title": "Finished gardens by type", "text": "Buttons above the gallery show everything, garden designs only, or vertical gardens and terraces only. The captions name the job, such as a villa garden." },
+      { "title": "Does automatic watering save water?", "text": "This is one of the sample questions on the about page. Another asks how long it takes to plan and lay out a garden." },
+      { "title": "Architect, irrigation expert, head gardener", "text": "The team section shows who draws the plan, who lays the pipes and who looks after the plants once the garden is finished." },
+      { "title": "Order of services by season", "text": "Each service has a number in the panel that decides its place on the site. Turf comes first in spring, regular care in autumn, just as you like." },
+      { "title": "The day at a glance", "text": "The first screen of the panel counts the messages that still need an answer and the new form entries, and it lists what was last changed on the site." }
+    ],
+    "audience": ["Landscaping firms", "Garden designers and landscape architects", "Garden care services", "Irrigation and turf installers"]
+  },
+  "tr": {
+    "lead": "Bahçe tasarımını, rulo çimi, sulamayı ve bitkileri anlatan, biten bahçelerinizi türüne göre gösteren peyzaj firması sitesi.",
+    "about": [
+      "Ana sayfayı iki büyük bahçe görseli açar. Altında hizmetler durur: bahçe tasarımı, otomatik sulama, rulo çim, dikey bahçe ve teras, süs bitkileri, periyodik bakım. Ziyaretçi tamamlanan projelerden bir seçki, çalıştığınız müşteriler, belgeleriniz ve yorumlarla da karşılaşır. Bahçesine bakmanızı isteyen kişi ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurabilir.",
+      "Bahçe işi mevsimlere uyar, site de uyabilir. Yönetim panelinden baharda yeni bir kayan görsel koyar, yazın sulamayı öne alır, sonbaharda ne dikileceğini yazarsınız. İş bitince fotoğrafları yükler, her birine açıklama ve kategori verir, müşteriyi referanslara eklersiniz. Ekip, sorular ve ana sayfa yazıları da oradan düzenlenir."
+    ],
+    "features": [
+      { "title": "Kazma vurulmadan önceki bahçe", "text": "Bahçe tasarımı sayfası, müşterinin bahçesini daha hiçbir iş yapılmadan üç boyutlu olarak görebildiğini anlatır." },
+      { "title": "Türüne göre biten bahçeler", "text": "Galerinin üstündeki düğmeler hepsini, yalnız bahçe tasarımlarını ya da yalnız dikey bahçe ve terasları gösterir. Açıklamalarda işin adı yazar, villa bahçesi gibi." },
+      { "title": "Otomatik sulama tasarruf sağlar mı?", "text": "Kurumsal sayfasındaki örnek sorulardan biri bu. Bir diğeri, bahçenin tasarlanıp uygulanmasının ne kadar sürdüğünü soruyor." },
+      { "title": "Mimar, sulama uzmanı, bakım şefi", "text": "Ekip bölümü projeyi kimin çizdiğini, boruları kimin döşediğini ve bahçe bitince bitkilere kimin baktığını gösterir." },
+      { "title": "Mevsime göre hizmet sırası", "text": "Panelde her hizmetin sitedeki yerini belirleyen bir sıra numarası var. İsterseniz baharda rulo çim, sonbaharda periyodik bakım başa geçer." },
+      { "title": "Günün özeti tek ekranda", "text": "Panelin ilk ekranı yanıt bekleyen mesajları ve yeni form kayıtlarını sayar, sitede en son nelerin değiştiğini de sıralar." }
+    ],
+    "audience": ["Peyzaj firmaları", "Bahçe tasarımcıları ve peyzaj mimarları", "Bahçe bakımı yapanlar", "Sulama ve rulo çim uygulayıcıları"]
+  }
+}

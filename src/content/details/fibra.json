@@ -1,0 +1,79 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "For dietitians who work face to face as well as remotely: a website with a page for every kind of nutrition programme.",
+    "about": [
+      "The first page leads to six subjects: weight loss, functional nutrition, sports, companies, pregnancy and breastfeeding, and remote programmes with weekly checks. Under the heading of success stories there is room for before and after photos. The about page explains whether a plan is made for one person only and how remote advice differs from a visit. Clients can fill in the contact form with name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "The appointment form waiting in the panel asks for name, phone, e-mail, age, weight and height, the kind of advice and a message. You change its questions and put it on a page. Programmes, photos, team, blog posts and counters are edited there as well. Addresses left for your news are collected in a list, and you choose whether an e-mail goes to all of them or only to some."
+    ],
+    "features": [
+      {
+        "title": "Weight, sport, pregnancy",
+        "text": "Three different needs, three pages: losing weight in everyday life, eating to suit your training, and safe nutrition for mother and baby."
+      },
+      {
+        "title": "Advice from a distance",
+        "text": "Remote programmes are a service of their own. A common question explains what changes compared with a visit to the practice, for example who takes the measurements."
+      },
+      {
+        "title": "A programme for companies",
+        "text": "Talks for office staff, advice on menus and wellbeing at work are brought together on one page."
+      },
+      {
+        "title": "Recipes and motivation in the blog",
+        "text": "Posts are divided into nutrition guide, motivation and healthy recipes. The sample post is about drinking water."
+      },
+      {
+        "title": "Age, weight and height in the form",
+        "text": "The sample form already has this question. You decide whether it stays, whether it is required and what the button says."
+      },
+      {
+        "title": "Subscribers and drafts",
+        "text": "E-mail addresses are listed with the day they signed up. Drafts of your bulletin stay in the panel, so you can finish a text another day."
+      }
+    ],
+    "audience": [
+      "Dietitians",
+      "Nutrition centres",
+      "Sports nutrition advisers"
+    ]
+  },
+  "tr": {
+    "lead": "Hem yüz yüze hem uzaktan çalışan diyetisyenler için, her beslenme programına ayrı bir sayfa açan danışmanlık sitesi.",
+    "about": [
+      "Ana sayfa altı konuya götürür: kilo verme, fonksiyonel beslenme, sporcu beslenmesi, kurumsal beslenme, gebelik ve emzirme, haftalık kontrollü uzaktan programlar. Başarı hikâyeleri başlığı altında öncesi ve sonrası fotoğraflarına yer vardır. Kurumsal sayfası programın kişiye özel hazırlanıp hazırlanmadığını ve uzaktan danışmanlığın yüz yüze görüşmeden farkını açıklar. Danışan iletişim formunu ad, e-posta, telefon, konu ve mesajla doldurabilir.",
+      "Yönetim panelinde bekleyen randevu formu ad, telefon, e-posta, yaş, kilo ve boy, istenen danışmanlık türü ve mesaj sorar. Sorularını değiştirir, formu bir sayfaya koyarsınız. Programlar, fotoğraflar, ekip, blog yazıları ve sayaçlar da buradan düzenlenir. Bülteniniz için bırakılan adresler bir listede toplanır, e-postanın hepsine mi yoksa bazılarına mı gideceğini seçersiniz."
+    ],
+    "features": [
+      {
+        "title": "Kilo, spor, gebelik",
+        "text": "Üç ayrı ihtiyaç, üç ayrı sayfa: günlük hayata uyan kilo verme, antrenmana göre beslenme, anne ve bebek için güvenli beslenme."
+      },
+      {
+        "title": "Uzaktan danışmanlık",
+        "text": "Uzaktan programlar ayrı bir hizmettir. Sık sorulan bir soru, yüz yüze görüşmeye göre nelerin değiştiğini, örneğin ölçümleri kimin yaptığını anlatır."
+      },
+      {
+        "title": "Şirketlere yönelik program",
+        "text": "Ofis çalışanlarına seminer, menü danışmanlığı ve iş yerinde zindelik tek bir sayfada bir araya gelir."
+      },
+      {
+        "title": "Blogda tarif ve motivasyon",
+        "text": "Yazılar beslenme rehberi, motivasyon ve sağlıklı tarifler olarak ayrılır. Örnek yazı su içmeyi konu alır."
+      },
+      {
+        "title": "Formda yaş, kilo ve boy",
+        "text": "Örnek formda bu soru hazırdır. Kalıp kalmayacağına, zorunlu olup olmayacağına ve düğmede ne yazacağına siz karar verirsiniz."
+      },
+      {
+        "title": "Kayıtlı adresler ve taslaklar",
+        "text": "E-posta adresleri kayıt tarihiyle listelenir. Bülten taslakları panelde kalır, başladığınız yazıyı başka bir gün bitirebilirsiniz."
+      }
+    ],
+    "audience": [
+      "Diyetisyenler",
+      "Beslenme danışmanlığı merkezleri",
+      "Sporcu beslenmesi danışmanları"
+    ]
+  }
+}

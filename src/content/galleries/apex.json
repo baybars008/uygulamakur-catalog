@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "file": "en-home-2fe69639",
+      "kind": "desktop",
+      "caption": "Home page"
+    },
+    {
+      "file": "en-home3-3c2e80ed",
+      "kind": "desktop",
+      "caption": "Dentists on the home page"
+    },
+    {
+      "file": "en-list-c9ddde62",
+      "kind": "desktop",
+      "caption": "Services"
+    },
+    {
+      "file": "en-detail-59109db2",
+      "kind": "desktop",
+      "caption": "A service page"
+    },
+    {
+      "file": "en-gallery-e6bc3584",
+      "kind": "desktop",
+      "caption": "Photo gallery"
+    },
+    {
+      "file": "tr-items-83b83a61",
+      "kind": "desktop",
+      "caption": "Services in the admin panel"
+    },
+    {
+      "file": "tr-modules-1b9ba056",
+      "kind": "desktop",
+      "caption": "Switching sections on and off"
+    },
+    {
+      "file": "en-p0-1d55c008",
+      "kind": "phone",
+      "caption": "Home page on a phone"
+    },
+    {
+      "file": "en-p1-7fa1229c",
+      "kind": "phone",
+      "caption": "Service page on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-home-775ec8da",
+      "kind": "desktop",
+      "caption": "Ana sayfa"
+    },
+    {
+      "file": "tr-home3-71fd9967",
+      "kind": "desktop",
+      "caption": "Ana sayfada hekimler"
+    },
+    {
+      "file": "tr-list-28dfacdc",
+      "kind": "desktop",
+      "caption": "Hizmetler"
+    },
+    {
+      "file": "tr-detail-3fe85502",
+      "kind": "desktop",
+      "caption": "Hizmet sayfası"
+    },
+    {
+      "file": "tr-gallery-42295098",
+      "kind": "desktop",
+      "caption": "Fotoğraf galerisi"
+    },
+    {
+      "file": "tr-items-83b83a61",
+      "kind": "desktop",
+      "caption": "Panelde hizmet listesi"
+    },
+    {
+      "file": "tr-modules-1b9ba056",
+      "kind": "desktop",
+      "caption": "Panelde bölümleri açma ve kapatma"
+    },
+    {
+      "file": "tr-p0-f3627f15",
+      "kind": "phone",
+      "caption": "Telefonda ana sayfa"
+    },
+    {
+      "file": "tr-p1-c180137d",
+      "kind": "phone",
+      "caption": "Telefonda hizmet sayfası"
+    }
+  ]
+}

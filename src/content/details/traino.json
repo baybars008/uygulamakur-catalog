@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Stranded drivers find the phone button in the same place on every page: a website for towing and roadside assistance firms.",
+    "about": [
+      "The home page tells drivers what you help with: towing, roadside assistance for tyres, batteries and fuel, motorcycle transport, moving vehicles between cities, recovery of heavy vehicles and opening locked car doors. Figures, photos and a short blog post follow. Visitors who are in no hurry, such as someone sending a car to another city, can fill in the contact form with name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "Phone, WhatsApp number, address and opening hours are changed in one place, the contact settings of the admin panel. You add services, photos of your vehicles, the team and the questions. Links of your own can be placed in the top bar, the menu or the footer. Incoming messages and registered e-mail addresses are listed on separate screens."
+    ],
+    "features": [
+      { "title": "Phone and WhatsApp buttons", "text": "Both buttons stay where they are as drivers move from page to page, so nobody has to search the menu to reach you." },
+      { "title": "From flat tyres to heavy vehicles", "text": "Roadside help, motorcycle transport and the recovery of lorries and buses are described on separate pages, so drivers find what suits their vehicle." },
+      { "title": "When will the recovery truck arrive?", "text": "The common questions cover arrival times, transport between cities and whether you work day and night." },
+      { "title": "A form for long-distance transport", "text": "From where, to where, which vehicle: decide on the questions, build the form in the panel and place it on a suitable page." },
+      { "title": "Arrival time and other figures", "text": "The home page has room for your average arrival time, recovered vehicles and years of experience. You enter the figures in the panel." },
+      { "title": "Keep the site short", "text": "Blog, gallery, reviews, newsletter box: each is switched on or off in the panel, and what you have written is not deleted." }
+    ],
+    "audience": ["Towing companies", "Roadside assistance teams", "Vehicle transport firms", "Car locksmiths"]
+  },
+  "tr": {
+    "lead": "Yolda kalan sürücü telefon düğmesini her sayfada aynı yerde bulur: oto çekici ve yol yardım firmaları için bir site.",
+    "about": [
+      "Ana sayfa sürücüye hangi konularda yardım ettiğinizi söyler: oto çekici, lastik, akü ve yakıt için yol yardım, motosiklet taşıma, şehirler arası araç taşıma, ağır ticari araç kurtarma, kilitli araç kapısı açma. Altında sayılar, fotoğraflar ve kısa bir blog yazısı gelir. Acelesi olmayan, örneğin aracını başka şehre göndermek isteyen ziyaretçi, iletişim formuna ad soyad, e-posta, telefon, konu ve mesajını yazabilir.",
+      "Telefon, WhatsApp numarası, adres ve çalışma saatleri tek yerden, yönetim panelinin iletişim ayarlarından değişir. Hizmetleri, araç fotoğraflarını, ekibi ve soruları siz eklersiniz. Üst çubuğa, menüye ya da sayfanın altına kendi bağlantılarınızı koyabilirsiniz. Gelen mesajlar ve kayıtlı e-posta adresleri ayrı ekranlarda listelenir."
+    ],
+    "features": [
+      { "title": "Telefon ve WhatsApp düğmeleri", "text": "Sürücü sayfadan sayfaya geçse de iki düğme yerinde kalır, size ulaşmak için menüde arama yapması gerekmez." },
+      { "title": "Lastikten ağır vasıtaya", "text": "Yol yardım, motosiklet taşıma, kamyon ve otobüs kurtarma ayrı sayfalarda anlatılır; sürücü aracına uygun yardımı bulur." },
+      { "title": "Çekici ne zaman gelir?", "text": "Varış süresi, şehirler arası taşıma ve gece gündüz çalışıp çalışmadığınız sık sorulan sorularda yanıtlanır." },
+      { "title": "Şehirler arası taşıma formu", "text": "Nereden, nereye, hangi araç: soruları siz belirler, formu panelde kurar, uygun sayfaya koyarsınız." },
+      { "title": "Varış süresi ve diğer sayılar", "text": "Ana sayfada ortalama varış süreniz, kurtarılan araç ve deneyim yılı için yer var. Sayıları panelden siz yazarsınız." },
+      { "title": "Siteyi kısa tutun", "text": "Blog, galeri, yorumlar, e-bülten kutusu: her birini panelden açıp kapatırsınız, yazdıklarınız silinmez." }
+    ],
+    "audience": ["Oto çekici firmaları", "Yol yardım ekipleri", "Araç taşıma firmaları", "Oto çilingirler"]
+  }
+}

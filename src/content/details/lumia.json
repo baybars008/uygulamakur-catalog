@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "For salons with skin care, lashes, hair and make-up under one roof: a website where guests choose treatment and day in one form.",
+    "about": [
+      "Six treatments have a page each: skin care, laser hair removal, full body care, lashes and brows, hair design and make-up. A page tells guests how the visit goes, from the talk about their skin type to the written tips they take home. The appointment form asks for name, e-mail, phone, treatment and day. A short film, guest comments and your specialists give an idea of the salon.",
+      "Behind the site is a panel where you add treatments, change their pictures and order, and write the answers to common questions. Appointments appear there as a list with treatment and date. You decide which guest comments stand on the home page, fill the albums and introduce each specialist with a photo and a field."
+    ],
+    "features": [
+      { "title": "Albums by subject", "text": "Skin care, make-up and hair, lashes and brows: guests open the album they are curious about instead of looking through everything." },
+      { "title": "How a visit goes", "text": "A short talk, the treatment in a separate room, written advice for home. Someone who comes for the first time knows what awaits them." },
+      { "title": "Laser, pregnancy, gift cards", "text": "How many sessions does laser take, which treatments suit a pregnancy, can I come without an appointment, do you have gift cards? Guests can look all of this up on the questions page." },
+      { "title": "Beauty advice in the blog", "text": "Sample posts look at protecting your lashes, how often a facial makes sense and care for the skin around the eyes." },
+      { "title": "Comments with name and photo", "text": "You type what a guest said into the panel and add a photo if you like. The order in which comments appear is up to you." },
+      { "title": "New pictures for the season", "text": "Each moving picture on the first page takes a heading, a short text and a button. Change them in the panel for the season or for a campaign." }
+    ],
+    "audience": ["Beauty salons", "Skin care and laser centres", "Hair and make-up studios", "Lash and brow artists"]
+  },
+  "tr": {
+    "lead": "Cilt, kirpik, saç ve makyajı aynı çatı altında yapan salonlara: misafirin bakımını ve gününü tek formda seçtiği bir site.",
+    "about": [
+      "Altı bakımın kendi sayfası var: cilt bakımı, lazer epilasyon, komple vücut bakımı, kirpik ve kaş, saç tasarımı ve makyaj. Sayfalar ziyaretin nasıl geçtiğini anlatır: önce cilt tipi ve beklenti konuşulur, bakım ayrı bir odada yapılır, eve yazılı önerilerle dönülür. Randevu formu ad, e-posta, telefon, bakım ve gün sorar. Kısa bir film, misafir yorumları ve uzmanlarınız salonunuz hakkında fikir verir.",
+      "Sitenin arkasında bir yönetim paneli var: burada bakım ekler, görsellerini ve sırasını değiştirir, sık sorulan soruların yanıtlarını yazarsınız. Randevular bakım türü ve tarihle liste hâlinde görünür. Ana sayfada hangi misafir yorumlarının duracağına siz karar verir, albümleri doldurur, her uzmanı fotoğrafı ve alanıyla tanıtırsınız."
+    ],
+    "features": [
+      { "title": "Konuya göre albümler", "text": "Cilt bakımı, makyaj ve saç, kirpik ve kaş: misafir her şeye bakmak yerine merak ettiği albümü açar." },
+      { "title": "Bir ziyaret nasıl geçer", "text": "Kısa bir görüşme, ayrı odada bakım, ev için yazılı öneriler. İlk kez gelen misafir kendisini neyin beklediğini bilir." },
+      { "title": "Lazer, hamilelik, hediye kartı", "text": "Lazer kaç seans sürer, hamilelikte hangi bakım uygundur, randevusuz gelebilir miyim, hediye kartınız var mı? Yanıtlar tek sayfada toplanır." },
+      { "title": "Blogda bakım önerileri", "text": "Örnek yazılar kirpikleri korumayı, cilt bakımının ne sıklıkta yapılacağını ve göz çevresi bakımını anlatır." },
+      { "title": "Adı ve fotoğrafıyla yorumlar", "text": "Misafirin söylediğini panele yazar, isterseniz fotoğrafını eklersiniz. Yorumların hangi sırada duracağı size kalmıştır." },
+      { "title": "Mevsime göre yeni görseller", "text": "İlk sayfadaki her kayan görsel bir başlık, kısa bir yazı ve bir düğme taşır. Mevsime ya da kampanyaya göre panelden değiştirirsiniz." }
+    ],
+    "audience": ["Güzellik salonları", "Cilt bakımı ve lazer merkezleri", "Saç ve makyaj stüdyoları", "Kirpik ve kaş uzmanları"]
+  }
+}

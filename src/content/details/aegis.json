@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "An insurance agency website that explains home, health, compulsory traffic and comprehensive motor cover one by one and leads visitors to ask for an offer.",
+    "about": [
+      "The four types of insurance are numbered on the home page and have a page each. The one on home insurance says what is covered, how the age and size of the building and the value of its contents shape the policy, and who follows up a claim. Beside the text stand your phone number and e-mail, below it the questions customers ask. Someone who wants an offer can fill in the contact form with name, e-mail, phone, subject and message.",
+      "The panel has lists for insurance types, references, questions, reviews, team members and articles. The numbers on the home page, for example insured people and corporate partners, are entered under statistics. An appointment, a claim report, an offer for a company: every message is listed with date, name, phone and subject, so the right colleague can ring back."
+    ],
+    "features": [
+      { "title": "Comprehensive or traffic cover?", "text": "What does comprehensive insurance cover, and is it the same as the compulsory traffic policy? Questions on the home page and an article clear this up." },
+      { "title": "What to do after damage", "text": "Under the insurance text and on the questions page customers read that they should call you as soon as possible to have a claim file opened." },
+      { "title": "An invitation to ask for an offer", "text": "Right below the four types of insurance a link invites visitors to ask for an offer, while they are still comparing policies." },
+      { "title": "The people behind the policy", "text": "General manager, insurance adviser, claims specialist, customer representative: the team page shows who looks after what." },
+      { "title": "Add another type of insurance", "text": "Do you also sell travel or life insurance? Add a service with picture and text in the panel and it gets a page like the others." },
+      { "title": "Business partners on show", "text": "Companies you work with are kept in the references list of the panel and appear on a page of their own." }
+    ],
+    "audience": ["Insurance agencies", "Insurance brokers", "Independent insurance advisers"]
+  },
+  "tr": {
+    "lead": "Konut, sağlık, zorunlu trafik ve kasko sigortasını tek tek anlatan, ziyaretçiyi teklif istemeye yönlendiren sigorta acentesi sitesi.",
+    "about": [
+      "Dört sigorta türü ana sayfada numaralanmıştır ve her birinin kendi sayfası vardır. Konut sigortası sayfası nelerin güvence altında olduğunu, poliçenin binanın yaşına, metrekaresine ve eşyaların değerine göre nasıl hazırlandığını ve hasar dosyasını kimin takip ettiğini anlatır. Metnin yanında telefonunuz ve e-postanız, altında müşterilerin sorduğu sorular durur. Teklif isteyen ziyaretçi ad, e-posta, telefon, konu ve mesajla iletişim formunu doldurabilir.",
+      "Panelde sigorta türleri, referanslar, sorular, yorumlar, ekip üyeleri ve yazılar için listeler vardır. Sigortalanan kişi ya da kurumsal iş ortağı sayısı gibi ana sayfa rakamları istatistikler bölümünden girilir. Randevu, hasar bildirimi, kurumsal teklif: her mesaj tarihi, adı, telefonu ve konusuyla listelenir, böylece doğru çalışan geri arayabilir."
+    ],
+    "features": [
+      { "title": "Kasko mu, trafik sigortası mı?", "text": "Kasko neleri kapsar, zorunlu trafik sigortasıyla aynı şey midir? Ana sayfadaki sorular ve bir blog yazısı aradaki farkı anlatır." },
+      { "title": "Hasar olunca ne yapılır?", "text": "Müşteri, sigorta metninin altında ve sorular sayfasında sizi en kısa sürede arayıp hasar dosyası açtırması gerektiğini okur." },
+      { "title": "Teklif istemeye davet", "text": "Dört sigorta türünün hemen altındaki bağlantı, ziyaretçiyi henüz poliçeleri karşılaştırırken teklif istemeye çağırır." },
+      { "title": "Poliçenin arkasındaki ekip", "text": "Genel müdür, sigorta danışmanı, hasar uzmanı, müşteri temsilcisi: ekip sayfası kimin neyle ilgilendiğini gösterir." },
+      { "title": "Yeni sigorta türü ekleyin", "text": "Seyahat ya da hayat sigortası da mı yapıyorsunuz? Panelden görseli ve metniyle yeni hizmet eklersiniz, ötekiler gibi kendi sayfası olur." },
+      { "title": "İş ortaklarınız görünür", "text": "Çalıştığınız şirketleri paneldeki referanslar listesine eklersiniz, sitede kendilerine ayrılan sayfada yer alırlar." }
+    ],
+    "audience": ["Sigorta acenteleri", "Sigorta brokerleri", "Bağımsız sigorta danışmanları"]
+  }
+}

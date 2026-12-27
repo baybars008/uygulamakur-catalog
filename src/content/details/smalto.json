@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "From implants to children's teeth, this dental clinic website describes six treatments and keeps the appointment button in the menu at all times.",
+    "about": [
+      "The treatment pages cover implants, smile design with veneers, root canal treatment, whitening, dentistry for children, and braces or clear aligners. A gallery is set aside for before and after pictures. The about page introduces the dentists and answers whether an implant hurts and whether whitening harms the enamel. The appointment button opens the contact page, where patients can enter name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "In the panel you change treatments, dentists, photos, blog posts and common questions yourself. You put together an appointment form the way your reception works, for example with treatment, preferred date and time of day, and place it on a page. The first screen of the panel shows how many messages wait for an answer and what has come in today."
+    ],
+    "features": [
+      {
+        "title": "Six treatments, six pages",
+        "text": "Each treatment is explained on its own page, with room for a photo above the text. At the side are your phone number and links to the other treatments."
+      },
+      {
+        "title": "For the youngest patients",
+        "text": "Dentistry for children has a separate page about losing the fear of the dentist and learning to brush properly."
+      },
+      {
+        "title": "Care between two visits",
+        "text": "Categories for oral care, dentists' advice and treatment guides are ready in the blog. The sample post shows step by step how to brush your teeth."
+      },
+      {
+        "title": "The dentists at the chair",
+        "text": "The sample introduces an orthodontist, an oral surgeon and a children's dentist. You add photo, position and social media links for each one."
+      },
+      {
+        "title": "Appointment form to your plan",
+        "text": "Choose the fields, their order and which ones must be filled in, and write the text on the button. Patients' answers have a list of their own in the panel."
+      },
+      {
+        "title": "What search engines show",
+        "text": "Every treatment and blog post has fields for the title and the short text that search engines can show."
+      }
+    ],
+    "audience": [
+      "Dental clinics",
+      "Dentists with their own practice",
+      "Orthodontists",
+      "Children's dentists"
+    ]
+  },
+  "tr": {
+    "lead": "İmplanttan çocuk dişlerine altı tedaviyi anlatan ve randevu düğmesini menüde hep göz önünde tutan diş kliniği sitesi.",
+    "about": [
+      "Tedavi sayfaları implantı, lamine ile gülüş tasarımını, kanal tedavisini, beyazlatmayı, çocuk diş hekimliğini, tel ve şeffaf plak tedavisini anlatır. Öncesi ve sonrası fotoğrafları için bir galeri ayrılmıştır. Kurumsal sayfası hekimleri tanıtır, implantın ağrılı olup olmadığını ve beyazlatmanın mineye zarar verip vermediğini yanıtlar. Randevu düğmesi iletişim sayfasını açar. Hasta orada adını, e-postasını, telefonunu, konuyu ve mesajını yazabilir.",
+      "Yönetim panelinden tedavileri, hekimleri, fotoğrafları, blog yazılarını ve sık sorulan soruları kendiniz değiştirirsiniz. Randevu formunu kliniğinizin düzenine göre siz kurarsınız, örneğin tedavi, uygun gün ve saat aralığıyla, sonra bir sayfaya eklersiniz. Panelin ilk ekranı kaç mesajın yanıt beklediğini ve bugün neler geldiğini gösterir."
+    ],
+    "features": [
+      {
+        "title": "Altı tedavi, altı sayfa",
+        "text": "Her tedavi kendi sayfasında anlatılır, yazının üstünde bir fotoğrafa yer vardır. Yanında telefon numaranız ve öteki tedavilere giden bağlantılar durur."
+      },
+      {
+        "title": "Küçük hastalar için",
+        "text": "Çocuk diş hekimliğinin ayrı bir sayfası vardır: diş hekimi korkusunu yenmek ve doğru fırçalamayı öğrenmek üzerine."
+      },
+      {
+        "title": "İki randevu arasında bakım",
+        "text": "Blogda ağız bakımı, hekim tavsiyesi ve tedavi rehberi kategorileri hazırdır. Örnek yazı dişlerin nasıl fırçalanacağını adım adım gösterir."
+      },
+      {
+        "title": "Koltuğun başındaki hekimler",
+        "text": "Örnekte bir ortodonti uzmanı, bir çene cerrahı ve bir çocuk diş hekimi tanıtılır. Her biri için fotoğraf, unvan ve sosyal medya bağlantısı eklersiniz."
+      },
+      {
+        "title": "Randevu formu sizin düzeninizle",
+        "text": "Alanları, sıralarını ve hangilerinin doldurulması gerektiğini seçer, düğmenin yazısını belirlersiniz. Hastaların yanıtları panelde ayrı bir listede durur."
+      },
+      {
+        "title": "Arama motorunda görünecek başlık",
+        "text": "Her tedavi ve blog yazısı için arama motorlarının gösterebileceği başlığı ve kısa metni yazacağınız alanlar vardır."
+      }
+    ],
+    "audience": [
+      "Diş klinikleri",
+      "Muayenehanesi olan diş hekimleri",
+      "Ortodonti uzmanları",
+      "Çocuk diş hekimleri"
+    ]
+  }
+}

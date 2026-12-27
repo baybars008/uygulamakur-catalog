@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Your digital agency's services, people and past work on one website, so clients see from the start what you do and who does it.",
+    "about": [
+      "Someone meeting your agency for the first time sees six services in a sentence each: social media management, search engine marketing, corporate identity, content production, web design and software, and brand strategy. A short introduction, a few figures, pictures of your work and the latest blog posts follow. To ask for a quote, visitors can fill in the contact form with name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "You add services, gallery pictures, blog posts and team members in the admin panel. The logo and page pictures, the colours, the headings of the home page and the texts about your agency each have a screen. Whatever comes in through the contact form is listed under messages, where you can also write your reply. The newsletter section holds the registered addresses and your e-mail templates."
+    ],
+    "features": [
+      { "title": "From social media to software", "text": "Social media, content production, brand strategy and the rest are each explained on their own page, with a contact box and a list of the other services beside the text." },
+      { "title": "A selection of past work", "text": "The home page shows a few pictures of your work and the gallery page shows them all. A click enlarges a picture." },
+      { "title": "Your people and their roles", "text": "The about page lists your team with titles such as creative director, social media specialist and developer. One of the questions below them explains how a project runs." },
+      { "title": "A quote form to start from", "text": "The panel holds a sample quote form that asks for the service and the details of the project. Change its questions and add it to any page you like." },
+      { "title": "The story of a campaign", "text": "The blog is divided into digital marketing, design trends and case studies. Describe a finished campaign there and change the categories in the panel." },
+      { "title": "Your own corporate identity", "text": "Pick the main, second and accent colour and the colours of the header and footer in the panel. The logo and the browser tab icon are changed on the screen for site pictures." }
+    ],
+    "audience": ["Digital advertising agencies", "Social media agencies", "Web design studios", "Brand consultants"]
+  },
+  "tr": {
+    "lead": "Dijital ajansınızın hizmetleri, ekibi ve önceki işleri tek sitede: müşteri adayı ne yaptığınızı ve kiminle çalışacağını baştan görür.",
+    "about": [
+      "Ajansınızla ilk kez karşılaşan biri ana sayfada altı hizmeti birer cümleyle görür: sosyal medya yönetimi, arama motoru çalışmaları, kurumsal kimlik tasarımı, içerik üretimi, web tasarım ve yazılım, marka danışmanlığı. Ardından ajansın kısa tanıtımı, sayılar, işlerinizden görseller ve son blog yazıları gelir. Teklif isteyen ziyaretçi, iletişim formuna ad soyad, e-posta, telefon, konu ve mesajını yazabilir.",
+      "Hizmetleri, galeri görsellerini, blog yazılarını ve ekip üyelerini yönetim panelinden siz eklersiniz. Logo ve sayfa görselleri, renkler, ana sayfanın başlıkları ve kurumsal yazılar için ayrı ekranlar vardır. İletişim formundan gelenler mesajlar bölümünde durur, yanıtınızı da orada yazabilirsiniz. E-bülten bölümünde kayıtlı adresler ve e-posta şablonları bulunur."
+    ],
+    "features": [
+      { "title": "Sosyal medyadan yazılıma", "text": "Sosyal medya yönetimi, içerik üretimi ya da marka danışmanlığı kendi sayfasında anlatılır. Yazının yanında bilgi alma kutusu ve diğer hizmetlerin listesi durur." },
+      { "title": "Önceki işlerinizden seçmeler", "text": "Ana sayfada çalışmalarınızdan birkaç görsel, galeri sayfasında hepsi bulunur. Tıklanan görsel büyür." },
+      { "title": "Ekibiniz ve görevleri", "text": "Kurumsal sayfasında kreatif direktör, sosyal medya uzmanı ve yazılımcı gibi çalışanlarınız unvanlarıyla yer alır. Altındaki sorulardan biri bir projenin nasıl ilerlediğini anlatır." },
+      { "title": "Teklif formu örneği", "text": "Panelde istenen hizmeti ve proje ayrıntılarını soran bir teklif formu durur. Soruları kendinize göre değiştirir, formu istediğiniz sayfaya eklersiniz." },
+      { "title": "Bir kampanyanın hikâyesi", "text": "Blog; dijital pazarlama, tasarım trendleri ve vaka analizleri olarak ayrılır. Biten bir kampanyayı orada anlatır, kategorileri panelden değiştirirsiniz." },
+      { "title": "Kendi kurumsal kimliğiniz", "text": "Ana, ikincil ve vurgu rengini, sayfanın üst ve alt bölümünün rengini panelde seçersiniz. Logo ve tarayıcı sekmesindeki simge, site görselleri ekranından değişir." }
+    ],
+    "audience": ["Dijital reklam ajansları", "Sosyal medya ajansları", "Web tasarım stüdyoları", "Marka danışmanları"]
+  }
+}

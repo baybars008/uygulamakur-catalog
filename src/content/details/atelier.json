@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "An advertising agency website that puts references and projects on the home page and tells clients how a job runs in each of six services.",
+    "about": [
+      "Web design, graphic design, digital marketing, search engine optimisation, social media and online shops each have a page. It tells how you work, for example from the page plan to the client's approval and the test before launch. The home page shows projects, numbers, team and client reviews. Visitors find out how long a site takes, whether they can look after it themselves and which trades you know. For a first enquiry there is a form with name, e-mail, phone, subject and message.",
+      "In the panel you add projects, references, services and people, change the pictures on the opening screen and write for the blog. Two colours and the logo are set under settings, so the site takes on the look of your agency. The title, description and keywords that search engines read are entered there as well."
+    ],
+    "features": [
+      { "title": "The work comes first", "text": "The logos of your references stand right under the opening picture, finished projects follow further down. A client who is comparing agencies does not have to search." },
+      { "title": "How a job runs", "text": "First meeting, content calendar, approval, test before launch: the service pages tell clients what happens and when they are asked to decide." },
+      { "title": "Everyone in the agency", "text": "Creative director, developer, graphic designer, search specialist, project manager, customer representative: each role has its place on the team page." },
+      { "title": "Questions before the offer", "text": "Do you only design or do you write the software too? How is payment arranged? Answers on the site shorten the first phone call." },
+      { "title": "Your colours, your logo", "text": "Choose two colours and put in your logo under settings, and the look of the sample gives way to your own." },
+      { "title": "A blog for your knowledge", "text": "Write about brand positioning, design trends or selling online. Posts are added in the panel, and a selection stands on the home page." }
+    ],
+    "audience": ["Advertising agencies", "Web design studios", "Graphic designers", "Digital marketing agencies"]
+  },
+  "tr": {
+    "lead": "Referansları ve projeleri ana sayfaya taşıyan, altı hizmetin her birinde işin nasıl yürüdüğünü anlatan reklam ajansı sitesi.",
+    "about": [
+      "Web tasarımı, grafik tasarım, dijital pazarlama, arama motoru optimizasyonu, sosyal medya ve e-ticaret için ayrı sayfalar vardır. Her sayfa nasıl çalıştığınızı anlatır, örneğin sayfa planından müşterinin onayına ve yayın öncesi denemeye kadar. Ana sayfada projeler, rakamlar, ekip ve müşteri yorumları durur. Ziyaretçi bir sitenin ne kadar sürede bittiğini, siteyi kendisinin yönetip yönetemeyeceğini ve hangi sektörleri tanıdığınızı öğrenir. İlk soru için ad, e-posta, telefon, konu ve mesaj alanları olan bir form vardır.",
+      "Panelde proje, referans, hizmet ve ekip üyesi ekler, açılış ekranındaki görselleri değiştirir, blog için yazarsınız. İki renk ve logo ayarlardan belirlenir, site ajansınızın görünümünü alır. Arama motorlarının okuduğu başlık, açıklama ve anahtar kelimeler de oraya girilir."
+    ],
+    "features": [
+      { "title": "Önce işleriniz", "text": "Referanslarınızın logoları açılış görselinin hemen altındadır, tamamlanan projeler biraz aşağıda gelir. Ajansları karşılaştıran müşteri aramak zorunda kalmaz." },
+      { "title": "İş nasıl yürüyor", "text": "İlk görüşme, içerik takvimi, onay, yayın öncesi deneme: hizmet sayfaları müşteriye neler olacağını ve ne zaman karar vereceğini anlatır." },
+      { "title": "Ajanstaki herkes", "text": "Kreatif direktör, yazılımcı, grafik tasarımcı, arama motoru uzmanı, proje yöneticisi, müşteri temsilcisi: her rolün ekip sayfasında yeri vardır." },
+      { "title": "Tekliften önce sorular", "text": "Yalnızca tasarım mı yapıyorsunuz, yazılım da var mı? Ödeme nasıl oluyor? Sitedeki cevaplar ilk telefon görüşmesini kısaltır." },
+      { "title": "Sizin renkleriniz, sizin logonuz", "text": "Ayarlarda iki renk seçer, logonuzu yerleştirirsiniz; örnek görünümün yerini sizinki alır." },
+      { "title": "Bilginizi gösteren blog", "text": "Marka konumlandırma, tasarım trendleri ya da internetten satış üzerine yazarsınız. Yazılar panelden eklenir, ana sayfada da bir seçki durur." }
+    ],
+    "audience": ["Reklam ajansları", "Web tasarım stüdyoları", "Grafik tasarımcılar", "Dijital pazarlama ajansları"]
+  }
+}

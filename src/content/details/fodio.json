@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Digging, demolition and machine hire on one website, with references, certificates and sorted site photos for builders to look through.",
+    "about": [
+      "Two large opening pictures introduce excavation and demolition. The services are foundations, demolition, machine hire by day, week or month, trenches for sewage, gas and electricity, levelling and removal of rubble. References, certificates and comments from building firms are on the home page, where a window also offers a survey of the ground. The about page explains how digging is priced. The contact form has name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "References, certificates, comments, photo groups, opening pictures and the announcement window are all kept up to date in the panel, next to services, blog and team. The quote form there asks for name or firm, phone, e-mail, kind of service, start date, place and details of the project. You put it on whichever page suits you."
+    ],
+    "features": [
+      {
+        "title": "Machines with or without an operator",
+        "text": "The hire page lists excavator, loader, roller and mini digger and says that they can be booked with an operator or without."
+      },
+      {
+        "title": "Photos by type of work",
+        "text": "Visitors filter the gallery by foundation digging, demolition or hired machines. Every photo has a title that says what was done."
+      },
+      {
+        "title": "How a price is worked out",
+        "text": "Size of the area, type of ground, distance to the tip and the machines needed: customers find this answer on the site before they call you."
+      },
+      {
+        "title": "Papers and clients in view",
+        "text": "The sample has certificates for quality, work safety and the environment, names of clients and comments from the building trade."
+      },
+      {
+        "title": "The announcement window is yours",
+        "text": "In the sample it invites builders to a survey of the ground. You change text, picture, button and delay, or switch it off."
+      },
+      {
+        "title": "Quote form with start date and place",
+        "text": "Kind of service, start date and location are among the questions. The choices cover digging, demolition, hire, trenches and ground improvement."
+      }
+    ],
+    "audience": [
+      "Excavation firms",
+      "Demolition companies",
+      "Construction machinery hire firms",
+      "Infrastructure contractors"
+    ]
+  },
+  "tr": {
+    "lead": "Kazı, yıkım ve iş makinesi kiralamayı bir araya getiren, referansları, belgeleri ve şantiye fotoğraflarını müteahhide gösteren hafriyat firması sitesi.",
+    "about": [
+      "İki kayan görsel kazı ve yıkım işlerini tanıtır. Hizmetler temel kazısı, bina yıkımı, günlük, haftalık ya da aylık iş makinesi kiralama, kanalizasyon, doğal gaz ve elektrik için altyapı kazısı, tesviye ve moloz taşımadır. Referanslar, belgeler ve inşaat firmalarının yorumları ana sayfadadır, orada bir açılır duyuru da zemin keşfi önerir. Kurumsal sayfası kazı fiyatının nasıl hesaplandığını açıklar. İletişim formu ad, e-posta, telefon, konu ve mesajdan oluşur.",
+      "Referansları, belgeleri, yorumları, fotoğraf gruplarını, kayan görselleri ve açılır duyuruyu, hizmetler, blog ve ekiple birlikte yönetim panelinden güncel tutarsınız. Paneldeki teklif formu ad ya da firma, telefon, e-posta, hizmet türü, başlangıç tarihi, konum ve proje ayrıntılarını sorar. Hangi sayfaya uyuyorsa oraya koyarsınız."
+    ],
+    "features": [
+      {
+        "title": "Operatörlü ya da operatörsüz makine",
+        "text": "Kiralama sayfası ekskavatör, loder, silindir ve mini kazıcıyı sayar, operatörlü ya da operatörsüz kiralanabildiklerini belirtir."
+      },
+      {
+        "title": "İş türüne göre fotoğraflar",
+        "text": "Ziyaretçi galeriyi temel kazı, bina yıkım ve kiralık makineler diye süzer. Her fotoğrafın, yapılan işi söyleyen bir başlığı vardır."
+      },
+      {
+        "title": "Fiyat neye göre hesaplanır",
+        "text": "Alanın büyüklüğü, zeminin türü, döküm sahasına uzaklık ve gereken makineler: müşteri bu cevabı sizi aramadan önce sitede bulur."
+      },
+      {
+        "title": "Belgeler ve müşteriler ortada",
+        "text": "Örnekte kalite, iş güvenliği ve çevre belgeleri, müşteri adları ve inşaat çevresinden yorumlar görünür."
+      },
+      {
+        "title": "Açılır duyuru sizin elinizde",
+        "text": "Örnekte müteahhitleri zemin keşfine çağırır. Yazısını, görselini, düğmesini ve gecikmesini değiştirir ya da duyuruyu kapatırsınız."
+      },
+      {
+        "title": "Başlangıç tarihi ve konum soran form",
+        "text": "Hizmet türü, başlangıç tarihi ve konum sorular arasındadır. Seçenekler kazı, yıkım, kiralama, altyapı ve zemin ıslahını kapsar."
+      }
+    ],
+    "audience": [
+      "Hafriyat firmaları",
+      "Yıkım firmaları",
+      "İş makinesi kiralayan firmalar",
+      "Altyapı müteahhitleri"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A veterinary clinic website that answers what pet owners ask about vaccinations, neutering and microchips and shows who will look after their animal.",
+    "about": [
+      "Examination and diagnosis, vaccinations, operations and microchips each have a page. The one on examinations says what the vet checks, from eyes and teeth to the heart, and how often an older animal should come. The home page shows the team, reviews, questions and blog posts, for example on caring for kittens and puppies or helping street animals. Owners can browse a photo and a video gallery and fill in a contact form with name, e-mail, phone, subject and message.",
+      "In the panel you edit services, questions, team, reviews, references, galleries and blog posts. The first screen lists the latest messages with their subject, in the sample a vaccination appointment, advice on food and a microchip, and shows which are unread. Under modules you show a WhatsApp button, switch areas of the home page on or off and set an e-mail notice for new requests."
+    ],
+    "features": [
+      { "title": "When is the next vaccination due?", "text": "How often to vaccinate, when to neuter, what loss of appetite can mean: owners find first answers before they ring the clinic." },
+      { "title": "Microchips explained", "text": "A page describes how a chip helps to find a lost animal, and a question deals with whether it is required." },
+      { "title": "Travelling with a pet", "text": "Vaccination card, passport, health certificate: the questions page tells owners which papers their animal needs for a journey abroad." },
+      { "title": "The faces of the clinic", "text": "Head vet, veterinary technician, reception and nutrition specialist are introduced on the home page and on the team page." },
+      { "title": "Tips for owners, written by you", "text": "Caring for young animals, allergies, street animals: add a post in the panel and correct it when your advice changes." },
+      { "title": "Colours, logo and social media", "text": "In the settings you choose two colours, put in the clinic's logo and enter your social media accounts, address and map." }
+    ],
+    "audience": ["Veterinary clinics", "Vets with their own practice", "Animal hospitals"]
+  },
+  "tr": {
+    "lead": "Evcil hayvan sahiplerinin aşı, kısırlaştırma ve mikroçip sorularını yanıtlayan, hayvanıyla kimin ilgileneceğini gösteren veteriner kliniği sitesi.",
+    "about": [
+      "Muayene ve teşhis, aşılar, cerrahi müdahaleler ve mikroçip için ayrı sayfalar vardır. Muayene sayfası hekimin gözden dişe, deriden kalbe neleri kontrol ettiğini ve yaşlı hayvanların ne sıklıkla gelmesi gerektiğini anlatır. Ana sayfada ekip, yorumlar, sorular ve blog yazıları durur, örneğin yavru kedi ve köpek bakımı ya da sokak hayvanlarına yardım üzerine. Hayvan sahibi fotoğraf ve video galerisine bakabilir, ad, e-posta, telefon, konu ve mesajla iletişim formunu doldurabilir.",
+      "Panelde hizmetleri, soruları, ekibi, yorumları, referansları, galerileri ve blog yazılarını düzenlersiniz. İlk ekran son mesajları konusuyla listeler, örnekte aşı randevusu, mama tavsiyesi ve mikroçip gibi, okunmamış olanları da gösterir. Modüllerde WhatsApp düğmesini açar, ana sayfadaki alanları açıp kapatır, yeni talepler için e-posta bildirimini ayarlarsınız."
+    ],
+    "features": [
+      { "title": "Sıradaki aşı ne zaman?", "text": "Kaç ayda bir aşı gerekir, kısırlaştırma ne zaman yapılır, iştahsızlık neyin belirtisidir? Hayvan sahibi kliniği aramadan önce ilk cevapları bulur." },
+      { "title": "Mikroçip anlatımı", "text": "Bir sayfa çipin kaybolan hayvanı bulmaya nasıl yardım ettiğini anlatır, bir soru da zorunlu olup olmadığını ele alır." },
+      { "title": "Hayvanla yolculuk", "text": "Aşı karnesi, pasaport, sağlık sertifikası: sorular sayfası yurt dışına çıkacak hayvan için hangi belgelerin gerektiğini yazar." },
+      { "title": "Kliniğin yüzleri", "text": "Baş veteriner hekim, veteriner teknikeri, resepsiyon ve beslenme uzmanı ana sayfada ve ekip sayfasında tanıtılır." },
+      { "title": "Sizden hayvan sahiplerine öneriler", "text": "Yavru bakımı, alerji, sokak hayvanları: yazıyı panelden ekler, öneriniz değiştiğinde düzeltirsiniz." },
+      { "title": "Renkler, logo ve sosyal medya", "text": "Ayarlarda iki renk seçer, kliniğin logosunu koyar, sosyal medya hesaplarınızı, adresinizi ve haritayı girersiniz." }
+    ],
+    "audience": ["Veteriner klinikleri", "Muayenehanesi olan veteriner hekimler", "Hayvan hastaneleri"]
+  }
+}

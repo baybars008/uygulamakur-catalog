@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A medical centre website that settles what patients wonder about before they come: which department, which day, fasting or not, insurance, parking.",
+    "about": [
+      "Cardiology, internal medicine, dental care, laboratory, radiology, check-up programmes, physiotherapy and online consultation are the eight departments of the sample. Their pages say which examinations are done there and how a visit goes. In the appointment form patients give name, e-mail and phone and choose department and day. The home page adds patient comments, the medical team, a film and three photo albums.",
+      "Appointment requests stand in the admin panel with department and date, in a list apart from contact messages. You edit the department pages, health articles, questions and patient comments and change the figures on the home page. If the site has to pause for a while, you put up a notice with your own title and text instead."
+    ],
+    "features": [
+      { "title": "Before the blood test", "text": "Must I come with an empty stomach, which insurance do you accept, is there parking, can I come without an appointment? Patients read it at home." },
+      { "title": "From booking to treatment plan", "text": "Every department page ends with the course of a visit: book by phone or form, be examined and tested, go through the results with the doctor." },
+      { "title": "Health articles people look for", "text": "Wrong ideas about tartar removal, the right time for a check-up, measuring blood pressure at home: three samples for topics your patients raise anyway." },
+      { "title": "Doctors, nurses, therapists", "text": "A cardiologist, an internal medicine specialist, a head nurse and a physiotherapist stand in for your staff. In the panel you enter photo, name and position of each person." },
+      { "title": "When a department opens", "text": "Create its page in the panel with icon, picture and text and set its place in the order. Patients can then choose it in the appointment form as well." },
+      { "title": "A look inside", "text": "The albums are sorted by centre, examination and treatment, and team, so patients who have never been to you get a first impression." }
+    ],
+    "audience": ["Medical centres", "Private clinics and group practices", "Diagnostic and check-up centres"]
+  },
+  "tr": {
+    "lead": "Hastanın gelmeden önce aklına takılanları yanıtlayan tıp merkezi sitesi: hangi bölüm, hangi gün, aç mı gelinecek, sigorta geçerli mi, otopark var mı.",
+    "about": [
+      "Örnekteki sekiz bölüm kardiyoloji, iç hastalıkları, ağız ve diş sağlığı, laboratuvar, radyoloji, kontrol programları, fizik tedavi ve görüntülü görüşmedir. Her bölümün sayfası orada hangi tetkiklerin yapıldığını ve muayenenin nasıl ilerlediğini söyler. Randevu almak isteyen hasta adını, e-postasını ve telefonunu bırakır, bölümünü ve gününü seçer. Ana sayfada hasta yorumları, sağlık ekibi, bir film ve üç fotoğraf albümü de var.",
+      "Randevu istekleri yönetim panelinde bölüm ve tarihle, iletişim mesajlarından ayrı bir listede durur. Bölüm sayfalarını, sağlık yazılarını, soruları ve hasta yorumlarını düzenler, ana sayfadaki sayıları değiştirirsiniz. Siteye bir süre ara vermeniz gerekirse yerine kendi başlığınız ve yazınızla bir duyuru koyarsınız."
+    ],
+    "features": [
+      { "title": "Kan tahlilinden önce", "text": "Aç gelmem gerekir mi, hangi sigortalar geçerli, otopark var mı, randevusuz muayene olabilir miyim? Hasta bunları evinde okur." },
+      { "title": "Randevudan tedavi planına", "text": "Her bölüm sayfasının sonunda muayenenin adımları yazar: telefonla ya da formla randevu alınır, muayene ve tetkik yapılır, sonuçlar hekimle birlikte değerlendirilir." },
+      { "title": "Merak edilen sağlık konuları", "text": "Diş taşı temizliği hakkında yanlış bilinenler, kontrolün doğru zamanı, evde tansiyon ölçmek: hastalarınızın zaten sorduğu konular için üç örnek." },
+      { "title": "Hekimler, hemşireler, terapistler", "text": "Örnekteki kardiyoloji uzmanı, iç hastalıkları uzmanı, başhemşire ve fizyoterapist ekibinizin yerini tutar. Panelde her kişinin fotoğrafını, adını ve görevini girersiniz." },
+      { "title": "Yeni bir bölüm açtığınızda", "text": "Sayfasını panelde simge, görsel ve yazıyla oluşturur, sıradaki yerini belirlersiniz. Hasta bu bölümü randevu formunda da seçebilir." },
+      { "title": "İçeriden bir bakış", "text": "Albümler merkeziniz, muayene ve tedavi, ekibiniz diye ayrılır. Size hiç gelmemiş hasta bir ilk izlenim edinir." }
+    ],
+    "audience": ["Tıp merkezleri", "Özel klinikler ve ortak muayenehaneler", "Görüntüleme ve kontrol merkezleri"]
+  }
+}

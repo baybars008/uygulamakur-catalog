@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Bodyguards, site security, cameras and alarms on one website for security companies, with a separate page for survey requests.",
+    "about": [
+      "The home page opens with two large pictures, one about close protection and one about cameras. Six services follow: bodyguards, guards for factories, building sites and housing, camera analysis, alarm monitoring, cyber security and security consulting. A separate page holds the survey form: name, e-mail, phone, the service wanted and details. Common questions cover armed staff and the hours of the alarm centre. The demo content is in Turkish.",
+      "Opening pictures, services, the survey page, gallery, blog and team are all changed in the panel. Answers to the survey form have a list of their own, apart from messages sent through the contact page. You write the headings of the home page yourself and decide which links appear in the line at the top and in the footer."
+    ],
+    "features": [
+      {
+        "title": "A page just for survey requests",
+        "text": "The first opening picture and the footer lead to it. The form asks which service is wanted and leaves room for details about the site."
+      },
+      {
+        "title": "People on one side, technology on the other",
+        "text": "Guards and bodyguards, then cameras, alarms and the protection of networks: every subject has its own page with a contact button."
+      },
+      {
+        "title": "Places you protect",
+        "text": "On the home page the gallery has a heading for the sites in your care. You add photos with a title and set their order."
+      },
+      {
+        "title": "Security advice for businesses",
+        "text": "The blog covers security tips, smart technology and the state of the industry. The sample post lists rules for protecting business premises."
+      },
+      {
+        "title": "Opening pictures with a button",
+        "text": "Each picture has a title, a line of text and a button with its own link. You can add more of them or hide one without deleting it."
+      },
+      {
+        "title": "Every answer as a sheet",
+        "text": "An answer to the survey form opens with all its fields and can be printed, for example for the file of a site visit."
+      }
+    ],
+    "audience": [
+      "Private security companies",
+      "Close protection firms",
+      "Camera and alarm installers",
+      "Security consultants"
+    ]
+  },
+  "tr": {
+    "lead": "Yakın korumayı, tesis güvenliğini, kamera ve alarmı bir arada anlatan, keşif talebine ayrı bir sayfa ayıran güvenlik şirketi sitesi.",
+    "about": [
+      "Ana sayfa iki kayan görselle açılır: biri yakın korumayı, diğeri kamera sistemlerini anlatır. Ardından altı hizmet gelir: yakın koruma, fabrika, şantiye ve konut güvenliği, kamera analizi, alarm izleme, siber güvenlik ve güvenlik danışmanlığı. Keşif formu ayrı bir sayfadadır: ad, e-posta, telefon, istenen hizmet ve ayrıntılar. Sık sorulan sorular silahlı personeli ve alarm merkezinin çalışma saatlerini açıklar.",
+      "Kayan görseller, hizmetler, keşif sayfası, galeri, blog ve ekip yönetim panelinden değiştirilir. Keşif formunun yanıtları, iletişim sayfasından gelen mesajlardan ayrı bir listede durur. Ana sayfa başlıklarını kendiniz yazar, en üstteki satırda ve sitenin altında hangi bağlantıların görüneceğine karar verirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Yalnızca keşif talebi için bir sayfa",
+        "text": "İlk kayan görsel ve sitenin altındaki bağlantı oraya götürür. Form hangi hizmetin istendiğini sorar, yerle ilgili ayrıntılara da alan bırakır."
+      },
+      {
+        "title": "Bir yanda insan, bir yanda teknoloji",
+        "text": "Güvenlik görevlisi ve yakın koruma, ardından kamera, alarm ve ağ güvenliği: her konunun iletişim düğmesi olan kendi sayfası vardır."
+      },
+      {
+        "title": "Koruduğunuz yerler",
+        "text": "Ana sayfadaki galerinin başlığı, güvence altına aldığınız merkezleri anlatır. Fotoğrafları adlarıyla ekler, sıralarını belirlersiniz."
+      },
+      {
+        "title": "İşletmeler için güvenlik önerileri",
+        "text": "Blogda güvenlik ipuçları, akıllı teknolojiler ve sektör analizleri yer alır. Örnek yazı iş yerini korumanın kurallarını sıralar."
+      },
+      {
+        "title": "Düğmeli kayan görseller",
+        "text": "Her görselin başlığı, kısa bir yazısı ve kendi bağlantısı olan bir düğmesi vardır. Yenilerini ekleyebilir, birini silmeden gizleyebilirsiniz."
+      },
+      {
+        "title": "Her yanıt bir sayfa",
+        "text": "Keşif formuna verilen yanıt bütün alanlarıyla açılır ve yazdırılabilir, örneğin yerinde keşfin dosyası için."
+      }
+    ],
+    "audience": [
+      "Özel güvenlik şirketleri",
+      "Yakın koruma firmaları",
+      "Kamera ve alarm sistemi kuranlar",
+      "Güvenlik danışmanları"
+    ]
+  }
+}

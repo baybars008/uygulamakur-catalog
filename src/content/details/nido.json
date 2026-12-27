@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Forest cabins, village breakfast, winter weekends by the fire: a website for bungalow owners that leads guests on to ask for a price.",
+    "about": [
+      "Guests can choose between six kinds of stay: a bungalow, a house with private terrace and jacuzzi, a honeymoon for two, nature walks, family cabins and a winter escape. Every page ends with the way to book: send your dates, hear which houses are free and what they cost, reserve with a deposit. Three albums show the bungalows, the garden and the surroundings, and the questions page covers arrival times, pets and cancellation.",
+      "The admin panel keeps your houses in one place: each has a name, a group, an address, dates, a text and its own photos. You write the stay options, guest comments and answers to questions there, and enter the numbers that stand on the home page. Price requests and contact messages are listed separately."
+    ],
+    "features": [
+      { "title": "Houses ready, in progress and planned", "text": "A page of its own sorts your houses into three groups, so guests also see what is being built next. Each house opens with a text and photos." },
+      { "title": "Four things that make the place", "text": "Under the first picture stand four short points: a forest setting, fireplaces, village breakfast and pets welcome. You put your own strong points there." },
+      { "title": "Asking for a price", "text": "The quote form takes name, e-mail and subject and lets the guest pick the kind of stay. Dates and number of guests can be written in the message." },
+      { "title": "Reasons to come in every season", "text": "Sample posts tell what to pack, how a weekend in Sapanca can look and why nature does you good. Your own ideas for spring or for snow days take their place." },
+      { "title": "Guest comments and numbers", "text": "A comment needs a name and a text, a photo is optional. The four numbers on the home page, such as years, bungalows and walking trails, have their own screen in the panel." },
+      { "title": "Photo albums you keep up to date", "text": "In the panel you open an album, give it a cover and add pictures as the garden changes. You also decide the order in which albums appear." }
+    ],
+    "audience": ["Bungalow and cabin owners", "Small holiday parks", "Country guest houses"]
+  },
+  "tr": {
+    "lead": "Orman evleri, köy kahvaltısı, şömine başında kış hafta sonları: konuğu fiyat sormaya götüren bungalov işletmesi sitesi.",
+    "about": [
+      "Konuk altı seçenekten kendine uygun olanı bulur: bungalovda konaklama, özel teraslı ve jakuzili ev, balayı, doğa yürüyüşleri, aile evleri ve kış kaçamağı. Her sayfanın sonunda rezervasyonun yolu yazar: tarih gönderilir, boş evler ve fiyat öğrenilir, ön ödemeyle yer ayrılır. Üç albüm evleri, bahçeyi ve doğayı gösterir, sorular sayfası giriş çıkış saatini, evcil hayvanları ve iptali anlatır.",
+      "Yönetim paneli evlerinizi tek yerde tutar: her evin adı, grubu, adresi, tarihleri, yazısı ve kendi fotoğrafları vardır. Konaklama seçeneklerini, konuk yorumlarını ve soruların yanıtlarını buradan yazar, ana sayfadaki sayıları buradan girersiniz. Fiyat istekleri ile iletişim mesajları ayrı ayrı listelenir."
+    ],
+    "features": [
+      { "title": "Hazır, yapılan ve planlanan evler", "text": "Ayrı bir sayfa evlerinizi üç gruba ayırır, konuk sırada ne olduğunu da görür. Her ev kendi yazısı ve fotoğraflarıyla açılır." },
+      { "title": "Yerinizi anlatan dört kısa madde", "text": "İlk görselin altında dört madde durur: orman içinde olmak, şömineler, köy kahvaltısı ve evcil hayvan kabulü. Buraya kendi öne çıkan yönlerinizi yazarsınız." },
+      { "title": "Fiyat istemek", "text": "Teklif formu ad, e-posta ve konu sorar, konaklama türünü seçtirir. Konuk tarihini ve kişi sayısını mesaj alanına yazabilir." },
+      { "title": "Her mevsim gelmek için bir neden", "text": "Örnek yazılar çantaya ne konacağını, Sapanca'da bir hafta sonunu ve doğanın neden iyi geldiğini anlatır. Yerlerini bahar ya da karlı günler için sizin fikirleriniz alır." },
+      { "title": "Konuk yorumları ve sayılar", "text": "Yorum için ad ve yazı yeter, fotoğraf isteğe bağlıdır. Yıl, bungalov ve yürüyüş yolu gibi ana sayfadaki dört sayının da panelde kendi ekranı var." },
+      { "title": "Güncel tuttuğunuz albümler", "text": "Panelde albüm açar, kapağını seçer, bahçe değiştikçe fotoğraf eklersiniz. Albümlerin hangi sırayla görüneceğini de siz belirlersiniz." }
+    ],
+    "audience": ["Bungalov ve dağ evi işletmeleri", "Küçük tatil köyleri", "Kır evleri ve pansiyonlar"]
+  }
+}

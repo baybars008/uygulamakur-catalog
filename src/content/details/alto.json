@@ -1,0 +1,79 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "From manufacture to monthly maintenance and breakdowns, this lift company website answers what building managers want to know.",
+    "about": [
+      "Building managers choose between six services: manufacture, installation, monthly maintenance, renewal of old lifts, preparation for the yearly green label inspection, and breakdown and rescue. Every service has a page of its own. The about page explains how often maintenance is due and whether a lift with a red label may be used. Next to phone and address, the contact page has a form with name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "The panel holds a request form made for this trade. It asks for the name of the building or estate, the number of lifts and the kind of request, from monthly maintenance to installation or fault repair. You add it to any page you like. Services, photos of finished work, certificates, team and blog are yours to edit, and the list of incoming messages shows which ones still wait for an answer."
+    ],
+    "features": [
+      {
+        "title": "Passenger, goods and stretcher lifts",
+        "text": "The manufacture page names the types you build: lifts for people, goods, stretchers and cars. A contact button and your phone number stand beside the text."
+      },
+      {
+        "title": "Red label or green label",
+        "text": "What happens when an inspector puts a red label on the lift, and how you prepare it for the green one, is told in plain words."
+      },
+      {
+        "title": "Why an old lift needs renewal",
+        "text": "Worn parts, frequent faults, high power use: one of the common questions lists the reasons, and a separate page describes the work."
+      },
+      {
+        "title": "Reference projects in pictures",
+        "text": "On the home page the gallery is headed as reference projects. You fill it with photos of your installations and renewals, and a click enlarges them."
+      },
+      {
+        "title": "How many lifts, which building",
+        "text": "These questions are already in the request form. Reword them, change their order, mark the compulsory ones and read the answers in the panel."
+      },
+      {
+        "title": "Room for certificates",
+        "text": "Enter the name, a short explanation and a picture of each document in the panel. The section appears on the home page once the first one is there."
+      }
+    ],
+    "audience": [
+      "Lift manufacturers",
+      "Lift maintenance companies",
+      "Installation and renewal firms"
+    ]
+  },
+  "tr": {
+    "lead": "İmalattan aylık bakıma ve arızaya kadar bütün işlerinizi, bina yöneticilerinin merak ettiği cevaplarla birlikte anlatan asansör firması sitesi.",
+    "about": [
+      "Bina yöneticisi altı hizmet arasından seçer: imalat, montaj, aylık bakım, eski asansörlerin yenilenmesi, yıllık yeşil etiket kontrolüne hazırlık, arıza ve kurtarma. Her hizmetin ayrı bir sayfası vardır. Kurumsal sayfası bakımın ne sıklıkla yapılacağını ve kırmızı etiketli asansörün kullanılıp kullanılamayacağını açıklar. İletişim sayfasında telefon ve adresin yanında ad, e-posta, telefon, konu ve mesaj soran bir form durur.",
+      "Yönetim panelinde bu işe göre hazırlanmış bir talep formu bulunur: bina ya da site adını, asansör sayısını ve aylık bakımdan montaja, oradan arıza onarımına kadar talebin türünü sorar. Formu istediğiniz sayfaya eklersiniz. Hizmetleri, biten işlerin fotoğraflarını, sertifikaları, ekibi ve blogu siz düzenlersiniz. Gelen mesajlar listesinde hangilerinin yanıt beklediği görünür."
+    ],
+    "features": [
+      {
+        "title": "İnsan, yük ve sedye asansörleri",
+        "text": "İmalat sayfası ürettiğiniz türleri sayar: insan, yük, sedye ve araç asansörleri. Yazının yanında iletişim düğmesi ve telefon numaranız durur."
+      },
+      {
+        "title": "Kırmızı etiket mi, yeşil etiket mi",
+        "text": "Denetimde kırmızı etiket yapıştırılan asansöre ne olacağı ve onu yeşil etikete nasıl hazırladığınız sade bir dille anlatılır."
+      },
+      {
+        "title": "Eski asansör neden yenilenir",
+        "text": "Yıpranan parçalar, sık arıza, yüksek elektrik tüketimi: sık sorulan sorulardan biri nedenleri sıralar, ayrı bir sayfa da yapılan işi anlatır."
+      },
+      {
+        "title": "Fotoğraflarla referans projeler",
+        "text": "Galeri ana sayfada referans projeler başlığını taşır. Onu montaj ve yenileme işlerinizin fotoğraflarıyla doldurursunuz, tıklanan fotoğraf büyür."
+      },
+      {
+        "title": "Kaç asansör, hangi bina",
+        "text": "Bu sorular talep formunda hazırdır. Metinlerini ve sıralarını değiştirir, zorunlu olanları işaretler, yanıtları panelde okursunuz."
+      },
+      {
+        "title": "Sertifikalarınız için yer",
+        "text": "Her belgenin adını, kısa açıklamasını ve görselini panele girersiniz. İlk belge eklendiğinde bölüm ana sayfada görünür."
+      }
+    ],
+    "audience": [
+      "Asansör imalatçıları",
+      "Asansör bakım firmaları",
+      "Montaj ve revizyon firmaları"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "The weekly clean, moving day, building dust: this cleaning firm's website has a page for each job and a phone number for each district.",
+    "about": [
+      "Seven services have a page each: homes, offices, cleaning after building work, sofas and carpets, windows and facades, kitchens in detail, and flats before moving in or after moving out. The pages say what is included and how customers get to a fixed price. A separate page lists your teams by district. Buttons in the large pictures lead to the contact page, where visitors write name, e-mail, phone and message.",
+      "For a new district you enter the name of the team, phone, e-mail and address in the admin panel. The same menu has entries for services, questions, blog posts, staff and the numbers on the home page. New messages carry a marker in the list, next to phone number and date. Large pictures, albums and videos are exchanged there as well."
+    ],
+    "features": [
+      { "title": "An empty flat, properly clean", "text": "The page on moving tells customers what is done before the keys change hands, from the insides of cupboards to the tops of doors." },
+      { "title": "To a fixed price in three steps", "text": "Size of the home and wishes, a suitable team with a fixed price, a joint look at every room at the end: this is how each service page closes." },
+      { "title": "One team for each district", "text": "Six sample teams with phone, e-mail and address show how a firm that works all over a city can present itself." },
+      { "title": "Before handing over the key", "text": "Who brings the cleaning products, must I be at home, what if something gets broken? The questions page deals with the points on which trust depends." },
+      { "title": "Household tips in the blog", "text": "A weekly cleaning plan, the care of wooden surfaces, hygiene in offices: replace the three samples in the panel or carry on in the same way." },
+      { "title": "Team leaders and specialists", "text": "Home cleaning, hygiene, offices, customer relations: in the panel you give every task a face, with photo and position, and set the order." }
+    ],
+    "audience": ["Home and office cleaning firms", "Firms that clean after building work", "Sofa and carpet cleaning services"]
+  },
+  "tr": {
+    "lead": "Haftalık temizlik, taşınma günü, tadilat tozu: temizlik firmanızın sitesinde her işin sayfası, her ilçe ekibinin telefonu var.",
+    "about": [
+      "Yedi hizmetin kendi sayfası var: ev, ofis, inşaat sonrası, koltuk ve halı, cam ve cephe, ayrıntılı mutfak ve taşınma temizliği. Sayfalar işe nelerin dahil olduğunu ve müşterinin sabit fiyata nasıl ulaştığını söyler. Ayrı bir sayfa ekiplerinizi ilçe ilçe listeler. Büyük görsellerdeki düğmeler iletişim sayfasına götürür, ziyaretçi orada ad, e-posta, telefon ve mesajını yazar.",
+      "Yeni bir ilçe için yönetim paneline ekibin adını, telefonunu, e-postasını ve adresini girersiniz. Hizmetlerin, soruların, blog yazılarının, çalışanların ve ana sayfadaki sayıların da aynı menüde kendi başlıkları var. Mesaj listesinde telefon ve tarih yazar, yeni gelenler işaretli durur. Büyük görselleri, albümleri ve videoları da buradan değiştirirsiniz."
+    ],
+    "features": [
+      { "title": "Boş ev, eksiksiz temizlik", "text": "Taşınma sayfası, anahtar el değiştirmeden önce nelerin yapıldığını dolap içlerinden kapı üstlerine kadar müşteriye anlatır." },
+      { "title": "Üç adımda sabit fiyat", "text": "Evin büyüklüğü ve istekler, uygun ekip ve sabit fiyat, sonunda her odaya birlikte bakmak: hizmet sayfaları bu sırayla biter." },
+      { "title": "Her ilçeye bir ekip", "text": "Telefonu, e-postası ve adresiyle altı örnek ekip, şehrin her yanında çalışan bir firmanın kendini nasıl gösterebileceğini anlatır." },
+      { "title": "Anahtarı teslim etmeden önce", "text": "Malzemeyi kim getirir, evde olmam gerekir mi, bir eşyam kırılırsa ne olur? Sorular sayfası güveni belirleyen konulara değinir." },
+      { "title": "Blogda ev işleri için öneriler", "text": "Haftalık temizlik planı, ahşap yüzeylerin bakımı, ofiste hijyen: üç örnek yazıyı panelden değiştirir ya da aynı çizgide sürdürürsünüz." },
+      { "title": "Ekip liderleri ve uzmanlar", "text": "Ev temizliği, hijyen, ofis, müşteri ilişkileri: panelde her işin sorumlusunu fotoğrafı ve göreviyle tanıtır, sırasını belirlersiniz." }
+    ],
+    "audience": ["Ev ve ofis temizliği firmaları", "İnşaat sonrası temizlik yapan firmalar", "Koltuk ve halı yıkama servisleri"]
+  }
+}

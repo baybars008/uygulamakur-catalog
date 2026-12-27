@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Folding, sliding, guillotine, winter garden or facade: a glass balcony website that shows homeowners the difference between your systems.",
+    "about": [
+      "Six systems are explained on separate pages: folding glass, double glazing, sliding panels for narrow balconies, motor-driven guillotine glass, winter gardens, and aluminium windows, doors and facades. Photos of your finished work go into the gallery. Three common worries are answered too: does it let water in, is tempered glass dangerous when it breaks, does a winter garden need a permit. The contact form takes name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "For survey visits the panel has a form of its own: name, phone, e-mail, district, the system the customer prefers and notes. You choose the page it stands on. System texts, gallery, blog, team and counters, such as the square metres of glass you have fitted, are changed in the same place. The main colours, the header, the footer and the logo are also up to you."
+    ],
+    "features": [
+      {
+        "title": "The right system for each balcony",
+        "text": "Sliding panels for narrow spaces, folding ones for those who want it fully open, double glazing against cold and noise: each page says what its system is good for."
+      },
+      {
+        "title": "Guillotine glass for cafes and terraces",
+        "text": "Motor-driven panels that move up and down by remote control have their own page, written with restaurants, cafes and terraces in mind."
+      },
+      {
+        "title": "A buying guide in the blog",
+        "text": "The sample post explains what to look for in insulation, glass thickness and profiles. Further categories are ready for care and cleaning, and for architecture."
+      },
+      {
+        "title": "Finished balconies, sorted",
+        "text": "Put your photos into groups of your own, such as balconies, winter gardens and facades. Once there are groups, visitors can filter the gallery by them."
+      },
+      {
+        "title": "Survey form with district and system",
+        "text": "The form in the panel asks where the balcony is and which glass the customer has in mind. You add or remove fields and decide which ones are required."
+      },
+      {
+        "title": "Customer comments, when you have them",
+        "text": "Enter name, comment and photo in the panel. Until the first one is there, the home page leaves this part out."
+      }
+    ],
+    "audience": [
+      "Glass balcony firms",
+      "Winter garden builders",
+      "Aluminium joinery workshops",
+      "Facade companies"
+    ]
+  },
+  "tr": {
+    "lead": "Katlanır, sürgülü, giyotin, kış bahçesi ya da cephe: sistemleriniz arasındaki farkı ev sahibine gösteren cam balkon firması sitesi.",
+    "about": [
+      "Altı sistem ayrı sayfalarda anlatılır: katlanır cam, ısıcam, dar balkonlar için sürgülü paneller, motorlu giyotin cam, kış bahçesi, alüminyum pencere, kapı ve cephe. Biten işlerinizin fotoğrafları galeriye girer. En çok duyduğunuz üç endişe de yanıtlanır: su sızdırır mı, temperli cam kırılırsa tehlikeli midir, kış bahçesi ruhsat ister mi. İletişim formunda ad, e-posta, telefon, konu ve mesaj alanları vardır.",
+      "Yönetim panelinde keşif istekleri için ayrı bir form hazırdır: ad, telefon, e-posta, ilçe, tercih edilen sistem ve notlar. Hangi sayfada duracağını siz seçersiniz. Sistem yazıları, galeri, blog, ekip ve taktığınız camın metrekaresi gibi sayaçlar da aynı yerden değişir. Ana renkler, sayfanın üst ve alt bölümü ve logo da size kalır."
+    ],
+    "features": [
+      {
+        "title": "Her balkona uygun sistem",
+        "text": "Dar alana sürgülü, tamamen açılsın isteyene katlanır, soğuğa ve gürültüye karşı ısıcam: her sayfa kendi sisteminin neye yaradığını söyler."
+      },
+      {
+        "title": "Kafe ve teraslara giyotin cam",
+        "text": "Kumandayla aşağı yukarı hareket eden motorlu paneller ayrı bir sayfada, restoran, kafe ve teraslar düşünülerek anlatılır."
+      },
+      {
+        "title": "Blogda alım rehberi",
+        "text": "Örnek yazı yalıtımda, cam kalınlığında ve profilde nelere bakılacağını anlatır. Bakım ve temizlik ile mimari için de kategoriler hazırdır."
+      },
+      {
+        "title": "Biten balkonlar grup grup",
+        "text": "Fotoğraflarınızı balkon, kış bahçesi, cephe gibi kendi gruplarınıza ayırırsınız. Grup eklediğinizde ziyaretçi galeriyi bunlara göre süzebilir."
+      },
+      {
+        "title": "İlçe ve sistem soran keşif formu",
+        "text": "Paneldeki form balkonun nerede olduğunu ve müşterinin hangi camı düşündüğünü sorar. Alan ekler, çıkarır, hangisinin zorunlu olacağına karar verirsiniz."
+      },
+      {
+        "title": "Müşteri yorumları, hazır olduğunda",
+        "text": "Adı, yorumu ve fotoğrafı panele girersiniz. İlk yorum eklenene kadar ana sayfa bu bölümü göstermez."
+      }
+    ],
+    "audience": [
+      "Cam balkon firmaları",
+      "Kış bahçesi yapan firmalar",
+      "Alüminyum doğrama atölyeleri",
+      "Cephe firmaları"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A dental clinic website that explains each treatment, introduces your dentists and answers the worries patients have before they come in.",
+    "about": [
+      "Six treatments have a page of their own: implants, cosmetic dentistry, zirconium crowns, orthodontics, whitening and scaling. The implant page, for example, takes the patient from imaging and planning to the temporary tooth and the later check-ups. The dentists appear with their speciality, followed by patient reviews and blog posts, and photos and videos each have a gallery. Patients who would like an appointment find a contact form with name, phone, e-mail, subject and message.",
+      "The admin panel lists your treatments with picture, title and status, and you add, change or delete them there. Dentists, reviews, questions, blog posts and galleries are managed in the same way. Incoming messages stand in a list with their subject, for example an appointment request or a question about implants, and unread ones are marked."
+    ],
+    "features": [
+      { "title": "Treatments in detail", "text": "Smile design, veneers and bonding under cosmetic dentistry, braces and invisible aligners under orthodontics: patients read what a treatment involves before they decide." },
+      { "title": "Dentists by speciality", "text": "Implantologist, orthodontist, children's dentist, cosmetic dentist and general dentist: the team section shows patients who looks after which problem." },
+      { "title": "Questions from the waiting room", "text": "Does an implant hurt? How long do braces stay on? What helps a child who is afraid of the dentist? The site answers in one or two sentences." },
+      { "title": "Five languages in the menu", "text": "Patients from abroad choose Turkish, English, German, Russian or Arabic at the top of the page." },
+      { "title": "You manage the list of treatments", "text": "Add a new treatment with its picture and text, correct it later, or take it off the site for a while without deleting it." },
+      { "title": "Which pages are read", "text": "The panel counts daily, monthly and yearly visits. The visitor details show which pages people looked at, for example implants or whitening." }
+    ],
+    "audience": ["Dental clinics", "Dentists with their own practice", "Orthodontic practices"]
+  },
+  "tr": {
+    "lead": "Tedavileri tek tek anlatan, hekimlerinizi tanıtan ve hastaların gelmeden önce merak ettiklerini yanıtlayan diş kliniği sitesi.",
+    "about": [
+      "Altı tedavinin ayrı sayfası vardır: implant, estetik diş hekimliği, zirkonyum kaplama, ortodonti, diş beyazlatma ve diş taşı temizliği. Örneğin implant sayfası hastaya görüntüleme ve planlamadan geçici dişe ve sonraki kontrollere kadar süreci anlatır. Hekimler uzmanlık alanlarıyla tanıtılır, ardından hasta yorumları ve blog yazıları gelir, fotoğraf ve videolar ayrı galerilerde durur. Randevu isteyen hastalar için ad, telefon, e-posta, konu ve mesaj soran bir iletişim formu vardır.",
+      "Yönetim paneli tedavilerinizi görseli, başlığı ve yayın durumuyla listeler; ekleme, değiştirme ve silme işini siz yaparsınız. Hekimler, yorumlar, sorular, blog yazıları ve galeriler de aynı şekilde yönetilir. Gelen mesajlar konusuyla birlikte sıralanır, örneğin randevu talebi ya da implant sorusu, okunmamış olanlar işaretlidir."
+    ],
+    "features": [
+      { "title": "Ayrıntılı tedavi sayfaları", "text": "Estetik diş hekimliğinde gülüş tasarımı, porselen yaprak ve bonding, ortodontide tel ve görünmez plaklar: hasta karar vermeden önce tedavinin ne olduğunu okur." },
+      { "title": "Uzmanlığına göre hekimler", "text": "İmplantoloji uzmanı, ortodontist, çocuk diş hekimi, estetik diş hekimi ve genel diş hekimi: ekip bölümü hastaya kimin hangi sorunla ilgilendiğini gösterir." },
+      { "title": "Bekleme odasındaki sorular", "text": "İmplant acı verir mi? Diş teli ne kadar kalır? Diş hekiminden korkan çocuğa ne iyi gelir? Site bir iki cümleyle cevap verir." },
+      { "title": "Menüde beş dil", "text": "Yurt dışından gelen hasta sayfanın üstünden Türkçe, İngilizce, Almanca, Rusça ya da Arapçayı seçer." },
+      { "title": "Tedavi listesini siz yönetirsiniz", "text": "Yeni tedaviyi görseli ve metniyle ekler, sonradan düzeltir ya da silmeden bir süreliğine yayından kaldırırsınız." },
+      { "title": "Hangi sayfalar okunuyor", "text": "Panel günlük, aylık ve yıllık ziyaretleri sayar. Ziyaretçi detayları hangi sayfalara bakıldığını gösterir, örneğin implant ya da beyazlatma." }
+    ],
+    "audience": ["Diş klinikleri", "Muayenehanesi olan diş hekimleri", "Ortodonti klinikleri"]
+  }
+}

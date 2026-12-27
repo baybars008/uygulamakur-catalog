@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Buyers, investors and owners each find their service on this website for property advisers, with answers on documents and on foreign buyers.",
+    "about": [
+      "Six services are presented: homes such as villas and waterside houses, commercial property, investment advice, property management, buying and selling abroad, and marketing of new projects. The about page says which documents a buyer needs and whether foreigners may buy in Turkey. Your projects appear as photos in a gallery; the site has no search through adverts. The contact form has fields for name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "A request form for property is ready in the panel. It asks for the kind of property, from flat to land, the budget range and special wishes, together with name, e-mail and phone. Services, gallery, blog, team, questions and counters are edited there as well. You also decide what stands in the menu, in the line at the top and at the foot of the site."
+    ],
+    "features": [
+      {
+        "title": "Living, working, investing",
+        "text": "A family looking for a home, a firm looking for an office and an investor each have a page of their own and need not read through the others."
+      },
+      {
+        "title": "For owners too",
+        "text": "Property management is a separate service: maintenance, repairs and letting on behalf of the owner. Your phone number stands beside the text."
+      },
+      {
+        "title": "Buyers from other countries",
+        "text": "One of the common questions explains whether foreigners may buy property in Turkey. Buying and selling abroad has its own service page."
+      },
+      {
+        "title": "Notes on the market",
+        "text": "The blog has categories for market analysis, an investment guide, and life and style. The sample post looks at regions and chances for investors."
+      },
+      {
+        "title": "Kind of property and budget",
+        "text": "The form in the panel asks for both. You can add a question about the district, for example, and decide which answers are compulsory."
+      },
+      {
+        "title": "A page for a new project",
+        "text": "Write a page with text and picture, publish it when it is ready and choose whether it is linked in the top menu, at the foot of the site or in both."
+      }
+    ],
+    "audience": [
+      "Estate agents",
+      "Property investment advisers",
+      "Property management firms",
+      "Teams marketing new housing projects"
+    ]
+  },
+  "tr": {
+    "lead": "Alıcının, yatırımcının ve mülk sahibinin kendi hizmetini bulduğu, belge ve yabancıya satış sorularını yanıtlayan gayrimenkul danışmanlığı sitesi.",
+    "about": [
+      "Altı hizmet tanıtılır: villa ve yalı gibi konutlar, ticari gayrimenkul, yatırım danışmanlığı, mülk yönetimi, yurt dışında alım satım ve yeni projelerin pazarlanması. Kurumsal sayfası alıcıya hangi belgelerin gerektiğini ve yabancıların Türkiye'de mülk alıp alamayacağını söyler. Projeleriniz galeride fotoğraflarla yer alır, sitede ilan arama bölümü yoktur. İletişim formunda ad, e-posta, telefon, konu ve mesaj için alanlar bulunur.",
+      "Yönetim panelinde gayrimenkul talepleri için bir form hazırdır. Daireden arsaya mülk türünü, bütçe aralığını ve özel istekleri ad, e-posta ve telefonla birlikte sorar. Hizmetler, galeri, blog, ekip, sorular ve sayaçlar da aynı yerden düzenlenir. Menüde, en üstteki satırda ve sitenin altında nelerin duracağına da siz karar verirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Oturmak, çalışmak, yatırım yapmak",
+        "text": "Ev arayan aile, ofis arayan şirket ve yatırımcı kendi sayfasını bulur, ötekileri okumak zorunda kalmaz."
+      },
+      {
+        "title": "Mülk sahipleri için de",
+        "text": "Mülk yönetimi ayrı bir hizmettir: sahibi adına bakım, onarım ve kiralama. Telefon numaranız yazının hemen yanında durur."
+      },
+      {
+        "title": "Başka ülkelerden alıcılar",
+        "text": "Sık sorulan sorulardan biri yabancıların Türkiye'den mülk alıp alamayacağını açıklar. Yurt dışında alım satımın da kendi hizmet sayfası vardır."
+      },
+      {
+        "title": "Piyasa üzerine yazılar",
+        "text": "Blogda pazar analizi, yatırım rehberi, yaşam ve stil kategorileri vardır. Örnek yazı öne çıkan bölgelere ve yatırım fırsatlarına bakar."
+      },
+      {
+        "title": "Mülk türü ve bütçe",
+        "text": "Paneldeki form ikisini de sorar. Örneğin semt için bir soru ekleyebilir, hangi yanıtların zorunlu olacağını belirleyebilirsiniz."
+      },
+      {
+        "title": "Yeni proje için ayrı sayfa",
+        "text": "Yazı ve görselle bir sayfa hazırlar, bitince yayına alırsınız. Üst menüde mi, sitenin altında mı, yoksa ikisinde birden mi görüneceğini seçersiniz."
+      }
+    ],
+    "audience": [
+      "Emlak ofisleri",
+      "Gayrimenkul yatırım danışmanları",
+      "Mülk yönetimi firmaları",
+      "Konut projesi pazarlayan ekipler"
+    ]
+  }
+}

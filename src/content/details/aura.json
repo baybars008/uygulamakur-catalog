@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "From the bridal package to laser hair removal, this beauty centre website gives each treatment a page and answers common questions right below it.",
+    "about": [
+      "The services page brings together the bridal package, hair care and keratin, body contouring, laser hair removal, lashes, permanent make-up and skin care. A second page is kept for special work, for example a care series or beauty days for women. The home page introduces the team, shows your numbers and client reviews and leads to blog posts such as skin care in summer. Visitors can look through photos and videos and fill in a contact form with name, e-mail, phone, subject and message.",
+      "In the admin panel every treatment has a picture, a title and a text that you edit yourself. Projects, questions, blog posts, team, galleries, reviews and numbers each have a place in the panel menu. You can also add extra pages, arrange the menu and the footer, and change the moving pictures on the first screen when the season changes."
+    ],
+    "features": [
+      { "title": "The bridal package in full", "text": "Skin preparation, trial make-up, hair, hand and foot care and a session on the wedding morning: the bride reads what the package contains on one page." },
+      { "title": "Questions below the treatment", "text": "Do you treat men too, how often should I come, is skin care possible during pregnancy? The answers stand where the visitor is already reading." },
+      { "title": "Room for projects and special days", "text": "Advice from a distance, a green beauty project or special days for women are presented on a page of their own, apart from the treatments." },
+      { "title": "Who does which treatment", "text": "Lashes and brows, hair removal and body care, permanent make-up, skin care: clients see who is going to look after them." },
+      { "title": "Photo and video gallery", "text": "You add pictures of the centre and of your work in the panel. Videos have a separate section with its own page on the site." },
+      { "title": "Reviews and numbers entered by you", "text": "Add what clients say together with their name and job, and decide which figures the home page shows, such as years of experience or satisfied clients." }
+    ],
+    "audience": ["Beauty centres", "Laser and skin care studios", "Lash and permanent make-up studios"]
+  },
+  "tr": {
+    "lead": "Gelin paketinden lazer epilasyona her işleme ayrı sayfa açan, sık sorulan soruları da hemen altında yanıtlayan güzellik merkezi sitesi.",
+    "about": [
+      "Hizmetler sayfası gelin paketini, saç bakımı ve keratini, bölgesel incelmeyi, lazer epilasyonu, ipek kirpiği, kalıcı makyajı ve cilt bakımını bir araya getirir. İkinci bir sayfa özel çalışmalara ayrılmıştır, örneğin bir bakım serisine ya da kadınlara özel güzellik günlerine. Ana sayfa ekibinizi, rakamlarınızı ve müşteri yorumlarını gösterir, yazın cilt bakımı gibi blog yazılarına götürür. Ziyaretçi fotoğraf ve videolara bakabilir, ad, e-posta, telefon, konu ve mesaj alanları olan iletişim formunu doldurabilir.",
+      "Yönetim panelinde her işlemin görselini, başlığını ve metnini kendiniz düzenlersiniz. Projeler, sorular, blog yazıları, ekip, galeriler, yorumlar ve rakamların panel menüsünde ayrı yeri vardır. Ek sayfa açabilir, menüyü ve sayfa altını düzenleyebilir, mevsim değiştiğinde ilk ekrandaki kayan görselleri yenileyebilirsiniz."
+    ],
+    "features": [
+      { "title": "Gelin paketi baştan sona", "text": "Cilt hazırlığı, prova makyaj, saç tasarımı, el ve ayak bakımı, gelin sabahı bakım seansı: gelin adayı paketin içinde ne olduğunu tek sayfada okur." },
+      { "title": "İşlemin altında sorular", "text": "Erkeklere de hizmet var mı, ne sıklıkla gelinmeli, hamilelikte cilt bakımı olur mu? Cevaplar ziyaretçinin zaten okuduğu sayfada durur." },
+      { "title": "Projeler ve özel günler için yer", "text": "Uzaktan güzellik danışmanlığı, yeşil güzellik projesi ya da kadınlara özel günler, işlemlerden ayrı kendi sayfasında tanıtılır." },
+      { "title": "Hangi işlemi kim yapıyor", "text": "Kirpik ve kaş, epilasyon ve vücut bakımı, kalıcı makyaj, cilt bakımı: müşteri kendisiyle kimin ilgileneceğini görür." },
+      { "title": "Fotoğraf ve video galerisi", "text": "Merkezinizin ve çalışmalarınızın fotoğraflarını panelden eklersiniz. Videoların ayrı bölümü ve sitede kendi sayfası vardır." },
+      { "title": "Yorumları ve rakamları siz girersiniz", "text": "Müşteri görüşlerini adı ve mesleğiyle ekler, deneyim yılı ya da memnun müşteri gibi hangi rakamların ana sayfada duracağına karar verirsiniz." }
+    ],
+    "audience": ["Güzellik merkezleri", "Lazer epilasyon ve cilt bakımı salonları", "Kirpik ve kalıcı makyaj stüdyoları"]
+  }
+}

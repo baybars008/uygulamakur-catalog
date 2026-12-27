@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A cleaning company website that speaks to facility managers: a service for each kind of place, your certificates, references and way of working.",
+    "about": [
+      "An office owner or plant manager picks the service that suits the place: offices and business centres, factories, facade windows, cleaning after building work, disinfection, floor polishing and care. They see photos from work areas, your team and common questions. To get a quote, they can fill in name, e-mail, phone, subject and message in the contact form. The demo content is in Turkish.",
+      "Corporate clients ask for certificates and references, and the admin panel has a section for each. You update the services, the photos of your work, the team and the figures on the home page. You choose colours to match your uniforms or logo, and read incoming messages and form answers."
+    ],
+    "features": [
+      { "title": "An office is not a factory", "text": "The office page covers desks, windows, floors and shared areas, the factory page machinery, floors and ventilation. All six services have a page." },
+      { "title": "Meeting, plan, job, follow-up", "text": "Four steps on the services page show how you work, from the first meeting with the client to the follow-up once the job is done." },
+      { "title": "Insurance and products", "text": "The about page answers whether the work is insured and which cleaning products you use. You add questions of your own in the panel." },
+      { "title": "Photos from work areas", "text": "Pictures of your jobs appear on the home page and in the gallery, and each one opens in full size when clicked." },
+      { "title": "Service request form", "text": "The panel has a sample form that asks for the company name and the service. You can add questions such as floor area or how often you should come." },
+      { "title": "Certificates and references", "text": "Enter quality and hygiene certificates with a description and the companies you work for with their logos. Both sections can be hidden at any time." }
+    ],
+    "audience": ["Office cleaning companies", "Industrial cleaning companies", "Window and facade cleaners", "Disinfection firms"]
+  },
+  "tr": {
+    "lead": "Tesis yöneticilerine seslenen temizlik firması sitesi: her alan için ayrı hizmet, belgeleriniz, referanslarınız ve çalışma şekliniz bir arada.",
+    "about": [
+      "Ofis sahibi ya da fabrika müdürü alanına uygun hizmeti seçer: ofis ve plaza, fabrika, dış cephe camı, inşaat sonrası temizlik, dezenfeksiyon, zemin cilalama ve bakım. Çalışma alanlarından fotoğrafları, ekibinizi ve sık sorulan soruları görür. Teklif almak için iletişim formunda ad soyad, e-posta, telefon, konu ve mesaj bölümlerini doldurabilir.",
+      "Kurumsal müşteri belge ve referans sorar; yönetim panelinde ikisi için de ayrı bölüm vardır. Hizmetleri, iş fotoğraflarını, ekibi ve ana sayfadaki sayıları siz güncellersiniz. Renkleri iş kıyafetlerinize ya da logonuza göre seçer, gelen mesajları ve form yanıtlarını okursunuz."
+    ],
+    "features": [
+      { "title": "Ofis başka, fabrika başka", "text": "Ofis sayfası masa, cam, zemin ve ortak alanları, fabrika sayfası makine parkurunu, zemini ve havalandırmayı anlatır. Altı hizmetin de sayfası var." },
+      { "title": "Görüşme, plan, uygulama, takip", "text": "Hizmetler sayfasındaki dört adım nasıl çalıştığınızı gösterir: müşteriyle ilk görüşmeden iş bittikten sonraki takibe kadar." },
+      { "title": "Sigorta ve ürün soruları", "text": "İşin sigortalı olup olmadığı ve hangi temizlik ürünlerini kullandığınız kurumsal sayfasında yanıtlanır. Kendi sorularınızı panelden eklersiniz." },
+      { "title": "Çalışma alanlarından fotoğraflar", "text": "İşlerinizden kareler ana sayfada ve galeri sayfasında yer alır, tıklanan fotoğraf büyük açılır." },
+      { "title": "Hizmet talep formu", "text": "Panelde kurum adını ve istenen hizmeti soran örnek bir form bulunur. Metrekare ya da temizlik sıklığı gibi sorular ekleyebilirsiniz." },
+      { "title": "Belgeler ve referanslar", "text": "Kalite ve hijyen belgelerinizi açıklamasıyla, çalıştığınız firmaları logosuyla panele girersiniz. İki bölümü de istediğiniz zaman gizleyebilirsiniz." }
+    ],
+    "audience": ["Ofis temizlik firmaları", "Endüstriyel temizlik firmaları", "Cam ve dış cephe temizlikçileri", "Dezenfeksiyon firmaları"]
+  }
+}

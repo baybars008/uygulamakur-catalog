@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A hair transplant website that describes seven methods and a VIP package and names the method next to each guest comment.",
+    "about": [
+      "FUE, Sapphire FUE, DHI, unshaven, percutaneous, gold-tip and Icegraft have a page each. Guests read what makes a method different, whom it suits and how it goes, from the hair analysis and the hairline drawn together to washes and check-ups. Questions about pain, duration, work and shedding are answered openly. Whoever is ready fills in the appointment form with name, e-mail and phone and picks a method and a day.",
+      "In the admin panel you see appointment requests as a list with method and date. You rewrite the method pages, add new ones, fill the albums and enter your figures for guests, years and countries. Doctors and advisers, common questions and articles have screens of their own, and every text can be written in Turkish and in English."
+    ],
+    "features": [
+      { "title": "Differences in plain words", "text": "Sapphire tips or a pen, long hair that stays on, roots kept cool until they are placed: each page explains in a few lines what sets the method apart." },
+      { "title": "A package for guests from afar", "text": "The VIP page is meant for people who travel to you. In the sample it covers airport pick-up, two nights in a hotel and a personal adviser." },
+      { "title": "The months after the procedure", "text": "What matters beforehand, how do the first days go, when does the hair grow? The articles prepare guests for a process that takes patience." },
+      { "title": "Medical staff and adviser", "text": "Dermatologist, medical director, transplant specialist and patient adviser appear with photo and role, so guests know whom they will meet." },
+      { "title": "Comments by method", "text": "When you enter a comment in the panel, you write the method under the guest's name. Readers find the words of people who chose the method they have in mind." },
+      { "title": "New method, new choice in the form", "text": "Add a method in the panel with picture, text and search engine description, and it also turns up in the list of the appointment form." }
+    ],
+    "audience": ["Hair transplant centres", "Aesthetic clinics", "Clinics with guests from other cities or countries"]
+  },
+  "tr": {
+    "lead": "Yedi saç ekimi yöntemini ve VIP paketini ayrı ayrı anlatan, her misafir yorumunun yanına yöntemini yazan klinik sitesi.",
+    "about": [
+      "FUE, safir FUE, DHI, tıraşsız, perkütan, altın uçlu ve Icegraft yöntemlerinin kendi sayfası var. Misafir bir yöntemin farkını, kime uygun olduğunu ve saç analizinden birlikte çizilen saç çizgisine, yıkama ve kontrollere kadar nasıl ilerlediğini okur. Ağrı, süre, işe dönüş ve dökülme üzerine sorular açıkça yanıtlanır. Karar veren kişi randevu formuna ad, e-posta ve telefon yazar, yöntemi ve günü seçer.",
+      "Yönetim panelinde randevu isteklerini yöntem ve tarihle liste hâlinde görürsünüz. Yöntem sayfalarını yeniden yazar, yenilerini ekler, albümleri doldurur, misafir, yıl ve ülke sayılarınızı girersiniz. Doktorların ve danışmanların, sık sorulan soruların ve yazıların kendi ekranları var, her metin Türkçe ve İngilizce yazılabilir."
+    ],
+    "features": [
+      { "title": "Sade sözlerle farklar", "text": "Safir uç mu kalem mi, uzun kalan saçlar, yerleştirilene kadar soğukta bekletilen kökler: her sayfa yöntemi ötekilerden ayıran şeyi birkaç satırda anlatır." },
+      { "title": "Uzaktan gelenler için paket", "text": "VIP sayfası size başka şehirden gelen misafirlere seslenir. Örnekte havalimanında karşılama, iki gece otel ve özel danışman yazılı." },
+      { "title": "İşlemden sonraki aylar", "text": "Öncesinde nelere dikkat edilir, ilk günler nasıl geçer, saç ne zaman uzar? Yazılar misafiri sabır isteyen bir sürece hazırlar." },
+      { "title": "Sağlık ekibi ve danışman", "text": "Dermatoloji uzmanı, medikal direktör, saç ekim uzmanı ve hasta danışmanı fotoğraf ve göreviyle görünür, misafir kiminle görüşeceğini bilir." },
+      { "title": "Yöntemine göre yorumlar", "text": "Panele yorum girerken misafirin adının altına yöntemi yazarsınız. Okuyan kişi, aklındaki yöntemi seçmiş olanların sözlerini bulur." },
+      { "title": "Yeni yöntem formda da görünür", "text": "Panelden görseli, yazısı ve arama motoru açıklamasıyla bir yöntem eklediğinizde randevu formundaki listeye de girer." }
+    ],
+    "audience": ["Saç ekimi merkezleri", "Estetik klinikleri", "Şehir ya da yurt dışından misafir alan klinikler"]
+  }
+}

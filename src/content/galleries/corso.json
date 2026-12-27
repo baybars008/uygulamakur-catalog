@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "file": "en-home-890d1c67",
+      "kind": "desktop",
+      "caption": "Home page"
+    },
+    {
+      "file": "en-category-62e43897",
+      "kind": "desktop",
+      "caption": "Category page with filters"
+    },
+    {
+      "file": "en-detail-d9f962c1",
+      "kind": "desktop",
+      "caption": "Product page"
+    },
+    {
+      "file": "en-cart-488ab882",
+      "kind": "desktop",
+      "caption": "Shopping cart"
+    },
+    {
+      "file": "en-orders-98a6b53d",
+      "kind": "desktop",
+      "caption": "Orders in the admin panel"
+    },
+    {
+      "file": "en-items-698cf523",
+      "kind": "desktop",
+      "caption": "Products in the admin panel"
+    },
+    {
+      "file": "en-campaign-ef1f7679",
+      "kind": "desktop",
+      "caption": "Campaign settings in the panel"
+    },
+    {
+      "file": "en-p0-e2ac46ef",
+      "kind": "phone",
+      "caption": "Home page on a phone"
+    },
+    {
+      "file": "en-p1-c6fcd8b5",
+      "kind": "phone",
+      "caption": "Product page on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-home-d8e0ab35",
+      "kind": "desktop",
+      "caption": "Ana sayfa"
+    },
+    {
+      "file": "tr-category-58b9ffe9",
+      "kind": "desktop",
+      "caption": "Kategori sayfası ve süzgeçler"
+    },
+    {
+      "file": "tr-detail-9bd75ec3",
+      "kind": "desktop",
+      "caption": "Ürün sayfası"
+    },
+    {
+      "file": "tr-cart-2e75aacc",
+      "kind": "desktop",
+      "caption": "Sepet"
+    },
+    {
+      "file": "tr-orders-971d88a0",
+      "kind": "desktop",
+      "caption": "Panelde siparişler"
+    },
+    {
+      "file": "tr-items-44d05270",
+      "kind": "desktop",
+      "caption": "Panelde ürünler"
+    },
+    {
+      "file": "tr-campaign-a0cd1787",
+      "kind": "desktop",
+      "caption": "Panelde kampanya ayarları"
+    },
+    {
+      "file": "tr-p0-a78d3cb4",
+      "kind": "phone",
+      "caption": "Telefonda ana sayfa"
+    },
+    {
+      "file": "tr-p1-328c88d2",
+      "kind": "phone",
+      "caption": "Telefonda ürün sayfası"
+    }
+  ]
+}

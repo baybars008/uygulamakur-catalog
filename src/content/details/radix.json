@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Patients thinking about a hair transplant read about the methods, the operation and the days after it: a website for hair and aesthetics clinics.",
+    "about": [
+      "The DHI and FUE methods are described on separate pages. Beard and eyebrow transplants, medical aesthetics, plastic surgery and health tourism have pages of their own as well. The home page has a section for before and after photos, and the blog has a guide to care in the first days after a transplant. To ask for a hair analysis, visitors can enter name, e-mail, phone, subject and message in the contact form. The demo content is in Turkish.",
+      "Treatment pages, doctors, common questions and photos are updated by you in the admin panel. There is a certificates section for your licences and a separate screen for the figures on the home page. You switch off sections you do not use, read incoming messages and write your replies there."
+    ],
+    "features": [
+      { "title": "The difference between DHI and FUE", "text": "Each method has its own page: one plants the hair with a special pen and without channels, the other opens fine channels first. Patients come to the first consultation prepared." },
+      { "title": "Pain, duration and lasting results", "text": "The about page answers how long the operation takes, whether it hurts and whether the transplanted hair stays." },
+      { "title": "Patients from abroad", "text": "The health tourism page describes accommodation, transfers and interpreting. What the packages include is one of the common questions." },
+      { "title": "Which photos should appear?", "text": "You decide which pictures go into the before and after section of the home page, and the gallery page shows them all. You can also switch the section off." },
+      { "title": "Hair analysis form", "text": "The panel contains a sample form that asks for the degree of hair loss and the age. You write the options and read the answers on a separate screen." },
+      { "title": "Doctors and coordinators", "text": "In the panel you give every team member a photo, a title and social media links, and decide on the order." }
+    ],
+    "audience": ["Hair transplant centres", "Medical aesthetics clinics", "Plastic surgery practices"]
+  },
+  "tr": {
+    "lead": "Saç ekimi düşünen hasta yöntemleri, operasyonu ve sonrasındaki günleri burada okur: saç ekimi ve estetik klinikleri için bir site.",
+    "about": [
+      "DHI ve FUE yöntemleri ayrı sayfalarda anlatılır. Sakal ve kaş ekimi, medikal estetik, estetik cerrahi ve sağlık turizminin de kendi sayfaları vardır. Ana sayfada öncesi ve sonrası fotoğrafları için bir bölüm, blogda ekimden sonraki ilk günler için bakım rehberi vardır. Saç analizi isteyen ziyaretçi, iletişim formunda ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurabilir.",
+      "Tedavi sayfalarını, hekim kadrosunu, sık sorulan soruları ve fotoğrafları yönetim panelinden siz güncellersiniz. Ruhsat ve belgeleriniz için sertifikalar bölümü, ana sayfadaki sayılar için ayrı bir ekran vardır. Kullanmadığınız bölümleri kapatır, gelen mesajları okuyup yanıtınızı oradan yazarsınız."
+    ],
+    "features": [
+      { "title": "DHI ile FUE arasındaki fark", "text": "İki yöntemin de kendi sayfası var: biri özel kalemle, kanal açmadan yapılır, diğerinde ince kanallar açılır. Hasta ilk görüşmeye hazırlıklı gelir." },
+      { "title": "Ağrı, süre ve kalıcılık", "text": "Operasyonun ne kadar sürdüğü, acı hissedilip hissedilmediği ve ekilen saçın kalıcı olup olmadığı kurumsal sayfasında yanıtlanır." },
+      { "title": "Yurt dışından gelen hastalar", "text": "Sağlık turizmi sayfası konaklama, transfer ve tercümanlığı anlatır. Paketlerin neleri içerdiği de sık sorulan sorular arasındadır." },
+      { "title": "Hangi fotoğraflar görünsün?", "text": "Ana sayfadaki öncesi ve sonrası bölümüne girecek görselleri siz belirlersiniz, galeri sayfası hepsini gösterir. İsterseniz bölümü kapatırsınız." },
+      { "title": "Saç analizi formu", "text": "Panelde dökülme derecesini ve yaşı soran örnek bir form bulunur. Seçenekleri siz yazar, gelen yanıtları ayrı bir ekranda okursunuz." },
+      { "title": "Hekimler ve koordinatörler", "text": "Panelde her ekip üyesine fotoğraf, unvan ve sosyal medya bağlantısı ekler, sıralarını belirlersiniz." }
+    ],
+    "audience": ["Saç ekimi merkezleri", "Medikal estetik klinikleri", "Plastik cerrahi muayenehaneleri"]
+  }
+}

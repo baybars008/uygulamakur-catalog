@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Lorry, plane, ship or block train: a freight company website that explains all four to shippers and leads them on to a quote.",
+    "about": [
+      "The same load can travel in several ways, and the site explains each of them: part and full loads by road, express cargo by air, full and shared containers by sea, block trains by rail. Bonded storage and project cargo for oversized goods complete the list. The home page adds photos of completed shipments and room for figures such as tonnes delivered and vehicles in the fleet. A visitor with a load to send can fill in name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "You decide what the home page says. One screen in the admin panel holds the headings, short texts and button labels of its sections, another switches whole sections on or off. The people on the about page, the questions, the photos and the posts are edited in the same panel. Messages from the contact page are collected in a list there, with the newest shown on the first screen."
+    ],
+    "features": [
+      { "title": "Road, air, sea and rail side by side", "text": "Each way of transport has its own card and its own page. Sea freight covers containers and port work, rail freight is about block trains." },
+      { "title": "Bonded storage as a service", "text": "Goods sometimes have to wait before customs lets them go. Storage and stock management have a page beside the transport services." },
+      { "title": "Which countries, which loads?", "text": "The about page says which continents you serve and whether you take oversized loads. It also introduces the people in charge of operations and customs." },
+      { "title": "Tonnes, countries, vehicles", "text": "A band on the home page has room for the freight you have moved, the countries you reach, your fleet and your years in the trade." },
+      { "title": "A notice when the border is closed", "text": "Holidays, delays, a new route: you write a short notice in the panel, and it opens in a window over the home page until you switch it off." },
+      { "title": "What search engines show", "text": "For each service page you write the title and the short description meant for search results. A separate screen holds these settings for the whole site." }
+    ],
+    "audience": ["International freight companies", "Road haulage firms", "Freight forwarders"]
+  },
+  "tr": {
+    "lead": "Tır, uçak, gemi ya da blok tren: dört taşıma yolunu da yük sahibine anlatan ve onu teklif istemeye götüren nakliye firması sitesi.",
+    "about": [
+      "Aynı yük birkaç yoldan gidebilir, site de her birini anlatır: karayoluyla parsiyel ve komple yük, havayoluyla ekspres kargo, denizyoluyla tam ve parsiyel konteyner, demiryoluyla blok tren. Gümrüklü depolama ve gabari dışı yükler için proje taşımacılığı listeyi tamamlar. Ana sayfada tamamlanan sevkiyatların fotoğrafları ve taşınan ton, filodaki araç gibi rakamlar için yer var. Yükü olan ziyaretçi ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurabilir.",
+      "Ana sayfada ne yazacağına siz karar verirsiniz. Yönetim panelindeki bir ekran bölümlerin başlıklarını, kısa metinlerini ve düğme yazılarını toplar, bir başkası bölümleri açıp kapatır. Kurumsal sayfasındaki kişiler, sorular, fotoğraflar ve yazılar aynı panelden düzenlenir. İletişim sayfasından gelen mesajlar orada bir listede toplanır, en yenileri ilk ekranda görünür."
+    ],
+    "features": [
+      { "title": "Kara, hava, deniz ve demiryolu yan yana", "text": "Her taşıma yolunun kendi kartı ve kendi sayfası var. Denizyolu konteynerleri ve liman işlerini, demiryolu blok trenleri konu alır." },
+      { "title": "Gümrüklü depolama da bir hizmet", "text": "Mal bazen gümrükten çıkmadan önce beklemek zorundadır. Depolama ve stok yönetimi, taşıma hizmetlerinin yanında kendi sayfasında anlatılır." },
+      { "title": "Hangi ülkeler, hangi yükler?", "text": "Kurumsal sayfası hangi kıtalara çalıştığınızı ve gabari dışı yük alıp almadığınızı söyler. Operasyondan ve gümrükten sorumlu kişileri de tanıtır." },
+      { "title": "Ton, ülke, araç", "text": "Ana sayfadaki bir şeritte taşıdığınız yük, ulaştığınız ülkeler, filonuz ve meslekteki yıllarınız için yer var." },
+      { "title": "Sınır kapanınca bir duyuru", "text": "Tatil, gecikme, yeni bir hat: panelde kısa bir metin yazarsınız, siz kapatana kadar ana sayfanın üzerinde açılır duyuru olarak görünür." },
+      { "title": "Arama sonuçlarında görünen metin", "text": "Her hizmet sayfası için arama sonuçlarına yönelik başlığı ve kısa açıklamayı siz yazarsınız. Sitenin tamamı için arama motoru ayarları ayrı bir ekranda durur." }
+    ],
+    "audience": ["Uluslararası nakliye firmaları", "Karayolu taşımacıları", "Taşıma işleri organizatörleri"]
+  }
+}

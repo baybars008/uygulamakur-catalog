@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "file": "en-home-f465d086",
+      "kind": "desktop",
+      "caption": "Home page"
+    },
+    {
+      "file": "en-list-93f634c1",
+      "kind": "desktop",
+      "caption": "Property search with filters"
+    },
+    {
+      "file": "en-detail-b980775e",
+      "kind": "desktop",
+      "caption": "Property page"
+    },
+    {
+      "file": "en-blog-781d63dd",
+      "kind": "desktop",
+      "caption": "Blog"
+    },
+    {
+      "file": "en-panel-63c3c6f1",
+      "kind": "desktop",
+      "caption": "Admin panel"
+    },
+    {
+      "file": "en-items-84e04fd9",
+      "kind": "desktop",
+      "caption": "Listings in the admin panel"
+    },
+    {
+      "file": "en-edit-8d414fc2",
+      "kind": "desktop",
+      "caption": "Editing a listing in the panel"
+    },
+    {
+      "file": "en-p0-8dcb5b93",
+      "kind": "phone",
+      "caption": "Home page on a phone"
+    },
+    {
+      "file": "en-p1-ead0ba3c",
+      "kind": "phone",
+      "caption": "Property page on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-home-8cfa5d39",
+      "kind": "desktop",
+      "caption": "Ana sayfa"
+    },
+    {
+      "file": "tr-list-5b0c7b09",
+      "kind": "desktop",
+      "caption": "İlan arama ve süzgeçler"
+    },
+    {
+      "file": "tr-detail-ab8eb5c5",
+      "kind": "desktop",
+      "caption": "İlan sayfası"
+    },
+    {
+      "file": "tr-blog-6c8672f7",
+      "kind": "desktop",
+      "caption": "Blog"
+    },
+    {
+      "file": "tr-panel-fd936b26",
+      "kind": "desktop",
+      "caption": "Yönetim paneli"
+    },
+    {
+      "file": "tr-items-42bbd792",
+      "kind": "desktop",
+      "caption": "Panelde ilanlar"
+    },
+    {
+      "file": "tr-edit-b6681416",
+      "kind": "desktop",
+      "caption": "Panelde ilan düzenleme"
+    },
+    {
+      "file": "tr-p0-5b9af260",
+      "kind": "phone",
+      "caption": "Telefonda ana sayfa"
+    },
+    {
+      "file": "tr-p1-45823145",
+      "kind": "phone",
+      "caption": "Telefonda ilan sayfası"
+    }
+  ]
+}

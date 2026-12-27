@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Factories, freight, cyber risk: a website for agencies and brokers who insure companies, with a guide to the first steps after damage.",
+    "about": [
+      "Six kinds of business cover are explained one by one: industrial plants, freight and logistics, cyber risk, construction and assembly, directors' liability, and credit and receivables. The home page has an introduction to the agency, a section for references and the latest blog posts. Companies that want a risk analysis or a quote can complete the contact form, which asks for name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "In the admin panel you edit the policy pages, the posts, the team and the questions. Companies you work with go under references, your licences under certificates. The newsletter section lists the registered addresses, keeps your templates and has a screen for writing to everybody at once. An activity log shows which change was made in the panel and when."
+    ],
+    "features": [
+      { "title": "What does each policy cover?", "text": "Each of the six kinds of insurance has a page that says what it covers. When you start to sell a new one, you open its page in the panel." },
+      { "title": "The first hours after damage", "text": "A guide in the blog lists the steps in order: people's safety, photos and papers, telling the insurer. Clients know what to do before they ring you." },
+      { "title": "Questions from policyholders", "text": "How often should a policy be reviewed, who handles a claim, can offers be compared? The about page has the answers." },
+      { "title": "Risk analysis request form", "text": "A sample form with company name, contact person, sector and type of insurance is ready in the panel. You add and remove fields or make them compulsory." },
+      { "title": "Your agency in figures", "text": "The home page has room for figures such as managed risk, corporate clients and years of experience. You enter the numbers and icons in the panel." },
+      { "title": "Write when the rules change", "text": "The blog has categories for industry news, risk analysis and legislation. You enter the post, its summary and its publication date in the panel." }
+    ],
+    "audience": ["Insurance agencies", "Insurance brokers", "Corporate risk consultants"]
+  },
+  "tr": {
+    "lead": "Fabrika, yük, siber risk: şirketleri sigortalayan acente ve brokerler için, hasar anındaki ilk adımları da anlatan bir site.",
+    "about": [
+      "Şirketlere yönelik altı sigorta türü tek tek açıklanır: endüstriyel tesis, nakliyat ve lojistik, siber risk, inşaat ve montaj, yönetici sorumluluğu, kredi ve alacak sigortası. Ana sayfada acentenin tanıtımı, referanslar için bir bölüm ve son blog yazıları vardır. Risk analizi ya da teklif isteyen şirket iletişim formunu doldurabilir; form ad soyad, e-posta, telefon, konu ve mesaj sorar.",
+      "Yönetim panelinde poliçe sayfalarını, yazıları, ekibi ve soruları düzenlersiniz. Çalıştığınız kuruluşlar referanslara, yetki belgeleriniz sertifikalara girer. E-bülten bölümünde kayıtlı adresler, şablonlar ve herkese birden yazabileceğiniz bir ekran vardır. İşlem kayıtları panelde hangi değişikliğin ne zaman yapıldığını gösterir."
+    ],
+    "features": [
+      { "title": "Hangi sigorta neyi kapsar?", "text": "Altı sigorta türünün her biri, neyi kapsadığıyla birlikte ayrı sayfada anlatılır. Yeni bir ürün satmaya başladığınızda sayfasını panelden açarsınız." },
+      { "title": "Hasardan sonraki ilk saatler", "text": "Blogdaki rehber adımları sırasıyla yazar: can güvenliği, fotoğraf ve belgeler, sigortacıya bildirim. Müşteriniz sizi aramadan önce ne yapacağını okur." },
+      { "title": "Poliçe sahiplerinin soruları", "text": "Poliçe ne sıklıkla gözden geçirilmeli, hasar dosyasını kim takip eder, teklifler karşılaştırılabilir mi? Yanıtlar kurumsal sayfasında." },
+      { "title": "Risk analizi talep formu", "text": "Firma adı, yetkili kişi, sektör ve ilgilenilen sigortayı soran örnek form panelde hazırdır. Alan ekler, çıkarır ya da zorunlu yaparsınız." },
+      { "title": "Sayılarla acenteniz", "text": "Ana sayfada yönetilen risk, kurumsal müşteri ve deneyim yılı gibi bilgiler için yer var. Rakamları ve simgeleri panelden girersiniz." },
+      { "title": "Mevzuat değişince yazın", "text": "Blogda sektörel haberler, risk analizi ve hukuki mevzuat kategorileri vardır. Yazıyı, özetini ve yayın tarihini panelden girersiniz." }
+    ],
+    "audience": ["Sigorta acenteleri", "Sigorta brokerleri", "Kurumsal risk danışmanları"]
+  }
+}

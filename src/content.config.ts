@@ -27,8 +27,9 @@ const detailText = z.object({
 
 const details = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/details' }),
-  // setup: "sample" keeps nothing, "browser" keeps it on the visitor's device, "browser-ai" also asks an AI service.
-  schema: z.object({ setup: z.enum(['sample', 'browser', 'browser-ai']), en: detailText, tr: detailText }),
+  // setup: "sample" keeps nothing, "browser" keeps it on the visitor's device, "browser-ai" also asks an AI service,
+  // "website" is a website with an admin panel that can be looked at but not changed.
+  schema: z.object({ setup: z.enum(['sample', 'browser', 'browser-ai', 'website']), en: detailText, tr: detailText }),
 });
 
 // Pictures taken from the running demo in each language. The files are on the CDN, see src/pictures.ts.

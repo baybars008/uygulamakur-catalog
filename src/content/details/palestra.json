@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "For gyms and pilates studios: classes, trainers and a member's path from the first measurement to progress, all on one website.",
+    "about": [
+      "Six programmes are shown side by side on the home page: reformer pilates, personal training, fitness and strength, group classes, nutrition advice, and physiotherapy with medical exercise. The services page also shows how you work, from body analysis to regular measurements. After a look at the studio photos, anyone who wants to try a lesson can fill in the contact form with name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "In the admin panel you keep the programmes, trainers, studio photos and blog posts up to date. An announcement window is there for news such as a summer offer or a new class time. The figures on the home page, member reviews and common questions have separate screens, and incoming messages have a list."
+    ],
+    "features": [
+      { "title": "Reformer pilates and medical exercise", "text": "Every programme has its own page. The reformer page covers one-to-one and small group lessons, the medical exercise page covers training after an injury." },
+      { "title": "First the measurement, then the plan", "text": "Analysis and measurement, programming, training, follow-up: beginners see in advance what awaits them in the studio." },
+      { "title": "Doubts before the first lesson", "text": "Do I have to be flexible for pilates, can I freeze my membership, what is different about personal training? The about page answers all three." },
+      { "title": "Trial lesson form", "text": "The panel has a sample form that asks for the programme and the preferred day and time. When your programmes change, you update the options." },
+      { "title": "Introduce your trainers", "text": "The head trainer, the pilates instructor and the conditioning coach appear with their roles. You add photos and social media links in the panel." },
+      { "title": "Posts on exercise and food", "text": "The blog has categories for pilates and life, exercise and healthy eating. The sample post is about what reformer training does for posture." }
+    ],
+    "audience": ["Gyms", "Pilates studios", "Personal trainers"]
+  },
+  "tr": {
+    "lead": "Spor salonları ve pilates stüdyoları için: dersler, antrenörler ve bir üyenin ilk ölçümden gelişime uzanan yolu aynı sitede.",
+    "about": [
+      "Altı program ana sayfada yan yana durur: aletli reformer pilates, kişisel antrenör, fitness ve güç gelişimi, grup egzersizleri, beslenme danışmanlığı, fizyoterapi ve medikal egzersiz. Hizmetler sayfası, vücut analizinden düzenli ölçümlere kadar nasıl çalıştığınızı da gösterir. Stüdyo fotoğraflarına bakıp bir ders denemek isteyen kişi, iletişim formuna ad soyad, e-posta, telefon, konu ve mesajını yazabilir.",
+      "Programları, antrenörleri, stüdyo fotoğraflarını ve blog yazılarını yönetim panelinden güncel tutarsınız. Yaz kampanyası ya da yeni ders saati gibi haberler için açılır duyuru vardır. Ana sayfadaki sayılar, üye yorumları ve sık sorulan sorular ayrı ekranlarda, gelen mesajlar bir listede durur."
+    ],
+    "features": [
+      { "title": "Reformer pilates ve medikal egzersiz", "text": "Her programın kendi sayfası var. Reformer sayfası birebir ve mini grup derslerini, medikal egzersiz sayfası sakatlık sonrası çalışmaları anlatır." },
+      { "title": "Önce ölçüm, sonra program", "text": "Analiz ve ölçüm, programlama, antrenman, takip ve gelişim: yeni başlayan kişi stüdyoda onu neyin beklediğini önceden görür." },
+      { "title": "İlk dersten önceki sorular", "text": "Pilates için esnek olmak gerekir mi, üyelik dondurulabilir mi, birebir antrenmanın farkı ne? Üçü de kurumsal sayfasında yanıtlanır." },
+      { "title": "Deneme dersi formu", "text": "Panelde ilgilenilen programı, tercih edilen gün ve saati soran örnek bir form var. Programlarınız değişince seçenekleri siz yenilersiniz." },
+      { "title": "Antrenörlerinizi tanıtın", "text": "Baş antrenör, pilates eğitmeni ve kondisyoner görevleriyle yer alır. Fotoğraflarını ve sosyal medya bağlantılarını panelden eklersiniz." },
+      { "title": "Egzersiz ve beslenme yazıları", "text": "Blog; pilates ve yaşam, egzersiz rehberi, sağlıklı beslenme kategorilerine ayrılır. Örnek yazı reformer pilatesin duruşa etkisini anlatır." }
+    ],
+    "audience": ["Spor salonları", "Pilates stüdyoları", "Kişisel antrenörler"]
+  }
+}

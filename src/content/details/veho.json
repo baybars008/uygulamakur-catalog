@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Whether they are moving house or sending goods abroad, customers choose service and day in one form on this transport firm's website.",
+    "about": [
+      "The menu opens six ways of moving goods: road freight, warehousing, international shipping, home moving, parcel distribution and project cargo. Each page sums up the work in three steps, from the size of the load and the address to collection and delivery. In the enquiry form customers leave name, e-mail and phone and pick service and date. The home page adds comments, your team, a film and pictures of fleet, warehouses and ports.",
+      "The admin panel keeps enquiries apart from ordinary messages and shows service and date for each. You edit the transport services, write news for your industry, add photos to the albums and enter your figures for vehicles, countries and deliveries. New menu items and pages, for example about your permits, are created there too."
+    ],
+    "features": [
+      { "title": "Companies and households", "text": "A factory with project cargo and a family that is moving flat both find their page, because freight, storage and home moving are treated separately." },
+      { "title": "Papers, loads and packing", "text": "The industry pages explain which documents an export needs, when a part load is enough and how good packing prevents damage." },
+      { "title": "Price, damage, cold chain", "text": "How is the price worked out, what happens if goods are damaged, do you carry chilled goods? Shippers find the answers in one place." },
+      { "title": "Fleet, warehouses, ports", "text": "Three albums show what you work with. Pictures of a new lorry or a second warehouse go into the panel and appear in the album you choose." },
+      { "title": "Logos of firms you drive for", "text": "In the panel you add a logo with link and order, and it joins the row of references on the home page." },
+      { "title": "Contacts for each task", "text": "Fleet, operations and customs each have a responsible person in the sample. In the panel you enter name, position and photo of your own staff instead." }
+    ],
+    "audience": ["Haulage and logistics companies", "Removal firms", "Warehouse operators"]
+  },
+  "tr": {
+    "lead": "Evini taşıyan da yurt dışına yük gönderen de nakliye firmanızın sitesinde hizmeti ve günü aynı formdan seçer.",
+    "about": [
+      "Menü altı taşıma yolunu açar: karayolu, depolama, uluslararası taşımacılık, evden eve nakliyat, kargo dağıtımı ve proje taşımacılığı. Her sayfa işi üç adımda özetler, yükün ölçüsü ve adresinden başlar, alım ve teslimle biter. Müşteri bilgi formuna ad, e-posta ve telefon yazar, hizmeti ve tarihi seçer. Ana sayfada yorumlar, ekibiniz, bir film, filo, depo ve liman fotoğrafları da yer alır.",
+      "Yönetim paneli bilgi isteklerini olağan mesajlardan ayrı tutar, her birinde hizmeti ve tarihi gösterir. Taşıma hizmetlerini düzenler, sektörünüzle ilgili yazılar yazar, albümlere fotoğraf ekler, araç, ülke ve teslimat sayılarınızı girersiniz. Yeni menü başlıkları ve sayfalar, örneğin yetki belgeleriniz için, yine buradan açılır."
+    ],
+    "features": [
+      { "title": "Hem şirketler hem aileler", "text": "Proje yükü olan fabrika da evini taşıyan aile de kendi sayfasını bulur, çünkü yük taşıma, depolama ve ev taşıma ayrı ayrı anlatılır." },
+      { "title": "Evrak, yük ve ambalaj", "text": "Sektörel bilgiler bölümü ihracatta hangi belgelerin gerektiğini, parsiyel yükün ne zaman yettiğini ve doğru ambalajın hasarı nasıl önlediğini anlatır." },
+      { "title": "Fiyat, hasar, soğuk zincir", "text": "Fiyat nasıl hesaplanır, yük hasar görürse ne olur, soğuk zincir taşıyor musunuz? Yük sahibi yanıtları aynı yerde bulur." },
+      { "title": "Filo, depo, liman", "text": "Üç albüm neyle çalıştığınızı gösterir. Yeni aracın ya da ikinci deponun fotoğrafını panele yükler, istediğiniz albüme koyarsınız." },
+      { "title": "Çalıştığınız firmaların logoları", "text": "Panelde logoyu, bağlantısını ve sırasını girersiniz, ana sayfadaki referans sırasına eklenir." },
+      { "title": "Her işin sorumlusu", "text": "Örnekte filo, operasyon ve gümrük işlerinin birer sorumlusu var. Panelde onların yerine kendi çalışanlarınızın adını, görevini ve fotoğrafını girersiniz." }
+    ],
+    "audience": ["Nakliye ve lojistik firmaları", "Evden eve nakliyat firmaları", "Depo ve antrepo işletmeleri"]
+  }
+}

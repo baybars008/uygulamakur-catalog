@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Carpets, sofas, mattresses and blinds each get their own page on this cleaning firm's website, with answers on delivery and drying times.",
+    "about": [
+      "A customer usually has one thing in mind, a sofa or a stubborn stain, and finds the page for it here. There are six: antibacterial carpet washing, sofa cleaning, mattresses and bedding, roller and zebra blinds, stain removal, and fitted carpets cleaned on site. The about page says how soon a carpet comes back, when a sofa is dry again and whether the shampoo harms children or pets. Visitors who want a carpet collected can fill in name, e-mail, phone, subject and message on the contact page. The demo content is in Turkish.",
+      "From the admin panel you change the description, picture and order of every service, and you open a new page when you start washing something else. The questions and answers, your team and the texts of the home page are kept up to date in the same place. Messages and form answers from visitors are listed as soon as you open the panel."
+    ],
+    "features": [
+      { "title": "From carpets to blinds", "text": "Blinds are taken down, washed and put back, and fitted carpets are cleaned on the spot in offices and mosques. Short descriptions tell people what will happen to their things." },
+      { "title": "The journey of a carpet", "text": "The carpet page follows the piece from dusting through washing and rinsing to the drying room, then to packing and the way home." },
+      { "title": "A place for before and after", "text": "The home page has a photo section with this heading. The demo fills it with general cleaning pictures until you add photos of your own jobs." },
+      { "title": "Tips on mites and fabrics", "text": "Blog categories for health and hygiene, fabric care and cleaning tips are ready. The sample post is about dust mites in beds and sofas." },
+      { "title": "Square metres washed", "text": "A row on the home page has room for customers, square metres of carpet and years in the trade. You type your own figures into the panel." },
+      { "title": "Write to your regulars", "text": "Visitors can leave an e-mail address at the foot of every page. The panel keeps the list, holds prepared texts and has a screen for writing to everyone." }
+    ],
+    "audience": ["Carpet washing firms", "Upholstery and mattress cleaners", "Cleaning firms for homes and offices"]
+  },
+  "tr": {
+    "lead": "Yıkama firmanızın sitesinde halı, koltuk, yatak ve perdenin ayrı sayfası var, teslim ve kuruma süresi soruları baştan yanıtlanıyor.",
+    "about": [
+      "Müşterinin aklında çoğu zaman tek bir şey vardır, bir koltuk ya da inatçı bir leke. Burada onun sayfasını bulur. Altı sayfa var: antibakteriyel halı yıkama, koltuk ve kanepe, yatak ve ev tekstili, stor ve zebra perde, leke çıkarma, yerinde halıfleks yıkama. Kurumsal sayfası halının ne zaman döndüğünü, koltuğun ne kadar sürede kuruduğunu, şampuanın çocuklara ya da evcil hayvanlara zarar verip vermediğini yanıtlar. Halısının evden alınmasını isteyen ziyaretçi iletişim sayfasında ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurabilir.",
+      "Yönetim panelinden her hizmetin açıklamasını, görselini ve sırasını değiştirir, yeni bir ürünü yıkamaya başlayınca ona da sayfa açarsınız. Soru ve yanıtları, ekibinizi ve ana sayfa yazılarını aynı yerden güncel tutarsınız. Ziyaretçilerin mesajları ve form yanıtları, paneli açtığınız anda karşınızda listelenir."
+    ],
+    "features": [
+      { "title": "Halıdan perdeye", "text": "Perde sökülür, yıkanır, yerine takılır; halıfleks ofiste ya da camide yerinde temizlenir. Kısa açıklamalar müşteriye eşyasına ne yapılacağını söyler." },
+      { "title": "Bir halının yolculuğu", "text": "Halı yıkama sayfası halıyı toz almadan yıkamaya, durulamadan kurutma odasına, paketlemeden adrese dönüşe kadar izler." },
+      { "title": "Öncesi ve sonrası için yer", "text": "Ana sayfada bu başlığı taşıyan bir fotoğraf bölümü var. Demoda genel temizlik görselleri duruyor, yerlerine kendi işlerinizin fotoğraflarını koyarsınız." },
+      { "title": "Akarlar ve kumaşlar üzerine öneriler", "text": "Blogda sağlık ve hijyen, kumaş bakımı, temizlik ipuçları kategorileri hazır. Örnek yazı, yatak ve koltuktaki toz akarlarını konu alıyor." },
+      { "title": "Yıkadığınız metrekareler", "text": "Ana sayfadaki bir satırda müşteri sayısı, temizlenen halı ve deneyim yılı için yer var. Kendi rakamlarınızı panele yazarsınız." },
+      { "title": "Eski müşterilerinize yazın", "text": "Ziyaretçi her sayfanın altına e-posta adresini bırakabilir. Panel bu listeyi tutar, hazır metinleri saklar ve hepsine yazmak için bir ekran sunar." }
+    ],
+    "audience": ["Halı yıkama firmaları", "Koltuk ve yatak temizliği yapanlar", "Ev ve ofis temizlik firmaları"]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "References, certificates and client comments stand on the first page of this website for ventilation and cooling contractors.",
+    "about": [
+      "Plant managers find six fields of work: dust and smoke extraction, chillers, air handling units, VRF air conditioning, precise cooling for data centres and laboratories, and heat recovery. Names of clients, certificates and comments are on the home page. The about page explains why a chiller needs regular maintenance and what dust collection is for. The contact page asks for name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "References with logo and link, certificates with picture and explanation, and comments with name and position each have a screen of their own in the panel. A project request form is prepared there too: name, e-mail, phone, service category and project details. You also edit services, gallery, blog and team, and a list of the latest actions shows what was changed and when."
+    ],
+    "features": [
+      {
+        "title": "From the workshop to the server room",
+        "text": "Extracting dust at the source, fresh air for halls and constant temperature for system rooms are different jobs, and each has its own page."
+      },
+      {
+        "title": "Quality and environmental certificates",
+        "text": "The sample shows a quality, an environmental and a service certificate with short explanations. You put your own documents in their place."
+      },
+      {
+        "title": "What your clients say",
+        "text": "As an example, a factory manager and a facility manager comment on the work, each with name, position and company."
+      },
+      {
+        "title": "Energy use as a subject",
+        "text": "The blog is sorted into technical guides, energy efficiency and industry news. The sample post is about saving energy with chillers."
+      },
+      {
+        "title": "Project request in your own words",
+        "text": "Add questions to the form, for example floor area, number of rooms or a date for the visit, and choose the text on the button."
+      },
+      {
+        "title": "Logos of the plants you work for",
+        "text": "Enter name, logo and web address of each reference and take out old ones. While the list is empty, the site does not show this section."
+      }
+    ],
+    "audience": [
+      "Industrial ventilation firms",
+      "Cooling and chiller services",
+      "Air conditioning contractors",
+      "Building services engineers"
+    ]
+  },
+  "tr": {
+    "lead": "Referanslarınızı, kalite belgelerinizi ve müşteri yorumlarınızı daha ilk sayfada gösteren havalandırma ve soğutma firması sitesi.",
+    "about": [
+      "Tesis yöneticisi altı çalışma alanı bulur: toz ve duman emme, chiller grupları, klima santralleri, VRF klima, veri merkezi ve laboratuvarlar için hassas kontrollü klima, ısı geri kazanımı. Müşteri adları, belgeler ve yorumlar ana sayfadadır. Kurumsal sayfası chiller bakımının neden önemli olduğunu ve toz toplamanın ne işe yaradığını açıklar. İletişim sayfası ad, e-posta, telefon, konu ve mesaj sorar.",
+      "Yönetim panelinde logosu ve bağlantısıyla referanslar, görseli ve açıklamasıyla belgeler, ad ve unvanıyla yorumlar için ayrı ekranlar vardır. Proje talep formu da hazırdır: ad, e-posta, telefon, hizmet kategorisi ve proje ayrıntıları. Hizmetleri, galeriyi, blogu ve ekibi de siz düzenlersiniz. Son işlemler listesi neyin ne zaman değiştiğini gösterir."
+    ],
+    "features": [
+      {
+        "title": "İmalathaneden sistem odasına",
+        "text": "Tozu kaynağında emmek, tesise taze hava vermek ve sistem odasında sıcaklığı sabit tutmak ayrı işlerdir, her birinin kendi sayfası vardır."
+      },
+      {
+        "title": "Kalite ve çevre belgeleri",
+        "text": "Örnekte kalite, çevre ve hizmet yeterlilik belgeleri kısa açıklamalarıyla görünür. Yerlerine kendi belgelerinizi koyarsınız."
+      },
+      {
+        "title": "Müşterileriniz ne diyor",
+        "text": "Örnek olarak bir fabrika müdürü ve bir tesis yöneticisi yapılan işi değerlendirir, adları, unvanları ve firmaları da yazar."
+      },
+      {
+        "title": "Enerji tüketimi de bir konu",
+        "text": "Blog teknik rehberler, enerji verimliliği ve sektör haberleri olarak ayrılır. Örnek yazı chiller gruplarında enerji tasarrufunu anlatır."
+      },
+      {
+        "title": "Kendi sorularınızla proje talebi",
+        "text": "Forma alan ölçüsü, oda sayısı ya da keşif tarihi gibi sorular ekler, düğmenin üzerindeki yazıyı seçersiniz."
+      },
+      {
+        "title": "Çalıştığınız tesislerin logoları",
+        "text": "Her referansın adını, logosunu ve internet adresini girer, eskileri çıkarırsınız. Liste boşken sitede bu bölüm görünmez."
+      }
+    ],
+    "audience": [
+      "Endüstriyel havalandırma firmaları",
+      "Soğutma ve chiller servisleri",
+      "Klima ve iklimlendirme firmaları",
+      "Mekanik tesisat mühendisleri"
+    ]
+  }
+}

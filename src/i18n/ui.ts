@@ -64,6 +64,8 @@ export const ui: Record<Lang, Record<string, string>> = {
     setup_browser: 'The app works in your browser. What you enter stays on your own device.',
     'setup_browser-ai':
       'The app works in your browser. What you enter stays on your own device. AI features show sample results in the demo and work with your own key in daily use.',
+    setup_website:
+      'You can look around the website and its admin panel. The demo does not save changes and its forms send nothing.',
     picture_enlarge: 'Enlarge',
     picture_previous: 'Previous picture',
     picture_next: 'Next picture',
@@ -140,6 +142,8 @@ export const ui: Record<Lang, Record<string, string>> = {
     setup_browser: 'Uygulama tarayıcınızda çalışır. Girdiğiniz bilgiler kendi cihazınızda kalır.',
     'setup_browser-ai':
       'Uygulama tarayıcınızda çalışır. Girdiğiniz bilgiler kendi cihazınızda kalır. Yapay zekâ özellikleri demoda örnek sonuç gösterir, günlük kullanımda kendi anahtarınızla çalışır.',
+    setup_website:
+      'Siteyi ve yönetim panelini gezebilirsiniz. Demoda yaptığınız değişiklikler kaydedilmez, formlara yazdıklarınız hiçbir yere gönderilmez.',
     picture_enlarge: 'Büyüt',
     picture_previous: 'Önceki resim',
     picture_next: 'Sonraki resim',

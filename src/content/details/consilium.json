@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A website for consulting firms that shows managers what you advise on, who does the work and how a first talk turns into a plan.",
+    "about": [
+      "Companies find six fields of advice: strategic planning, finance, digital change, corporate management, human resources and risk. Each has its own page, and the services page shows the way from the first talk to planning, carrying out and follow-up. The about page presents the consultants and answers which sectors you cover. A first enquiry can be written into the contact form: name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "In the panel you edit the fields of advice, the consultants, the counters, the photos and the blog. There is a place for the logos of companies you have worked with and another for their comments, and both appear on the home page once you fill them. People who leave their e-mail address for your news are listed as well, and you can prepare one e-mail for all of them."
+    ],
+    "features": [
+      {
+        "title": "From the budget to the team",
+        "text": "Cost, budget and cash flow are on one page, hiring, performance and company culture on another. A manager finds the subject that presses most."
+      },
+      {
+        "title": "How a project runs",
+        "text": "Talk, planning, carrying out, follow-up: four short steps on the services page show clients what to expect."
+      },
+      {
+        "title": "Who sits at the table",
+        "text": "The sample presents a founding partner for strategy, a finance director and a consultant for digital change, each with a photo."
+      },
+      {
+        "title": "Articles on running a company",
+        "text": "The blog has categories for management strategy, digital trends, and economy and finance. The sample post is about trends in leadership."
+      },
+      {
+        "title": "Your own form for a first talk",
+        "text": "Put together fields for text, phone, number, date and lists, for example for sector, number of staff and a suitable day, and place the form on a page."
+      },
+      {
+        "title": "As plain as you like",
+        "text": "Blog, counters, references, e-bulletin and the line at the top each have a switch. A section you do not need disappears from the site."
+      }
+    ],
+    "audience": [
+      "Management consultants",
+      "Finance consultants",
+      "Digital change consultants",
+      "Independent business advisers"
+    ]
+  },
+  "tr": {
+    "lead": "Yöneticilere hangi konularda danışmanlık verdiğinizi, işi kimin yürüttüğünü ve ilk görüşmenin nasıl bir plana dönüştüğünü gösteren danışmanlık firması sitesi.",
+    "about": [
+      "Şirketler altı danışmanlık alanı bulur: stratejik planlama, finans, dijital dönüşüm, kurumsal yönetim, insan kaynakları ve risk. Her alanın kendi sayfası vardır, hizmetler sayfası da ilk görüşmeden planlamaya, uygulamaya ve takibe uzanan yolu gösterir. Kurumsal sayfası danışmanları tanıtır ve hangi sektörlerle çalıştığınızı yanıtlar. İlk talep iletişim formuna yazılabilir: ad, e-posta, telefon, konu ve mesaj.",
+      "Danışmanlık alanlarını, danışmanları, sayaçları, fotoğrafları ve blogu yönetim panelinden düzenlersiniz. Birlikte çalıştığınız şirketlerin logoları ve yorumları için ayrı yerler vardır, doldurduğunuzda ikisi de ana sayfada görünür. Haberlerinizi almak isteyenlerin e-posta adresleri de listelenir, hepsi için tek bir e-posta hazırlayabilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Bütçeden ekibe",
+        "text": "Maliyet, bütçe ve nakit akışı bir sayfada, işe alım, performans ve şirket kültürü başka bir sayfadadır. Yönetici, kendisini en çok zorlayan konuyu bulur."
+      },
+      {
+        "title": "Bir proje nasıl ilerler",
+        "text": "Görüşme, planlama, uygulama, takip: hizmetler sayfasındaki dört kısa adım müşteriye kendisini nelerin beklediğini gösterir."
+      },
+      {
+        "title": "Masada kim oturuyor",
+        "text": "Örnekte strateji alanında bir kurucu ortak, bir finans direktörü ve bir dijital dönüşüm danışmanı fotoğraflarıyla tanıtılır."
+      },
+      {
+        "title": "Şirket yönetimi üzerine yazılar",
+        "text": "Blogda yönetim stratejileri, dijital trendler, ekonomi ve finans kategorileri vardır. Örnek yazı liderlik trendlerini ele alır."
+      },
+      {
+        "title": "İlk görüşme için size özel form",
+        "text": "Metin, telefon, sayı, tarih ve liste alanlarını bir araya getirirsiniz, örneğin sektör, çalışan sayısı ve uygun gün. Hazırladığınız formu bir sayfaya yerleştirirsiniz."
+      },
+      {
+        "title": "İstediğiniz kadar sade",
+        "text": "Blog, sayaçlar, referanslar, e-bülten ve en üstteki satır için birer açma kapama düğmesi vardır. Gerekmeyen bölüm siteden kalkar."
+      }
+    ],
+    "audience": [
+      "Yönetim danışmanları",
+      "Finans danışmanları",
+      "Dijital dönüşüm danışmanları",
+      "Bağımsız iş danışmanları"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A law office website that sorts your work by field of law, introduces each lawyer by name and leaves room for your articles.",
+    "about": [
+      "A client who opens the site first sees the fields you work in: company, commercial, real estate, IT and employment law, and strategic consultancy. Each field opens on its own page with a picture, a description and a button that leads to your contact details. The about page lists your lawyers with title and field, then answers questions about ongoing advice and cases abroad. Anyone with a legal matter can fill in name, e-mail, phone, subject and message on the contact page. The demo content is in Turkish.",
+      "In the admin panel you rewrite the text of a field of law, add a new one, change the order or take one off the site for a while. The team, the questions and answers, the blog posts and the gallery have screens of their own. The latest contact messages and form answers are side by side on the first screen, so you see at a glance who has written."
+    ],
+    "features": [
+      { "title": "A page for each field of law", "text": "Company law covers formations, mergers and general meetings, IT law covers data protection, and employment law covers relations between staff and employer. You put your own fields in their place." },
+      { "title": "Your lawyers and what they do", "text": "The about page gives the name, title and field of every lawyer. A client can see who deals with commercial law and who with data protection." },
+      { "title": "Articles and news on legislation", "text": "The blog has categories for legal articles, a company bulletin and news on legislation. Visitors search the posts or pick a category." },
+      { "title": "Questions settled before the first call", "text": "Do you advise companies all year round, do you act in cases abroad? The answers are on the about page, and you add more of your own." },
+      { "title": "Your own form for first enquiries", "text": "Decide what you want to know about a matter before the first meeting. You put the form together in the panel and read the answers there." },
+      { "title": "Hide what does not suit a law office", "text": "Client reviews, references or the numbers on the home page are not for every firm. One screen in the panel switches each of these parts on or off." }
+    ],
+    "audience": ["Law offices", "Lawyers working on their own", "Law firms that advise companies"]
+  },
+  "tr": {
+    "lead": "Çalışmalarınızı hukuk dallarına göre ayıran, avukatlarınızı adıyla tanıtan ve makalelerinize yer açan hukuk bürosu sitesi.",
+    "about": [
+      "Siteyi açan müvekkil önce çalıştığınız alanları görür: şirketler, ticaret, gayrimenkul, bilişim ve iş hukuku ile stratejik danışmanlık. Her alan görseli, açıklaması ve iletişim bilgilerinize götüren düğmesiyle kendi sayfasında açılır. Kurumsal sayfasında avukatlarınız unvanı ve alanıyla sıralanır, sürekli danışmanlık ve yurt dışı davalarla ilgili sorular yanıtlanır. Hukuki bir konusu olan kişi iletişim sayfasında ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurabilir.",
+      "Yönetim panelinde bir hukuk dalının yazısını değiştirir, yenisini ekler, sırasını belirler ya da bir süreliğine yayından kaldırırsınız. Ekip, soru ve yanıtlar, blog yazıları ve galeri için ayrı ekranlar var. Son iletişim mesajları ile form yanıtları ilk ekranda yan yana durur, kimin yazdığını bir bakışta görürsünüz."
+    ],
+    "features": [
+      { "title": "Her hukuk dalına ayrı sayfa", "text": "Şirketler hukuku kuruluş, birleşme ve genel kurulu, bilişim hukuku KVKK uyumunu, iş hukuku işçi ve işveren ilişkilerini anlatır. Yerlerine kendi alanlarınızı koyarsınız." },
+      { "title": "Avukatlarınız ve alanları", "text": "Kurumsal sayfasında her avukatın adı, unvanı ve alanı yazar. Müvekkil, ticaret hukukuna kimin, KVKK konularına kimin baktığını görür." },
+      { "title": "Makaleler ve mevzuat haberleri", "text": "Blogda hukuki makaleler, kurumsal bülten ve mevzuat haberleri için kategoriler var. Ziyaretçi yazılarda arama yapar ya da bir kategori seçer." },
+      { "title": "İlk telefondan önce yanıtlanan sorular", "text": "Şirketlere yıl boyu danışmanlık veriyor musunuz, yurt dışındaki davalara bakıyor musunuz? Yanıtlar kurumsal sayfasında durur, yenilerini siz eklersiniz." },
+      { "title": "İlk başvuru için kendi formunuz", "text": "İlk görüşmeden önce konu hakkında neyi bilmek istediğinize karar verin. Formu panelde hazırlar, yanıtları yine orada okursunuz." },
+      { "title": "Büronuza uymayanı gizleyin", "text": "Müvekkil yorumları, referanslar ya da ana sayfadaki sayılar her büroya göre değildir. Paneldeki tek bir ekran bu bölümleri açıp kapatır." }
+    ],
+    "audience": ["Hukuk büroları", "Serbest çalışan avukatlar", "Şirketlere danışmanlık veren hukuk ofisleri"]
+  }
+}

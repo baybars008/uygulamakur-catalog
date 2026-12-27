@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A spa website with a page for each of more than twenty massages and treatments, so guests can find the one that suits them.",
+    "about": [
+      "Classic Swedish, hot stone, Thai and sports massage, lymphatic drainage, prenatal massage, skin care: the long list of treatments is the heart of this site. Each page says what a treatment does, whom it suits and how a session goes, from the short talk beforehand to the herbal tea at the end. Guests who want an offer write name, e-mail and subject, pick a treatment from the full list and add a message.",
+      "In the admin panel every treatment has a title, an icon, a short and a long text, a picture and a place in the order. You add new ones and hide those you are not offering for the moment. Highlights, comments, therapists and the figures on the home page are kept there too, and offer requests have their own list, separate from contact messages."
+    ],
+    "features": [
+      { "title": "Which massage is right for me?", "text": "One article helps guests choose, another shows a short neck massage to do at home, a third says what to mind before and after a session." },
+      { "title": "A session, step by step", "text": "Talk about sensitive areas, choose oil and music together, rest with a herbal tea: people who have never had a massage know what to expect." },
+      { "title": "Oils, quiet rooms, gift cards", "text": "Four short highlights stand below the large pictures. They speak of natural oils, a break from daily life, your therapists and the gift card." },
+      { "title": "Small questions before the visit", "text": "Are towel and bathrobe provided, how long does a session last, can I move my appointment? Guests can settle these points without a phone call." },
+      { "title": "Therapists by speciality", "text": "Massage, sports massage and skin care each have a specialist in the sample. In the panel you enter your own people with photo and speciality." },
+      { "title": "Albums that set the mood", "text": "Massage rooms, facial care, oils and rituals are the three sample albums. You exchange pictures and covers in the panel or open further albums." }
+    ],
+    "audience": ["Spa and massage centres", "Hotel spas", "Skin care and relaxation studios"]
+  },
+  "tr": {
+    "lead": "Yirmiden fazla masaj ve bakımın her birine sayfa açan, misafirin kendine uygun olanı bulmasını sağlayan spa ve masaj salonu sitesi.",
+    "about": [
+      "Klasik İsveç, sıcak taş, Thai ve sporcu masajı, lenf drenajı, hamilelere özel prenatal masaj, cilt bakımı: sitenin kalbi bu uzun bakım listesidir. Her sayfa bakımın ne işe yaradığını, kime uygun olduğunu ve seansın kısa görüşmeden sondaki bitki çayına kadar nasıl geçtiğini söyler. Teklif isteyen misafir adını, e-postasını ve konuyu yazar, tam listeden bakımını seçer, mesajını ekler.",
+      "Yönetim panelinde her bakımın başlığı, simgesi, kısa ve uzun yazısı, görseli ve sırası var. Yenilerini ekler, bir süre sunmayacaklarınızı gizlersiniz. Öne çıkan maddeler, yorumlar, terapistler ve ana sayfadaki sayılar da burada durur. Fiyat teklifi isteyenlerin yazdıkları kendi listesinde durur, öteki mesajlara karışmaz."
+    ],
+    "features": [
+      { "title": "Bana hangi masaj uygun?", "text": "Bir yazı misafirin seçim yapmasına yardım eder, biri evde yapılabilecek kısa bir boyun masajını gösterir, biri de seans öncesinde ve sonrasında nelere dikkat edileceğini söyler." },
+      { "title": "Adım adım bir seans", "text": "Hassas bölgeler konuşulur, yağ ve müzik birlikte seçilir, bitki çayıyla dinlenilir: hiç masaj yaptırmamış kişi neyle karşılaşacağını bilir." },
+      { "title": "Yağlar, sessiz odalar, hediye kartı", "text": "Büyük görsellerin altında dört kısa madde durur: doğal yağlar, günlük koşturmaya bir mola, terapistleriniz ve hediye kartı." },
+      { "title": "Gelmeden önceki küçük sorular", "text": "Havlu ve bornoz veriliyor mu, bir seans ne kadar sürer, randevumu değiştirebilir miyim? Misafir bunları telefon açmadan öğrenir." },
+      { "title": "Uzmanlığına göre terapistler", "text": "Örnekte masajın, sporcu masajının ve cilt bakımının birer uzmanı var. Panele kendi çalışanlarınızı fotoğrafı ve uzmanlığıyla girersiniz." },
+      { "title": "Ortamı yansıtan albümler", "text": "Masaj odaları, yüz ve cilt bakımı, yağlar ve ritüeller üç örnek albümdür. Fotoğrafları ve kapakları panelden değiştirir ya da yeni albüm açarsınız." }
+    ],
+    "audience": ["Spa ve masaj salonları", "Otellerin spa bölümleri", "Cilt bakımı ve dinlenme merkezleri"]
+  }
+}

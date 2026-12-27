@@ -1,0 +1,79 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A website for architecture and interior design offices that puts your projects first, with an admin panel for its texts and pictures.",
+    "about": [
+      "Visitors see your fields of work on the first page, from housing design to interior design, urban design and project management. Each field has its own page, and the services page explains in four steps how you work with a client. The about page has room for your mission, your team and answers to common questions, and the contact form asks for name, e-mail, phone and subject. The demo content is in Turkish.",
+      "In the admin panel you change the services, pages, blog posts, gallery, references and team members on your own. You choose the colours, switch whole sections of the site on and off and edit the texts of the home page. Messages and form answers are listed in one place, next to the addresses that signed up for your news."
+    ],
+    "features": [
+      {
+        "title": "A page for every service",
+        "text": "Housing, commercial spaces and offices, interior design, sustainable architecture, urban design and project management each have a page. You add your own in the panel."
+      },
+      {
+        "title": "How you work, step by step",
+        "text": "The services page shows the path from the first meeting to planning, building and follow-up, so clients know what to expect before they call."
+      },
+      {
+        "title": "Portfolio and photo gallery",
+        "text": "Selected projects stand on the home page and the gallery page collects the pictures of finished places."
+      },
+      {
+        "title": "Blog with categories",
+        "text": "Write about trends, decoration ideas or sustainable building. Visitors search the posts and filter them by category."
+      },
+      {
+        "title": "Colours and sections under your control",
+        "text": "The panel has its own screens for colours and look, for the pictures of the site and for the sections you want to show or hide."
+      },
+      {
+        "title": "Your own forms",
+        "text": "Create a form with the questions you want to ask, for example for a first project meeting, and read the answers in the panel."
+      }
+    ],
+    "audience": [
+      "Architecture offices",
+      "Interior designers",
+      "Renovation and decoration firms"
+    ]
+  },
+  "tr": {
+    "lead": "Mimarlık ve iç mimarlık ofisleri için projelerinizi öne çıkaran, yazılarını ve görsellerini panelden değiştirdiğiniz web sitesi.",
+    "about": [
+      "Ziyaretçi ilk sayfada çalışma alanlarınızı görür: konut tasarımı, ticari mekânlar ve ofisler, iç mimari, kentsel tasarım, proje yönetimi. Her alanın kendi sayfası vardır, hizmetler sayfası ise müşteriyle nasıl çalıştığınızı dört adımda anlatır. Kurumsal sayfasında misyonunuz, ekibiniz ve sık sorulan sorular yer alır. İletişim formu ad, e-posta, telefon ve konu sorar.",
+      "Yönetim panelinden hizmetleri, sayfaları, blog yazılarını, galeriyi, referansları ve ekip üyelerini kendiniz değiştirirsiniz. Sitenin renklerini seçer, istediğiniz bölümü açıp kapatır, ana sayfa yazılarını düzenlersiniz. Gelen mesajlar ve form yanıtları, bülteninize kaydolan adreslerle birlikte tek yerde listelenir."
+    ],
+    "features": [
+      {
+        "title": "Her hizmete ayrı sayfa",
+        "text": "Konut, ticari mekân ve ofis, iç mimari, sürdürülebilir mimari, kentsel tasarım ve proje yönetiminin ayrı sayfaları var. Kendi hizmetlerinizi panelden eklersiniz."
+      },
+      {
+        "title": "Adım adım çalışma şekliniz",
+        "text": "Hizmetler sayfası ilk görüşmeden planlamaya, uygulamadan takibe kadar süreci gösterir. Müşteri aramadan önce ne olacağını bilir."
+      },
+      {
+        "title": "Projeler ve fotoğraf galerisi",
+        "text": "Seçtiğiniz projeler ana sayfada durur, galeri sayfası biten mekânların fotoğraflarını bir araya getirir."
+      },
+      {
+        "title": "Kategorili blog",
+        "text": "Mimari trendler, dekorasyon fikirleri ya da sürdürülebilir yapılar üzerine yazın. Ziyaretçi yazılarda arama yapar, kategoriye göre süzer."
+      },
+      {
+        "title": "Renkler ve bölümler sizin elinizde",
+        "text": "Panelde renk ve görünüm, site görselleri ve göstermek ya da gizlemek istediğiniz bölümler için ayrı ekranlar var."
+      },
+      {
+        "title": "Kendi formlarınız",
+        "text": "Sormak istediğiniz sorularla form oluşturun, örneğin ilk proje görüşmesi için. Yanıtları panelden okuyun."
+      }
+    ],
+    "audience": [
+      "Mimarlık ofisleri",
+      "İç mimarlar",
+      "Tadilat ve dekorasyon firmaları"
+    ]
+  }
+}

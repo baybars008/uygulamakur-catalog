@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "From a light steel villa to a canteen on a building site, this website shows buyers every type of prefabricated building you make.",
+    "about": [
+      "Families, contractors and factory owners look for different things, and each of them finds the right page: light steel villas, prefabricated houses, tiny houses and modular homes, site buildings and containers, industrial steel halls, prefabricated offices. On the about page they read how long a steel house lasts and whether it needs planning permission. Photos of finished buildings, certificates, references and reviews fill the home page. The contact page has a form for name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "A new model, a finished hall, a campaign for the spring: the admin panel has a place for each. The model becomes a service page with picture and description, the hall goes into the gallery, the campaign into a window over the home page. Certificates, references and reviews are entered there as well, and so are numbers such as completed projects and export countries."
+    ],
+    "features": [
+      { "title": "Homes here, steel halls there", "text": "A family reads about villas, prefabricated houses and tiny houses. A factory owner goes straight to steel halls with a wide span for storage or production." },
+      { "title": "Dormitory, canteen, site office", "text": "One page is meant for construction and mining companies that need somewhere for their workers to sleep, eat and do the paperwork." },
+      { "title": "Planning permission and lifespan", "text": "The sample questions deal with both. They are on the about page, below the introduction of your engineer, architect and installation manager." },
+      { "title": "Earthquakes as a blog topic", "text": "The sample post explains how a light steel house behaves in an earthquake. Categories for steel building technology and for cost questions wait for your posts." },
+      { "title": "Campaign window with a button", "text": "In the demo a campaign for site visits and architectural drawings opens over the home page. You decide in the panel what it says and when it goes." },
+      { "title": "Large pictures at the top", "text": "Two pictures take turns there, one for villas and one for prefabricated houses, each with a heading and a button. You exchange them in the panel." }
+    ],
+    "audience": ["Builders of light steel houses", "Makers of prefabricated buildings", "Suppliers of containers and site buildings", "Steel hall contractors"]
+  },
+  "tr": {
+    "lead": "Hafif çelik villadan şantiye yemekhanesine kadar, ürettiğiniz her prefabrik yapı türü alıcıya bu sitede kendi sayfasıyla anlatılır.",
+    "about": [
+      "Aileler, müteahhitler ve fabrika sahipleri farklı şeyler arar, her biri kendine uygun sayfayı bulur: hafif çelik villalar, prefabrik konutlar, tiny house ve modüler evler, şantiye yapıları ve konteyner, endüstriyel çelik hangarlar, prefabrik ofisler. Kurumsal sayfasında çelik evin ömrünü ve imar izni gerekip gerekmediğini okurlar. Ana sayfayı biten yapıların fotoğrafları, belgeler, referanslar ve yorumlar doldurur. İletişim sayfasında ad soyad, e-posta, telefon, konu ve mesaj için bir form bulunur.",
+      "Yeni bir model, biten bir hangar, bahar için bir kampanya: yönetim panelinde her birinin yeri var. Model, görseli ve açıklamasıyla hizmet sayfası olur, hangar galeriye, kampanya ana sayfanın üzerindeki açılır duyuruya girer. Belgeler, referanslar, yorumlar ve tamamlanan proje, ihracat ülkesi gibi sayılar da oradan girilir."
+    ],
+    "features": [
+      { "title": "Evler bir yanda, hangarlar bir yanda", "text": "Ev arayan aile villaların, prefabrik evlerin ve tiny house'un sayfalarına bakar. Fabrika sahibi doğrudan depo ve üretim için geniş açıklıklı çelik hangarlara gider." },
+      { "title": "Yatakhane, yemekhane, şantiye ofisi", "text": "Bir sayfa, işçilerine yatacak, yemek yiyecek ve evrak işlerini yürütecek yer arayan inşaat ve maden firmalarına ayrılmış." },
+      { "title": "İmar izni ve yapı ömrü", "text": "Örnek sorular ikisini de ele alıyor. Kurumsal sayfasında, mühendisinizi, mimarınızı ve montaj müdürünüzü tanıtan bölümün altındalar." },
+      { "title": "Blogda deprem konusu", "text": "Örnek yazı, hafif çelik evin depremde nasıl davrandığını anlatıyor. Çelik yapı teknolojileri ve maliyet soruları için açılmış kategoriler yazılarınızı bekliyor." },
+      { "title": "Düğmeli kampanya duyurusu", "text": "Demoda arsa keşfi ve mimari çizim için bir kampanya ana sayfanın üzerinde açılıyor. Ne yazacağına ve ne zaman kalkacağına panelden siz karar verirsiniz." },
+      { "title": "En üstte büyük görseller", "text": "Biri villa, biri prefabrik ev için iki kayan görsel, başlığı ve düğmesiyle sırayla görünür. Yerlerine yenilerini panelden koyarsınız." }
+    ],
+    "audience": ["Hafif çelik ev yapan firmalar", "Prefabrik yapı üreticileri", "Konteyner ve şantiye yapısı satanlar", "Çelik hangar yapan firmalar"]
+  }
+}

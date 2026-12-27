@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Crane hire, forklifts by the day and loads too big for an ordinary lorry, all on one website for heavy transport and lifting firms.",
+    "about": [
+      "A site manager who needs a crane and a factory that is moving to new premises both find their page here: heavy and project transport, mobile and crawler cranes, forklift hire, aerial platforms, low loader transport, installation and factory moves. The home page opens with two large pictures and goes on to the industries you work for, photos of big jobs, certificates and reviews. For a quote, visitors can fill in name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "When a big job is done, you tell its story from the admin panel: a photo in the right gallery category, a caption, perhaps a post for the blog. A new machine gets a service page, a renewed certificate replaces the old one, a new client joins the references. Your figures for projects and vehicles and the texts of the home page are changed there too, and the panel lists the messages that visitors leave."
+    ],
+    "features": [
+      { "title": "Hire by the day, week or month", "text": "Forklifts are offered for all three. A sample question on the about page explains what a hire depends on: tonnage, duration, operator and distance." },
+      { "title": "Route, escort and permits", "text": "The page on heavy transport also names the work around the load: studying the route, the escort vehicle and the official permits." },
+      { "title": "Photos sorted by kind of job", "text": "Visitors filter the gallery by heavy transport, crane work or forklifts and platforms. Captions tell them what they see, such as the assembly of a tower crane." },
+      { "title": "Safety on paper", "text": "Quality, safety at work, inspection of lifting equipment: the home page has a section for such certificates, and you keep it up to date in the panel." },
+      { "title": "Clients by industry", "text": "In the demo, the row of references shows steel works and power stations. You enter the firms you have worked for in the panel." },
+      { "title": "Technical topics for site managers", "text": "The sample post explains why a route has to be studied before an oversized load sets off. Categories for safety and for technical knowledge are ready too." }
+    ],
+    "audience": ["Heavy transport firms", "Crane hire companies", "Forklift and platform hire", "Firms that move factories and machines"]
+  },
+  "tr": {
+    "lead": "Kiralık vinç, günlük forklift, normal tıra sığmayan yükler: ağır nakliyat ve vinç firmasının bütün işleri aynı sitede yan yana.",
+    "about": [
+      "Vinç arayan şantiye şefi de, taşınan bir fabrika da kendi sayfasını burada bulur: ağır nakliyat ve proje taşımacılığı, mobil ve paletli vinç, forklift kiralama, manlift ve platform, lowbed, endüstriyel montaj ve fabrika taşıma. Ana sayfa iki büyük kayan görselle açılır, çalıştığınız sektörler, büyük işlerden fotoğraflar, belgeler ve yorumlarla sürer. Teklif isteyen ziyaretçi ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurabilir.",
+      "Büyük bir iş bitince onu yönetim panelinden anlatırsınız: doğru galeri kategorisine bir fotoğraf, altına bir açıklama, belki bir de blog yazısı. Yeni makineye hizmet sayfası açılır, yenilenen belge eskisinin yerine geçer, yeni müşteri referanslara eklenir. Proje ve araç sayılarınız ile ana sayfa yazıları da oradan değişir, ziyaretçilerin bıraktığı mesajları panel listeler."
+    ],
+    "features": [
+      { "title": "Günlük, haftalık ya da aylık", "text": "Forkliftler üç süre için de sunulur. Kurumsal sayfasındaki bir örnek soru, kiralamanın neye bağlı olduğunu açıklar: tonaj, süre, operatör ve mesafe." },
+      { "title": "Yol analizi, eskort, izinler", "text": "Ağır nakliyat sayfası yükün etrafındaki işleri de sayar: güzergahın incelenmesi, eskort aracı ve resmi izinler." },
+      { "title": "İşin türüne göre fotoğraflar", "text": "Ziyaretçi galeriyi ağır nakliye, vinç operasyonları ya da forklift ve manlift diye süzer. Açıklamalar ne gördüğünü söyler, örneğin kule vinç montajı." },
+      { "title": "Güvenliğin belgesi", "text": "Kalite, iş güvenliği, kaldırma ekipmanı muayenesi: ana sayfada bu belgeler için bir bölüm var, panelden güncel tutarsınız." },
+      { "title": "Sektör sektör referanslar", "text": "Demoda referans satırında demir çelik fabrikaları ve enerji santralleri duruyor. Çalıştığınız firmaları panelden siz girersiniz." },
+      { "title": "Şantiye şefine teknik konular", "text": "Örnek yazı, gabari dışı yük yola çıkmadan önce güzergahın neden incelendiğini anlatıyor. Güvenlik ve teknik bilgiler için de kategoriler hazır." }
+    ],
+    "audience": ["Ağır nakliyat firmaları", "Vinç kiralama şirketleri", "Forklift ve platform kiralayanlar", "Fabrika ve makine taşıyan firmalar"]
+  }
+}

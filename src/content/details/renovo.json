@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Factories with waste to hand over see which kinds you take, how you transport them and which licences you hold: a website for recycling firms.",
+    "about": [
+      "Each kind of waste has its own page: industrial waste, scrap metal (iron, copper, aluminium, brass), plastics and packaging, electronic devices, hazardous waste and old cables. The about page answers for which waste you hold a licence and how loads are transported. Photos of plants and daily work fill the gallery. Businesses can enter name, e-mail, phone, subject and message in the contact form. The demo content is in Turkish.",
+      "The quote form in the panel asks what somebody who collects waste needs to know: firm, contact person, e-mail, phone, kind of waste, estimated amount in tonnes and details. You place it where it fits. Kinds of waste, photos, certificates, counters, blog and questions are edited in the panel as well, and opening pictures with a button can be added at the top of the home page."
+    ],
+    "features": [
+      {
+        "title": "Copper and plastic from old cables",
+        "text": "The page on cables explains how scrap cable is separated into copper and plastic. A contact button for people with a load to hand over is beside it."
+      },
+      {
+        "title": "Hazardous waste on the road",
+        "text": "This transport is described separately: licensed vehicles, the rules for dangerous goods and the tracking of each load."
+      },
+      {
+        "title": "Computers and old servers",
+        "text": "The page on electronic waste also mentions the destruction of hardware, for firms that have to protect their data."
+      },
+      {
+        "title": "The rules, explained in the blog",
+        "text": "Environment, waste law and recycling technology are ready as categories. The sample post explains what the zero waste rules ask of a business."
+      },
+      {
+        "title": "Kind of waste and tonnes",
+        "text": "The quote form offers metal, plastic and packaging, industrial and electronic waste to choose from. You add further kinds and questions yourself."
+      },
+      {
+        "title": "Licences on show",
+        "text": "Enter your licences and certificates with name, explanation and picture. The home page shows them after the first entry."
+      }
+    ],
+    "audience": [
+      "Recycling companies",
+      "Scrap metal dealers",
+      "Waste management firms",
+      "Waste transport firms"
+    ]
+  },
+  "tr": {
+    "lead": "Elinde atık olan fabrikaya hangi türleri aldığınızı, nasıl taşıdığınızı ve hangi lisanslara sahip olduğunuzu anlatan geri dönüşüm firması sitesi.",
+    "about": [
+      "Her atık türünün kendi sayfası vardır: endüstriyel atık, metal hurda (demir, bakır, alüminyum, pirinç), plastik ve ambalaj, elektronik cihazlar, tehlikeli atık ve hurda kablo. Kurumsal sayfası hangi atıklar için lisansınız olduğunu ve yüklerin nasıl taşındığını yanıtlar. Galeride tesislerden ve günlük işten fotoğraflar bulunur. İşletmeler iletişim formuna ad, e-posta, telefon, konu ve mesaj girebilir.",
+      "Yönetim panelindeki teklif formu, atık toplayan bir firmanın bilmesi gerekenleri sorar: firma, yetkili kişi, e-posta, telefon, atık türü, ton olarak tahminî miktar ve ayrıntılar. Uygun gördüğünüz yere yerleştirirsiniz. Atık türleri, fotoğraflar, sertifikalar, sayaçlar, blog ve sorular da panelden düzenlenir, ana sayfanın başına düğmeli kayan görseller eklenebilir."
+    ],
+    "features": [
+      {
+        "title": "Hurda kablodan bakır ve plastik",
+        "text": "Kablo sayfası, hurda kablonun bakır ve plastik olarak nasıl ayrıldığını anlatır. Yükünü teslim etmek isteyenler için iletişim düğmesi hemen yanındadır."
+      },
+      {
+        "title": "Tehlikeli atığın yolculuğu",
+        "text": "Bu taşımacılık ayrı anlatılır: lisanslı araçlar, tehlikeli madde kuralları ve her yükün takibi."
+      },
+      {
+        "title": "Bilgisayarlar ve eski sunucular",
+        "text": "Elektronik atık sayfası, verisini korumak zorunda olan firmalar için donanım imhasından da söz eder."
+      },
+      {
+        "title": "Mevzuat blogda anlatılır",
+        "text": "Çevre, atık mevzuatı ve geri dönüşüm teknolojileri kategorileri hazırdır. Örnek yazı sıfır atık kurallarının işletmeden ne istediğini açıklar."
+      },
+      {
+        "title": "Atığın türü ve tonajı",
+        "text": "Teklif formunda metal, plastik ve ambalaj, endüstriyel ve elektronik atık seçenekleri vardır. Yeni türleri ve soruları kendiniz eklersiniz."
+      },
+      {
+        "title": "Lisanslarınız göz önünde",
+        "text": "Lisans ve sertifikalarınızı ad, açıklama ve görselle girersiniz. Ana sayfa ilk kayıttan sonra onları gösterir."
+      }
+    ],
+    "audience": [
+      "Geri dönüşüm firmaları",
+      "Hurda metal alan firmalar",
+      "Atık yönetimi firmaları",
+      "Atık taşıma firmaları"
+    ]
+  }
+}

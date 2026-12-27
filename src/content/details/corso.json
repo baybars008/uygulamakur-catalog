@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "An online shop with filters, a cart, discounts and order tracking, shown here with glasses as the sample goods.",
+    "about": [
+      "Customers start with a category, here sunglasses, prescription, vintage, sports and children's glasses, or type a word into the product search. They narrow the list by price, brand and frame shape and sort it by popularity, price or newest. A product page shows code, price, description and similar products, with notes on delivery and returns. The cart has a field for a coupon and shows the shipping fee before payment. Terms of use, privacy policy and distance sales agreement have pages of their own, and a WhatsApp button stays in the corner for questions.",
+      "The first screen of the panel shows how many orders, products and categories there are, with the latest orders below. You search orders by number, name or phone, filter them by date and status and open the customer's address and the transfer receipt. Categories, products, campaigns, bank accounts, card payment, messages, blog posts and pages each have a menu item. The shipping fee and the amount from which shipping is free are set in the site settings."
+    ],
+    "features": [
+      { "title": "Filters that suit the goods", "text": "The sample narrows glasses by frame shape, colour and brand. Which choices your customers see is decided under filter management in the panel." },
+      { "title": "Old price, new price, discount label", "text": "Reduced products show the former price crossed out and a label with the percentage. You enter both prices in the product form." },
+      { "title": "A campaign with a countdown", "text": "An offer on the home page counts down to its last day. Title, text, picture, link and end date are set in the panel." },
+      { "title": "Buyers look up their order", "text": "On a page of its own buyers enter the order number and see how far the order is, with carrier and tracking number once it has been shipped. They also read there until when they can cancel." },
+      { "title": "Every order has a status", "text": "Awaiting approval, being prepared, shipped, delivered: the order list shows status, amount and payment method, and orders marked as spam can be filtered out." },
+      { "title": "Five languages, prices in dollars", "text": "Shoppers choose Turkish, English, German, Russian or Arabic at the top of the page. The English pages show prices in dollars." }
+    ],
+    "audience": ["Opticians and eyewear shops", "Accessory and jewellery shops", "Clothing boutiques", "Small brands that want to sell online"]
+  },
+  "tr": {
+    "lead": "Filtreleme, sepet, indirimli fiyat ve sipariş takibi bulunan, örnek ürünleri gözlük olan internet mağazası.",
+    "about": [
+      "Müşteri bir kategoriyle başlar, örnekte güneş, dereceli, vintage, spor ve çocuk gözlükleri, ya da ürün aramasına bir kelime yazar. Listeyi fiyata, markaya ve çerçeve şekline göre daraltır, popülerliğe ya da fiyata göre sıralar, en yenileri öne alır. Ürün sayfasında kod, fiyat, açıklama, benzer ürünler, teslimat ve iade notları vardır. Sepette kupon alanı bulunur, kargo ücreti ödemeden önce görünür. Kullanım koşulları, gizlilik politikası ve mesafeli satış sözleşmesi ayrı sayfalardadır, sorular için köşede WhatsApp düğmesi durur.",
+      "Panelin ilk ekranı sipariş, ürün ve kategori sayılarını, altında da son siparişleri gösterir. Siparişleri numara, ad ya da telefonla arar, tarihe ve duruma göre süzer, müşterinin adresini ve havale dekontunu açarsınız. Kategoriler, ürünler, kampanyalar, banka hesapları, kartla ödeme, mesajlar, blog yazıları ve sayfalar için ayrı menü başlıkları vardır. Kargo ücretini ve hangi tutardan sonra kargonun ücretsiz olacağını site ayarlarından belirlersiniz."
+    ],
+    "features": [
+      { "title": "Ürüne uygun filtreler", "text": "Örnekte gözlükler çerçeve şekli, renk ve markaya göre daralır. Müşterinin hangi seçenekleri göreceğine paneldeki filtre yönetiminde karar verirsiniz." },
+      { "title": "Eski fiyat, yeni fiyat, indirim etiketi", "text": "İndirimli üründe eski fiyatın üstü çizilidir, etikette indirim oranı yazar. İki fiyatı da ürün formuna siz girersiniz." },
+      { "title": "Geri sayımlı kampanya", "text": "Ana sayfadaki kampanya son gününe doğru geri sayar. Başlığı, metni, görseli, bağlantıyı ve bitiş tarihini panelden belirlersiniz." },
+      { "title": "Alıcı siparişine kendisi bakar", "text": "Alıcı ayrı bir sayfada sipariş numarasını girer, siparişin hangi aşamada olduğunu, kargoya verildiyse kargo firmasını ve takip numarasını görür. Ne zamana kadar iptal edebileceğini de orada okur." },
+      { "title": "Her siparişin bir durumu var", "text": "Onay bekliyor, hazırlanıyor, kargoya verildi, teslim edildi: sipariş listesi durumu, tutarı ve ödeme yöntemini gösterir, spam olarak işaretlenenler ayrılabilir." },
+      { "title": "Beş dil, İngilizcede dolar", "text": "Alışveriş yapan, sayfanın üstünden Türkçe, İngilizce, Almanca, Rusça ya da Arapçayı seçer. İngilizce sayfalarda fiyatlar dolar olarak görünür." }
+    ],
+    "audience": ["Optik ve gözlük mağazaları", "Aksesuar ve takı mağazaları", "Giyim butikleri", "İnternetten satış yapmak isteyen küçük markalar"]
+  }
+}

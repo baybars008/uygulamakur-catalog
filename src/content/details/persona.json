@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Recruitment, executive search, payroll: this website for HR consultancies explains to companies what they can hand over to you.",
+    "about": [
+      "Your visitor is a company with a vacancy to fill or a personnel matter to solve. The home page presents recruitment, executive search, HR strategy, organisational design, talent management and payroll outsourcing in one sentence each, with a link to the full page. The about page introduces your consultants and answers how long it takes to fill a position and how fees are worked out. To get in touch, the company fills in name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "You write the service pages in the admin panel, put them in the order you like and add consultants or further questions. The numbers on the home page, such as people placed, client companies and years in business, have a screen of their own. You choose the colours to match your letterhead, switch off sections you do not use and look after the blog and the gallery."
+    ],
+    "features": [
+      { "title": "Executive search kept apart", "text": "The confidential search for people in leading roles has a page of its own, separate from everyday recruitment. A client goes straight to what concerns them." },
+      { "title": "More than filling vacancies", "text": "Building an HR department, restructuring a company, planning succession, taking over payroll: the other service pages show how far your work reaches." },
+      { "title": "Consultants with name and role", "text": "Founder, senior consultant, recruitment specialist: the team section shows a company who will be sitting at the table." },
+      { "title": "A blog for personnel topics", "text": "Posts are sorted into HR trends and technology, career development, and leadership and management. Readers can search them and share a post they like." },
+      { "title": "Request form for open positions", "text": "Ask for the role, the city or the start date, whatever you need to know first. You choose the questions in the panel, and it lists the answers." },
+      { "title": "Subscribers and mailings", "text": "Companies can sign up for your news at the foot of the page. In the panel, the addresses, the e-mail texts and the screen for writing to all of them are grouped together." }
+    ],
+    "audience": ["HR consultancies", "Recruitment agencies", "Executive search firms", "Payroll service providers"]
+  },
+  "tr": {
+    "lead": "İşe alım, yönetici arama, bordro: şirketlere size neleri devredebileceklerini anlatan insan kaynakları danışmanlığı sitesi.",
+    "about": [
+      "Ziyaretçiniz, boş bir pozisyonu ya da çözülecek bir personel konusu olan şirkettir. Ana sayfa işe alım, üst düzey yönetici arama, İK stratejisi, organizasyon tasarımı, yetenek yönetimi ve bordro hizmetini birer cümleyle tanıtır, bağlantılar ayrıntılı sayfalara açılır. Kurumsal sayfası danışmanlarınızı tanıtır, bir pozisyonun ne kadar sürede dolduğunu ve ücretin nasıl belirlendiğini yanıtlar. Size ulaşmak isteyen şirket ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurur.",
+      "Yönetim panelinde hizmet sayfalarını yazar, istediğiniz sıraya koyar, danışman ve yeni sorular eklersiniz. Yerleştirilen aday, çalışılan şirket ve deneyim yılı gibi ana sayfa sayılarının kendi ekranı var. Renkleri antetli kâğıdınıza göre seçer, kullanmadığınız bölümleri kapatır, blogla ve galeriyle ilgilenirsiniz."
+    ],
+    "features": [
+      { "title": "Yönetici arama ayrı yerde", "text": "Kritik roller için gizli yürütülen yönetici arayışının kendi sayfası var, günlük işe alımla karışmaz. Müşteri doğrudan kendi konusuna gider." },
+      { "title": "Boş kadroyu doldurmaktan fazlası", "text": "İK altyapısı kurmak, şirketi yeniden yapılandırmak, yedekleme planı yapmak, bordroyu üstlenmek: diğer hizmet sayfaları işinizin nereye uzandığını gösterir." },
+      { "title": "Adı ve göreviyle danışmanlar", "text": "Kurucu, kıdemli danışman, işe alım uzmanı: ekip bölümü, şirkete masada kiminle oturacağını gösterir." },
+      { "title": "Personel konularına ayrılmış blog", "text": "Yazılar İK trendleri ve teknoloji, kariyer gelişimi, liderlik ve yönetim başlıklarına ayrılır. Okuyan arama yapar, beğendiği yazıyı paylaşır." },
+      { "title": "Açık pozisyonlar için talep formu", "text": "Görev, şehir ya da başlangıç tarihi: önce neyi bilmeniz gerekiyorsa onu sorun. Soruları panelde siz seçersiniz, yanıtlar orada listelenir." },
+      { "title": "Kayıtlı adresler ve toplu e-posta", "text": "Şirketler sayfanın altından e-bülteninize kaydolabilir. Panelde adresler, e-posta metinleri ve toplu gönderim ekranı bir arada durur." }
+    ],
+    "audience": ["İnsan kaynakları danışmanlıkları", "İşe alım ve seçme yerleştirme firmaları", "Yönetici arama şirketleri", "Bordro hizmeti verenler"]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A nursery website where parents get to know your programmes, your teachers and your everyday life before the first visit.",
+    "about": [
+      "The first page presents six programmes: Montessori, bilingual days in Turkish and English, art and coding workshops, follow-up by a child psychologist, nature school and robotics. Each opens on its own page. Parents also find photos from the school, the people who look after the children, the age groups you take and a blog with advice for families. A question fits into the contact form with name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "In the admin panel you edit programmes, blog posts, photos, the team and common questions yourself. A pre-registration form is already prepared there. It asks for the parent's name, e-mail and phone, the child's name and date of birth, and the programme: half day, full day or academy. You decide on which page it stands. For open days you can write an announcement that opens over the site."
+    ],
+    "features": [
+      {
+        "title": "The programmes parents ask about",
+        "text": "Montessori, two-language days, nature school and robotics are described one by one, each with a large picture and your phone number beside the text."
+      },
+      {
+        "title": "Who looks after the children",
+        "text": "Each person in the team has room for a photo, a name and a role. The sample lists a child development specialist, a child psychologist and a Montessori teacher."
+      },
+      {
+        "title": "Pictures from the school day",
+        "text": "Playing, learning, workshops: three photos are on the first page, all of them in the gallery, where a click opens each one large."
+      },
+      {
+        "title": "Reading for mothers and fathers",
+        "text": "The blog is sorted into child development, teaching methods and a guide for parents. The sample post is about the power of play before school age."
+      },
+      {
+        "title": "Pre-registration form in the panel",
+        "text": "Take the prepared form, reword its questions, add new ones and mark those that parents have to answer. The answers are listed in the panel and can be printed."
+      },
+      {
+        "title": "A notice for open days",
+        "text": "Write a title and a text, add a picture and a button, choose after how many seconds the notice opens and switch it off when the day is over."
+      }
+    ],
+    "audience": [
+      "Nurseries and day care centres",
+      "Private preschools",
+      "Montessori schools",
+      "Children's activity centres"
+    ]
+  },
+  "tr": {
+    "lead": "Velilerin programlarınızı, öğretmenlerinizi ve okuldaki günlük hayatı daha ilk ziyaretten önce tanıdığı anaokulu sitesi.",
+    "about": [
+      "Ana sayfa altı programı tanıtır: Montessori, Türkçe ve İngilizce iki dilli eğitim, sanat ve kodlama atölyeleri, çocuk psikoloğuyla gelişim takibi, doğa okulu ve robotik. Her program kendi sayfasında açılır. Veliler okuldan fotoğrafları, çocuklarla ilgilenen uzmanları, hangi yaş gruplarını aldığınızı ve aileler için yazıları da görür. Sorusu olan veli iletişim formuna adını, e-postasını, telefonunu, konuyu ve mesajını yazabilir.",
+      "Programları, blog yazılarını, fotoğrafları, ekibi ve sık sorulan soruları yönetim panelinden kendiniz düzenlersiniz. Panelde hazır bir ön kayıt formu da vardır: velinin adını, e-postasını ve telefonunu, çocuğun adını ve doğum tarihini, istenen programı (yarım gün, tam gün veya akademi) sorar. Formun hangi sayfada duracağına siz karar verirsiniz. Tanıtım günleri için bir açılır duyuru yazabilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Velilerin sorduğu programlar",
+        "text": "Montessori, iki dilli eğitim, doğa okulu ve robotik tek tek anlatılır. Her sayfada büyük bir görsel, yazının yanında da telefon numaranız vardır."
+      },
+      {
+        "title": "Çocuklarla kim ilgileniyor",
+        "text": "Ekipteki herkes için fotoğraf, ad ve görev yeri vardır. Örnekte bir çocuk gelişimi uzmanı, bir çocuk psikoloğu ve bir Montessori öğretmeni sayılır."
+      },
+      {
+        "title": "Okul gününden kareler",
+        "text": "Oyun, öğrenme ve atölye saatlerinden üç fotoğraf ana sayfada, tamamı galeride durur. Tıklanan fotoğraf büyük açılır."
+      },
+      {
+        "title": "Anne babalar için yazılar",
+        "text": "Blog çocuk gelişimi, eğitim metotları ve veli rehberi olarak ayrılır. Örnek yazı okul öncesinde oyunun gücünü anlatır."
+      },
+      {
+        "title": "Panelde hazır ön kayıt formu",
+        "text": "Hazır formun sorularını değiştirir, yenilerini ekler, velinin hangilerini doldurması gerektiğini işaretlersiniz. Yanıtlar panelde listelenir ve yazdırılabilir."
+      },
+      {
+        "title": "Tanıtım günü için duyuru",
+        "text": "Başlığı ve yazıyı girer, görsel ve düğme ekler, duyurunun kaç saniye sonra açılacağını seçersiniz. Gün geçince kapatırsınız."
+      }
+    ],
+    "audience": [
+      "Kreşler ve gündüz bakımevleri",
+      "Özel anaokulları",
+      "Montessori okulları",
+      "Çocuk etkinlik merkezleri"
+    ]
+  }
+}

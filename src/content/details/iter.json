@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A fleet gallery from saloon to convertible, with pages for chauffeur service, airport transfer and wedding cars: a site for luxury car hire.",
+    "about": [
+      "Two large pictures with buttons open the home page, then come the services: cars with a chauffeur, airport welcome and transfer, sports and classic cars, weddings and special days, congress and company travel, journeys between cities. The services page explains in four steps how a journey is arranged. The third is the reservation, when the car is made ready and the driver is named. For an offer, customers can fill in name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "Your fleet changes, and so does the site. In the admin panel you upload a photo of the new car with its caption and take out the one you have sold. You write service pages and posts, add drivers and office staff to the team and answer the questions customers ask again and again. The figures for customers, transfers and cars on the home page are yours to enter, and messages are collected in a list."
+    ],
+    "features": [
+      { "title": "Cars with their type below", "text": "Classic coupé, super sports car, convertible, grand tourer, sports saloon: the gallery names what it shows. Your own cars and captions take their place." },
+      { "title": "Four steps to the journey", "text": "Talk, plan, reservation, journey. Customers read what happens at each step and when their driver is chosen." },
+      { "title": "When the flight is late", "text": "Sample questions on the about page deal with delays and with refreshments and Wi-Fi in the car. You add what your own customers want to know." },
+      { "title": "Three posts to start with", "text": "They deal with choosing a luxury car, with protocol on business trips and with transfers in city traffic. New posts are written in the panel." },
+      { "title": "Instagram within reach", "text": "The button stays on every page, beside phone and WhatsApp. The panel has a screen for the links to your social media accounts." },
+      { "title": "Pictures at the top of the page", "text": "You exchange the two large pictures, their headings and their buttons in the panel, for example before the wedding season." }
+    ],
+    "audience": ["Luxury car hire firms", "Airport transfer companies", "Chauffeur services", "Wedding car hire"]
+  },
+  "tr": {
+    "lead": "Lüks araç kiralayan firmalara: sedandan cabrioya filo galerisi, şoförlü araç, havalimanı transferi ve düğün arabası sayfaları.",
+    "about": [
+      "Ana sayfa düğmeli iki büyük kayan görselle açılır, ardından hizmetler gelir: şoförlü araç, havalimanında karşılama ve transfer, spor ve klasik otomobiller, düğün ve özel günler, kongre ve şirket yolculukları, şehirler arası transfer. Hizmetler sayfası yolculuğun nasıl hazırlandığını dört adımda anlatır. Üçüncüsü, aracın hazırlanıp şoförün belirlendiği rezervasyondur. Teklif isteyen müşteri ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurabilir.",
+      "Filonuz değişir, site de onunla değişir. Yönetim panelinde yeni aracın fotoğrafını açıklamasıyla yükler, sattığınız aracı çıkarırsınız. Hizmet sayfalarını ve yazıları hazırlar, şoförleri ve ofis çalışanlarını ekibe ekler, müşterilerin tekrar tekrar sorduğu soruları yanıtlarsınız. Ana sayfadaki müşteri, transfer ve araç sayılarını siz girersiniz, mesajlar bir listede toplanır."
+    ],
+    "features": [
+      { "title": "Altında türü yazan araçlar", "text": "Klasik coupé, süper spor, cabrio, grand tourer, spor sedan: galeri gösterdiği aracın türünü söyler. Yerlerini kendi araçlarınız ve açıklamalarınız alır." },
+      { "title": "Dört adımda yolculuk", "text": "Görüşme, planlama, rezervasyon, yolculuk. Müşteri her adımda ne olacağını ve şoförünün ne zaman belirlendiğini okur." },
+      { "title": "Uçak rötar yaparsa", "text": "Kurumsal sayfasındaki örnek sorular gecikmeyi, araçtaki ikramı ve Wi-Fi hizmetini ele alıyor. Kendi müşterilerinizin merak ettiklerini siz eklersiniz." },
+      { "title": "Başlangıç için üç yazı", "text": "Lüks araç seçerken nelere bakılacağını, iş yolculuğunda protokolü ve şehir trafiğinde transferi konu alıyorlar. Yeni yazılar panelde yazılır." },
+      { "title": "Instagram bir dokunuş uzakta", "text": "Düğmesi her sayfada, telefon ve WhatsApp'ın yanında durur. Panelde sosyal medya hesaplarınızın bağlantıları için bir ekran var." },
+      { "title": "Sayfanın başındaki görseller", "text": "İki büyük görseli, başlıklarını ve düğmelerini panelden değiştirirsiniz, örneğin düğün sezonu başlamadan önce." }
+    ],
+    "audience": ["Lüks araç kiralama firmaları", "Havalimanı transfer şirketleri", "Şoförlü araç hizmeti verenler", "Düğün arabası kiralayanlar"]
+  }
+}

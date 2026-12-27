@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A restaurant and cafe website with a page each for breakfast, main courses, desserts and drinks, plus catering and takeaway.",
+    "about": [
+      "Guests walk through your menu from the home page: breakfast and brunch, main courses, desserts, hot and cold drinks. Those planning a wedding, an engagement or a business meal go to the catering page, and those eating at home go to takeaway. Photos of your dishes and dining room are there as well. The reservation button leads to the contact page, where a form with name, e-mail, phone, subject and message can be filled in. The demo content is in Turkish.",
+      "When the season changes, you write up the new dishes in the admin panel and add photos of them to the gallery. Sliding pictures, the announcement window, guest reviews, the team and common questions have separate screens. Opening hours are changed under the contact settings, your Instagram address under social media."
+    ],
+    "features": [
+      { "title": "The menu, page by page", "text": "Breakfast and brunch, main courses, desserts and drinks are described one by one. A new section, such as a children's menu, is added in the panel." },
+      { "title": "Parties and catering", "text": "The catering page speaks to people planning weddings, engagements, business meals and private events. One of the common questions covers private parties too." },
+      { "title": "Dishes and dining room in photos", "text": "The home page has a selection of photos, the gallery page has them all. Guests click a dish they like to see it larger." },
+      { "title": "Any gluten-free dishes?", "text": "The about page answers that, and says whether there are vegan dishes and whether guests need a reservation. The questions are below the introduction of your team." },
+      { "title": "A table request form", "text": "A sample reservation form that asks for number of guests, date and time is waiting in the panel. Enter your own time slots and add the form to a page." },
+      { "title": "Announce a live music night", "text": "Show such an evening, or a new menu, in an announcement window with a picture. You decide whether it appears on the home page or on every page, and after how many seconds." }
+    ],
+    "audience": ["Restaurants", "Cafes and coffee shops", "Breakfast and brunch places", "Catering firms"]
+  },
+  "tr": {
+    "lead": "Kahvaltı, ana yemek, tatlı ve içecekler için ayrı sayfa açan, davet ve paket servisini de tanıtan restoran ve kafe sitesi.",
+    "about": [
+      "Misafir menünüzü ana sayfadan gezer: kahvaltı ve brunch, ana yemekler, gurme tatlılar, sıcak ve soğuk içecekler. Düğün, nişan ya da iş yemeği planlayan catering sayfasına, evde yemek isteyen paket servis sayfasına geçer. Tabaklarınızdan ve mekândan fotoğraflar da oradadır. Rezervasyon düğmesi iletişim sayfasına götürür; ad soyad, e-posta, telefon, konu ve mesaj alanları olan form orada doldurulabilir.",
+      "Mevsim değişince yeni yemekleri yönetim panelinden siz yazar, tabakların fotoğraflarını galeriye eklersiniz. Kayan görseller, açılır duyuru, misafir yorumları, ekip ve sık sorulan sorular için ayrı ekranlar vardır. Çalışma saatlerinizi iletişim ayarlarında, Instagram adresinizi sosyal medya ekranında değiştirirsiniz."
+    ],
+    "features": [
+      { "title": "Menü sayfa sayfa", "text": "Kahvaltı ve brunch, ana yemekler, tatlılar ve içecekler ayrı ayrı anlatılır. Yeni bir bölüm, örneğin çocuk menüsü, panelden eklenir." },
+      { "title": "Davet ve toplu yemek", "text": "Catering sayfası düğün, nişan, iş yemeği ve özel etkinliklere seslenir. Sık sorulan sorulardan biri de özel davetlerle ilgilidir." },
+      { "title": "Tabaklar ve mekân, fotoğraflarla", "text": "Ana sayfada seçilmiş fotoğraflar, galeri sayfasında hepsi vardır. Misafir beğendiği tabağa tıklayıp büyütür." },
+      { "title": "Glütensiz yemek var mı?", "text": "Kurumsal sayfası bunu yanıtlar, vegan yemek olup olmadığını ve rezervasyon gerekip gerekmediğini de yazar. Sorular ekibinizin tanıtımının altında durur." },
+      { "title": "Masa ayırtma formu", "text": "Kişi sayısı, tarih ve saat soran örnek rezervasyon formu panelde durur. Saat aralıklarını kendinize göre yazıp formu bir sayfaya eklersiniz." },
+      { "title": "Canlı müzik gecesini duyurun", "text": "Böyle bir geceyi ya da yeni menüyü görselli bir açılır duyuruyla gösterin. Duyurunun ana sayfada mı yoksa her sayfada mı ve kaç saniye sonra çıkacağını siz belirlersiniz." }
+    ],
+    "audience": ["Restoranlar", "Kafeler ve kahveciler", "Kahvaltı salonları", "Catering firmaları"]
+  }
+}

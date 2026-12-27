@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A psychology centre website with separate pages for families, children and parents and a plain explanation of how video sessions work.",
+    "about": [
+      "Family, child and individual therapy, parent counselling and sex therapy each have a page of their own. They describe how the first short talk is held, how goals and frequency are agreed and when progress is looked at again. In the appointment form visitors give name and e-mail, choose the kind of therapy and write a subject and a few lines. People who only have a question can use the message form on the home page.",
+      "Appointment requests and ordinary messages are kept apart in the admin panel. You edit the therapy pages, the four reasons to come to you, the questions, the articles and the albums, and introduce each psychologist with photo and field. If you would rather not show client comments or numbers, you switch that part of the home page off."
+    ],
+    "features": [
+      { "title": "Privacy comes first", "text": "Confidentiality, video sessions, methods backed by research and flexible hours stand on the home page as four short points, ready for your own wording." },
+      { "title": "Seeing a psychologist from home", "text": "The questions page says how an appointment by video is made, how it is paid for and how long a meeting lasts." },
+      { "title": "Everyday worries as articles", "text": "Can couples argue in a healthy way, what if a child refuses to go to school, what eases anxiety? The samples show a calm tone that you can carry on." },
+      { "title": "Choosing whom to talk to", "text": "Individual therapy, child and family therapy, couples: every psychologist is shown with a field, which makes the choice easier for the visitor." },
+      { "title": "Requests with a subject", "text": "The list in the panel shows name, e-mail, subject and date of each appointment request. Open an entry to read the kind of therapy and the message." },
+      { "title": "The rooms in pictures", "text": "Your centre, individual meetings, family and child sessions: three albums take away some of the nervousness. You add the photos and choose the covers in the panel." }
+    ],
+    "audience": ["Psychology centres", "Psychologists with their own practice", "Family and couples counsellors"]
+  },
+  "tr": {
+    "lead": "Psikoloji merkezinizin sitesinde aileler, çocuklar ve anne babalar için ayrı sayfalar bulunur, görüntülü görüşmenin nasıl yapıldığı da anlatılır.",
+    "about": [
+      "Aile, çocuk ve bireysel terapi, ebeveyn danışmanlığı ve cinsel terapi kendi sayfalarında anlatılır. Kısa ilk görüşmenin nasıl geçtiği, hedefin ve sıklığın nasıl belirlendiği, ilerlemenin ne zaman yeniden değerlendirildiği yazılıdır. Ziyaretçi randevu formuna ad ve e-posta yazar, terapi türünü seçer, konuyu ve birkaç satırlık mesajını ekler. Yalnızca sorusu olan kişi ana sayfadaki mesaj formunu kullanabilir.",
+      "Yönetim panelinde randevu istekleri ile olağan mesajlar ayrı tutulur. Terapi sayfalarını, sizi seçmek için verilen dört nedeni, soruları, yazıları ve albümleri düzenler, her psikoloğu fotoğrafı ve alanıyla tanıtırsınız. Danışan yorumlarını ya da sayıları göstermek istemezseniz ana sayfanın o bölümünü kapatırsınız."
+    ],
+    "features": [
+      { "title": "Önce gizlilik", "text": "Gizlilik, görüntülü görüşme, bilimsel yöntemler ve esnek saatler ana sayfada dört kısa madde olarak durur, sizin sözlerinizi bekler." },
+      { "title": "Evden psikologla görüşmek", "text": "Sorular sayfası görüntülü randevunun nasıl alındığını, ödemenin nasıl yapıldığını ve bir görüşmenin ne kadar sürdüğünü söyler." },
+      { "title": "Gündelik kaygılar üzerine yazılar", "text": "Çiftler sağlıklı tartışabilir mi, çocuk okula gitmek istemezse ne yapılır, kaygıyı ne hafifletir? Örnek yazılar, sizin de sürdürebileceğiniz sakin bir dille yazılmıştır." },
+      { "title": "Kiminle görüşeceğini seçmek", "text": "Bireysel terapi, çocuk ve aile terapisi, çiftler: her psikolog alanıyla birlikte görünür, bu da ziyaretçinin seçimini kolaylaştırır." },
+      { "title": "Konusu belli istekler", "text": "Paneldeki liste isteği gönderenin adını ve e-postasını, konuyu ve tarihi gösterir. Kaydı açınca terapi türünü ve mesajı okursunuz." },
+      { "title": "Fotoğraflarla odalarınız", "text": "Merkeziniz, bireysel görüşmeler, aile ve çocuk seansları: üç albüm ilk gelişin heyecanını biraz azaltır. Fotoğrafları ve kapakları panelden siz seçersiniz." }
+    ],
+    "audience": ["Psikoloji merkezleri", "Kendi ofisi olan psikologlar", "Aile ve çift danışmanları"]
+  }
+}

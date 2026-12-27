@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A VIP transfer website that shows passengers which journeys you offer and which cars you drive them in.",
+    "about": [
+      "Passengers pick the page that fits: airport transfer, travel between cities, car with driver, tours, transfers for official guests, special occasions. The fleet section has photos of the cars with a title for each. The booking button opens the contact page, where passengers can fill in a form with name, e-mail, phone, subject and message, or call directly. The demo content is in Turkish.",
+      "When a new car joins the fleet, you add its photo and name in the admin panel. The transfer pages, the drivers and operations team, guest reviews and questions are managed there too. If your phone or WhatsApp number changes, you update it once under the contact settings. You can also set up links of your own for the top bar and the menu."
+    ],
+    "features": [
+      { "title": "Met by name when the plane lands", "text": "The airport page describes a welcome by name, timed to the landing. Travel between cities, official guests and special occasions have separate pages." },
+      { "title": "Your fleet by make and model", "text": "Photos of the cars appear on the home page and in the gallery, each with a title. Use it for the make and model of your own vehicles." },
+      { "title": "Booking request form", "text": "A sample form in the panel asks for pick-up and drop-off point, date, time and number of passengers, with a notes field for the flight number." },
+      { "title": "Child seats and late flights", "text": "The about page answers two practical questions: are child seats available, and does a delayed flight cost extra?" },
+      { "title": "Advice for travellers", "text": "The blog covers transfer advice, travel and tourism, and luxury living. The sample post is about what to look for in an airport transfer." },
+      { "title": "Your cars at the top", "text": "In the panel you put several pictures of cars or offers at the head of the home page, each with a heading, a short text and a button." }
+    ],
+    "audience": ["VIP transfer companies", "Chauffeur services", "Airport shuttle firms", "Tourist transport firms"]
+  },
+  "tr": {
+    "lead": "Yolcuya hangi transferleri yaptığınızı ve hangi araçlarla yola çıktığınızı gösteren VIP transfer firması sitesi.",
+    "about": [
+      "Yolcu ihtiyacına göre sayfasını seçer: havalimanı transferi, şehirler arası yolculuk, şoförlü araç kiralama, tur ve geziler, protokol transferi, özel gün organizasyonu. Filo bölümünde araç fotoğrafları başlıklarıyla durur. Rezervasyon düğmesi iletişim sayfasını açar; yolcu orada ad soyad, e-posta, telefon, konu ve mesajdan oluşan formu doldurabilir ya da doğrudan arayabilir.",
+      "Filoya yeni araç girince fotoğrafını ve adını yönetim panelinden eklersiniz. Transfer sayfalarını, şoförleri ve operasyon ekibini, misafir yorumlarını ve soruları da oradan yönetirsiniz. Telefon ya da WhatsApp numaranız değişirse iletişim ayarlarında bir kez yazarsınız. Üst çubuk ve menü için kendi bağlantılarınızı da tanımlayabilirsiniz."
+    ],
+    "features": [
+      { "title": "Uçak inince adıyla karşılama", "text": "Havalimanı sayfası, yolcunun iniş saatine göre adıyla karşılandığını anlatır. Şehirler arası, protokol ve özel gün yolculuklarının da ayrı sayfaları var." },
+      { "title": "Marka ve modeliyle filonuz", "text": "Araç fotoğrafları ana sayfada ve galeride birer başlıkla durur. Bu başlıklara kendi araçlarınızın marka ve modelini yazabilirsiniz." },
+      { "title": "Rezervasyon talep formu", "text": "Panelde alış ve varış noktasını, tarihi, saati ve kişi sayısını soran örnek bir form durur. Uçuş kodu için not alanı da vardır." },
+      { "title": "Çocuk koltuğu ve rötar", "text": "Kurumsal sayfası iki pratik soruyu yanıtlar: araçta çocuk koltuğu var mı, uçak gecikirse ek ücret ödenir mi?" },
+      { "title": "Yolcuya öneriler", "text": "Blog; transfer rehberi, gezi ve turizm, lüks yaşam kategorilerinden oluşur. Örnek yazı havalimanı transferi seçerken nelere bakılacağını anlatır." },
+      { "title": "Açılışta araçlarınız", "text": "Panelden ana sayfanın başına birden fazla araç ya da kampanya görseli koyar, her birine başlık, kısa yazı ve düğme eklersiniz." }
+    ],
+    "audience": ["VIP transfer firmaları", "Şoförlü araç kiralama firmaları", "Havalimanı servisleri", "Turizm taşımacıları"]
+  }
+}

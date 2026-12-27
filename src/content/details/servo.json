@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A car repair website with eight workshop services, your phone number in the header and answers to what drivers ask before they bring in the car.",
+    "about": [
+      "Fault diagnosis, tyres and wheel alignment, bodywork and paint, brakes and suspension, regular servicing, engine repair, vehicle electrics and air conditioning each have a page. Below the text drivers read why wheel alignment matters or how often the air conditioning needs a service. The projects page shows work for companies, such as looking after a haulage fleet. Drivers who prefer to write find a form for name, e-mail, phone, subject and message.",
+      "The panel keeps the eight services in one list, each with its picture and text and buttons to view, edit and delete. Projects, references, technicians, questions, reviews, figures and blog posts have their own entries in the menu. Daily, monthly and yearly visits stand on the first screen, so you notice when the tyre season brings more people to the site."
+    ],
+    "features": [
+      { "title": "Your number always at the top", "text": "The phone number and a call button stand in the header of every page. A driver with a warning light on does not have to look for them." },
+      { "title": "Signs of trouble", "text": "Blog posts describe loss of power, vibration, odd noises and high fuel use, and how to prepare the car for winter." },
+      { "title": "Work for company fleets", "text": "The projects page presents fleet maintenance, a workshop set up for electric vehicles and a partnership with a car hire firm." },
+      { "title": "Technicians by trade", "text": "Electrics, mechanics, paint and bodywork, diagnosis, spare parts: everyone in the team section has a field." },
+      { "title": "Texts for every season", "text": "Winter tyres in autumn, air conditioning in spring: you change the moving pictures and the service texts in the panel to suit the time of year." },
+      { "title": "A switch for each service", "text": "Is the paint booth closed for a while? Every service in the list has a switch, so you take it off the site and keep its text for later." }
+    ],
+    "audience": ["Car repair workshops", "Tyre and alignment centres", "Body and paint shops"]
+  },
+  "tr": {
+    "lead": "Sekiz atölye hizmetini anlatan, telefon numaranızı sayfanın üstünde tutan ve sürücülerin arabayı getirmeden önce sorduklarını yanıtlayan oto servis sitesi.",
+    "about": [
+      "Arıza tespiti, lastik ve rot balans, kaporta ve boya, fren ve süspansiyon, periyodik bakım, motor onarımı, araç elektriği ve klima için ayrı sayfalar vardır. Metnin altında sürücü rot balans ayarının neden önemli olduğunu ya da klimanın ne sıklıkla bakım istediğini okur. Projeler sayfası lojistik filosunun bakımı gibi kurumsal işleri gösterir. Yazmayı tercih eden sürücü için ad, e-posta, telefon, konu ve mesaj alanları olan bir form vardır.",
+      "Panel sekiz hizmeti görselleri ve metinleriyle tek listede tutar, yanlarında görüntüleme, düzenleme ve silme düğmeleri vardır. Projeler, referanslar, teknisyenler, sorular, yorumlar, rakamlar ve blog yazıları menüde ayrı başlıklardadır. Günlük, aylık ve yıllık ziyaretler ilk ekranda durur, lastik mevsiminde siteye gelenler artarsa fark edersiniz."
+    ],
+    "features": [
+      { "title": "Numaranız hep üstte", "text": "Telefon numaranız ve arama düğmesi her sayfanın üst bölümündedir. Arıza lambası yanan sürücü numaranızı bulmak için uğraşmaz." },
+      { "title": "Arızanın belirtileri", "text": "Blog yazıları çekiş kaybını, titremeyi, garip sesleri, artan yakıt tüketimini ve aracın kışa nasıl hazırlanacağını anlatır." },
+      { "title": "Şirket filolarına hizmet", "text": "Projeler sayfası filo bakımını, elektrikli araçlar için kurulan servis altyapısını ve araç kiralama firmasıyla iş birliğini tanıtır." },
+      { "title": "Alanına göre ustalar", "text": "Elektrik, mekanik, boya ve kaporta, arıza tespiti, yedek parça: ekip bölümünde herkesin bir alanı vardır." },
+      { "title": "Mevsime göre içerik", "text": "Sonbaharda kış lastiği, ilkbaharda klima bakımı: kayan görselleri ve hizmet metinlerini mevsime göre panelden değiştirirsiniz." },
+      { "title": "Her hizmete bir anahtar", "text": "Boya kabini bir süre kapalı mı? Listedeki her hizmetin bir açma kapama düğmesi vardır; hizmeti siteden kaldırır, metnini sonrası için saklarsınız." }
+    ],
+    "audience": ["Oto servisler", "Lastik ve rot balans merkezleri", "Kaporta ve boya atölyeleri"]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A construction company website that keeps completed and ongoing projects apart and names the client, the place and the period of each one.",
+    "about": [
+      "Housing, commercial buildings, villas, urban renewal, turnkey projects and restoration each have a service page. Project cards on the home page show the client, the location and the period, and the projects page sorts the work into completed and ongoing. Visitors meet the team from general manager to interior architect and read answers on handover times and changes to the floor plan. Anyone who wants to buy a flat or have a building renewed can fill in a form with name, phone, e-mail, subject and message.",
+      "The panel has lists for projects, services, references, team, questions, reviews and blog posts, and each list has a button for a new entry. The counters on the home page, such as completed projects and years of experience, are filled in under statistics. The photo and video galleries, where pictures from the building site find their place, and the text at the foot of the page are edited there as well."
+    ],
+    "features": [
+      { "title": "Completed and ongoing projects", "text": "The projects page has two groups. Buyers see the buildings you have already handed over as well as those that are still going up." },
+      { "title": "Project cards with the key facts", "text": "Each card names client, location and period, and a button leads to the page with more about the building." },
+      { "title": "Urban renewal explained", "text": "From the risk report on the old building to the new one: the service page and a blog post take flat owners through the process and their rights." },
+      { "title": "Languages for buyers from abroad", "text": "The language menu at the top offers Turkish, English, German, Russian and Arabic, which helps when a buyer does not speak Turkish." },
+      { "title": "Counters you fill in yourself", "text": "Completed projects, clients and years of experience stand on the home page as counters. Change the figures in the panel whenever a building is finished." },
+      { "title": "Pictures from the building site", "text": "Add photos and videos to two separate galleries in the panel as the work moves from one stage to the next." }
+    ],
+    "audience": ["Construction companies", "Housing and villa developers", "Restoration and renovation contractors"]
+  },
+  "tr": {
+    "lead": "Tamamlanan ve devam eden projeleri ayrı ayrı gösteren, her projede müşteriyi, konumu ve süreyi belirten inşaat firması sitesi.",
+    "about": [
+      "Konut, ticari yapı, villa, kentsel dönüşüm, anahtar teslim proje ve restorasyonun ayrı hizmet sayfaları vardır. Ana sayfadaki proje kartları müşteriyi, konumu ve süreyi gösterir, projeler sayfası işleri tamamlanan ve devam eden diye ayırır. Ziyaretçi genel müdürden iç mimara kadar ekibi tanır, teslim süresi ve kat planı değişikliği gibi sorulara cevap bulur. Daire almak ya da binasını yeniletmek isteyen kişi ad, telefon, e-posta, konu ve mesaj içeren formu doldurabilir.",
+      "Panelde projeler, hizmetler, referanslar, ekip, sorular, yorumlar ve blog yazıları için listeler, her listede de yeni kayıt düğmesi vardır. Ana sayfadaki tamamlanan proje ve deneyim yılı gibi sayaçları istatistikler bölümünden doldurursunuz. Şantiye fotoğraflarını koyabileceğiniz fotoğraf ve video galerileri ile sayfa altındaki yazı da buradan düzenlenir."
+    ],
+    "features": [
+      { "title": "Tamamlanan ve devam eden projeler", "text": "Projeler sayfası iki gruba ayrılır. Alıcı hem teslim ettiğiniz binaları hem de yükselmekte olanları görür." },
+      { "title": "Temel bilgileriyle proje kartları", "text": "Her kartta müşteri, konum ve süre yazar, bir düğme de binayı daha yakından tanıtan sayfaya götürür." },
+      { "title": "Kentsel dönüşüm anlatımı", "text": "Eski binanın riskli yapı tespitinden yenisine: hizmet sayfası ve bir blog yazısı kat maliklerine süreci ve haklarını anlatır." },
+      { "title": "Yurt dışından alıcılar için diller", "text": "Sayfanın üstündeki dil menüsünde Türkçe, İngilizce, Almanca, Rusça ve Arapça vardır. Türkçe bilmeyen alıcıyla konuşmayı kolaylaştırır." },
+      { "title": "Kendi doldurduğunuz sayaçlar", "text": "Tamamlanan proje, müşteri ve deneyim yılı ana sayfada sayaç olarak durur. Bir bina bittiğinde rakamları panelden değiştirirsiniz." },
+      { "title": "Şantiyeden görüntüler", "text": "İş bir aşamadan ötekine geçtikçe fotoğraf ve videoları panelden iki ayrı galeriye eklersiniz." }
+    ],
+    "audience": ["İnşaat firmaları", "Konut ve villa projesi yapanlar", "Restorasyon ve tadilat firmaları"]
+  }
+}

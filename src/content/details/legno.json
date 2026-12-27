@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Kitchens, bedrooms and TV units made to measure: a furniture workshop website that shows finished work and invites people to ask for a visit.",
+    "about": [
+      "People who have furniture made like to see what you have built before. The home page has a section for finished pieces, and the gallery page shows more. Six pages describe custom furniture, bedroom sets, kitchen cabinets, living room and TV units, wall panels in wood and the renewal of old furniture. A button at the top of every page invites visitors to ask for a visit at home. It opens the contact page, where they can fill in name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "Every finished kitchen is worth a photo, and the admin panel is where it goes. You add it to the gallery, exchange the picture of a service or rewrite the text beside it. The panel also has a library for your files, screens for the team and the common questions, and one for figures such as finished projects and carpenters. Messages from the contact page are listed there, so you can answer them after work."
+    ],
+    "features": [
+      { "title": "Room by room", "text": "Customers think in rooms, and so does the menu: bedroom, kitchen, living room. Each page has a picture, a description and a box with your phone number." },
+      { "title": "New life for old furniture", "text": "Renewal is a service in its own right here. Someone who does not want to part with an old piece learns that you take on such work too." },
+      { "title": "Which wood, how long, who fits it?", "text": "Sample questions on the about page deal with oak, walnut and other woods, the time until delivery, measuring at home and installation." },
+      { "title": "Advice for small rooms", "text": "The sample post is about choosing furniture for a small room. The blog also has categories for care and protection and for wood and other materials." },
+      { "title": "The story of your workshop", "text": "How it began, what you stand for, who works there: the headings and paragraphs of the about page are edited on their own screen in the panel." },
+      { "title": "Pictures come first", "text": "You fill the gallery yourself and take out what no longer fits. The large picture at the top of the home page can be exchanged as well." }
+    ],
+    "audience": ["Furniture workshops", "Carpenters and joiners", "Kitchen and cupboard makers", "Wood panelling and decoration firms"]
+  },
+  "tr": {
+    "lead": "Ölçüye göre mutfak, yatak odası ve TV ünitesi: biten işlerinizi gösteren ve müşteriyi keşif istemeye çağıran mobilya atölyesi sitesi.",
+    "about": [
+      "Mobilya yaptıracak kişi daha önce neler yaptığınızı görmek ister. Ana sayfada biten işler için bir bölüm var, galeri sayfası daha fazlasını gösterir. Altı sayfa özel tasarım mobilyayı, yatak odası takımlarını, mutfak dolaplarını, oturma odası ve TV ünitelerini, ahşap kaplamayı ve eski mobilyaların yenilenmesini anlatır. Her sayfanın üstündeki düğme keşif istemeye çağırır ve iletişim sayfasını açar. Ziyaretçi orada ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurabilir.",
+      "Biten her mutfak bir fotoğrafı hak eder, yeri de yönetim panelidir. Onu galeriye ekler, bir hizmetin görselini değiştirir ya da yanındaki yazıyı yenilersiniz. Panelde dosyalarınız için bir kütüphane, ekip ve sık sorulan sorular için ekranlar, tamamlanan proje ve marangoz sayısı gibi rakamlar için de bir ekran var. İletişim sayfasındaki mesajlar orada listelenir, iş çıkışı yanıtlayabilirsiniz."
+    ],
+    "features": [
+      { "title": "Oda oda mobilya", "text": "Müşteri odaya göre düşünür, menü de öyle: yatak odası, mutfak, oturma odası. Her sayfada görsel, açıklama ve telefonunuzun yazdığı bir kutu var." },
+      { "title": "Eski mobilyaya yeni hayat", "text": "Yenileme burada başlı başına bir hizmet. Eski bir parçadan vazgeçmek istemeyen kişi bu işi de aldığınızı öğrenir." },
+      { "title": "Hangi ahşap, kaç hafta, montaj kimden?", "text": "Kurumsal sayfasındaki örnek sorular meşe, ceviz gibi ahşap türlerini, teslim süresini, evde ölçü almayı ve montajı konu alıyor." },
+      { "title": "Küçük odalar için öneriler", "text": "Örnek yazı küçük bir oda için mobilya seçimini anlatıyor. Blogda bakım ve koruma ile malzeme ve ahşap için de kategoriler var." },
+      { "title": "Atölyenizin hikayesi", "text": "Nasıl başladı, neye önem veriyorsunuz, kimler çalışıyor: kurumsal sayfanın başlıkları ve yazıları panelde kendi ekranından düzenlenir." },
+      { "title": "Önce fotoğraf", "text": "Galeriyi kendiniz doldurur, artık uymayanı çıkarırsınız. Ana sayfanın en üstündeki büyük görsel de değiştirilebilir." }
+    ],
+    "audience": ["Mobilya atölyeleri", "Marangozlar", "Mutfak ve dolap üreticileri", "Ahşap kaplama ve dekorasyon firmaları"]
+  }
+}

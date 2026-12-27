@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "For phone and computer repair shops: someone with a cracked screen or a phone that fell into water finds the right page and reads what other customers say.",
+    "about": [
+      "The faults are listed on the home page: screen replacement, battery replacement, water damage, computer service and repair, tablet repair, software and data recovery. Photos of repairs and reviews that name the customer's device follow. Visitors with a question can write their name, e-mail, phone, subject and message into the contact form or press the WhatsApp button. The demo content is in Turkish.",
+      "When you start to service a new brand or device, you open a page for it in the admin panel. Customer reviews, technicians, questions and repair photos are added by you. The list of messages shows which ones have been read, and you can reply from the panel. Phone number and opening hours are changed under the contact settings."
+    ],
+    "features": [
+      { "title": "Broken screen, swollen battery", "text": "Screens, batteries and water damage have separate pages, as do computers, tablets and data recovery. The screen page says which devices you repair." },
+      { "title": "Reviews that name the device", "text": "Reviews on the home page show the customer's name and the device you repaired. You add new ones in the panel, with a photo if you like." },
+      { "title": "Time, parts and data", "text": "How long does a repair take, are original parts used, will my data be lost? These questions are answered on the about page." },
+      { "title": "Repair request form", "text": "A sample form asking for device type, make, model and a description of the fault is ready in the panel. Add it to a page and read the answers in a list." },
+      { "title": "When a phone falls into water", "text": "The sample blog post lists what to do and what to avoid. The blog has categories for device care, repair advice and technology news." },
+      { "title": "How many devices have you repaired?", "text": "Repaired devices, customers, years of experience: enter the numbers for the home page in the panel and choose their icons and order." }
+    ],
+    "audience": ["Phone repair shops", "Computer service shops", "Data recovery firms"]
+  },
+  "tr": {
+    "lead": "Telefon ve bilgisayar servisiniz için: ekranı kırılan ya da telefonu suya düşen kişi doğru sayfayı ve diğer müşterilerin yorumlarını bulur.",
+    "about": [
+      "Arızalar ana sayfada sıralanır: ekran değişimi, batarya değişimi, su hasarı, bilgisayar bakım ve onarımı, tablet onarımı, yazılım ve veri kurtarma. Ardından onarım fotoğrafları ve cihazın adıyla birlikte müşteri yorumları gelir. Sorusu olan ziyaretçi adını, e-postasını, telefonunu, konuyu ve mesajını iletişim formuna yazabilir ya da WhatsApp düğmesine basar.",
+      "Yeni bir markaya ya da cihaza bakmaya başladığınızda sayfasını yönetim panelinden açarsınız. Müşteri yorumlarını, teknisyenleri, soruları ve onarım fotoğraflarını siz eklersiniz. Mesaj listesi hangilerinin okunduğunu gösterir, yanıtınızı panelden yazabilirsiniz. Telefon ve çalışma saatleri iletişim ayarlarından değişir."
+    ],
+    "features": [
+      { "title": "Kırık ekran, şişen batarya", "text": "Ekran, batarya ve su hasarı ayrı sayfalardadır; bilgisayar, tablet ve veri kurtarma da öyle. Ekran sayfası hangi cihazlara baktığınızı yazar." },
+      { "title": "Cihazıyla birlikte müşteri yorumu", "text": "Ana sayfadaki yorumlarda müşterinin adı ve onarılan cihaz yazar. Yeni yorumları panelden, isterseniz fotoğrafla eklersiniz." },
+      { "title": "Süre, parça ve veriler", "text": "Onarım ne kadar sürer, orijinal parça kullanılır mı, telefondaki veriler silinir mi? Bu sorular kurumsal sayfasında yanıtlanır." },
+      { "title": "Servis başvuru formu", "text": "Cihaz türünü, marka ve modeli, arızayı soran örnek form panelde hazır durur. Bir sayfaya ekler, gelen yanıtları listeden okursunuz." },
+      { "title": "Telefon suya düşünce", "text": "Örnek blog yazısı yapılması ve kaçınılması gerekenleri sıralar. Blogda cihaz bakımı, onarım rehberi ve teknoloji haberleri kategorileri vardır." },
+      { "title": "Kaç cihaz onardınız?", "text": "Onarılan cihaz, müşteri, deneyim yılı: ana sayfada görünecek sayıları panelden yazar, simgelerini ve sıralarını seçersiniz." }
+    ],
+    "audience": ["Cep telefonu tamircileri", "Bilgisayar teknik servisleri", "Veri kurtarma firmaları"]
+  }
+}

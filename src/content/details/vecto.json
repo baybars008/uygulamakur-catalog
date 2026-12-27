@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Heavy loads, sea freight and the cold chain: a logistics website that explains how you carry each kind of cargo and which papers it needs.",
+    "about": [
+      "Three service pages describe heavy and oversized loads, sea freight in containers or in bulk, and temperature controlled transport for medicine and food. The one on heavy loads says that you survey the route, measure bridges and bends and obtain the permits. Projects such as part loads across Europe or transport for a refinery show what you have done. Customers read answers on customs, insurance, storage and delays, and can write through a contact form with name, e-mail, phone, subject and message.",
+      "The panel keeps services, projects, references, questions, team and blog in separate lists. Under statistics you enter the figures for the home page, such as finished projects, cargo carried and countries reached. Contact requests are listed with date, phone number and subject, and the visitor details show what people looked at on the site."
+    ],
+    "features": [
+      { "title": "Large loads, step by step", "text": "Route survey, permits, an escort vehicle, loading under the eye of an engineer: customers read how an oversized load reaches its destination." },
+      { "title": "Cold chain for food and medicine", "text": "A service page and a blog post explain why the temperature matters all the way from the producer to the delivery." },
+      { "title": "Papers, customs and small loads", "text": "Which documents does a shipment abroad need? Who deals with customs? Do you carry small amounts? The questions page has the answers." },
+      { "title": "Five languages for trading partners", "text": "Importers and exporters pick Turkish, English, German, Russian or Arabic from the language menu." },
+      { "title": "Special transports in one list", "text": "Every special job you add to the project list in the panel takes its place among the completed projects on the site." },
+      { "title": "Latest requests on the first screen", "text": "When you open the panel, the newest contact requests stand there with date, name, phone and subject. Those nobody has read yet are marked." }
+    ],
+    "audience": ["Logistics companies", "International hauliers", "Heavy haulage and cold chain carriers"]
+  },
+  "tr": {
+    "lead": "Ağır yük, deniz yolu ve soğuk zincir: her tür yükü nasıl taşıdığınızı ve hangi evrakın gerektiğini anlatan lojistik firması sitesi.",
+    "about": [
+      "Üç hizmet sayfası ağır ve hacimli yükleri, konteyner ya da dökme yükle deniz yolunu, ilaç ve gıda için sıcaklık kontrollü taşımayı anlatır. Ağır yük sayfasında güzergâhı incelediğiniz, köprü ve virajları ölçtüğünüz, geçiş izinlerini aldığınız yazar. Avrupa'ya parsiyel taşıma ya da rafineri taşımacılığı gibi projeler neler yaptığınızı gösterir. Müşteri gümrük, sigorta, depolama ve gecikme sorularına cevap bulur; ad, e-posta, telefon, konu ve mesaj alanları olan iletişim formundan yazabilir.",
+      "Panelde hizmetler, projeler, referanslar, sorular, ekip ve blog ayrı listelerde durur. Biten proje, taşınan yük ve gidilen ülke gibi ana sayfa rakamlarını istatistikler bölümüne yazarsınız. İletişim talepleri tarih, telefon ve konusuyla sıralanır, ziyaretçi detayları da sitede nelere bakıldığını gösterir."
+    ],
+    "features": [
+      { "title": "Adım adım büyük yük", "text": "Güzergâh etüdü, geçiş izinleri, refakat aracı, mühendis gözetiminde yükleme: müşteri hacimli bir yükün yerine nasıl ulaştığını okur." },
+      { "title": "Gıda ve ilaç için soğuk zincir", "text": "Bir hizmet sayfası ve bir blog yazısı, üretimden teslimata kadar sıcaklığın neden önemli olduğunu anlatır." },
+      { "title": "Evrak, gümrük ve küçük yükler", "text": "Yurt dışı gönderide hangi evrak gerekir? Gümrük işlemlerini kim yapar? Az miktarda yük taşınır mı? Cevaplar sorular sayfasındadır." },
+      { "title": "Ticaret ortakları için beş dil", "text": "İthalatçı ve ihracatçılar dil menüsünden Türkçe, İngilizce, Almanca, Rusça ya da Arapçayı seçer." },
+      { "title": "Özel taşımalar tek listede", "text": "Panelde proje listesine eklediğiniz her özel iş, sitede tamamlanmış projeler arasında yerini alır." },
+      { "title": "Son talepler ilk ekranda", "text": "Paneli açtığınızda en yeni iletişim talepleri tarih, ad, telefon ve konusuyla karşınıza gelir. Kimsenin okumadığı talepler ayrıca belirtilir." }
+    ],
+    "audience": ["Lojistik firmaları", "Uluslararası nakliye firmaları", "Ağır yük ve soğuk zincir taşıyıcıları"]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Projects in pictures, six fields of work and the architects and engineers behind them, on a website for construction companies.",
+    "about": [
+      "An investor who is looking for a contractor can compare your fields of work: architectural design, industrial construction, property development, interiors and restoration, project management and sustainable buildings. Halfway down the home page come photos of your projects, with counters for finished and current jobs above them. The about page presents your team and answers questions on completion times and green building certificates. On the contact page, a form with name, e-mail, phone, subject and message is ready for enquiries. The demo content is in Turkish.",
+      "Building sites come and go, and you keep pace in the admin panel. A finished job adds photos to the gallery, a new line of business becomes a service page with its own picture, and the counters are changed on the statistics screen. You also write the headings and texts of the home page and the about page there, add team members and read the messages that have come in."
+    ],
+    "features": [
+      { "title": "From factories to historic buildings", "text": "Industrial construction is meant for owners of factories and warehouses, restoration for owners of historic buildings. Each field has a page with its own text and picture." },
+      { "title": "A portfolio on the home page", "text": "Your selected projects take up a large section of the home page. A button below them opens the gallery with all the photos." },
+      { "title": "The question of time", "text": "How long does an industrial project take, how long an architectural one, and do you handle green building certificates? The sample questions show how to answer in advance." },
+      { "title": "An invitation to join", "text": "The about page ends with a call to people looking for work and to possible partners, asking them to get in touch." },
+      { "title": "The colours of your company", "text": "Main colour, second colour, accent, header and footer are picked on a single screen. The website can then match the sign on your building site." },
+      { "title": "Finished and current jobs in numbers", "text": "Enter your own figures for completed projects, projects under way, staff and years. If you prefer no numbers at all, you switch that section off." }
+    ],
+    "audience": ["Construction companies", "Contractors for industrial buildings", "Property developers", "Architecture and engineering offices"]
+  },
+  "tr": {
+    "lead": "İnşaat firmanızı işleriyle tanıtır: fotoğraflarla projeler, altı çalışma alanı ve arkalarındaki mimar ve mühendisler.",
+    "about": [
+      "Müteahhit arayan bir yatırımcı çalışma alanlarınızı karşılaştırabilir: mimari tasarım, endüstriyel inşaat, gayrimenkul geliştirme, iç mimari ve restorasyon, proje yönetimi, sürdürülebilir yapılar. Ana sayfanın ortasında proje fotoğraflarınız, üzerinde biten ve süren işler için sayaçlar durur. Kurumsal sayfası ekibinizi tanıtır, teslim süresi ve yeşil bina belgesiyle ilgili soruları yanıtlar. İletişim sayfasında ad soyad, e-posta, telefon, konu ve mesaj alanları olan bir form vardır.",
+      "Şantiyeler biter, yenileri başlar; siz de siteyi yönetim panelinden güncel tutarsınız. Biten işin fotoğrafları galeriye girer, yeni iş kolunuz kendi görseliyle hizmet sayfası olur, sayaçlar istatistikler ekranından değişir. Ana sayfanın ve kurumsal sayfanın başlıklarını, yazılarını orada düzenler, ekip üyelerini ekler, gelen mesajları okursunuz."
+    ],
+    "features": [
+      { "title": "Fabrikadan tarihi yapıya", "text": "Endüstriyel inşaat fabrika ve depo sahiplerine, restorasyon tarihi yapı sahiplerine seslenir. Her alanın kendi yazısı ve görseliyle bir sayfası var." },
+      { "title": "Ana sayfada portfolyo", "text": "Seçtiğiniz projeler ana sayfada geniş bir bölümü kaplar. Altındaki düğme, bütün fotoğrafların bulunduğu galeriyi açar." },
+      { "title": "Süre sorusunun yanıtı", "text": "Endüstriyel proje ne kadar sürer, mimari proje ne kadar, yeşil bina belgesi sürecini yürütüyor musunuz? Örnek sorular, yanıtı baştan nasıl verebileceğinizi gösterir." },
+      { "title": "Bize katılın çağrısı", "text": "Kurumsal sayfası, iş arayanları ve çözüm ortağı olmak isteyenleri sizinle iletişime geçmeye çağırarak biter." },
+      { "title": "Firmanızın renkleri", "text": "Ana renk, ikincil renk, vurgu rengi, sayfanın üstü ve altı tek ekranda seçilir. Site, şantiyedeki tabelanızla aynı renkleri taşıyabilir." },
+      { "title": "Biten ve süren işler, sayılarla", "text": "Tamamlanan proje, devam eden proje, kadro ve deneyim yılı için kendi rakamlarınızı girersiniz. Sayı istemiyorsanız bu bölümü kapatırsınız." }
+    ],
+    "audience": ["İnşaat firmaları", "Endüstriyel tesis yapan müteahhitler", "Gayrimenkul geliştirme şirketleri", "Mimarlık ve mühendislik ofisleri"]
+  }
+}

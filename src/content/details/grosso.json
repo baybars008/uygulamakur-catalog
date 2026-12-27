@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A food wholesale website that explains your product groups and your cold chain to hotels, restaurants and shops.",
+    "about": [
+      "A purchasing manager sees the product groups on the home page: dry food and pulses, fresh vegetables and fruit, frozen and chilled goods, packaging and supplies. Cold storage and distribution, and supply for hotels, restaurants and cafes, have their own pages. The services page shows the path of an order from the first conversation to delivery. For a quote, name, e-mail, phone, subject and message can be entered in the contact form. The demo content is in Turkish.",
+      "You renew product groups, photos of the warehouse and vehicles, the team and the questions in the admin panel. Figures such as yearly tonnage, partners and vehicles have a screen of their own. From the newsletter section you can write to all registered addresses at once, for example to announce new products. Your templates are kept there too."
+    ],
+    "features": [
+      { "title": "Dry, fresh and frozen", "text": "The dry food page lists rice, bulgur, lentils, flour, sugar and pasta. Fresh produce and frozen goods have separate pages." },
+      { "title": "An order in four steps", "text": "Consultation, planning, preparation and dispatch, delivery in temperature-controlled vehicles: buyers read the process on the services page." },
+      { "title": "For hotels, restaurants and cafes", "text": "Supply for the catering trade has a page of its own. Takeaway containers, napkins and hygiene products are listed under packaging and supplies." },
+      { "title": "Questions about the cold chain", "text": "The about page explains how temperatures are watched in the warehouse and on the road, and whether there is a minimum order." },
+      { "title": "Supply application form", "text": "A sample form asking for company, sector and the products needed is ready in the panel. You edit choices such as hotel, shop or catering kitchen." },
+      { "title": "Your own words on the home page", "text": "On one screen you change the headings and texts of the home page, from the opening lines to the invitation at the bottom. Background pictures are changed in the panel too." }
+    ],
+    "audience": ["Food wholesalers", "Cold storage and distribution firms", "Fruit and vegetable wholesalers", "Packaging suppliers"]
+  },
+  "tr": {
+    "lead": "Ürün gruplarınızı ve soğuk zincirinizi otel, restoran ve marketlere anlatan toptan gıda sitesi.",
+    "about": [
+      "Satın alma sorumlusu ürün gruplarını ana sayfada görür: kuru gıda ve bakliyat, taze sebze ve meyve, donuk ve soğuk ürünler, ambalaj ve sarf malzemeleri. Soğuk hava deposu ve dağıtım ile otel, restoran ve kafelere özel tedarik ayrı sayfalarda anlatılır. Hizmetler sayfası siparişin ilk görüşmeden teslimata kadar izlediği yolu gösterir. Teklif için iletişim formuna ad soyad, e-posta, telefon, konu ve mesaj yazılabilir.",
+      "Ürün gruplarını, depo ve araç fotoğraflarını, ekibi ve soruları yönetim panelinden yenilersiniz. Yıllık tonaj, iş ortağı ve araç sayısı gibi rakamların kendi ekranı vardır. E-bülten bölümünden kayıtlı bütün adreslere tek seferde yazabilirsiniz, örneğin yeni ürünleri duyurmak için. Şablonlarınız da orada durur."
+    ],
+    "features": [
+      { "title": "Kuru, taze, donuk", "text": "Kuru gıda sayfası pirinç, bulgur, mercimek, un, şeker ve makarnayı sayar. Taze ürünlerin ve donuk ürünlerin sayfaları ayrıdır." },
+      { "title": "Siparişin dört adımı", "text": "Görüşme, planlama, hazırlık ve sevkiyat, sıcaklık kontrollü araçla teslimat: alıcı bu süreci hizmetler sayfasında okur." },
+      { "title": "Otel, restoran ve kafelere özel", "text": "Yeme içme işletmelerine tedarik ayrı bir sayfada anlatılır. Paket servis kapları, peçete ve hijyen ürünleri ambalaj ve sarf malzemeleri sayfasındadır." },
+      { "title": "Soğuk zincir soruları", "text": "Sıcaklığın depoda ve araçta nasıl izlendiği ve en az sipariş tutarı olup olmadığı kurumsal sayfasında açıklanır." },
+      { "title": "Tedarik başvuru formu", "text": "Firma adını, sektörü ve istenen ürünleri soran örnek form panelde hazır. Otel, market ya da yemek fabrikası gibi seçenekleri siz düzenlersiniz." },
+      { "title": "Ana sayfada kendi sözleriniz", "text": "Açılıştan en alttaki çağrıya kadar ana sayfanın başlık ve açıklamalarını tek ekranda değiştirirsiniz. Arka plan görselleri de panelden yenilenir." }
+    ],
+    "audience": ["Toptan gıda firmaları", "Soğuk depo ve dağıtım firmaları", "Sebze ve meyve toptancıları", "Ambalaj tedarikçileri"]
+  }
+}

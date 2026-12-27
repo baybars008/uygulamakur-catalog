@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A heating and cooling website with nine pages on boilers, radiators, air conditioning and gas and a list of your service points by district.",
+    "about": [
+      "Whoever has a cold radiator or a faulty air conditioner finds the right page in the menu: boiler repair, radiator cleaning and replacement, fault detection for boilers and gas, air conditioning maintenance, repair and filter change, heating systems for the home. The button in the large picture reads \"Call a Technician\" and opens the contact page. Right below it stands a form for name, e-mail, phone and message, next to your support line.",
+      "In the admin panel you add a service point with name, phone, e-mail and address, and it joins the list on the site. Services, blog posts, questions and pictures have entries of their own in the same menu. Messages are listed with sender and date, and the addresses of people who signed up for your e-bulletin are kept in a second list."
+    ],
+    "features": [
+      { "title": "One page for each fault", "text": "Boiler does not heat, radiator stays cold at the bottom, smell of gas, filter full of dust: customers choose the matching service instead of a general page." },
+      { "title": "Service points by district", "text": "Six sample districts with phone, e-mail and address show customers which of your teams is closest to their home." },
+      { "title": "Price first, then the repair", "text": "Agree a time, find the fault on site and name the price, repair once the customer says yes: these three steps close every service page." },
+      { "title": "Questions about the visit", "text": "Does the visit cost anything, which brands do you repair, do you come at weekends, when should a boiler be serviced? Customers can read this before they ring." },
+      { "title": "Care tips under your name", "text": "Five sample posts deal with yearly boiler care, radiator cleaning, filters, signs of a fault and letting air out of radiators. Change them in the panel or write new ones." },
+      { "title": "Technicians and figures", "text": "Enter your team in the panel with photo and trade, such as boiler, air conditioning or gas, and replace the sample numbers for customers, vans and years." }
+    ],
+    "audience": ["Boiler and heating services", "Air conditioning services", "Natural gas installation firms"]
+  },
+  "tr": {
+    "lead": "Kombi, petek, klima ve doğalgaz işlerinizi dokuz sayfada anlatan, ilçelerdeki servis noktalarınızı telefonuyla gösteren ısıtma ve soğutma servisi sitesi.",
+    "about": [
+      "Peteği ısınmayan ya da kliması bozulan kişi doğru sayfayı menüde bulur: kombi onarımı, petek temizliği ve değişimi, kombi ve doğalgaz arıza tespiti, klima bakımı, onarımı ve filtre değişimi, ev tipi ısı sistemleri. Büyük görseldeki \"Servis Çağır\" düğmesi iletişim sayfasını açar. Hemen altında ad, e-posta, telefon ve mesaj soran form ile destek hattınız durur.",
+      "Yönetim panelinde yeni bir servis noktasını adı, telefonu, e-postası ve adresiyle eklersiniz, sitedeki listeye katılır. Hizmetlerin, blog yazılarının, soruların ve görsellerin aynı menüde kendi başlıkları var. Mesajlar gönderen ve tarihle listelenir, e-bülteninize kaydolanların adresleri ikinci bir listede tutulur."
+    ],
+    "features": [
+      { "title": "Her arızaya bir sayfa", "text": "Kombi ısıtmıyor, peteğin altı soğuk kalıyor, gaz kokusu var, filtre tozlanmış: müşteri genel bir sayfa yerine derdine uyan hizmeti açar." },
+      { "title": "İlçe ilçe servis noktaları", "text": "Telefonu, e-postası ve adresiyle altı örnek ilçe, müşteriye hangi ekibinizin evine en yakın olduğunu gösterir." },
+      { "title": "Önce fiyat, sonra onarım", "text": "Saat kararlaştırılır, arıza yerinde bulunup fiyatı söylenir, müşteri onaylayınca onarım yapılır: her hizmet sayfası bu üç adımla biter." },
+      { "title": "Servis ziyareti üzerine sorular", "text": "Servis ücreti var mı, hangi markalara bakıyorsunuz, hafta sonu geliyor musunuz, kombi bakımı ne zaman yapılmalı? Müşteri aramadan önce okuyabilir." },
+      { "title": "Sizin adınızla bakım önerileri", "text": "Beş örnek yazı yıllık kombi bakımını, petek temizliğini, filtreyi, arıza belirtilerini ve petekten hava almayı anlatır. Panelden değiştirir ya da yenisini yazarsınız." },
+      { "title": "Teknisyenler ve sayılar", "text": "Ekibinizi panele fotoğrafı ve işiyle girersiniz: kombi, klima ya da doğalgaz. Müşteri, servis aracı ve yıl için duran örnek sayıları kendinizinkilerle değiştirirsiniz." }
+    ],
+    "audience": ["Kombi ve kalorifer servisleri", "Klima servisleri", "Doğalgaz tesisatı firmaları"]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Two creative directions, one choice, a report every month: an agency website that tells clients how a campaign comes about.",
+    "about": [
+      "Brand consulting, corporate identity, website design, social media, video and digital advertising each have a page of their own. Projects belong to one of two groups, brand and design or digital and production, and the samples range from a coffee chain's identity to a film for a textile firm. Anyone who likes what they see can fill in the quote form with name, e-mail, subject, service and message.",
+      "Every project in the admin panel carries a group, dates, a place, a text and pictures. Quote requests are listed apart from the messages of the contact form. The four reasons, reference logos, numbers, team and news are yours to change, and a switch for each section decides what the home page shows."
+    ],
+    "features": [
+      { "title": "Work the client can open", "text": "Packaging for an organic food line, a new website for a furniture maker, menus and cups for a coffee chain: each project has a page with group, place and dates." },
+      { "title": "Who owns the designs?", "text": "How soon is a campaign ready, can we book a single service, who gets the source files, do you work with firms in other cities? The answers are written down." },
+      { "title": "Four reasons in your words", "text": "One team, open reporting, delivery on time, ideas made from scratch: the sample reasons stay on the home page until you write your own in the panel." },
+      { "title": "The creative team by name", "text": "Creative director, art director, digital marketing specialist and brand strategist are shown with photos, so clients know whom they will work with." },
+      { "title": "A row of reference logos", "text": "Upload a client's logo in the panel, add a link and set the order. The references on the home page follow what you enter." },
+      { "title": "Advice for small firms", "text": "How to plan an advertising budget, how often to post, how to build a brand without much money: three sample posts to replace or to continue." }
+    ],
+    "audience": ["Advertising agencies", "Design and branding studios", "Social media and video teams"]
+  },
+  "tr": {
+    "lead": "İki yaratıcı yön, birlikte yapılan bir seçim, her ay rapor: müşteriye bir kampanyanın nasıl ortaya çıktığını anlatan ajans sitesi.",
+    "about": [
+      "Marka danışmanlığı, kurumsal kimlik, web sitesi tasarımı, sosyal medya, video ve dijital reklam kendi sayfalarında anlatılır. Projeler iki gruptan birinde yer alır: marka ve tasarım ya da dijital ve prodüksiyon. Örnekler bir kahve zincirinin kimliğinden bir tekstil firmasının tanıtım filmine uzanır. Gördüğünü beğenen kişi teklif formuna adını, e-postasını, konuyu, hizmeti ve mesajını yazabilir.",
+      "Yönetim panelinde her projenin grubu, tarihleri, yeri, yazısı ve görselleri var. Teklif istekleri, iletişim formundan gelen mesajlardan ayrı listelenir. Dört nedeni, referans logolarını, sayıları, ekibi ve haberleri siz değiştirirsiniz. Ana sayfada neyin görüneceğine de her bölümün kendi anahtarıyla karar verirsiniz."
+    ],
+    "features": [
+      { "title": "Müşterinin açıp bakabildiği işler", "text": "Organik gıda serisinin ambalajı, mobilya firmasının yeni sitesi, kahve zincirinin menüsü ve bardakları: her projenin grubunu, yerini ve tarihlerini gösteren bir sayfası var." },
+      { "title": "Tasarımlar kimin olur?", "text": "Kampanya ne zamana hazır olur, tek bir hizmet alabilir miyiz, kaynak dosyalar kime verilir, başka şehirdeki firmalarla çalışır mısınız? Yanıtlar yazılı durur." },
+      { "title": "Kendi sözlerinizle dört neden", "text": "Tek ekip, açık raporlama, zamanında teslim, sıfırdan üretilen fikirler: örnek nedenler, siz panelden kendinizinkileri yazana kadar ana sayfada kalır." },
+      { "title": "Adıyla yaratıcı ekip", "text": "Kreatif direktör, sanat yönetmeni, dijital pazarlama uzmanı ve marka stratejisti fotoğraflarıyla yer alır, müşteri kiminle çalışacağını bilir." },
+      { "title": "Referans logoları", "text": "Müşterinizin logosunu panele yükler, bağlantısını ekler, sırasını belirlersiniz. Ana sayfadaki referanslar girdiğiniz bilgilere göre dizilir." },
+      { "title": "Küçük işletmelere öneriler", "text": "Reklam bütçesi nasıl planlanır, ne sıklıkla paylaşım yapılır, az parayla marka nasıl kurulur: değiştirebileceğiniz ya da sürdürebileceğiniz üç örnek yazı." }
+    ],
+    "audience": ["Reklam ajansları", "Tasarım ve marka stüdyoları", "Sosyal medya ve video ekipleri"]
+  }
+}

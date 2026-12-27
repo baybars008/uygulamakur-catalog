@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Some customers have a leaking pipe, others plan a whole new bathroom: this website for plumbing and renovation firms speaks to both.",
+    "about": [
+      "Plumbing, bathrooms, kitchens, painting and plastering, floors and roofs, electrical work and the complete renovation of a home each have a page. Customers read how a job runs, from the free visit with measurements to the finished work on a clean site. A message form stands high up on the home page next to your support line, and the buttons for a free visit or an offer lead to the contact page.",
+      "Services, district teams, questions and news are edited in the admin panel, where you also enter your team with photo and trade. The figures for customers, renovated homes and years have a screen of their own. You fill the photo albums, arrange the menus at the top and at the foot of the site and read the messages that visitors leave."
+    ],
+    "features": [
+      { "title": "Small repairs and big jobs", "text": "One page speaks to the tenant with a leak, another to the owner of an old flat who wants pipes, wiring, floors and paint in one contract." },
+      { "title": "Living with the builders", "text": "Can I stay at home during the work, may I buy the materials myself, how soon do you come to a leak, how do I pay? The answers wait on the questions page." },
+      { "title": "Photos of finished bathrooms", "text": "Renovated bathrooms, living spaces, your craftspeople on site: three albums let customers see results before they ask for an offer." },
+      { "title": "News with practical help", "text": "How to notice a hidden leak, what to prepare before a renovation, five mistakes in a new bathroom: three samples that fit the trade." },
+      { "title": "Six districts to begin with", "text": "Each team has phone, e-mail and address. In the panel you add districts, change their order or hide one in which you no longer work." },
+      { "title": "Every trade has a face", "text": "Master plumber, interior designer, tiler, electrician: the sample team is replaced in the panel by your own people." }
+    ],
+    "audience": ["Plumbing firms", "Renovation and decorating firms", "Bathroom and kitchen fitters"]
+  },
+  "tr": {
+    "lead": "Kiminin borusu su kaçırır, kimi yeni bir banyo ister: tesisat ve tadilat firmanızın sitesi ikisine de ayrı sayfada seslenir.",
+    "about": [
+      "Su tesisatı, banyo, mutfak, boya ve alçı, zemin ve çatı, elektrik işleri ve komple ev tadilatı ayrı sayfalarda anlatılır. Müşteri işin nasıl yürüdüğünü okur: ücretsiz keşifte ölçü alınır, yazılı teklif ve iş takvimi verilir, iş teslim edilirken ortalık temiz bırakılır. Mesaj formu ana sayfanın üst kısmında destek hattınızın yanında durur, keşif ve teklif düğmeleri iletişim sayfasına götürür.",
+      "Hizmetler, semt ekipleri, sorular ve haberler yönetim panelinde düzenlenir, ustalarınızı da fotoğrafı ve işiyle buraya girersiniz. Müşteri, yenilenen ev ve yıl sayılarının kendi ekranı var. Fotoğraf albümlerini doldurur, sitenin üstündeki ve altındaki menüleri sıralar, ziyaretçilerin bıraktığı mesajları okursunuz."
+    ],
+    "features": [
+      { "title": "Küçük onarım, büyük iş", "text": "Bir sayfa evini su basan kiracıya seslenir, bir başkası eski evinin tesisatını, elektriğini, zeminini ve boyasını tek sözleşmeyle yeniletmek isteyene." },
+      { "title": "Ustalarla aynı evde", "text": "İş sürerken evde kalabilir miyim, malzemeyi kendim alabilir miyim, su kaçağına ne zaman gelirsiniz, nasıl öderim? Yanıtlar sorular sayfasında bekler." },
+      { "title": "Biten banyolardan fotoğraflar", "text": "Yenilenen banyolar, yaşam alanları, iş başındaki ustalar: üç albüm sayesinde müşteri teklif istemeden önce sonucu görür." },
+      { "title": "İşe yarayan haberler", "text": "Gizli su kaçağı nasıl anlaşılır, tadilattan önce ne hazırlanır, yeni banyoda yapılan beş hata: mesleğe uyan üç örnek yazı." },
+      { "title": "Başlangıç için altı semt", "text": "Her ekibin telefonu, e-postası ve adresi yazar. Panelde semt ekler, sırayı değiştirir ya da artık çalışmadığınız yeri gizlersiniz." },
+      { "title": "Her işin ustası belli", "text": "Tesisat ustası, iç mimar, seramik ustası, elektrikçi: örnek ekibin yerini panelde kendi çalışanlarınız alır." }
+    ],
+    "audience": ["Su tesisatı firmaları", "Tadilat ve dekorasyon firmaları", "Banyo ve mutfak yenileyen firmalar"]
+  }
+}

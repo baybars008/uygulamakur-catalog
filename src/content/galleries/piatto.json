@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "file": "tr-home-4bb253fd",
+      "kind": "desktop",
+      "caption": "Home page"
+    },
+    {
+      "file": "tr-home2-f883c38c",
+      "kind": "desktop",
+      "caption": "Menu choices on the home page"
+    },
+    {
+      "file": "tr-detail-ac519867",
+      "kind": "desktop",
+      "caption": "The breakfast page"
+    },
+    {
+      "file": "tr-gallery-b013f596",
+      "kind": "desktop",
+      "caption": "Photo gallery"
+    },
+    {
+      "file": "tr-contact-4e29bab1",
+      "kind": "desktop",
+      "caption": "Contact page"
+    },
+    {
+      "file": "tr-edit-6a6ef32a",
+      "kind": "desktop",
+      "caption": "Editing the breakfast page"
+    },
+    {
+      "file": "tr-modules-f03b217b",
+      "kind": "desktop",
+      "caption": "Switching sections on and off"
+    },
+    {
+      "file": "tr-p0-af156c17",
+      "kind": "phone",
+      "caption": "Home page on a phone"
+    },
+    {
+      "file": "tr-p1-632f774c",
+      "kind": "phone",
+      "caption": "The breakfast page on a phone"
+    }
+  ],
+  "tr": [
+    {
+      "file": "tr-home-4bb253fd",
+      "kind": "desktop",
+      "caption": "Ana sayfa"
+    },
+    {
+      "file": "tr-home2-f883c38c",
+      "kind": "desktop",
+      "caption": "Ana sayfada menüden seçmeler"
+    },
+    {
+      "file": "tr-detail-ac519867",
+      "kind": "desktop",
+      "caption": "Kahvaltı sayfası"
+    },
+    {
+      "file": "tr-gallery-b013f596",
+      "kind": "desktop",
+      "caption": "Fotoğraf galerisi"
+    },
+    {
+      "file": "tr-contact-4e29bab1",
+      "kind": "desktop",
+      "caption": "İletişim sayfası"
+    },
+    {
+      "file": "tr-edit-6a6ef32a",
+      "kind": "desktop",
+      "caption": "Panelde kahvaltı sayfası"
+    },
+    {
+      "file": "tr-modules-f03b217b",
+      "kind": "desktop",
+      "caption": "Panelde bölümleri açma ve kapatma"
+    },
+    {
+      "file": "tr-p0-af156c17",
+      "kind": "phone",
+      "caption": "Telefonda ana sayfa"
+    },
+    {
+      "file": "tr-p1-632f774c",
+      "kind": "phone",
+      "caption": "Telefonda kahvaltı sayfası"
+    }
+  ]
+}

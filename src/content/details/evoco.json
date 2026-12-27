@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Channel letters, vehicle wraps, exhibition stands, laser cutting: a website for sign and print shops that shows the work in photos.",
+    "about": [
+      "Customers find what they need under six headings: lit and unlit signs, digital printing and vehicle wraps, corporate identity and graphic design, exhibition stands, laser and CNC cutting, wayfinding and indoor signs. They browse photos of finished jobs and find your team and the most common questions on the about page. To ask for a site visit or a quote, they can enter name, e-mail, phone, subject and message in the contact form. The demo content is in Turkish.",
+      "When a job is done, you put its photo into the gallery in the admin panel and add your clients' logos to the references. Services, team, common questions and blog posts sit in the same menu. Phone, WhatsApp number, address and opening hours are changed under the contact settings, and incoming messages have a list of their own."
+    ],
+    "features": [
+      { "title": "Signs explained by material", "text": "The sign page covers aluminium, acrylic, stainless steel and wood, lit and unlit versions, and pylon, front and roof signs." },
+      { "title": "Photos of finished jobs", "text": "Examples of signs, vehicle wraps and interior work start on the home page and continue in the gallery." },
+      { "title": "Does a wrap harm the paint?", "text": "The about page answers first questions: what a wrap does to the paint, how long production and fitting take, and whether customers can bring their own design." },
+      { "title": "A form for quotes and site visits", "text": "The panel has a sample form that asks for the service, the rough size and whether the sign should be lit. Change the questions and place it on a page." },
+      { "title": "What to look for in a sign", "text": "The sample blog post is about choosing the right sign and material. Posts are grouped into trade tips, signs and materials, and design and trends." },
+      { "title": "Sort the gallery your way", "text": "Create categories for signs, vehicles and exhibition stands in the panel. Visitors then filter the gallery page for the work that interests them." }
+    ],
+    "audience": ["Sign makers", "Digital print shops", "Vehicle wrapping firms", "Exhibition stand builders"]
+  },
+  "tr": {
+    "lead": "Kutu harf, araç giydirme, fuar standı, lazer kesim: tabela ve baskı atölyesinin işlerini fotoğraflarla gösteren site.",
+    "about": [
+      "Müşteriniz aradığını altı başlıkta bulur: ışıklı ve ışıksız tabela, dijital baskı ve araç giydirme, kurumsal kimlik ve grafik tasarım, fuar standı, lazer ve CNC kesim, yönlendirme ve iç mekân reklamları. Bitmiş işlerin fotoğraflarına bakar, ekibinizi ve en çok sorulan soruları kurumsal sayfasında bulur. Keşif ya da teklif için iletişim formundaki ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurabilir.",
+      "Bir iş bitince fotoğrafını yönetim panelindeki galeriye koyar, müşterilerinizin logolarını referanslara eklersiniz. Hizmetler, ekip, sık sorulan sorular ve blog yazıları da aynı menüdedir. Telefon, WhatsApp numarası, adres ve çalışma saatleri iletişim ayarlarından değişir, gelen mesajlar ayrı bir listede durur."
+    ],
+    "features": [
+      { "title": "Malzemesiyle anlatılan tabelalar", "text": "Tabela sayfası alüminyum, pleksi, paslanmaz krom ve ahşap seçeneklerini, ışıklı ve ışıksız türleri, totem, cephe ve çatı tabelalarını anlatır." },
+      { "title": "Biten işlerin fotoğrafları", "text": "Tabela, araç giydirme ve iç mekân işlerinizden örnekler ana sayfada durur, galeri sayfasında devam eder." },
+      { "title": "Kaplama boyaya zarar verir mi?", "text": "Kurumsal sayfası müşterinin ilk sorularını yanıtlar: kaplamanın araç boyasına etkisi, üretim ve montaj süresi, kendi tasarımını bastırıp bastıramayacağı." },
+      { "title": "Keşif ve teklif formu", "text": "Panelde istenen hizmeti, tahmini ölçüyü ve ışık tercihini soran bir örnek form var. Soruları değiştirip formu bir sayfaya koyabilirsiniz." },
+      { "title": "Tabela seçerken nelere bakılır?", "text": "Örnek blog yazısı işletmeye uygun tabelayı ve malzemeyi seçmeyi anlatır. Yazılar sektör ipuçları, tabela ve malzeme, tasarım ve trendler olarak ayrılır." },
+      { "title": "Galeriyi kendinize göre bölün", "text": "Panelde tabela, araç ve fuar işleri için kategori açabilirsiniz. Ziyaretçi galeri sayfasında yalnızca ilgilendiği işleri süzer." }
+    ],
+    "audience": ["Tabela atölyeleri", "Dijital baskı merkezleri", "Araç giydirme firmaları", "Fuar standı üreticileri"]
+  }
+}

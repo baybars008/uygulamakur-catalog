@@ -1,0 +1,81 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "For clinics that offer skin care as well as medical aesthetics: a website that explains each treatment and leaves room for photos of results.",
+    "about": [
+      "Six treatments have their own pages: Hydrafacial, laser hair removal, botox and fillers, body slimming with massage, microblading and lip colour, and mesotherapy for hair and skin. The about page shows the team and answers how many laser sessions are needed and whether Hydrafacial suits every skin. A gallery invites clients to discover the change. They can leave name, e-mail, phone, subject and message in the contact form. The demo content is in Turkish.",
+      "An appointment form is prepared in the panel with name, phone, the service wanted, a preferred date and notes. You fill the list of services with the treatments you offer. Treatments, team, photos, blog posts and common questions are edited there too, and a campaign can be announced in a window that opens on the site."
+    ],
+    "features": [
+      {
+        "title": "Medical here, cosmetic there",
+        "text": "Botox and fillers applied by doctors have a page apart from skin care and permanent make-up, so clients can see which treatment is which."
+      },
+      {
+        "title": "How many sessions?",
+        "text": "The about page explains that the number of laser sessions depends on hair type and area. New questions and answers are added in the panel."
+      },
+      {
+        "title": "After the treatment",
+        "text": "The sample blog post is about looking after your skin once Hydrafacial is done. Skin care, beauty trends and body shape are ready as categories."
+      },
+      {
+        "title": "Clients know who they come to",
+        "text": "The sample team has a specialist in medical aesthetics, a beautician and a specialist in permanent make-up. You add photos and profile links in the panel."
+      },
+      {
+        "title": "The colours of your salon",
+        "text": "Pick the main, second and accent colour of the site and separate ones for header and footer. A sample button shows how the main colour looks."
+      },
+      {
+        "title": "Campaign news in a window",
+        "text": "Write the offer and add a picture. You choose whether it opens on the home page only or on every page, and whether each visitor sees it just once."
+      }
+    ],
+    "audience": [
+      "Beauty salons",
+      "Medical aesthetic clinics",
+      "Laser hair removal centres",
+      "Permanent make-up studios"
+    ]
+  },
+  "tr": {
+    "lead": "Cilt bakımıyla medikal estetiği birlikte sunan klinikler için, her uygulamayı açıklayan ve sonuç fotoğraflarına yer açan güzellik merkezi sitesi.",
+    "about": [
+      "Altı uygulamanın kendi sayfası vardır: Hydrafacial, lazer epilasyon, botoks ve dolgu, masajla bölgesel zayıflama, microblading ve dudak renklendirme, saç ve cilt mezoterapisi. Kurumsal sayfası ekibi tanıtır, lazerin kaç seans sürdüğünü ve Hydrafacial uygulamasının her cilde uyup uymadığını yanıtlar. Galeri danışanı değişimi keşfetmeye çağırır. Danışan iletişim formuna ad, e-posta, telefon, konu ve mesaj bırakabilir.",
+      "Yönetim panelinde ad, telefon, istenen hizmet, uygun tarih ve not soran bir randevu formu hazırdır. Hizmet listesini sunduğunuz uygulamalarla siz doldurursunuz. Uygulamalar, ekip, fotoğraflar, blog yazıları ve sık sorulan sorular da buradan düzenlenir, kampanyanızı bir açılır duyuruyla bildirebilirsiniz."
+    ],
+    "features": [
+      {
+        "title": "Medikal ayrı, kozmetik ayrı",
+        "text": "Doktorun uyguladığı botoks ve dolgu, cilt bakımından ve kalıcı makyajdan ayrı bir sayfadadır. Danışan hangi uygulamanın ne olduğunu görür."
+      },
+      {
+        "title": "Kaç seans sürer?",
+        "text": "Kurumsal sayfası lazerde seans sayısının kıl yapısına ve bölgeye göre değiştiğini açıklar. Yeni soru ve cevapları panelden eklersiniz."
+      },
+      {
+        "title": "Uygulamadan sonrası",
+        "text": "Örnek blog yazısı Hydrafacial sonrasında cilde nasıl bakılacağını anlatır. Cilt bakımı, estetik trendleri ve vücut formu kategorileri hazırdır."
+      },
+      {
+        "title": "Danışan kime geldiğini bilir",
+        "text": "Örnek ekipte bir medikal estetik uzmanı, bir güzellik uzmanı ve bir kalıcı makyaj uzmanı vardır. Fotoğrafları ve profil bağlantılarını panelden eklersiniz."
+      },
+      {
+        "title": "Salonunuzun renkleri",
+        "text": "Sitenin ana, ikinci ve vurgu rengini, ayrıca üst ve alt bölümün renklerini seçersiniz. Örnek bir düğme ana rengin nasıl durduğunu gösterir."
+      },
+      {
+        "title": "Kampanya haberi açılır duyuruda",
+        "text": "Kampanyayı yazar, görselini eklersiniz. Yalnızca ana sayfada mı yoksa her sayfada mı açılacağını, ziyaretçinin onu bir kez mi göreceğini seçersiniz."
+      }
+    ],
+    "audience": [
+      "Güzellik salonları",
+      "Medikal estetik klinikleri",
+      "Lazer epilasyon merkezleri",
+      "Kalıcı makyaj stüdyoları"
+    ]
+  }
+}

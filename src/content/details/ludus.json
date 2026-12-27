@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "What children eat, where the school bus goes, what happens when one of them falls ill: this nursery website gives parents a page on each.",
+    "about": [
+      "Four information pages describe everyday life at the nursery, and six activities have pages of their own: Turkish, English, reading and writing, folk dance, modern dance and public speaking. The activity pages explain how a lesson runs, from the warm-up game in small groups to sharing the results with families. The home page adds comments from parents, the teachers, a film and your announcements. To arrange a visit, parents leave name, e-mail and phone in the appointment form and choose activity and day.",
+      "In the admin panel activities and information pages are separate entries, so you can rewrite the page on meals without touching anything else. Appointment requests are listed with activity and date. Announcements, questions, comments from parents, teachers and the numbers for children, educators and classrooms are entered in the same menu, in Turkish and in English."
+    ],
+    "features": [
+      { "title": "Meals and allergies", "text": "The nutrition page has room for the monthly menu, the three meals of the day and what you do for children with an allergy." },
+      { "title": "The way to school", "text": "On the page about the school bus parents read which districts you serve, who rides along and to whom a child is handed over." },
+      { "title": "A nurse, a psychologist", "text": "Two more pages explain what happens when a child has a fever, how medicine is handled and how parents can talk to the school psychologist." },
+      { "title": "Settling in and starting school", "text": "Is my child ready for primary school, which games can we play at home, how do the first weeks go? The sample announcements speak to parents directly." },
+      { "title": "Registration at the very top", "text": "The large pictures announce registration and an open day. In the panel you change picture, text and button as the school year moves on." },
+      { "title": "Albums from the classroom", "text": "Class activities, play areas, learning together: three albums that you fill in the panel after a day in the garden or a performance." }
+    ],
+    "audience": ["Nurseries and kindergartens", "Play groups and children's clubs", "Activity centres for young children"]
+  },
+  "tr": {
+    "lead": "Çocuklar ne yer, servis nerelere gider, biri hastalanınca ne yapılır: anaokulunuzun sitesi bunların her birini veliye ayrı bir sayfada anlatır.",
+    "about": [
+      "Dört bilgi sayfası okuldaki günlük hayatı anlatır, altı etkinliğin de kendi sayfası var: Türkçe, İngilizce, okuma ve yazma, halk oyunları, modern dans ve güzel konuşma. Etkinlik sayfaları, küçük gruplarla oynanan ısınma oyunundan sonuçların ailelerle paylaşılmasına kadar etkinliğin nasıl ilerlediğini anlatır. Ana sayfada veli yorumları, öğretmenler, bir film ve duyurularınız da yer alır. Okulu görmek isteyen veli randevu formuna adını, e-postasını ve telefonunu yazar, etkinliği ve günü seçer.",
+      "Yönetim panelinde etkinlikler ve bilgi sayfaları ayrı başlıklardır, beslenme sayfasını başka hiçbir şeye dokunmadan yeniden yazabilirsiniz. Randevu istekleri etkinlik ve tarihle listelenir. Duyurular, sorular, veli yorumları, öğretmenler, çocuk, eğitimci ve sınıf sayıları da aynı menüden Türkçe ve İngilizce girilir."
+    ],
+    "features": [
+      { "title": "Öğünler ve alerjiler", "text": "Beslenme sayfasında aylık menüye, günün üç öğününe ve alerjisi olan çocuklar için neler yaptığınıza yer var." },
+      { "title": "Okula giden yol", "text": "Servis sayfasında veli hangi ilçelere gittiğinizi, araçta çocuklara kimin eşlik ettiğini ve çocuğun kime teslim edildiğini okur." },
+      { "title": "Hemşire ve psikolog", "text": "Diğer iki sayfa, ateşi çıkan çocuk için ne yapıldığını, ilaçların nasıl verildiğini ve okul psikoloğuyla nasıl görüşüleceğini açıklar." },
+      { "title": "Uyum ve ilkokula hazırlık", "text": "Çocuğum ilkokula hazır mı, evde hangi oyunları oynayabiliriz, ilk haftalar nasıl geçer? Örnek duyurular doğrudan velilere seslenir." },
+      { "title": "En üstte kayıt duyurusu", "text": "Büyük görseller kayıtları ve tanışma gününü duyurur. Okul yılı ilerledikçe görseli, yazıyı ve düğmeyi panelden değiştirirsiniz." },
+      { "title": "Sınıftan albümler", "text": "Sınıf etkinlikleri, oyun alanları, birlikte öğrenmek: bahçede geçen bir günün ya da bir gösterinin ardından panelde dolduracağınız üç albüm." }
+    ],
+    "audience": ["Anaokulları ve kreşler", "Oyun grupları ve çocuk kulüpleri", "Küçük çocuklar için etkinlik merkezleri"]
+  }
+}

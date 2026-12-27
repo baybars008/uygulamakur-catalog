@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Suites, spa, restaurant, beach and weddings each have a page on this boutique hotel website, and the booking button opens your contact page.",
+    "about": [
+      "Guests want to picture their stay before they write to you. The site leads them from the suites to the spa, the restaurant, the private beach and pool, to weddings and events and to the transfer from the airport. Photos of the hotel, a page with its story and a blog on food and travel complete the picture. For a booking request, the guest can fill in name, e-mail, phone, subject and message on the contact page. The demo content is in Turkish.",
+      "Between two seasons you give the site a new look from the admin panel. You exchange the pictures of rooms and beach, rewrite the texts of the home page and of the page about the hotel, and choose colours that suit the house. A new treatment in the spa or a new menu becomes a post in the blog. Team, questions and answers and the gallery are looked after there too, and messages from guests are kept in a list of their own."
+    ],
+    "features": [
+      { "title": "From the suite to the spa", "text": "Every part of the hotel has a page with picture, description and phone number. The page on the suites mentions the sea view and room service." },
+      { "title": "Weddings apart from holidays", "text": "Couples and companies looking for a venue find a page of their own, with a picture, a description and a button to get in touch." },
+      { "title": "Picked up at the airport", "text": "The transfer from the airport to the hotel door is presented as a service, so guests who fly in know in advance how they will arrive." },
+      { "title": "General manager, head chef, spa manager", "text": "The page about the hotel introduces the people a guest will meet. Below them it says when to check in and out and whether pets are welcome." },
+      { "title": "Beach closed for the winter", "text": "In the panel you switch off the page for beach and pool and bring it back in spring. The other services stay where they are." },
+      { "title": "The colours of the house", "text": "One screen sets the colour of buttons and headings, of the top and of the foot of the page. A sample button on the same screen serves as a preview." }
+    ],
+    "audience": ["Boutique hotels", "Spa and wellness hotels", "Small holiday hotels by the sea", "Venues for weddings and events"]
+  },
+  "tr": {
+    "lead": "Butik otelinizin süitleri, spa'sı, restoranı, plajı ve düğünleri ayrı sayfalarda; rezervasyon düğmesi iletişim sayfanızı açıyor.",
+    "about": [
+      "Misafir size yazmadan önce tatilini gözünde canlandırmak ister. Site onu süitlerden spa'ya, restorana, özel plaj ve havuza, düğün ve etkinliklere, havalimanı transferine kadar götürür. Otelden fotoğraflar, hikayenizi anlatan sayfa, yemek ve gezi üzerine blog bu resmi tamamlar. Rezervasyon talebi için misafir iletişim sayfasında ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurabilir.",
+      "İki sezon arasında siteyi yönetim panelinden yenilersiniz. Oda ve plaj görsellerini değiştirir, ana sayfanın ve otelinizi anlatan sayfanın yazılarını elden geçirir, otele yakışan renkleri seçersiniz. Spa'daki yeni bir bakım ya da yeni menü blogda yazı olur. Ekip, sorular ve yanıtlar, galeri de oradan düzenlenir, misafirlerin mesajları kendi listesinde durur."
+    ],
+    "features": [
+      { "title": "Süitten spa'ya", "text": "Otelin her bölümünün görseli, açıklaması ve telefon numaranızla bir sayfası var. Süitleri anlatan sayfa deniz manzarasından ve oda servisinden söz eder." },
+      { "title": "Düğünler tatilden ayrı", "text": "Mekân arayan çiftler ve şirketler görseli, açıklaması ve iletişim düğmesiyle kendilerine ayrılmış bir sayfa bulur." },
+      { "title": "Havalimanında karşılama", "text": "Havalimanından otelin kapısına transfer ayrı bir hizmet olarak tanıtılır, uçakla gelen misafir nasıl ulaşacağını önceden bilir." },
+      { "title": "Genel müdür, mutfak şefi, spa müdürü", "text": "Otelinizi anlatan sayfa, misafirin karşılaşacağı kişileri tanıtır. Altında giriş ve çıkış saatleri ile evcil hayvan sorusu yanıtlanır." },
+      { "title": "Kışın plaj kapanınca", "text": "Plaj ve havuz sayfasını panelden kapatır, baharda yeniden açarsınız. Diğer hizmetler yerinde kalır." },
+      { "title": "Otelinizin renkleri", "text": "Düğmelerin, başlıkların, sayfanın üstünün ve altının rengi tek ekranda belirlenir. Aynı ekrandaki örnek düğme önizleme görevi görür." }
+    ],
+    "audience": ["Butik oteller", "Spa ve wellness otelleri", "Deniz kenarındaki küçük tatil otelleri", "Düğün ve davet mekânları"]
+  }
+}

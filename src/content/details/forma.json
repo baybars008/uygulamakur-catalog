@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "For consultancies in social media, web design and branding: a website that brings forward services, projects, references and what clients say.",
+    "about": [
+      "Three services have pages of their own: managing social media, designing and building websites, and advising on the brand. Projects and references each have a page, and client reviews appear with name and company. On the questions page visitors read how you deal with urgent jobs, what the first meeting is for and who decides on the advertising budget. Blog posts on digital advertising and a contact form for name, e-mail, phone, subject and message complete the site.",
+      "In the panel you keep projects, references and reviews current, so new clients see your latest work. Services, team members, questions and blog posts are edited from the same menu. You decide what stands in the navigation, open a new page when you need one and replace the moving pictures at the top whenever you like."
+    ],
+    "features": [
+      { "title": "Three services, three pages", "text": "Social media from content to advertising, web design and development, brand consultancy: each page says what you take on for a client." },
+      { "title": "Projects from different trades", "text": "An online shop, a system for a gym, a platform for beauty salons: the samples show how finished work can be presented side by side." },
+      { "title": "Reviews with name and company", "text": "Each review names the client and the firm, usually with the position, for example marketing manager, so readers know who is speaking." },
+      { "title": "The skills in your team", "text": "Creative director, web developer, app developer, social media manager and digital marketing specialist are introduced one by one." },
+      { "title": "References you keep yourself", "text": "Add a new client to the references page from the panel, correct an entry or take it out again." },
+      { "title": "Menu, footer and extra pages", "text": "Arrange the items in the top menu and in the footer, and create a page of your own, for example for a campaign or a job advert." }
+    ],
+    "audience": ["Digital agencies", "Social media consultants", "Branding consultancies"]
+  },
+  "tr": {
+    "lead": "Sosyal medya, web tasarımı ve marka danışmanlığı yapan firmaların hizmetlerini, projelerini, referanslarını ve müşteri sözlerini öne çıkaran site.",
+    "about": [
+      "Üç hizmetin kendi sayfası vardır: sosyal medya yönetimi, web tasarımı ve geliştirme, marka danışmanlığı. Projeler ve referanslar ayrı sayfalarda durur, müşteri yorumları kişi ve şirket adıyla yayımlanır. Ziyaretçi sorular sayfasında acil işleri nasıl ele aldığınızı, ilk görüşmenin ne işe yaradığını ve reklam bütçesini kimin belirlediğini okur. Dijital reklam üzerine blog yazıları ile ad, e-posta, telefon, konu ve mesaj soran iletişim formu siteyi tamamlar.",
+      "Panelde projeleri, referansları ve yorumları güncel tutarsınız, yeni müşteriler son işlerinizi görür. Hizmetler, ekip üyeleri, sorular ve blog yazıları da aynı menüden düzenlenir. Üst menüde nelerin duracağına karar verir, gerektiğinde yeni sayfa açar, kayan görselleri dilediğiniz zaman değiştirirsiniz."
+    ],
+    "features": [
+      { "title": "Üç hizmet, üç sayfa", "text": "İçerikten reklama sosyal medya yönetimi, web tasarımı ve geliştirme, marka danışmanlığı: her sayfa müşteri adına neleri üstlendiğinizi anlatır." },
+      { "title": "Farklı sektörlerden projeler", "text": "İnternet mağazası, spor salonu sistemi, güzellik salonu platformu: örnekler biten işlerin yan yana nasıl sunulabileceğini gösterir." },
+      { "title": "Kişi ve şirket adıyla yorumlar", "text": "Her yorumda müşterinin adı ve firması yazar, çoğunda görevi de vardır, örneğin pazarlama müdürü. Okuyan, kimin konuştuğunu bilir." },
+      { "title": "Ekibinizdeki beceriler", "text": "Kreatif direktör, web geliştirici, uygulama geliştirici, sosyal medya yöneticisi ve dijital pazarlama uzmanı tek tek tanıtılır." },
+      { "title": "Referansları kendiniz tutarsınız", "text": "Yeni müşterinizi panelden referanslar sayfasına ekler, kaydı düzeltir ya da çıkarırsınız." },
+      { "title": "Menü, sayfa altı ve ek sayfalar", "text": "Üst menüdeki ve sayfa altındaki başlıkları düzenler, örneğin bir kampanya ya da iş ilanı için kendi sayfanızı oluşturursunuz." }
+    ],
+    "audience": ["Dijital ajanslar", "Sosyal medya danışmanları", "Marka danışmanlığı firmaları"]
+  }
+}

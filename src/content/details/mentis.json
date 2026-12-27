@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A website for therapy practices that explains the first step: what a session is like, how often people come and who will listen to them.",
+    "about": [
+      "Individual therapy, couples and marriage therapy, and therapy for anxiety and panic disorder each have a page that describes the problem and how the work begins. The questions page covers confidentiality, the length of a session, sessions from a distance and the difference between a psychologist and a psychiatrist. A projects page is kept for work in the community, such as support in schools. Whoever finds writing easier than phoning can use a contact form with name, e-mail, phone, subject and message.",
+      "Therapies, projects, questions, blog posts, team members, reviews and galleries are managed in the admin panel. The address, e-mail and social media links at the top of the page are kept in the settings. The panel lists messages with their subject and tells you how many visits there were today, this month and this year."
+    ],
+    "features": [
+      { "title": "Three therapies, three pages", "text": "Stress and anger, quarrels and lost trust, constant worry and panic attacks: people recognise their own situation and see which therapy fits." },
+      { "title": "Is it confidential?", "text": "Many people do not like to ask this on the phone. The questions page says it in writing, and also whether children can come and what to bring." },
+      { "title": "Work in the community", "text": "Support in schools, a project on women's mental health and a network of volunteers show what the practice does outside the therapy room." },
+      { "title": "Who will I be talking to?", "text": "Counsellor, family therapist, child psychologist and individual therapist are introduced with name and field." },
+      { "title": "Articles in your own words", "text": "Write about children's confidence, coping with anxiety or healthy boundaries. The panel has a list of your posts and a button for a new one." },
+      { "title": "Reviews at your discretion", "text": "What clients say is entered in the panel by you. Nothing appears on the site unless you have written it there." }
+    ],
+    "audience": ["Psychologists", "Family and couples therapists", "Counselling centres"]
+  },
+  "tr": {
+    "lead": "Terapiye gelmeyi düşünen kişiye ilk adımı anlatan psikoloji merkezi sitesi: seans nasıl geçer, ne sıklıkla gelinir, karşısında kim olur.",
+    "about": [
+      "Bireysel terapi, çift ve evlilik terapisi, kaygı ve panik bozukluk terapisi için ayrı sayfalar vardır; her biri sorunu ve çalışmanın nasıl başladığını anlatır. Sorular sayfası gizliliği, seans süresini, uzaktan görüşmeyi, psikolog ile psikiyatrist arasındaki farkı ele alır. Projeler sayfası okullarda destek gibi toplum için yapılan çalışmalara ayrılmıştır. Telefon etmektense yazmayı kolay bulan kişi ad, e-posta, telefon, konu ve mesajdan oluşan iletişim formunu kullanabilir.",
+      "Terapiler, projeler, sorular, blog yazıları, ekip üyeleri, yorumlar ve galeriler yönetim panelinden düzenlenir. Sayfanın üstündeki adres, e-posta ve sosyal medya bağlantıları ayarlarda durur. Panel mesajları konusuyla listeler, bugün, bu ay ve bu yıl kaç ziyaret olduğunu da gösterir."
+    ],
+    "features": [
+      { "title": "Üç terapi, üç sayfa", "text": "Stres ve öfke, ilişkide çatışma ve kaybolan güven, sürekli endişe ve panik atak: ziyaretçi kendi durumunu tanır, hangi terapinin uygun olduğunu görür." },
+      { "title": "Görüşmeler gizli mi?", "text": "Birçok kişi bunu telefonda sormaya çekinir. Sorular sayfası yazılı olarak cevap verir, çocukların gelip gelemeyeceğini ve ne getirileceğini de anlatır." },
+      { "title": "Toplum için çalışmalar", "text": "Okul destek programı, kadın ruh sağlığı projesi ve gönüllülük ağı, merkezinizin terapi odası dışında neler yaptığını gösterir." },
+      { "title": "Kiminle konuşacağım?", "text": "Psikolojik danışman, aile terapisti, çocuk psikoloğu ve bireysel terapist adı ve alanıyla tanıtılır." },
+      { "title": "Kendi kaleminizden yazılar", "text": "Çocuklarda özgüven, kaygıyla baş etme ya da sağlıklı sınırlar üzerine yazarsınız. Panelde yazılarınızın listesi ve yeni yazı düğmesi vardır." },
+      { "title": "Yorumlar sizin takdirinizde", "text": "Danışanların sözlerini panele siz girersiniz. Siz yazmadıkça sitede hiçbir yorum görünmez." }
+    ],
+    "audience": ["Psikologlar", "Aile ve çift terapistleri", "Psikolojik danışmanlık merkezleri"]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Before somebody buys a used car, this vehicle inspection website shows which tests you carry out and what the report tells them.",
+    "about": [
+      "Packages and tests are on separate pages: the full Gold package, paint and bodywork, engine power on the dynamometer, fault codes, suspension and side slip, and a check before the official inspection. The about page answers how long a report is valid and whether the power test harms the engine. The gallery shows the test centre at work. Drivers can write to you through a form with name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "The appointment form in the panel is made for cars: name, phone, number plate, make and model, preferred date, package and notes. You adapt it and put it on a page. Services, photos, blog, team, questions and counters can be changed at any time, and the settings hold your phone, WhatsApp number, address and working hours."
+    ],
+    "features": [
+      {
+        "title": "Full check or single test",
+        "text": "The Gold package is described as a whole. Somebody who only wants to know about paint, engine power or fault codes finds a page for that test."
+      },
+      {
+        "title": "Repainted or replaced?",
+        "text": "The paint page explains how paint thickness is measured and compared with factory values, and how this reveals repainted and replaced parts."
+      },
+      {
+        "title": "Ready for the official inspection",
+        "text": "Brakes, emissions, headlights and seat belts: this page is for drivers who want to know beforehand what still has to be put right."
+      },
+      {
+        "title": "Advice on buying and selling",
+        "text": "The blog has categories for inspection, for buying and selling, and for vehicle care. The sample post is about hidden faults in used cars."
+      },
+      {
+        "title": "Number plate and package in the form",
+        "text": "The form asks which car it is about and which package is wanted. Questions of your own, such as the mileage, are added in the panel."
+      },
+      {
+        "title": "What a test covers, point by point",
+        "text": "Under every service you can enter single points, such as brakes, shock absorbers or airbags. The page then shows them as a list with ticks."
+      }
+    ],
+    "audience": [
+      "Vehicle inspection centres",
+      "Paint and bodywork checking services",
+      "Garages that also inspect used cars"
+    ]
+  },
+  "tr": {
+    "lead": "İkinci el araç alacak kişiye hangi testleri yaptığınızı ve raporun ne söylediğini satın almadan önce gösteren oto ekspertiz sitesi.",
+    "about": [
+      "Paketler ve testler ayrı sayfalardadır: kapsamlı Gold paket, boya ve kaporta, dinamometrede motor gücü, arıza kodları, süspansiyon ve yanal kayma, resmî muayene öncesi kontrol. Kurumsal sayfası raporun ne kadar süre geçerli olduğunu ve güç testinin motora zarar verip vermediğini yanıtlar. Galeri test merkezini iş başında gösterir. Sürücüler ad, e-posta, telefon, konu ve mesaj alanları olan bir formla size yazabilir.",
+      "Yönetim panelindeki randevu formu araçlara göre hazırlanmıştır: ad, telefon, plaka, marka ve model, istenen tarih, paket ve notlar. Formu kendinize uyarlayıp bir sayfaya koyarsınız. Hizmetler, fotoğraflar, blog, ekip, sorular ve sayaçlar her zaman değiştirilebilir. Telefonunuz, WhatsApp numaranız, adresiniz ve çalışma saatleriniz ayarlarda durur."
+    ],
+    "features": [
+      {
+        "title": "Tam paket ya da tek test",
+        "text": "Gold paket bütünüyle anlatılır. Yalnızca boyayı, motor gücünü ya da arıza kodlarını öğrenmek isteyen de o testin sayfasını bulur."
+      },
+      {
+        "title": "Boyalı mı, değişen mi?",
+        "text": "Boya sayfası kalınlığın nasıl ölçüldüğünü, fabrika değerleriyle karşılaştırıldığını ve boyanan ya da değişen parçaların bundan anlaşıldığını anlatır."
+      },
+      {
+        "title": "Muayeneye hazırlık",
+        "text": "Fren, emisyon, far ayarı ve emniyet kemeri: bu sayfa, resmî muayeneden önce neyin eksik olduğunu bilmek isteyen sürücüler içindir."
+      },
+      {
+        "title": "Alım satım önerileri",
+        "text": "Blogda ekspertiz rehberi, alım satım ipuçları, araç bakımı ve muayene kategorileri vardır. Örnek yazı ikinci el araçlardaki gizli kusurları konu alır."
+      },
+      {
+        "title": "Formda plaka ve paket",
+        "text": "Form hangi aracın hangi paketle inceleneceğini sorar. Kilometre gibi kendi sorularınızı panelden eklersiniz."
+      },
+      {
+        "title": "Testin kapsamı madde madde",
+        "text": "Her hizmetin altına fren, amortisör ya da hava yastığı gibi maddeler girebilirsiniz. Sayfa bunları onay işaretli bir liste olarak gösterir."
+      }
+    ],
+    "audience": [
+      "Oto ekspertiz merkezleri",
+      "Boya ve kaporta ölçümü yapan yerler",
+      "Ekspertiz de yapan oto servisler"
+    ]
+  }
+}

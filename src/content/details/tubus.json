@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "A mechanical contractor's website that explains the engineering work, from factory pipework to building automation, and shows the buildings you worked on.",
+    "about": [
+      "The home page lists six fields of work: industrial pipework, mechanical engineering, acoustic leak detection, air conditioning, water and drainage systems, automation and smart installations. Photos of buildings you have worked on and figures about your firm follow. Investors and facility managers who want a survey or a quote can complete the contact form with name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "You update the services, photos of finished projects, the engineers and the technical posts in the admin panel. There are sections for certificates and references, and the introduction, mission and vision on the about page have a screen of their own. The first screen counts your services, messages and form answers and shows the latest ones."
+    ],
+    "features": [
+      { "title": "Six fields of engineering", "text": "The page on industrial pipework covers lines for gas, water and chemicals. Air conditioning, automation and the other fields have separate pages too." },
+      { "title": "Finding leaks by sound", "text": "The leak page describes how a listening device pinpoints the spot, so people with a leak read in advance what you will do." },
+      { "title": "Buildings you worked on", "text": "A section on the home page has photos of plants and homes you have fitted out, and the gallery page shows all of them." },
+      { "title": "Engineers and answers", "text": "The about page introduces the mechanical engineer, the site manager and the plumbing specialist. Below them it answers questions, for example on emergency call-outs to plants." },
+      { "title": "Survey request form", "text": "A sample form with name, phone, type of service and project details is ready in the panel. Add fields such as type of building or number of floors." },
+      { "title": "All pictures in one library", "text": "Every file you upload in the panel is collected in a library, where you can look through them and delete what you no longer need." }
+    ],
+    "audience": ["Mechanical contractors", "Plumbing firms", "Air conditioning and ventilation firms", "Leak detection teams"]
+  },
+  "tr": {
+    "lead": "Fabrika borulamasından bina otomasyonuna mühendislik işlerinizi anlatan, çalıştığınız yapıları gösteren mekanik tesisat firması sitesi.",
+    "about": [
+      "Ana sayfa altı çalışma alanını sıralar: endüstriyel borulama, mekanik tesisat mühendisliği, akustik su kaçağı tespiti, iklimlendirme, sıhhi tesisat altyapısı, otomasyon ve akıllı tesisat. Ardından çalıştığınız yapıların fotoğrafları ve firmanızın sayıları gelir. Keşif ya da teklif isteyen yatırımcı ve tesis sorumlusu, iletişim formunu ad soyad, e-posta, telefon, konu ve mesaj bilgileriyle doldurabilir.",
+      "Hizmetleri, biten projelerin fotoğraflarını, mühendis kadrosunu ve teknik yazıları yönetim panelinde güncellersiniz. Sertifikalar ve referanslar için bölümler, kurumsal sayfasının tanıtım, misyon ve vizyon yazıları için ayrı bir ekran vardır. Panelin ilk ekranı hizmet, mesaj ve form yanıtı sayılarını ve son gelenleri gösterir."
+    ],
+    "features": [
+      { "title": "Altı mühendislik alanı", "text": "Endüstriyel borulama sayfası gaz, su ve kimyasal hatlarını anlatır. İklimlendirme, otomasyon ve diğer alanların da ayrı sayfaları var." },
+      { "title": "Akustik kaçak tespiti", "text": "Su kaçağı sayfası dinleme cihazıyla noktasal tespiti anlatır; evinde ya da tesisinde kaçak olan kişi ne yapacağınızı önceden okur." },
+      { "title": "İmza attığınız yapılar", "text": "Ana sayfadaki bölümde çalıştığınız tesis ve konutların fotoğrafları yer alır, galeri sayfası hepsini gösterir." },
+      { "title": "Mühendisler ve yanıtlar", "text": "Kurumsal sayfasında makine mühendisi, saha müdürü ve tesisat uzmanı tanıtılır. Altında, tesislere acil müdahale gibi konulardaki sorular yanıtlanır." },
+      { "title": "Keşif talep formu", "text": "Ad, telefon, hizmet türü ve proje ayrıntılarını soran örnek form panelde hazırdır. Bina türü ya da kat sayısı gibi alanlar ekleyebilirsiniz." },
+      { "title": "Görseller tek kütüphanede", "text": "Panele yüklediğiniz dosyalar bir kütüphanede toplanır. Hepsine oradan bakar, artık gerekmeyeni silersiniz." }
+    ],
+    "audience": ["Mekanik tesisat firmaları", "Sıhhi tesisatçılar", "Klima ve havalandırma firmaları", "Su kaçağı tespit ekipleri"]
+  }
+}

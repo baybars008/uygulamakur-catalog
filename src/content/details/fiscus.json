@@ -1,0 +1,35 @@
+{
+  "setup": "website",
+  "en": {
+    "lead": "Bookkeeping, payroll and company formation explained to business owners, with an e-mail list for your tax news: a website for accountants.",
+    "about": [
+      "A business owner sees at once what you take over: bookkeeping and tax returns, tax advice, financial reports, payroll and social security, the founding of a company, audit and certification. The bookkeeping page names the returns one by one, from VAT to corporation tax. Further down the home page come photos of the office, reviews and room for figures such as active clients and years of practice. Anyone with a question can fill in name, e-mail, phone, subject and message. The demo content is in Turkish.",
+      "Rules change, and you pass the news on from the admin panel. You write a post about a new deadline, put a short notice in a window over the home page or write to the people on your e-mail list. The services, the team, the questions and answers, the gallery and the texts of the home page are edited there as well. What visitors write to you is listed under messages."
+    ],
+    "features": [
+      { "title": "Help for people founding a company", "text": "Limited company, joint stock company or sole trader: one page says which forms you set up. The about page adds how long it takes and which papers are needed." },
+      { "title": "Wages and social security", "text": "Employers find a separate page about payroll and social security for their staff. They do not have to look for it under general bookkeeping." },
+      { "title": "Tax notices in the blog", "text": "Three categories are ready: legislation and tax notices, financial analysis and planning, founding and running a business. The sample post is about setting up a company." },
+      { "title": "A look into the office", "text": "The gallery sorts its photos by theme, here the office and the team. Pictures carry captions such as meeting room or weekly team meeting." },
+      { "title": "Reminders to your e-mail list", "text": "Visitors sign up at the foot of the page or beside the blog. The panel shows the addresses, keeps prepared texts and has a screen for one message to all." },
+      { "title": "Reviews with name and company", "text": "The demo shows what a chairman and a finance director might say. You enter the words of your own clients in the panel, or you hide the section." }
+    ],
+    "audience": ["Accountancy offices", "Tax advisers", "Audit firms", "Bookkeepers for small businesses"]
+  },
+  "tr": {
+    "lead": "Defter tutmayı, bordroyu ve şirket kuruluşunu işletme sahibine anlatan, vergi duyurularınız için e-posta listesi tutan mali müşavir sitesi.",
+    "about": [
+      "İşletme sahibi neleri üstlendiğinizi hemen görür: defter tutma ve beyannameler, vergi danışmanlığı, finansal raporlar, bordro ve SGK, şirket kuruluşu, denetim ve tasdik. Defter tutma sayfası beyannameleri KDV'den kurumlar vergisine kadar tek tek sayar. Ana sayfada aşağı indikçe ofis fotoğrafları, yorumlar ve aktif müşteri, meslek yılı gibi rakamlar için yer gelir. Sorusu olan ad soyad, e-posta, telefon, konu ve mesaj alanlarını doldurabilir.",
+      "Mevzuat değişir, siz de haberi yönetim panelinden duyurursunuz. Yeni bir beyanname tarihi için yazı hazırlar, ana sayfaya kısa bir açılır duyuru koyar ya da e-posta listenizdekilere yazarsınız. Hizmetler, ekip, sorular ve yanıtlar, galeri ve ana sayfa yazıları da oradan düzenlenir. Ziyaretçilerin size yazdıkları mesajlar bölümünde listelenir."
+    ],
+    "features": [
+      { "title": "Şirket kuracaklara yardım", "text": "Limited, anonim ya da şahıs şirketi: bir sayfa hangi türleri kurduğunuzu söyler. Kurumsal sayfası da ne kadar sürdüğünü ve hangi belgelerin gerektiğini ekler." },
+      { "title": "Maaş ve SGK işleri", "text": "İşveren, çalışanlarının bordro ve SGK işlemleri için ayrı bir sayfa bulur. Bunu genel muhasebenin içinde aramak zorunda kalmaz." },
+      { "title": "Blogda vergi duyuruları", "text": "Üç kategori hazır: mali mevzuat ve vergi duyuruları, finansal analiz ve planlama, girişimcilik ve şirket yönetimi. Örnek yazı şirket kurmayı konu alıyor." },
+      { "title": "Ofisinize bir bakış", "text": "Galeri fotoğrafları konusuna göre ayırır, demoda ofis ve ekip olarak. Görsellerin altında toplantı salonu ya da haftalık ekip toplantısı gibi açıklamalar yazar." },
+      { "title": "E-posta listenize hatırlatma", "text": "Ziyaretçi sayfanın altından ya da blogun yanından kaydolur. Panel adresleri gösterir, hazır metinleri saklar ve hepsine tek mesaj için bir ekran sunar." },
+      { "title": "Adı ve firmasıyla yorumlar", "text": "Demo, bir yönetim kurulu başkanının ve bir finans direktörünün neler söyleyebileceğini gösteriyor. Kendi müşterilerinizin sözlerini panele girer ya da bölümü gizlersiniz." }
+    ],
+    "audience": ["Mali müşavirlik ofisleri", "Vergi danışmanları", "Bağımsız denetim firmaları", "Küçük işletmelere çalışan muhasebeciler"]
+  }
+}
