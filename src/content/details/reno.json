@@ -3,7 +3,7 @@
   "en": {
     "lead": "Some customers have a leaking pipe, others plan a whole new bathroom: this website for plumbing and renovation firms speaks to both.",
     "about": [
-      "Plumbing, bathrooms, kitchens, painting and plastering, floors and roofs, electrical work and the complete renovation of a home each have a page. Customers read how a job runs, from the free visit with measurements to the finished work on a clean site. A message form stands high up on the home page next to your support line, and the buttons for a free visit or an offer lead to the contact page.",
+      "Plumbing, bathrooms, kitchens, painting and plastering, floors and roofs, electrical work and the complete renovation of a home each have a page. Customers read how a job runs, from the free visit with measurements to the finished work on a clean site. A message form stands high up on the home page next to your support line, and the buttons for a free visit or an offer lead to the contact page. The demo opens in Turkish, and its EN button switches it to English.",
       "Services, district teams, questions and news are edited in the admin panel, where you also enter your team with photo and trade. The figures for customers, renovated homes and years have a screen of their own. You fill the photo albums, arrange the menus at the top and at the foot of the site and read the messages that visitors leave."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Kiminin borusu su kaçırır, kimi yeni bir banyo ister: tesisat ve tadilat firmanızın sitesi ikisine de ayrı sayfada seslenir.",
     "about": [
-      "Su tesisatı, banyo, mutfak, boya ve alçı, zemin ve çatı, elektrik işleri ve komple ev tadilatı ayrı sayfalarda anlatılır. Müşteri işin nasıl yürüdüğünü okur: ücretsiz keşifte ölçü alınır, yazılı teklif ve iş takvimi verilir, iş teslim edilirken ortalık temiz bırakılır. Mesaj formu ana sayfanın üst kısmında destek hattınızın yanında durur, keşif ve teklif düğmeleri iletişim sayfasına götürür.",
+      "Su tesisatı, banyo, mutfak, boya ve alçı, zemin ve çatı, elektrik işleri ve komple ev tadilatı ayrı sayfalarda anlatılır. Müşteri işin nasıl yürüdüğünü okur: ücretsiz keşifte ölçü alınır, yazılı teklif ve iş takvimi verilir, iş teslim edilirken ortalık temiz bırakılır. Mesaj formu ana sayfanın üst kısmında destek hattınızın yanında durur, keşif ve teklif düğmeleri iletişim sayfasına götürür. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Hizmetler, semt ekipleri, sorular ve haberler yönetim panelinde düzenlenir, ustalarınızı da fotoğrafı ve işiyle buraya girersiniz. Müşteri, yenilenen ev ve yıl sayılarının kendi ekranı var. Fotoğraf albümlerini doldurur, sitenin üstündeki ve altındaki menüleri sıralar, ziyaretçilerin bıraktığı mesajları okursunuz."
     ],
     "features": [

@@ -3,7 +3,7 @@
   "en": {
     "lead": "Two creative directions, one choice, a report every month: an agency website that tells clients how a campaign comes about.",
     "about": [
-      "Brand consulting, corporate identity, website design, social media, video and digital advertising each have a page of their own. Projects belong to one of two groups, brand and design or digital and production, and the samples range from a coffee chain's identity to a film for a textile firm. Anyone who likes what they see can fill in the quote form with name, e-mail, subject, service and message.",
+      "Brand consulting, corporate identity, website design, social media, video and digital advertising each have a page of their own. Projects belong to one of two groups, brand and design or digital and production, and the samples range from a coffee chain's identity to a film for a textile firm. Anyone who likes what they see can fill in the quote form with name, e-mail, subject, service and message. The demo opens in Turkish, and its EN button switches it to English.",
       "Every project in the admin panel carries a group, dates, a place, a text and pictures. Quote requests are listed apart from the messages of the contact form. The four reasons, reference logos, numbers, team and news are yours to change, and a switch for each section decides what the home page shows."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "İki yaratıcı yön, birlikte yapılan bir seçim, her ay rapor: müşteriye bir kampanyanın nasıl ortaya çıktığını anlatan ajans sitesi.",
     "about": [
-      "Marka danışmanlığı, kurumsal kimlik, web sitesi tasarımı, sosyal medya, video ve dijital reklam kendi sayfalarında anlatılır. Projeler iki gruptan birinde yer alır: marka ve tasarım ya da dijital ve prodüksiyon. Örnekler bir kahve zincirinin kimliğinden bir tekstil firmasının tanıtım filmine uzanır. Gördüğünü beğenen kişi teklif formuna adını, e-postasını, konuyu, hizmeti ve mesajını yazabilir.",
+      "Marka danışmanlığı, kurumsal kimlik, web sitesi tasarımı, sosyal medya, video ve dijital reklam kendi sayfalarında anlatılır. Projeler iki gruptan birinde yer alır: marka ve tasarım ya da dijital ve prodüksiyon. Örnekler bir kahve zincirinin kimliğinden bir tekstil firmasının tanıtım filmine uzanır. Gördüğünü beğenen kişi teklif formuna adını, e-postasını, konuyu, hizmeti ve mesajını yazabilir. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Yönetim panelinde her projenin grubu, tarihleri, yeri, yazısı ve görselleri var. Teklif istekleri, iletişim formundan gelen mesajlardan ayrı listelenir. Dört nedeni, referans logolarını, sayıları, ekibi ve haberleri siz değiştirirsiniz. Ana sayfada neyin görüneceğine de her bölümün kendi anahtarıyla karar verirsiniz."
     ],
     "features": [

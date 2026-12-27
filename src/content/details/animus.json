@@ -3,7 +3,7 @@
   "en": {
     "lead": "A psychology centre website with separate pages for families, children and parents and a plain explanation of how video sessions work.",
     "about": [
-      "Family, child and individual therapy, parent counselling and sex therapy each have a page of their own. They describe how the first short talk is held, how goals and frequency are agreed and when progress is looked at again. In the appointment form visitors give name and e-mail, choose the kind of therapy and write a subject and a few lines. People who only have a question can use the message form on the home page.",
+      "Family, child and individual therapy, parent counselling and sex therapy each have a page of their own. They describe how the first short talk is held, how goals and frequency are agreed and when progress is looked at again. In the appointment form visitors give name and e-mail, choose the kind of therapy and write a subject and a few lines. People who only have a question can use the message form on the home page. The demo opens in Turkish, and its EN button switches it to English.",
       "Appointment requests and ordinary messages are kept apart in the admin panel. You edit the therapy pages, the four reasons to come to you, the questions, the articles and the albums, and introduce each psychologist with photo and field. If you would rather not show client comments or numbers, you switch that part of the home page off."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Psikoloji merkezinizin sitesinde aileler, çocuklar ve anne babalar için ayrı sayfalar bulunur, görüntülü görüşmenin nasıl yapıldığı da anlatılır.",
     "about": [
-      "Aile, çocuk ve bireysel terapi, ebeveyn danışmanlığı ve cinsel terapi kendi sayfalarında anlatılır. Kısa ilk görüşmenin nasıl geçtiği, hedefin ve sıklığın nasıl belirlendiği, ilerlemenin ne zaman yeniden değerlendirildiği yazılıdır. Ziyaretçi randevu formuna ad ve e-posta yazar, terapi türünü seçer, konuyu ve birkaç satırlık mesajını ekler. Yalnızca sorusu olan kişi ana sayfadaki mesaj formunu kullanabilir.",
+      "Aile, çocuk ve bireysel terapi, ebeveyn danışmanlığı ve cinsel terapi kendi sayfalarında anlatılır. Kısa ilk görüşmenin nasıl geçtiği, hedefin ve sıklığın nasıl belirlendiği, ilerlemenin ne zaman yeniden değerlendirildiği yazılıdır. Ziyaretçi randevu formuna ad ve e-posta yazar, terapi türünü seçer, konuyu ve birkaç satırlık mesajını ekler. Yalnızca sorusu olan kişi ana sayfadaki mesaj formunu kullanabilir. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Yönetim panelinde randevu istekleri ile olağan mesajlar ayrı tutulur. Terapi sayfalarını, sizi seçmek için verilen dört nedeni, soruları, yazıları ve albümleri düzenler, her psikoloğu fotoğrafı ve alanıyla tanıtırsınız. Danışan yorumlarını ya da sayıları göstermek istemezseniz ana sayfanın o bölümünü kapatırsınız."
     ],
     "features": [

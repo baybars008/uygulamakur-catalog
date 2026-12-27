@@ -3,7 +3,7 @@
   "en": {
     "lead": "Design, permit and building site in one pair of hands: a website for architecture offices that also build what they draw.",
     "about": [
-      "The first page opens with two buildings in large pictures and goes on to four highlights, your services and what clients say. The menu leads to six fields: design, architecture, interior design, urban renewal, construction and consulting. On the projects page visitors choose between ongoing, completed and planned and open a museum, a cultural centre or a house by the sea. If they want an offer, a form takes name, e-mail, subject, service and message.",
+      "The first page opens with two buildings in large pictures and goes on to four highlights, your services and what clients say. The menu leads to six fields: design, architecture, interior design, urban renewal, construction and consulting. On the projects page visitors choose between ongoing, completed and planned and open a museum, a cultural centre or a house by the sea. If they want an offer, a form takes name, e-mail, subject, service and message. The demo opens in Turkish, and its EN button switches it to English.",
       "A project in the admin panel takes a group, dates, an address, a text, photos, the place on a map and a film if you have one. The same menu holds the quote requests, the service pages, the four highlights, the numbers on the home page and the albums. Parts of the home page that you have no use for can be switched off one by one."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Çizim, ruhsat ve şantiye tek elde: çizdiğini kendisi de inşa eden mimarlık ofisleri için projeleri öne alan bir site.",
     "about": [
-      "İlk sayfa büyük görsellerle iki yapıyı tanıtarak açılır, dört öne çıkan özellik, hizmetler ve müşteri sözleriyle sürer. Menü altı alana götürür: tasarım, mimari, iç mimari, kentsel dönüşüm, inşaat ve konsültasyon. Projeler sayfasında ziyaretçi devam eden, tamamlanan ve planlanan işler arasında seçim yapar, bir müzeyi, bir kültür merkezini ya da deniz kıyısındaki bir evi açar. Teklif isteyen için ad, e-posta, konu, hizmet ve mesaj soran bir form var.",
+      "İlk sayfa büyük görsellerle iki yapıyı tanıtarak açılır, dört öne çıkan özellik, hizmetler ve müşteri sözleriyle sürer. Menü altı alana götürür: tasarım, mimari, iç mimari, kentsel dönüşüm, inşaat ve konsültasyon. Projeler sayfasında ziyaretçi devam eden, tamamlanan ve planlanan işler arasında seçim yapar, bir müzeyi, bir kültür merkezini ya da deniz kıyısındaki bir evi açar. Teklif isteyen için ad, e-posta, konu, hizmet ve mesaj soran bir form var. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Yönetim panelinde bir projeye grup, tarihler, adres, yazı, fotoğraflar, haritadaki yeri ve varsa film eklenir. Teklif istekleri, hizmet sayfaları, dört öne çıkan özellik, ana sayfadaki sayılar ve albümler de aynı menüdedir. Ana sayfanın işinize yaramayan bölümlerini tek tek kapatabilirsiniz."
     ],
     "features": [

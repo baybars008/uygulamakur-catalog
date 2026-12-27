@@ -3,7 +3,7 @@
   "en": {
     "lead": "For salons with skin care, lashes, hair and make-up under one roof: a website where guests choose treatment and day in one form.",
     "about": [
-      "Six treatments have a page each: skin care, laser hair removal, full body care, lashes and brows, hair design and make-up. A page tells guests how the visit goes, from the talk about their skin type to the written tips they take home. The appointment form asks for name, e-mail, phone, treatment and day. A short film, guest comments and your specialists give an idea of the salon.",
+      "Six treatments have a page each: skin care, laser hair removal, full body care, lashes and brows, hair design and make-up. A page tells guests how the visit goes, from the talk about their skin type to the written tips they take home. The appointment form asks for name, e-mail, phone, treatment and day. A short film, guest comments and your specialists give an idea of the salon. The demo opens in Turkish, and its EN button switches it to English.",
       "Behind the site is a panel where you add treatments, change their pictures and order, and write the answers to common questions. Appointments appear there as a list with treatment and date. You decide which guest comments stand on the home page, fill the albums and introduce each specialist with a photo and a field."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Cilt, kirpik, saç ve makyajı aynı çatı altında yapan salonlara: misafirin bakımını ve gününü tek formda seçtiği bir site.",
     "about": [
-      "Altı bakımın kendi sayfası var: cilt bakımı, lazer epilasyon, komple vücut bakımı, kirpik ve kaş, saç tasarımı ve makyaj. Sayfalar ziyaretin nasıl geçtiğini anlatır: önce cilt tipi ve beklenti konuşulur, bakım ayrı bir odada yapılır, eve yazılı önerilerle dönülür. Randevu formu ad, e-posta, telefon, bakım ve gün sorar. Kısa bir film, misafir yorumları ve uzmanlarınız salonunuz hakkında fikir verir.",
+      "Altı bakımın kendi sayfası var: cilt bakımı, lazer epilasyon, komple vücut bakımı, kirpik ve kaş, saç tasarımı ve makyaj. Sayfalar ziyaretin nasıl geçtiğini anlatır: önce cilt tipi ve beklenti konuşulur, bakım ayrı bir odada yapılır, eve yazılı önerilerle dönülür. Randevu formu ad, e-posta, telefon, bakım ve gün sorar. Kısa bir film, misafir yorumları ve uzmanlarınız salonunuz hakkında fikir verir. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Sitenin arkasında bir yönetim paneli var: burada bakım ekler, görsellerini ve sırasını değiştirir, sık sorulan soruların yanıtlarını yazarsınız. Randevular bakım türü ve tarihle liste hâlinde görünür. Ana sayfada hangi misafir yorumlarının duracağına siz karar verir, albümleri doldurur, her uzmanı fotoğrafı ve alanıyla tanıtırsınız."
     ],
     "features": [

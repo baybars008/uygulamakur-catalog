@@ -3,7 +3,7 @@
   "en": {
     "lead": "An advertising agency website that puts references and projects on the home page and tells clients how a job runs in each of six services.",
     "about": [
-      "Web design, graphic design, digital marketing, search engine optimisation, social media and online shops each have a page. It tells how you work, for example from the page plan to the client's approval and the test before launch. The home page shows projects, numbers, team and client reviews. Visitors find out how long a site takes, whether they can look after it themselves and which trades you know. For a first enquiry there is a form with name, e-mail, phone, subject and message.",
+      "Web design, graphic design, digital marketing, search engine optimisation, social media and online shops each have a page. It tells how you work, for example from the page plan to the client's approval and the test before launch. The home page shows projects, numbers, team and client reviews. Visitors find out how long a site takes, whether they can look after it themselves and which trades you know. For a first enquiry there is a form with name, e-mail, phone, subject and message. The language menu offers Turkish, English, German, Russian and Arabic.",
       "In the panel you add projects, references, services and people, change the pictures on the opening screen and write for the blog. Two colours and the logo are set under settings, so the site takes on the look of your agency. The title, description and keywords that search engines read are entered there as well."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Referansları ve projeleri ana sayfaya taşıyan, altı hizmetin her birinde işin nasıl yürüdüğünü anlatan reklam ajansı sitesi.",
     "about": [
-      "Web tasarımı, grafik tasarım, dijital pazarlama, arama motoru optimizasyonu, sosyal medya ve e-ticaret için ayrı sayfalar vardır. Her sayfa nasıl çalıştığınızı anlatır, örneğin sayfa planından müşterinin onayına ve yayın öncesi denemeye kadar. Ana sayfada projeler, rakamlar, ekip ve müşteri yorumları durur. Ziyaretçi bir sitenin ne kadar sürede bittiğini, siteyi kendisinin yönetip yönetemeyeceğini ve hangi sektörleri tanıdığınızı öğrenir. İlk soru için ad, e-posta, telefon, konu ve mesaj alanları olan bir form vardır.",
+      "Web tasarımı, grafik tasarım, dijital pazarlama, arama motoru optimizasyonu, sosyal medya ve e-ticaret için ayrı sayfalar vardır. Her sayfa nasıl çalıştığınızı anlatır, örneğin sayfa planından müşterinin onayına ve yayın öncesi denemeye kadar. Ana sayfada projeler, rakamlar, ekip ve müşteri yorumları durur. Ziyaretçi bir sitenin ne kadar sürede bittiğini, siteyi kendisinin yönetip yönetemeyeceğini ve hangi sektörleri tanıdığınızı öğrenir. İlk soru için ad, e-posta, telefon, konu ve mesaj alanları olan bir form vardır. Dil menüsünde Türkçe, İngilizce, Almanca, Rusça ve Arapça var.",
       "Panelde proje, referans, hizmet ve ekip üyesi ekler, açılış ekranındaki görselleri değiştirir, blog için yazarsınız. İki renk ve logo ayarlardan belirlenir, site ajansınızın görünümünü alır. Arama motorlarının okuduğu başlık, açıklama ve anahtar kelimeler de oraya girilir."
     ],
     "features": [

@@ -3,7 +3,7 @@
   "en": {
     "lead": "A website for therapy practices that explains the first step: what a session is like, how often people come and who will listen to them.",
     "about": [
-      "Individual therapy, couples and marriage therapy, and therapy for anxiety and panic disorder each have a page that describes the problem and how the work begins. The questions page covers confidentiality, the length of a session, sessions from a distance and the difference between a psychologist and a psychiatrist. A projects page is kept for work in the community, such as support in schools. Whoever finds writing easier than phoning can use a contact form with name, e-mail, phone, subject and message.",
+      "Individual therapy, couples and marriage therapy, and therapy for anxiety and panic disorder each have a page that describes the problem and how the work begins. The questions page covers confidentiality, the length of a session, sessions from a distance and the difference between a psychologist and a psychiatrist. A projects page is kept for work in the community, such as support in schools. Whoever finds writing easier than phoning can use a contact form with name, e-mail, phone, subject and message. The language menu offers Turkish, English, German, Russian and Arabic.",
       "Therapies, projects, questions, blog posts, team members, reviews and galleries are managed in the admin panel. The address, e-mail and social media links at the top of the page are kept in the settings. The panel lists messages with their subject and tells you how many visits there were today, this month and this year."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Terapiye gelmeyi düşünen kişiye ilk adımı anlatan psikoloji merkezi sitesi: seans nasıl geçer, ne sıklıkla gelinir, karşısında kim olur.",
     "about": [
-      "Bireysel terapi, çift ve evlilik terapisi, kaygı ve panik bozukluk terapisi için ayrı sayfalar vardır; her biri sorunu ve çalışmanın nasıl başladığını anlatır. Sorular sayfası gizliliği, seans süresini, uzaktan görüşmeyi, psikolog ile psikiyatrist arasındaki farkı ele alır. Projeler sayfası okullarda destek gibi toplum için yapılan çalışmalara ayrılmıştır. Telefon etmektense yazmayı kolay bulan kişi ad, e-posta, telefon, konu ve mesajdan oluşan iletişim formunu kullanabilir.",
+      "Bireysel terapi, çift ve evlilik terapisi, kaygı ve panik bozukluk terapisi için ayrı sayfalar vardır; her biri sorunu ve çalışmanın nasıl başladığını anlatır. Sorular sayfası gizliliği, seans süresini, uzaktan görüşmeyi, psikolog ile psikiyatrist arasındaki farkı ele alır. Projeler sayfası okullarda destek gibi toplum için yapılan çalışmalara ayrılmıştır. Telefon etmektense yazmayı kolay bulan kişi ad, e-posta, telefon, konu ve mesajdan oluşan iletişim formunu kullanabilir. Dil menüsünde Türkçe, İngilizce, Almanca, Rusça ve Arapça var.",
       "Terapiler, projeler, sorular, blog yazıları, ekip üyeleri, yorumlar ve galeriler yönetim panelinden düzenlenir. Sayfanın üstündeki adres, e-posta ve sosyal medya bağlantıları ayarlarda durur. Panel mesajları konusuyla listeler, bugün, bu ay ve bu yıl kaç ziyaret olduğunu da gösterir."
     ],
     "features": [

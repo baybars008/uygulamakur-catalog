@@ -3,7 +3,7 @@
   "en": {
     "lead": "A heating and cooling website with nine pages on boilers, radiators, air conditioning and gas and a list of your service points by district.",
     "about": [
-      "Whoever has a cold radiator or a faulty air conditioner finds the right page in the menu: boiler repair, radiator cleaning and replacement, fault detection for boilers and gas, air conditioning maintenance, repair and filter change, heating systems for the home. The button in the large picture reads \"Call a Technician\" and opens the contact page. Right below it stands a form for name, e-mail, phone and message, next to your support line.",
+      "Whoever has a cold radiator or a faulty air conditioner finds the right page in the menu: boiler repair, radiator cleaning and replacement, fault detection for boilers and gas, air conditioning maintenance, repair and filter change, heating systems for the home. The button in the large picture reads \"Call a Technician\" and opens the contact page. Right below it stands a form for name, e-mail, phone and message, next to your support line. The demo opens in Turkish, and its EN button switches it to English.",
       "In the admin panel you add a service point with name, phone, e-mail and address, and it joins the list on the site. Services, blog posts, questions and pictures have entries of their own in the same menu. Messages are listed with sender and date, and the addresses of people who signed up for your e-bulletin are kept in a second list."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Kombi, petek, klima ve doğalgaz işlerinizi dokuz sayfada anlatan, ilçelerdeki servis noktalarınızı telefonuyla gösteren ısıtma ve soğutma servisi sitesi.",
     "about": [
-      "Peteği ısınmayan ya da kliması bozulan kişi doğru sayfayı menüde bulur: kombi onarımı, petek temizliği ve değişimi, kombi ve doğalgaz arıza tespiti, klima bakımı, onarımı ve filtre değişimi, ev tipi ısı sistemleri. Büyük görseldeki \"Servis Çağır\" düğmesi iletişim sayfasını açar. Hemen altında ad, e-posta, telefon ve mesaj soran form ile destek hattınız durur.",
+      "Peteği ısınmayan ya da kliması bozulan kişi doğru sayfayı menüde bulur: kombi onarımı, petek temizliği ve değişimi, kombi ve doğalgaz arıza tespiti, klima bakımı, onarımı ve filtre değişimi, ev tipi ısı sistemleri. Büyük görseldeki \"Servis Çağır\" düğmesi iletişim sayfasını açar. Hemen altında ad, e-posta, telefon ve mesaj soran form ile destek hattınız durur. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Yönetim panelinde yeni bir servis noktasını adı, telefonu, e-postası ve adresiyle eklersiniz, sitedeki listeye katılır. Hizmetlerin, blog yazılarının, soruların ve görsellerin aynı menüde kendi başlıkları var. Mesajlar gönderen ve tarihle listelenir, e-bülteninize kaydolanların adresleri ikinci bir listede tutulur."
     ],
     "features": [

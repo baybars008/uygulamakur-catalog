@@ -3,7 +3,7 @@
   "en": {
     "lead": "A law firm website where every practice area has its own page, next to your cases, your lawyers and answers to the questions clients ask most.",
     "about": [
-      "Visitors pick a practice area from the menu: information technology, real estate, commercial and corporate, employment and social security, criminal or family law. Each page says what you do in that field and has a help box with your phone number, e-mail and address. The site also has sample cases, the team of lawyers, client reviews and legal articles. Anyone with a legal question can fill in the contact form with name, e-mail, phone, subject and message.",
+      "Visitors pick a practice area from the menu: information technology, real estate, commercial and corporate, employment and social security, criminal or family law. Each page says what you do in that field and has a help box with your phone number, e-mail and address. The site also has sample cases, the team of lawyers, client reviews and legal articles. Anyone with a legal question can fill in the contact form with name, e-mail, phone, subject and message. The language menu offers Turkish, English, German, Russian and Arabic.",
       "In the admin panel you add, change and remove practice areas, cases, lawyers, articles and questions yourself. It opens with the number of visits and the latest messages, so you see at once which ones are still unread. The menu, the footer, your logo, the colours and the moving pictures at the top of the first page are edited there too."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Her çalışma alanına ayrı sayfa açan, davalarınızı, avukatlarınızı ve müvekkillerin en çok sorduğu soruları yan yana getiren hukuk bürosu sitesi.",
     "about": [
-      "Ziyaretçi menüden bir çalışma alanı seçer: bilişim, gayrimenkul, ticaret ve şirketler, iş ve sosyal güvenlik, ceza ya da aile hukuku. Her sayfa o alanda neler yaptığınızı anlatır; telefonunuzun, e-postanızın ve adresinizin yazdığı bir yardım kutusu da vardır. Sitede örnek davalar, avukat kadrosu, müvekkil yorumları ve hukuk yazıları yer alır. Hukuki sorusu olan ziyaretçi ad, e-posta, telefon, konu ve mesaj alanları olan formu doldurabilir.",
+      "Ziyaretçi menüden bir çalışma alanı seçer: bilişim, gayrimenkul, ticaret ve şirketler, iş ve sosyal güvenlik, ceza ya da aile hukuku. Her sayfa o alanda neler yaptığınızı anlatır; telefonunuzun, e-postanızın ve adresinizin yazdığı bir yardım kutusu da vardır. Sitede örnek davalar, avukat kadrosu, müvekkil yorumları ve hukuk yazıları yer alır. Hukuki sorusu olan ziyaretçi ad, e-posta, telefon, konu ve mesaj alanları olan formu doldurabilir. Dil menüsünde Türkçe, İngilizce, Almanca, Rusça ve Arapça var.",
       "Yönetim panelinde çalışma alanlarını, davaları, avukatları, yazıları ve soruları kendiniz ekler, değiştirir, silersiniz. Panel ziyaret sayıları ve son mesajlarla açılır, hangi mesajın henüz okunmadığını hemen görürsünüz. Menüyü, sayfanın alt bölümünü, logoyu, renkleri ve ilk sayfanın üstündeki kayan görselleri de buradan düzenlersiniz."
     ],
     "features": [

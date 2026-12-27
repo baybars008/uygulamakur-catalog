@@ -3,7 +3,7 @@
   "en": {
     "lead": "A hair salon website that goes from the everyday cut to the bridal look, with salon photos on the first page and your opening hours at the foot of it.",
     "about": [
-      "Cutting, colouring, blow-drying, make-up, manicure and pedicure, and bridal hair each have a page. The one on cutting tells clients that you talk first, choose a style that fits the time they have for their hair and show them how to style it at home. The home page has a photo gallery, your numbers, client reviews and posts on hair colours and care. Clients with a question can fill in a short form with name, e-mail, phone, subject and message.",
+      "Cutting, colouring, blow-drying, make-up, manicure and pedicure, and bridal hair each have a page. The one on cutting tells clients that you talk first, choose a style that fits the time they have for their hair and show them how to style it at home. The home page has a photo gallery, your numbers, client reviews and posts on hair colours and care. Clients with a question can fill in a short form with name, e-mail, phone, subject and message. The language menu offers Turkish, English, German, Russian and Arabic.",
       "You keep the site up to date from the admin panel: services with picture and text, the photo gallery, the stylists, reviews, questions and blog posts. The menu and the footer have their own settings. Messages are listed with date, name and subject, and the panel shows which ones you have already read."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Günlük kesimden gelin saçına hizmetlerinizi anlatan, salon fotoğraflarını ilk sayfada, çalışma saatlerini sayfanın altında gösteren kuaför sitesi.",
     "about": [
-      "Saç kesimi, boya, fön, makyaj, manikür ve pedikür, gelin saçı için ayrı sayfalar vardır. Kesim sayfası önce konuştuğunuzu, modeli müşterinin saçına ayırabildiği zamana göre seçtiğinizi ve evde nasıl şekil vereceğini gösterdiğinizi anlatır. Ana sayfada fotoğraf galerisi, rakamlarınız, müşteri yorumları, saç renkleri ve bakımı üzerine yazılar bulunur. Sorusu olan müşteri ad, e-posta, telefon, konu ve mesajdan oluşan kısa formu doldurabilir.",
+      "Saç kesimi, boya, fön, makyaj, manikür ve pedikür, gelin saçı için ayrı sayfalar vardır. Kesim sayfası önce konuştuğunuzu, modeli müşterinin saçına ayırabildiği zamana göre seçtiğinizi ve evde nasıl şekil vereceğini gösterdiğinizi anlatır. Ana sayfada fotoğraf galerisi, rakamlarınız, müşteri yorumları, saç renkleri ve bakımı üzerine yazılar bulunur. Sorusu olan müşteri ad, e-posta, telefon, konu ve mesajdan oluşan kısa formu doldurabilir. Dil menüsünde Türkçe, İngilizce, Almanca, Rusça ve Arapça var.",
       "Siteyi yönetim panelinden güncel tutarsınız: görseli ve metniyle hizmetler, fotoğraf galerisi, ekip, yorumlar, sorular ve blog yazıları. Menünün ve sayfa altının kendi ayarları vardır. Mesajlar tarih, ad ve konusuyla listelenir, hangilerini okuduğunuz da görünür."
     ],
     "features": [

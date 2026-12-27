@@ -3,7 +3,7 @@
   "en": {
     "lead": "Which package checks what, what it costs and where the nearest centre is: a vehicle inspection website that answers the car buyer's first questions.",
     "about": [
-      "Six inspection packages stand side by side: Black Box, First Class, Business for fleets, Bold Class for engine and suspension, a mobile team that comes to the car and Mini for a quick look. Each page lists the checks one by one, gives a price line and explains the visit in three steps, from registering the car to going through the photo report. A separate page lists your inspection centres by city.",
+      "Six inspection packages stand side by side: Black Box, First Class, Business for fleets, Bold Class for engine and suspension, a mobile team that comes to the car and Mini for a quick look. Each page lists the checks one by one, gives a price line and explains the visit in three steps, from registering the car to going through the photo report. A separate page lists your inspection centres by city. The demo opens in Turkish, and its EN button switches it to English.",
       "In the admin panel you decide what a package contains: name, short text, the list of checks with the price below it, picture and order. Common questions, team members and blog posts have their own screens. What visitors write in the contact form is listed with name, e-mail, phone and date, and the unread entries are marked."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Hangi pakette neye bakılıyor, ücreti ne kadar, en yakın merkez nerede: araç alacak kişinin ilk sorularını yanıtlayan oto ekspertiz sitesi.",
     "about": [
-      "Altı ekspertiz paketi yan yana durur: Black Box, First Class, filolar için Business, motor ve yürüyen aksam için Bold Class, aracın yanına gelen Mobil ekip ve kısa kontrol için Mini. Her sayfa yapılan kontrolleri tek tek sıralar, ücret satırı verir ve ziyareti üç adımda anlatır: araç kaydedilir, noktalar ölçülür, fotoğraflı rapor açıklanır. Ayrı bir sayfa ekspertiz merkezlerinizi şehir şehir listeler.",
+      "Altı ekspertiz paketi yan yana durur: Black Box, First Class, filolar için Business, motor ve yürüyen aksam için Bold Class, aracın yanına gelen Mobil ekip ve kısa kontrol için Mini. Her sayfa yapılan kontrolleri tek tek sıralar, ücret satırı verir ve ziyareti üç adımda anlatır: araç kaydedilir, noktalar ölçülür, fotoğraflı rapor açıklanır. Ayrı bir sayfa ekspertiz merkezlerinizi şehir şehir listeler. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Paketin içinde ne olacağına yönetim panelinde siz karar verirsiniz: ad, kısa yazı, altında ücretiyle kontrol listesi, görsel ve sıra. Sık sorulan soruların, ekip üyelerinin ve blog yazılarının kendi ekranları var. Ziyaretçilerin iletişim formuna yazdıkları ad, e-posta, telefon ve tarihle listelenir, okunmayanlar işaretlidir."
     ],
     "features": [

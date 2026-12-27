@@ -3,7 +3,7 @@
   "en": {
     "lead": "The weekly clean, moving day, building dust: this cleaning firm's website has a page for each job and a phone number for each district.",
     "about": [
-      "Seven services have a page each: homes, offices, cleaning after building work, sofas and carpets, windows and facades, kitchens in detail, and flats before moving in or after moving out. The pages say what is included and how customers get to a fixed price. A separate page lists your teams by district. Buttons in the large pictures lead to the contact page, where visitors write name, e-mail, phone and message.",
+      "Seven services have a page each: homes, offices, cleaning after building work, sofas and carpets, windows and facades, kitchens in detail, and flats before moving in or after moving out. The pages say what is included and how customers get to a fixed price. A separate page lists your teams by district. Buttons in the large pictures lead to the contact page, where visitors write name, e-mail, phone and message. The demo opens in Turkish, and its EN button switches it to English.",
       "For a new district you enter the name of the team, phone, e-mail and address in the admin panel. The same menu has entries for services, questions, blog posts, staff and the numbers on the home page. New messages carry a marker in the list, next to phone number and date. Large pictures, albums and videos are exchanged there as well."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Haftalık temizlik, taşınma günü, tadilat tozu: temizlik firmanızın sitesinde her işin sayfası, her ilçe ekibinin telefonu var.",
     "about": [
-      "Yedi hizmetin kendi sayfası var: ev, ofis, inşaat sonrası, koltuk ve halı, cam ve cephe, ayrıntılı mutfak ve taşınma temizliği. Sayfalar işe nelerin dahil olduğunu ve müşterinin sabit fiyata nasıl ulaştığını söyler. Ayrı bir sayfa ekiplerinizi ilçe ilçe listeler. Büyük görsellerdeki düğmeler iletişim sayfasına götürür, ziyaretçi orada ad, e-posta, telefon ve mesajını yazar.",
+      "Yedi hizmetin kendi sayfası var: ev, ofis, inşaat sonrası, koltuk ve halı, cam ve cephe, ayrıntılı mutfak ve taşınma temizliği. Sayfalar işe nelerin dahil olduğunu ve müşterinin sabit fiyata nasıl ulaştığını söyler. Ayrı bir sayfa ekiplerinizi ilçe ilçe listeler. Büyük görsellerdeki düğmeler iletişim sayfasına götürür, ziyaretçi orada ad, e-posta, telefon ve mesajını yazar. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Yeni bir ilçe için yönetim paneline ekibin adını, telefonunu, e-postasını ve adresini girersiniz. Hizmetlerin, soruların, blog yazılarının, çalışanların ve ana sayfadaki sayıların da aynı menüde kendi başlıkları var. Mesaj listesinde telefon ve tarih yazar, yeni gelenler işaretli durur. Büyük görselleri, albümleri ve videoları da buradan değiştirirsiniz."
     ],
     "features": [

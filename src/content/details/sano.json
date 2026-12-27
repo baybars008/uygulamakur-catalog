@@ -3,7 +3,7 @@
   "en": {
     "lead": "A spa website with a page for each of more than twenty massages and treatments, so guests can find the one that suits them.",
     "about": [
-      "Classic Swedish, hot stone, Thai and sports massage, lymphatic drainage, prenatal massage, skin care: the long list of treatments is the heart of this site. Each page says what a treatment does, whom it suits and how a session goes, from the short talk beforehand to the herbal tea at the end. Guests who want an offer write name, e-mail and subject, pick a treatment from the full list and add a message.",
+      "Classic Swedish, hot stone, Thai and sports massage, lymphatic drainage, prenatal massage, skin care: the long list of treatments is the heart of this site. Each page says what a treatment does, whom it suits and how a session goes, from the short talk beforehand to the herbal tea at the end. Guests who want an offer write name, e-mail and subject, pick a treatment from the full list and add a message. The demo opens in Turkish, and its EN button switches it to English.",
       "In the admin panel every treatment has a title, an icon, a short and a long text, a picture and a place in the order. You add new ones and hide those you are not offering for the moment. Highlights, comments, therapists and the figures on the home page are kept there too, and offer requests have their own list, separate from contact messages."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Yirmiden fazla masaj ve bakımın her birine sayfa açan, misafirin kendine uygun olanı bulmasını sağlayan spa ve masaj salonu sitesi.",
     "about": [
-      "Klasik İsveç, sıcak taş, Thai ve sporcu masajı, lenf drenajı, hamilelere özel prenatal masaj, cilt bakımı: sitenin kalbi bu uzun bakım listesidir. Her sayfa bakımın ne işe yaradığını, kime uygun olduğunu ve seansın kısa görüşmeden sondaki bitki çayına kadar nasıl geçtiğini söyler. Teklif isteyen misafir adını, e-postasını ve konuyu yazar, tam listeden bakımını seçer, mesajını ekler.",
+      "Klasik İsveç, sıcak taş, Thai ve sporcu masajı, lenf drenajı, hamilelere özel prenatal masaj, cilt bakımı: sitenin kalbi bu uzun bakım listesidir. Her sayfa bakımın ne işe yaradığını, kime uygun olduğunu ve seansın kısa görüşmeden sondaki bitki çayına kadar nasıl geçtiğini söyler. Teklif isteyen misafir adını, e-postasını ve konuyu yazar, tam listeden bakımını seçer, mesajını ekler. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Yönetim panelinde her bakımın başlığı, simgesi, kısa ve uzun yazısı, görseli ve sırası var. Yenilerini ekler, bir süre sunmayacaklarınızı gizlersiniz. Öne çıkan maddeler, yorumlar, terapistler ve ana sayfadaki sayılar da burada durur. Fiyat teklifi isteyenlerin yazdıkları kendi listesinde durur, öteki mesajlara karışmaz."
     ],
     "features": [

@@ -3,7 +3,7 @@
   "en": {
     "lead": "What children eat, where the school bus goes, what happens when one of them falls ill: this nursery website gives parents a page on each.",
     "about": [
-      "Four information pages describe everyday life at the nursery, and six activities have pages of their own: Turkish, English, reading and writing, folk dance, modern dance and public speaking. The activity pages explain how a lesson runs, from the warm-up game in small groups to sharing the results with families. The home page adds comments from parents, the teachers, a film and your announcements. To arrange a visit, parents leave name, e-mail and phone in the appointment form and choose activity and day.",
+      "Four information pages describe everyday life at the nursery, and six activities have pages of their own: Turkish, English, reading and writing, folk dance, modern dance and public speaking. The activity pages explain how a lesson runs, from the warm-up game in small groups to sharing the results with families. The home page adds comments from parents, the teachers, a film and your announcements. To arrange a visit, parents leave name, e-mail and phone in the appointment form and choose activity and day. The demo opens in Turkish, and its EN button switches it to English.",
       "In the admin panel activities and information pages are separate entries, so you can rewrite the page on meals without touching anything else. Appointment requests are listed with activity and date. Announcements, questions, comments from parents, teachers and the numbers for children, educators and classrooms are entered in the same menu, in Turkish and in English."
     ],
     "features": [

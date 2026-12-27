@@ -3,7 +3,7 @@
   "en": {
     "lead": "A medical centre website that settles what patients wonder about before they come: which department, which day, fasting or not, insurance, parking.",
     "about": [
-      "Cardiology, internal medicine, dental care, laboratory, radiology, check-up programmes, physiotherapy and online consultation are the eight departments of the sample. Their pages say which examinations are done there and how a visit goes. In the appointment form patients give name, e-mail and phone and choose department and day. The home page adds patient comments, the medical team, a film and three photo albums.",
+      "Cardiology, internal medicine, dental care, laboratory, radiology, check-up programmes, physiotherapy and online consultation are the eight departments of the sample. Their pages say which examinations are done there and how a visit goes. In the appointment form patients give name, e-mail and phone and choose department and day. The home page adds patient comments, the medical team, a film and three photo albums. The demo opens in Turkish, and its EN button switches it to English.",
       "Appointment requests stand in the admin panel with department and date, in a list apart from contact messages. You edit the department pages, health articles, questions and patient comments and change the figures on the home page. If the site has to pause for a while, you put up a notice with your own title and text instead."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Hastanın gelmeden önce aklına takılanları yanıtlayan tıp merkezi sitesi: hangi bölüm, hangi gün, aç mı gelinecek, sigorta geçerli mi, otopark var mı.",
     "about": [
-      "Örnekteki sekiz bölüm kardiyoloji, iç hastalıkları, ağız ve diş sağlığı, laboratuvar, radyoloji, kontrol programları, fizik tedavi ve görüntülü görüşmedir. Her bölümün sayfası orada hangi tetkiklerin yapıldığını ve muayenenin nasıl ilerlediğini söyler. Randevu almak isteyen hasta adını, e-postasını ve telefonunu bırakır, bölümünü ve gününü seçer. Ana sayfada hasta yorumları, sağlık ekibi, bir film ve üç fotoğraf albümü de var.",
+      "Örnekteki sekiz bölüm kardiyoloji, iç hastalıkları, ağız ve diş sağlığı, laboratuvar, radyoloji, kontrol programları, fizik tedavi ve görüntülü görüşmedir. Her bölümün sayfası orada hangi tetkiklerin yapıldığını ve muayenenin nasıl ilerlediğini söyler. Randevu almak isteyen hasta adını, e-postasını ve telefonunu bırakır, bölümünü ve gününü seçer. Ana sayfada hasta yorumları, sağlık ekibi, bir film ve üç fotoğraf albümü de var. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Randevu istekleri yönetim panelinde bölüm ve tarihle, iletişim mesajlarından ayrı bir listede durur. Bölüm sayfalarını, sağlık yazılarını, soruları ve hasta yorumlarını düzenler, ana sayfadaki sayıları değiştirirsiniz. Siteye bir süre ara vermeniz gerekirse yerine kendi başlığınız ve yazınızla bir duyuru koyarsınız."
     ],
     "features": [

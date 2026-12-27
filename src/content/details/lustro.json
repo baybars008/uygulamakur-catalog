@@ -3,7 +3,7 @@
   "en": {
     "lead": "A cleaning company website for homes, offices, factories and building sites that settles questions on subscriptions, materials and cancellation in advance.",
     "about": [
-      "Daily cleaning, outside windows, offices, factories and warehouses, homes and cleaning after building work each have a page. The one on daily cleaning tells how soon a team can come and that time and cost are settled before work begins. The projects page describes three larger jobs, from a block of flats to a shopping centre before its opening. There are reviews, blog posts and a contact form with name, e-mail, phone, subject and message, and your address, e-mail and phone stand at the very top.",
+      "Daily cleaning, outside windows, offices, factories and warehouses, homes and cleaning after building work each have a page. The one on daily cleaning tells how soon a team can come and that time and cost are settled before work begins. The projects page describes three larger jobs, from a block of flats to a shopping centre before its opening. There are reviews, blog posts and a contact form with name, e-mail, phone, subject and message, and your address, e-mail and phone stand at the very top. The language menu offers Turkish, English, German, Russian and Arabic.",
       "The admin panel lists services, projects, references, reviews, questions, team and blog posts, and you keep each list up to date yourself. Requests from the contact form carry date, name, phone and subject and are marked as read or unread. That helps when several people in the office deal with them."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Ev, ofis, fabrika ve inşaat sonrası temizliği ayrı sayfalarda anlatan, abonelik, malzeme ve iptal sorularını baştan yanıtlayan temizlik firması sitesi.",
     "about": [
-      "Günlük temizlik, dış cephe camı, ofis, fabrika ve depo, ev ve inşaat sonrası temizlik için ayrı sayfalar vardır. Günlük temizlik sayfası ekibin ne kadar çabuk gelebildiğini, süre ve ücretin iş başlamadan bildirildiğini anlatır. Projeler sayfası rezidanstan açılış öncesi alışveriş merkezine kadar üç büyük işi tanıtır. Yorumlar, blog yazıları ve ad, e-posta, telefon, konu ve mesaj soran bir iletişim formu vardır; adresiniz, e-postanız ve telefonunuz en üstte yazar.",
+      "Günlük temizlik, dış cephe camı, ofis, fabrika ve depo, ev ve inşaat sonrası temizlik için ayrı sayfalar vardır. Günlük temizlik sayfası ekibin ne kadar çabuk gelebildiğini, süre ve ücretin iş başlamadan bildirildiğini anlatır. Projeler sayfası rezidanstan açılış öncesi alışveriş merkezine kadar üç büyük işi tanıtır. Yorumlar, blog yazıları ve ad, e-posta, telefon, konu ve mesaj soran bir iletişim formu vardır; adresiniz, e-postanız ve telefonunuz en üstte yazar. Dil menüsünde Türkçe, İngilizce, Almanca, Rusça ve Arapça var.",
       "Yönetim paneli hizmetleri, projeleri, referansları, yorumları, soruları, ekibi ve blog yazılarını listeler, her listeyi siz güncel tutarsınız. İletişim formundan gelen talepler tarih, ad, telefon ve konusuyla durur, okundu ya da okunmadı diye ayrılır. Ofiste taleplerle birden fazla kişi ilgileniyorsa bu ayrım işinizi kolaylaştırır."
     ],
     "features": [

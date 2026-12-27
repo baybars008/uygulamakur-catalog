@@ -3,7 +3,7 @@
   "en": {
     "lead": "A restaurant website where guests look through the menu with photos and prices and open the table booking form from any page.",
     "about": [
-      "Guests go through the menu by starters, main courses and desserts and see each dish with a picture, a short description and its price. The booking button at the top opens a form for name, phone, number of guests, date, time and a message. Further down the home page come guest reviews, the people in the kitchen and news such as the winter menu. Your opening hours stand at the foot of the page.",
+      "Guests go through the menu by starters, main courses and desserts and see each dish with a picture, a short description and its price. The booking button at the top opens a form for name, phone, number of guests, date, time and a message. Further down the home page come guest reviews, the people in the kitchen and news such as the winter menu. Your opening hours stand at the foot of the page. The demo opens in Turkish, and its EN button switches it to English.",
       "Dishes are entered in the admin panel with name, menu group, price, short text and photo. A new menu group gets a name and a picture of its own. Reservations are listed with phone number, number of guests and date. Opening hours, reviews, the team and news are changed in the same panel, in Turkish and in English."
     ],
     "features": [

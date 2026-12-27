@@ -3,7 +3,7 @@
   "en": {
     "lead": "Forest cabins, village breakfast, winter weekends by the fire: a website for bungalow owners that leads guests on to ask for a price.",
     "about": [
-      "Guests can choose between six kinds of stay: a bungalow, a house with private terrace and jacuzzi, a honeymoon for two, nature walks, family cabins and a winter escape. Every page ends with the way to book: send your dates, hear which houses are free and what they cost, reserve with a deposit. Three albums show the bungalows, the garden and the surroundings, and the questions page covers arrival times, pets and cancellation.",
+      "Guests can choose between six kinds of stay: a bungalow, a house with private terrace and jacuzzi, a honeymoon for two, nature walks, family cabins and a winter escape. Every page ends with the way to book: send your dates, hear which houses are free and what they cost, reserve with a deposit. Three albums show the bungalows, the garden and the surroundings, and the questions page covers arrival times, pets and cancellation. The demo opens in Turkish, and its EN button switches it to English.",
       "The admin panel keeps your houses in one place: each has a name, a group, an address, dates, a text and its own photos. You write the stay options, guest comments and answers to questions there, and enter the numbers that stand on the home page. Price requests and contact messages are listed separately."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Orman evleri, köy kahvaltısı, şömine başında kış hafta sonları: konuğu fiyat sormaya götüren bungalov işletmesi sitesi.",
     "about": [
-      "Konuk altı seçenekten kendine uygun olanı bulur: bungalovda konaklama, özel teraslı ve jakuzili ev, balayı, doğa yürüyüşleri, aile evleri ve kış kaçamağı. Her sayfanın sonunda rezervasyonun yolu yazar: tarih gönderilir, boş evler ve fiyat öğrenilir, ön ödemeyle yer ayrılır. Üç albüm evleri, bahçeyi ve doğayı gösterir, sorular sayfası giriş çıkış saatini, evcil hayvanları ve iptali anlatır.",
+      "Konuk altı seçenekten kendine uygun olanı bulur: bungalovda konaklama, özel teraslı ve jakuzili ev, balayı, doğa yürüyüşleri, aile evleri ve kış kaçamağı. Her sayfanın sonunda rezervasyonun yolu yazar: tarih gönderilir, boş evler ve fiyat öğrenilir, ön ödemeyle yer ayrılır. Üç albüm evleri, bahçeyi ve doğayı gösterir, sorular sayfası giriş çıkış saatini, evcil hayvanları ve iptali anlatır. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Yönetim paneli evlerinizi tek yerde tutar: her evin adı, grubu, adresi, tarihleri, yazısı ve kendi fotoğrafları vardır. Konaklama seçeneklerini, konuk yorumlarını ve soruların yanıtlarını buradan yazar, ana sayfadaki sayıları buradan girersiniz. Fiyat istekleri ile iletişim mesajları ayrı ayrı listelenir."
     ],
     "features": [

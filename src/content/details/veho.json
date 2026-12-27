@@ -3,7 +3,7 @@
   "en": {
     "lead": "Whether they are moving house or sending goods abroad, customers choose service and day in one form on this transport firm's website.",
     "about": [
-      "The menu opens six ways of moving goods: road freight, warehousing, international shipping, home moving, parcel distribution and project cargo. Each page sums up the work in three steps, from the size of the load and the address to collection and delivery. In the enquiry form customers leave name, e-mail and phone and pick service and date. The home page adds comments, your team, a film and pictures of fleet, warehouses and ports.",
+      "The menu opens six ways of moving goods: road freight, warehousing, international shipping, home moving, parcel distribution and project cargo. Each page sums up the work in three steps, from the size of the load and the address to collection and delivery. In the enquiry form customers leave name, e-mail and phone and pick service and date. The home page adds comments, your team, a film and pictures of fleet, warehouses and ports. The demo opens in Turkish, and its EN button switches it to English.",
       "The admin panel keeps enquiries apart from ordinary messages and shows service and date for each. You edit the transport services, write news for your industry, add photos to the albums and enter your figures for vehicles, countries and deliveries. New menu items and pages, for example about your permits, are created there too."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Evini taşıyan da yurt dışına yük gönderen de nakliye firmanızın sitesinde hizmeti ve günü aynı formdan seçer.",
     "about": [
-      "Menü altı taşıma yolunu açar: karayolu, depolama, uluslararası taşımacılık, evden eve nakliyat, kargo dağıtımı ve proje taşımacılığı. Her sayfa işi üç adımda özetler, yükün ölçüsü ve adresinden başlar, alım ve teslimle biter. Müşteri bilgi formuna ad, e-posta ve telefon yazar, hizmeti ve tarihi seçer. Ana sayfada yorumlar, ekibiniz, bir film, filo, depo ve liman fotoğrafları da yer alır.",
+      "Menü altı taşıma yolunu açar: karayolu, depolama, uluslararası taşımacılık, evden eve nakliyat, kargo dağıtımı ve proje taşımacılığı. Her sayfa işi üç adımda özetler, yükün ölçüsü ve adresinden başlar, alım ve teslimle biter. Müşteri bilgi formuna ad, e-posta ve telefon yazar, hizmeti ve tarihi seçer. Ana sayfada yorumlar, ekibiniz, bir film, filo, depo ve liman fotoğrafları da yer alır. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Yönetim paneli bilgi isteklerini olağan mesajlardan ayrı tutar, her birinde hizmeti ve tarihi gösterir. Taşıma hizmetlerini düzenler, sektörünüzle ilgili yazılar yazar, albümlere fotoğraf ekler, araç, ülke ve teslimat sayılarınızı girersiniz. Yeni menü başlıkları ve sayfalar, örneğin yetki belgeleriniz için, yine buradan açılır."
     ],
     "features": [

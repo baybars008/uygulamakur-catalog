@@ -3,7 +3,7 @@
   "en": {
     "lead": "On this gym website newcomers read about step, zumba, pilates and bodybuilding and can fill in the form for a free trial day.",
     "about": [
-      "Six activities introduce the gym: fitness for women, step aerobics, zumba, slimming and toning, bodybuilding and pilates. Each page says who the class is for and how to begin, from the trial day to the first programme with a trainer. People who want to try it write name, e-mail and phone in the appointment form and choose activity and day. Members' comments, trainers, a film and three albums follow on the home page.",
+      "Six activities introduce the gym: fitness for women, step aerobics, zumba, slimming and toning, bodybuilding and pilates. Each page says who the class is for and how to begin, from the trial day to the first programme with a trainer. People who want to try it write name, e-mail and phone in the appointment form and choose activity and day. Members' comments, trainers, a film and three albums follow on the home page. The demo opens in Turkish, and its EN button switches it to English.",
       "Trial requests are listed in the admin panel with activity and date. When the timetable changes, you add an activity with picture and text or hide one for the summer. Trainers, comments, questions, articles and the e-mail addresses for your e-bulletin have entries of their own, and single parts of the home page can be switched on and off."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Step, zumba, pilates ve vücut geliştirme: üyelik düşünen kişinin ücretsiz deneme günü için form doldurabildiği spor salonu sitesi.",
     "about": [
-      "Salonu altı etkinlik tanıtır: kadınlar için fitness, step aerobik, zumba, zayıflama ve sıkılaşma, vücut geliştirme ve pilates. Her sayfa derslerin kime uygun olduğunu ve deneme gününden antrenörle hazırlanan ilk programa kadar nasıl başlanacağını söyler. Denemek isteyen kişi randevu formunda etkinliğini ve gününü seçer, adını, e-postasını ve telefonunu ekler. Ana sayfanın devamında üye yorumları, antrenörler, bir film ve üç albüm gelir.",
+      "Salonu altı etkinlik tanıtır: kadınlar için fitness, step aerobik, zumba, zayıflama ve sıkılaşma, vücut geliştirme ve pilates. Her sayfa derslerin kime uygun olduğunu ve deneme gününden antrenörle hazırlanan ilk programa kadar nasıl başlanacağını söyler. Denemek isteyen kişi randevu formunda etkinliğini ve gününü seçer, adını, e-postasını ve telefonunu ekler. Ana sayfanın devamında üye yorumları, antrenörler, bir film ve üç albüm gelir. Site Türkçe ve İngilizce, ziyaretçi dili tek düğmeyle değiştirir.",
       "Deneme istekleri yönetim panelinde etkinlik ve tarihle listelenir. Ders programı değiştiğinde görseli ve yazısıyla yeni bir etkinlik ekler ya da birini yaz için gizlersiniz. Antrenörlerin, yorumların, soruların, yazıların ve e-bülten için bırakılan e-posta adreslerinin kendi başlıkları var, ana sayfanın bölümleri tek tek açılıp kapatılır."
     ],
     "features": [

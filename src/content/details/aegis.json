@@ -3,7 +3,7 @@
   "en": {
     "lead": "An insurance agency website that explains home, health, compulsory traffic and comprehensive motor cover one by one and leads visitors to ask for an offer.",
     "about": [
-      "The four types of insurance are numbered on the home page and have a page each. The one on home insurance says what is covered, how the age and size of the building and the value of its contents shape the policy, and who follows up a claim. Beside the text stand your phone number and e-mail, below it the questions customers ask. Someone who wants an offer can fill in the contact form with name, e-mail, phone, subject and message.",
+      "The four types of insurance are numbered on the home page and have a page each. The one on home insurance says what is covered, how the age and size of the building and the value of its contents shape the policy, and who follows up a claim. Beside the text stand your phone number and e-mail, below it the questions customers ask. Someone who wants an offer can fill in the contact form with name, e-mail, phone, subject and message. The language menu offers Turkish, English, German, Russian and Arabic.",
       "The panel has lists for insurance types, references, questions, reviews, team members and articles. The numbers on the home page, for example insured people and corporate partners, are entered under statistics. An appointment, a claim report, an offer for a company: every message is listed with date, name, phone and subject, so the right colleague can ring back."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Konut, sağlık, zorunlu trafik ve kasko sigortasını tek tek anlatan, ziyaretçiyi teklif istemeye yönlendiren sigorta acentesi sitesi.",
     "about": [
-      "Dört sigorta türü ana sayfada numaralanmıştır ve her birinin kendi sayfası vardır. Konut sigortası sayfası nelerin güvence altında olduğunu, poliçenin binanın yaşına, metrekaresine ve eşyaların değerine göre nasıl hazırlandığını ve hasar dosyasını kimin takip ettiğini anlatır. Metnin yanında telefonunuz ve e-postanız, altında müşterilerin sorduğu sorular durur. Teklif isteyen ziyaretçi ad, e-posta, telefon, konu ve mesajla iletişim formunu doldurabilir.",
+      "Dört sigorta türü ana sayfada numaralanmıştır ve her birinin kendi sayfası vardır. Konut sigortası sayfası nelerin güvence altında olduğunu, poliçenin binanın yaşına, metrekaresine ve eşyaların değerine göre nasıl hazırlandığını ve hasar dosyasını kimin takip ettiğini anlatır. Metnin yanında telefonunuz ve e-postanız, altında müşterilerin sorduğu sorular durur. Teklif isteyen ziyaretçi ad, e-posta, telefon, konu ve mesajla iletişim formunu doldurabilir. Dil menüsünde Türkçe, İngilizce, Almanca, Rusça ve Arapça var.",
       "Panelde sigorta türleri, referanslar, sorular, yorumlar, ekip üyeleri ve yazılar için listeler vardır. Sigortalanan kişi ya da kurumsal iş ortağı sayısı gibi ana sayfa rakamları istatistikler bölümünden girilir. Randevu, hasar bildirimi, kurumsal teklif: her mesaj tarihi, adı, telefonu ve konusuyla listelenir, böylece doğru çalışan geri arayabilir."
     ],
     "features": [

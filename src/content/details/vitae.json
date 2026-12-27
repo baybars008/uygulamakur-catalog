@@ -3,7 +3,7 @@
   "en": {
     "lead": "A dietitian's website that speaks to each group in turn: companies, mothers-to-be, athletes and people who want to gain or lose weight.",
     "about": [
-      "Each kind of advice has a page: nutrition for companies, for pregnancy and breastfeeding, for athletes, for gaining weight and for losing it. The home page adds a text about you, your numbers, client reviews and the latest blog posts, for example on children's meals or intermittent fasting. The team page introduces every dietitian with a speciality. Those who would like advice can fill in the contact form with name, e-mail, phone, subject and message.",
+      "Each kind of advice has a page: nutrition for companies, for pregnancy and breastfeeding, for athletes, for gaining weight and for losing it. The home page adds a text about you, your numbers, client reviews and the latest blog posts, for example on children's meals or intermittent fasting. The team page introduces every dietitian with a speciality. Those who would like advice can fill in the contact form with name, e-mail, phone, subject and message. The language menu offers Turkish, English, German, Russian and Arabic.",
       "Services, blog, questions, team and the photo and video galleries are all edited in the admin panel. Client reviews and the numbers on the home page have screens of their own. After logging in you first see how often the site was visited and the last five messages with the subject of each one."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Şirketlere, anne adaylarına, sporculara, kilo almak ve kilo vermek isteyenlere ayrı ayrı seslenen diyetisyen sitesi.",
     "about": [
-      "Her danışmanlığın kendi sayfası var: kurumsal beslenme, hamilelik ve emzirme, sporcu beslenmesi, kilo alma ve kilo verme. Ana sayfada sizi anlatan bir yazı, rakamlarınız, danışan yorumları ve son blog yazıları bulunur, örneğin çocukların beslenmesi ya da aralıklı oruç üzerine. Ekip sayfası her diyetisyeni uzmanlığıyla tanıtır. Danışmanlık almak isteyen kişi ad, e-posta, telefon, konu ve mesaj alanları olan iletişim formunu doldurabilir.",
+      "Her danışmanlığın kendi sayfası var: kurumsal beslenme, hamilelik ve emzirme, sporcu beslenmesi, kilo alma ve kilo verme. Ana sayfada sizi anlatan bir yazı, rakamlarınız, danışan yorumları ve son blog yazıları bulunur, örneğin çocukların beslenmesi ya da aralıklı oruç üzerine. Ekip sayfası her diyetisyeni uzmanlığıyla tanıtır. Danışmanlık almak isteyen kişi ad, e-posta, telefon, konu ve mesaj alanları olan iletişim formunu doldurabilir. Dil menüsünde Türkçe, İngilizce, Almanca, Rusça ve Arapça var.",
       "Hizmetler, blog, sorular, ekip, fotoğraf ve video galerileri yönetim panelinden düzenlenir. Danışan yorumları ve ana sayfadaki rakamlar için ayrı ekranlar vardır. Giriş yaptığınızda önce sitenin ne kadar ziyaret edildiğini ve son beş mesajı konusuyla birlikte görürsünüz."
     ],
     "features": [

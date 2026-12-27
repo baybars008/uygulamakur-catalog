@@ -3,7 +3,7 @@
   "en": {
     "lead": "A car repair website with eight workshop services, your phone number in the header and answers to what drivers ask before they bring in the car.",
     "about": [
-      "Fault diagnosis, tyres and wheel alignment, bodywork and paint, brakes and suspension, regular servicing, engine repair, vehicle electrics and air conditioning each have a page. Below the text drivers read why wheel alignment matters or how often the air conditioning needs a service. The projects page shows work for companies, such as looking after a haulage fleet. Drivers who prefer to write find a form for name, e-mail, phone, subject and message.",
+      "Fault diagnosis, tyres and wheel alignment, bodywork and paint, brakes and suspension, regular servicing, engine repair, vehicle electrics and air conditioning each have a page. Below the text drivers read why wheel alignment matters or how often the air conditioning needs a service. The projects page shows work for companies, such as looking after a haulage fleet. Drivers who prefer to write find a form for name, e-mail, phone, subject and message. The language menu offers Turkish, English, German, Russian and Arabic.",
       "The panel keeps the eight services in one list, each with its picture and text and buttons to view, edit and delete. Projects, references, technicians, questions, reviews, figures and blog posts have their own entries in the menu. Daily, monthly and yearly visits stand on the first screen, so you notice when the tyre season brings more people to the site."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Sekiz atölye hizmetini anlatan, telefon numaranızı sayfanın üstünde tutan ve sürücülerin arabayı getirmeden önce sorduklarını yanıtlayan oto servis sitesi.",
     "about": [
-      "Arıza tespiti, lastik ve rot balans, kaporta ve boya, fren ve süspansiyon, periyodik bakım, motor onarımı, araç elektriği ve klima için ayrı sayfalar vardır. Metnin altında sürücü rot balans ayarının neden önemli olduğunu ya da klimanın ne sıklıkla bakım istediğini okur. Projeler sayfası lojistik filosunun bakımı gibi kurumsal işleri gösterir. Yazmayı tercih eden sürücü için ad, e-posta, telefon, konu ve mesaj alanları olan bir form vardır.",
+      "Arıza tespiti, lastik ve rot balans, kaporta ve boya, fren ve süspansiyon, periyodik bakım, motor onarımı, araç elektriği ve klima için ayrı sayfalar vardır. Metnin altında sürücü rot balans ayarının neden önemli olduğunu ya da klimanın ne sıklıkla bakım istediğini okur. Projeler sayfası lojistik filosunun bakımı gibi kurumsal işleri gösterir. Yazmayı tercih eden sürücü için ad, e-posta, telefon, konu ve mesaj alanları olan bir form vardır. Dil menüsünde Türkçe, İngilizce, Almanca, Rusça ve Arapça var.",
       "Panel sekiz hizmeti görselleri ve metinleriyle tek listede tutar, yanlarında görüntüleme, düzenleme ve silme düğmeleri vardır. Projeler, referanslar, teknisyenler, sorular, yorumlar, rakamlar ve blog yazıları menüde ayrı başlıklardadır. Günlük, aylık ve yıllık ziyaretler ilk ekranda durur, lastik mevsiminde siteye gelenler artarsa fark edersiniz."
     ],
     "features": [

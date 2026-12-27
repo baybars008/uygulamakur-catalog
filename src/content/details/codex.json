@@ -3,7 +3,7 @@
   "en": {
     "lead": "A software firm's website that tells clients how long a project takes, who owns the source code and what you have built so far.",
     "about": [
-      "Custom software, cloud infrastructure, cyber security, digital transformation, data analysis and technical support each have a page that says in everyday words what the client gets. Projects are sorted into ongoing and completed, with samples such as a warehouse system, a clinic appointment app and a sales screen for regional teams. The quote form asks for name, e-mail, subject and the service wanted and leaves room for a description.",
+      "Custom software, cloud infrastructure, cyber security, digital transformation, data analysis and technical support each have a page that says in everyday words what the client gets. Projects are sorted into ongoing and completed, with samples such as a warehouse system, a clinic appointment app and a sales screen for regional teams. The quote form asks for name, e-mail, subject and the service wanted and leaves room for a description. The demo opens in Turkish, and its EN button switches it to English.",
       "Quote requests and contact messages have separate lists in the admin panel. There you enter projects with dates, place and pictures, answer common questions, rewrite the four highlights under the first picture and choose which client comments are shown. Service pages, posts and menus exist in Turkish and English, and you edit each language for itself."
     ],
     "features": [

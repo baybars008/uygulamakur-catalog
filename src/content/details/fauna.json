@@ -3,7 +3,7 @@
   "en": {
     "lead": "A veterinary clinic website that answers what pet owners ask about vaccinations, neutering and microchips and shows who will look after their animal.",
     "about": [
-      "Examination and diagnosis, vaccinations, operations and microchips each have a page. The one on examinations says what the vet checks, from eyes and teeth to the heart, and how often an older animal should come. The home page shows the team, reviews, questions and blog posts, for example on caring for kittens and puppies or helping street animals. Owners can browse a photo and a video gallery and fill in a contact form with name, e-mail, phone, subject and message.",
+      "Examination and diagnosis, vaccinations, operations and microchips each have a page. The one on examinations says what the vet checks, from eyes and teeth to the heart, and how often an older animal should come. The home page shows the team, reviews, questions and blog posts, for example on caring for kittens and puppies or helping street animals. Owners can browse a photo and a video gallery and fill in a contact form with name, e-mail, phone, subject and message. The language menu offers Turkish, English, German, Russian and Arabic.",
       "In the panel you edit services, questions, team, reviews, references, galleries and blog posts. The first screen lists the latest messages with their subject, in the sample a vaccination appointment, advice on food and a microchip, and shows which are unread. Under modules you show a WhatsApp button, switch areas of the home page on or off and set an e-mail notice for new requests."
     ],
     "features": [
@@ -19,7 +19,7 @@
   "tr": {
     "lead": "Evcil hayvan sahiplerinin aşı, kısırlaştırma ve mikroçip sorularını yanıtlayan, hayvanıyla kimin ilgileneceğini gösteren veteriner kliniği sitesi.",
     "about": [
-      "Muayene ve teşhis, aşılar, cerrahi müdahaleler ve mikroçip için ayrı sayfalar vardır. Muayene sayfası hekimin gözden dişe, deriden kalbe neleri kontrol ettiğini ve yaşlı hayvanların ne sıklıkla gelmesi gerektiğini anlatır. Ana sayfada ekip, yorumlar, sorular ve blog yazıları durur, örneğin yavru kedi ve köpek bakımı ya da sokak hayvanlarına yardım üzerine. Hayvan sahibi fotoğraf ve video galerisine bakabilir, ad, e-posta, telefon, konu ve mesajla iletişim formunu doldurabilir.",
+      "Muayene ve teşhis, aşılar, cerrahi müdahaleler ve mikroçip için ayrı sayfalar vardır. Muayene sayfası hekimin gözden dişe, deriden kalbe neleri kontrol ettiğini ve yaşlı hayvanların ne sıklıkla gelmesi gerektiğini anlatır. Ana sayfada ekip, yorumlar, sorular ve blog yazıları durur, örneğin yavru kedi ve köpek bakımı ya da sokak hayvanlarına yardım üzerine. Hayvan sahibi fotoğraf ve video galerisine bakabilir, ad, e-posta, telefon, konu ve mesajla iletişim formunu doldurabilir. Dil menüsünde Türkçe, İngilizce, Almanca, Rusça ve Arapça var.",
       "Panelde hizmetleri, soruları, ekibi, yorumları, referansları, galerileri ve blog yazılarını düzenlersiniz. İlk ekran son mesajları konusuyla listeler, örnekte aşı randevusu, mama tavsiyesi ve mikroçip gibi, okunmamış olanları da gösterir. Modüllerde WhatsApp düğmesini açar, ana sayfadaki alanları açıp kapatır, yeni talepler için e-posta bildirimini ayarlarsınız."
     ],
     "features": [
